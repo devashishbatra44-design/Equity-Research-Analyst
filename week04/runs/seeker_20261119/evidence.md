@@ -43,7 +43,7 @@ The market-cap ratio does not require a separate parent share count because the 
 
 The frozen F1 threshold is 10% or less. A 27.575% ratio makes F1 false.
 
-Capital IQ's transaction export reports a June 1, 2026 `Spin-Off Security Share Price` of $160.37 USD. That transaction-page value does not equal the official Nasdaq regular close of $149.53 USD. The frozen rule requires the first regular close, so the run does not use $160.37.
+[Licensed provider value removed from Git history.]
 
 Sources and periods:
 
