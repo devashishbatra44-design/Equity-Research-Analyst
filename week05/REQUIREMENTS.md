@@ -33,7 +33,7 @@ Checked: November 30, 2026
 | P06 | Complete the three-column measurement. | Complete on partner-chosen NVDA | `THREE_COLUMN_MEASUREMENT_NVDA.md`; no measured row changed because no prepared NVIDIA investor worksheet was supplied |
 | P06A | Replay both partner runs without network or model calls. | Historical replay complete; fresh replay pending | `LAB09_REPLAY_AUDIT.md` records the earlier byte-identical replay. Jason must repeat the replay for the new CrewAI 1.15.45 runs. |
 | P07 | Finish the Checkpoint 3 proposal. | Diagram complete; team evidence pending | The human-drawn diagram is embedded in `CHECKPOINT3_PROPOSAL.md`; obtain Jason's own repository contribution; Jeenay, Jason, and Shivani have confirmed roles. |
-| P08 | Save a Week 5 live report in the live folder. | Complete and pushed within 24 hours | `STEP7_LIVE_REPORT_AUDIT.md`; SUNE commit `f2d0bf4990adacd17c09ba8bdecc26add3e70854` reached `origin/main` 23 hours, 1 minute, and 42 seconds after EDGAR acceptance |
+| P08 | Save a Week 5 live report in the live folder. | Complete and pushed within 24 hours | `STEP7_LIVE_REPORT_AUDIT.md`; rewritten SUNE commit `92e0adc31145b54f1705f4501e2039ce5a5e3efd` reached `origin/main` 23 hours, 1 minute, and 42 seconds after EDGAR acceptance |
 | P09 | Update the README with the join and owned thing. | Complete on the handoff branch | Root README places the join directly below the owned feature; remediation commit `190f715` is on `jason-crewai-run-20261130`. |
 
 ## Pre-session work

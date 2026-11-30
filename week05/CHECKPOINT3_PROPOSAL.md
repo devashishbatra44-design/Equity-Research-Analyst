@@ -17,7 +17,7 @@ The client is an investment-research user who needs a source-verified U.S. equit
 
 Status: Complete. Devashish Batra drew and supplied the diagram on November 30, 2026.
 
-![Human-drawn one-desk diagram showing the pipeline join, guard join, file arrows, fixed team, worksheet, hook, and retained failure folder](evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg)
+![Human-drawn one-desk diagram showing the pipeline join, guard join, file arrows, fixed team, worksheet, hook, and retained failure folder](https://raw.githubusercontent.com/devashishbatra44-design/Equity-Research-Analyst/21d4d8b033085cba9e22aba32ed1f7358af4f7b3/week05/evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg)
 
 The drawing shows the user, one command, saved filings, seeker skill, fixed agent team, worksheet skill, numeric hook, verifier, and final report. It labels the pipeline join and guard join. It labels the team-to-worksheet tool join as `not used` because the current graded path does not implement that join.
 
@@ -56,8 +56,8 @@ Repository-contribution note: Jason must still add his own seeker or filing-prov
 
 ## Live record completed so far
 
-- Week 4: WFCF 8-K accession `0001493152-26-051832`; EDGAR Accepted November 13, 2026, at 5:14:42 PM Eastern; report commit `0cce0fe26fbf217a7f56dd5c74c85cc8f7ea31cb` at November 14, 2026, 3:01:03 PM Eastern; within 24 hours.
-- Week 5: SUNE 8-K accession `0001213900-26-122794`; EDGAR Accepted November 20, 2026, at 5:26:25 PM Eastern; report commit `f2d0bf4990adacd17c09ba8bdecc26add3e70854` at November 21, 2026, 4:28:07 PM Eastern; within 24 hours.
+- Week 4: WFCF 8-K accession `0001493152-26-051832`; EDGAR Accepted November 13, 2026, at 5:14:42 PM Eastern; rewritten report commit `16b99e624e6ab0ca431716d825550f35bfac3b31` at November 14, 2026, 3:01:03 PM Eastern; within 24 hours.
+- Week 5: SUNE 8-K accession `0001213900-26-122794`; EDGAR Accepted November 20, 2026, at 5:26:25 PM Eastern; rewritten report commit `92e0adc31145b54f1705f4501e2039ce5a5e3efd` at November 21, 2026, 4:28:07 PM Eastern; within 24 hours.
 
 ## Proof of the joined desk
 

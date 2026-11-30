@@ -54,7 +54,7 @@ The team-selection and team-review controls were resolved by Devashish Batra's N
 ## Live-record proof
 
 - WFCF's 8-K was accepted on November 13, 2026 at 5:14:42 PM EST.
-- The permanent report commit is `0cce0fe26fbf217a7f56dd5c74c85cc8f7ea31cb`.
+- The permanent rewritten report commit is `16b99e624e6ab0ca431716d825550f35bfac3b31`.
 - GitHub reports the commit time as November 14, 2026 at 3:01:03 PM EST.
 - The elapsed time is 21 hours, 46 minutes, and 21 seconds.
 - The report therefore met the 24-hour live-record rule.
