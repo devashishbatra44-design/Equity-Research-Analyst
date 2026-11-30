@@ -11,7 +11,7 @@ Submission due date: November 30, 2026, under the instructor announcement posted
 
 ## Client
 
-The client is an investment-research user who needs a source-verified U.S. equity desk. The user needs one reproducible command, a visible filing trail, a client-defined view, and a refusal when a financial number fails verification.
+Client: an investment-research user who needs a source-verified U.S. equity desk with one reproducible command, a visible filing trail, a client-defined view, and a refusal when a financial number fails verification.
 
 ## Desk diagram
 
@@ -56,6 +56,8 @@ Repository-contribution note: Jason supplied his seeker review in pull request [
 
 ## Live record completed so far
 
+Permanent live-run folder: [week05/runs/live at the rewritten-record commit](https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/978a777ab51634f9bcaa9b9117aff7346680cece/week05/runs/live).
+
 - Week 4: WFCF 8-K accession `0001493152-26-051832`; EDGAR Accepted November 13, 2026, at 5:14:42 PM Eastern; rewritten report commit `16b99e624e6ab0ca431716d825550f35bfac3b31` at November 14, 2026, 3:01:03 PM Eastern; within 24 hours.
 - Week 5: SUNE 8-K accession `0001213900-26-122794`; EDGAR Accepted November 20, 2026, at 5:26:25 PM Eastern; rewritten report commit `92e0adc31145b54f1705f4501e2039ce5a5e3efd` at November 21, 2026, 4:28:07 PM Eastern; within 24 hours.
 
@@ -71,8 +73,6 @@ The partner-test reports are:
 - Applied Materials: `week05/runs/desk_AMAT_20261129_151825/report.md`. Its team-report verifier, `verifier_output_team_report.json`, reports 88 checked claims, all `Correct`.
 
 The partner-test three-column measurement is in `week05/THREE_COLUMN_MEASUREMENT_NVDA.md`. No measured NVIDIA row changed because no prepared, human-frozen NVIDIA investor worksheet was supplied. The joined run changed the workflow controls and packaging, not the measured answer.
-
-The proposal is not ready for Brightspace until the correction disclosures are reviewed and Jason adds his own repository contribution.
 
 This is a learning exercise, not financial advice.
 
