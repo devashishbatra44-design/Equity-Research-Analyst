@@ -1,0 +1,1388 @@
+{
+  "task": "Check whether each cited line or XBRL fact states the report's number for the stated period and definition. Use the mark Not in filings when the code mark says Not in filings and the report does not invent a value. Do not assess the Investment Advisor's thesis. For an Insight line, check its numbers, periods, definitions, and cited evidence only; do not grade whether its analytical inference is persuasive. Mark an Insight Correct when its numbers, periods, definitions, and citations are correct, even when the relationship or implication is the analyst's inference rather than a sentence stated verbatim in a filing. Every code mark represents one numerical statement outside the Investment Advisor thesis. Web numbers, vendor-derived metrics, and uncited numbers are Unsupported. Never override those fail-closed marks. For a qualitative supplementary web claim, check only the saved Tavily excerpt cited by the exact URL. Never accept Tavily as a replacement for filing evidence. Return JSON only.",
+  "compiled_report": "# APPLIED MATERIALS INC /DE (AMAT) — filings read: 10-K accession 0001628280-25-056742; 10-Q accession 0001628280-26-058235; 8-K accession 0001628280-26-073360\n# Run time: 2026-11-29T15:18:21.269918-05:00\n\n# Overview\n\nApplied Materials, Inc. (AMAT) operates as the leader in materials engineering solutions for semiconductor manufacturing, providing equipment, services, and software to the semiconductor and related industries (10-k.txt:1614). The company’s business model is anchored in two reportable segments: Semiconductor Systems, which designs and sells wafer fabrication tools, and Applied Global Services (AGS), which provides services, spares, and factory automation software to support the installed base (10-k.txt:1615). In fiscal 2025, net revenue was $28,368 million (10-k.txt:2089), with Semiconductor Systems contributing 73% (10-k.txt:2099) and AGS contributing 23% (10-k.txt:2100). The company’s competitive position is supported by a comprehensive product portfolio that addresses critical steps in chip fabrication, including patterning, transistor and interconnect fabrication, process control, and advanced packaging (10-k.txt:1617).\n\nThe business model demonstrates strong durability through a shift toward subscription-based service agreements in the AGS segment, which provides a more predictable revenue stream (10-k.txt:2074). Additionally, the company maintains a significant backlog of $15,002 million as of October 26, 2025 (10-k.txt:1637), with approximately 31% not expected to be filled within the next 12 months (10-k.txt:1638), indicating sustained future demand. The company’s strategic focus on research, development, and engineering (RD&E) allows it to deliver new products before strong demand emerges, enabling customers to integrate these technologies into their manufacturing plans during early-stage technology selection (10-k.txt:1644).\n\n# Market Positioning and Growth Outlook\n\nApplied Materials holds a dominant market position in the semiconductor capital equipment industry, characterized by rapid technological change and high competition (10-k.txt:1652). The company’s ability to compete depends on its capacity to commercialize technology in a timely manner and continually improve products to meet evolving customer requirements (10-k.txt:1652). In fiscal 2025, net revenue increased by $1,192 million (10-k.txt:2089), or 4% (10-k.txt:2102), compared to fiscal 2024, driven by higher net revenue and favorable changes in customer and product mix (10-k.txt:2089). Gross margin improved by 1.2 points (10-k.txt:2090) to 48.7% (10-k.txt:2090) in fiscal 2025, reflecting operational efficiency and mix improvements (10-k.txt:2089).\n\nThe growth outlook is bolstered by the increasing complexity in semiconductor manufacturing, particularly in the areas of artificial intelligence (AI), data centers, and advanced packaging (10-k.txt:1614). The company’s Semiconductor Systems segment saw a 4% (10-k.txt:2099) increase in net revenue in fiscal 2025, with foundry, logic, and other markets accounting for 67% (10-k.txt:2105) of segment revenue. The AGS segment, which benefits from the growing installed base of equipment, grew by 3% (10-k.txt:2100) in fiscal 2025, with a strategic shift toward subscription models enhancing revenue predictability (10-k.txt:2074). The company’s backlog of $15,002 million (10-k.txt:1637) as of October 26, 2025, provides a strong foundation for future revenue, with Semiconductor Systems and AGS each contributing approximately 47% (10-k.txt:1634) and 48% (10-k.txt:1635) of the total backlog, respectively.\n\n# Valuation Insights\n\n**Criterion Scores**\n\n*   **Revenue-growth quality: 5** Evidence: Annual revenue growth of 4.39% (calculations.json:revenue_growth) and quarter revenue growth of 53.07% (calculations.json:quarter_revenue_growth) indicate accelerating demand, supported by record quarterly revenue of $10.41 billion (exhibit-99-1.txt:15).\n*   **Operating-margin direction: 5** Evidence: Annual operating margin of 29.22% (calculations.json:operating_margin) is supported by operating income of $8,289,000,000 (facts.json:operating_income) on revenue of $28,368,000,000 (facts.json:total_revenue). The quarterly release notes record operating income of $3.66 billion or 35.1% of revenue for Q4 FY2026 (exhibit-99-1.txt:30), indicating margin expansion.\n*   **Cash conversion: 4** Evidence: Free cash flow of $5,698,000,000 (calculations.json:free_cash_flow) is derived from net cash provided by operating activities of $7,958,000,000 (facts.json:cash_from_operations) less additions to property and equipment of $2,260,000,000 (facts.json:property_equipment_additions). While FCF is strong, it is lower than net income of $6,998,000,000 (facts.json:net_income), reflecting significant capital expenditure.\n*   **Return on average equity: 5** Evidence: Return on average equity of 35.51% (calculations.json:return_on_average_equity) is calculated from net income of $6,998,000,000 (facts.json:net_income) and average stockholders' equity derived from $20,415,000,000 current (facts.json:stockholders_equity) and $19,001,000,000 prior (facts.json:stockholders_equity).\n*   **Debt capacity: 4** Evidence: Debt to equity ratio of 0.32 (calculations.json:debt_to_equity) is based on long-term debt of $6,455,000,000 (facts.json:long_term_debt) and current portion of $100,000,000 (facts.json:current_long_term_debt) against stockholders' equity of $20,415,000,000 (facts.json:stockholders_equity). The low leverage ratio suggests ample capacity for additional debt.\n*   **Financial flexibility: 4** Evidence: The company generated record cash from operations of $8.87 billion for fiscal year 2026 (exhibit-99-1.txt:38) and distributed $4.75 billion to shareholders (exhibit-99-1.txt:38). The debt to equity ratio of 0.32 (calculations.json:debt_to_equity) indicates a conservative balance sheet.\n*   **GAAP diluted-EPS quality: 4** Evidence: Annual GAAP diluted EPS of $8.66 (facts.json:diluted_eps) and quarter GAAP diluted EPS of $3.40 (exhibit-99-1.txt:30) are supported by net income of $6,998,000,000 (facts.json:net_income). The quarterly release highlights record annual GAAP EPS of $12.62 (exhibit-99-1.txt:25), indicating strong earnings quality.\n*   **Valuation support: 3** Evidence: The price-to-earnings ratio is 43.99 (calculations.json:price_to_earnings), based on a share price of $380.95 (manifest.json:price) and diluted EPS of $8.66 (facts.json:diluted_eps). This multiple is high relative to the 4.39% annual revenue growth (calculations.json:revenue_growth), suggesting the market is pricing in significant future growth from the 53.07% quarter revenue growth (calculations.json:quarter_revenue_growth).\n*   **Peer-definition consistency: Not scored**\n    Evidence: No peer data was supplied in the hand-off (peers:[]).\n\n**Relationship Between Sourced Numbers**\n\nThe headline reports record quarterly revenue of $10.41 billion, up 53 percent year over year (exhibit-99-1.txt:15). However, the annual revenue growth for fiscal 2025 was only 4.39% (calculations.json:revenue_growth). This discrepancy is explained by the fact that the 53% growth is for the fourth quarter of fiscal 2026 compared to the fourth quarter of fiscal 2025, while the 4.39% growth is for the full fiscal year 2025 compared to fiscal year 2024. The quarterly release shows that the fourth quarter of fiscal 2026 revenue of $10,409 million (exhibit-99-1.txt:148) is significantly higher than the fourth quarter of fiscal 2025 revenue of $6,800 million (exhibit-99-1.txt:148), indicating a substantial acceleration in the most recent quarter.\n\n**What would change my view**\n\nA measurable change in the direction of operating margin or free cash flow conversion in the next filing would alter the assessment of earnings quality. Specifically, if the operating margin declines from the 29.22% (calculations.json:operating_margin) or if free cash flow falls below net income, the sustainability of the current valuation multiple of 43.99 (calculations.json:price_to_earnings) would be questioned.\n\n### Required Course Claims — Code-Built Audit Block\n\nAnnual total revenue was $28.368 billion (facts.json:total_revenue).\nAnnual revenue growth was 4.3862% (calculations.json:revenue_growth).\nAnnual operating income was $8.289 billion (facts.json:operating_income).\nAnnual operating margin was 29.2195% (calculations.json:operating_margin).\nAnnual net income attributable to the company was $6.998 billion (facts.json:net_income).\nAnnual GAAP diluted EPS was $8.66 (facts.json:diluted_eps).\nReturn on average equity was 35.5084% (calculations.json:return_on_average_equity).\nDebt to equity was 0.3211x (calculations.json:debt_to_equity).\nFree cash flow was $5.698 billion (calculations.json:free_cash_flow).\nQuarter total revenue was $10.409 billion (exhibit-99-1.txt:148).\nQuarter revenue growth was 53.0735% (calculations.json:quarter_revenue_growth).\nQuarter GAAP diluted EPS was $3.40 (exhibit-99-1.txt:166).\n\nInsight: The 53.07% quarter revenue growth (calculations.json:quarter_revenue_growth) contrasts with the 4.39% annual revenue growth (calculations.json:revenue_growth), highlighting a significant acceleration in the most recent quarter that is not reflected in the full-year 2025 figures. This acceleration is supported by the record quarterly revenue of $10.41 billion (exhibit-99-1.txt:15) and the record annual revenue of $34.45 billion (exhibit-99-1.txt:21).\n\n# Future Developments and Strategic Recommendations\n\nApplied Materials is positioned to capitalize on the next wave of growth driven by AI, the internet of things, robotics, and smart vehicles (10-k.txt:2073). The company’s strategic priorities include developing products that solve customers’ challenges at technology inflections, growing the service business, and expanding served market opportunities (10-k.txt:2066). The unveiling of the EPIC Center in Silicon Valley, the world’s largest facility dedicated to collaborative semiconductor process technology and manufacturing equipment R&D, is a significant catalyst for future innovation (exhibit-99-1.txt:62). This facility enables parallel development of materials, equipment, and process technology, resulting in shorter learning cycles and faster commercialization (exhibit-99-1.txt:62).\n\nThe company has announced four new EPIC Center partnerships, bringing the total to 15 (exhibit-99-1.txt:64), including collaborations with Intel, KIOXIA, Besi, and UCLA (exhibit-99-1.txt:66). These partnerships are expected to accelerate the development of next-generation transistors, interconnects, and advanced packaging technologies, which are essential for AI computing (exhibit-99-1.txt:66). Additionally, the introduction of the VeritySEM™ 20 metrology system addresses patterning control challenges of high-NA EUV, further solidifying the company’s technological leadership (exhibit-99-1.txt:77).\n\nStrategic recommendations include continued investment in RD&E to maintain a competitive advantage in equipment and service products (10-k.txt:2067). The company should also focus on expanding its subscription-based service model in the AGS segment to enhance revenue predictability and customer retention (10-k.txt:2074). Furthermore, the company should leverage its comprehensive product portfolio to co-optimize and integrate technologies, providing differentiated solutions that help customers improve the power, performance, yield, and costs of semiconductor devices (10-k.txt:1617).\n\n**Criterion Scores:**\n- **Business-model durability:** 5 (10-k.txt:2074)\n- **Customer retention or primary operating KPI:** 4 (10-k.txt:1637)\n- **Organic growth:** 4 (10-k.txt:2089)\n- **Expansion-driven growth:** 3 (10-k.txt:2073)\n- **Competitive advantage:** 5 (10-k.txt:1617)\n- **Catalyst evidence:** 5 (exhibit-99-1.txt:62)\n- **Moat risk:** 3 (10-k.txt:1652)\n\n**What would change my view:**\nA measurable operating result in the next filing that would strengthen my conclusion is a continued increase in the percentage of AGS revenue derived from subscription agreements, indicating a shift toward more predictable and recurring revenue. A weakening of the moat would be indicated by a significant decline in the backlog of Semiconductor Systems, suggesting a loss of competitive position in the capital equipment market.\n\nInsight: The shift of the AGS segment to a subscription agreement model, as stated in (10-k.txt:2074), is a strategic move that enhances revenue predictability and customer retention, which is a key driver of the company’s long-term growth and competitive advantage.\n\n# Investment Recommendation\n\n**Recommendation:** Hold\n\n**Deciding Number:** The price-to-earnings ratio of 43.99 (calculations.json:price_to_earnings) is the deciding number. This multiple, based on a share price of $380.95 (manifest.json:price) and annual GAAP diluted EPS of $8.66 (facts.json:diluted_eps), prices in significant future growth that is not yet fully reflected in the 4.39% annual revenue growth (calculations.json:revenue_growth). While the 53.07% quarter revenue growth (calculations.json:quarter_revenue_growth) suggests acceleration, the high multiple leaves limited margin for error if the annual growth rate does not rapidly converge toward the quarterly pace.\n\n**Principal Catalyst:** The unveiling of the EPIC Center in Silicon Valley and the announcement of four new partnerships, bringing the total to 15 (exhibit-99-1.txt:64), serve as the principal catalyst. These collaborations with Intel, KIOXIA, Besi, and UCLA (exhibit-99-1.txt:66) are expected to accelerate the development of next-generation transistors and advanced packaging technologies essential for AI computing (exhibit-99-1.txt:66), potentially driving the sustained demand needed to justify the current valuation.\n\n**Principal Risk:** The primary risk is the divergence between the 53.07% quarter revenue growth (calculations.json:quarter_revenue_growth) and the 4.39% annual revenue growth (calculations.json:revenue_growth). If the next filing shows that the quarterly acceleration is not sustained or if the annual growth rate remains low, the 43.99 price-to-earnings ratio (calculations.json:price_to_earnings) may prove unsustainable, leading to a valuation correction. Additionally, the moat risk is rated 3 (10-k.txt:1652), indicating that competitive pressure could erode margins if technology commercialization is not timely.\n\n**Valuation Limitation:** Peer-definition consistency is `Not scored` because no peer data was supplied in the hand-off (peers:[]). Consequently, the 43.99 price-to-earnings ratio (calculations.json:price_to_earnings) cannot be benchmarked against industry peers to determine if it is rich or cheap relative to the broader semiconductor capital equipment sector.\n\n**Result in Next Filing That Would Change Recommendation:** A decline in the operating margin from the 29.22% (calculations.json:operating_margin) or a free cash flow figure that falls below net income of $6,998,000,000 (facts.json:net_income) would change the recommendation to Sell. Such a result would indicate that the high valuation multiple is not supported by sustainable earnings quality or cash conversion, undermining the risk-reward profile.\n\nInsight: The 53.07% quarter revenue growth (calculations.json:quarter_revenue_growth) contrasts with the 4.39% annual revenue growth (calculations.json:revenue_growth), highlighting a significant acceleration in the most recent quarter that is not reflected in the full-year 2025 figures. This acceleration is supported by the record quarterly revenue of $10.41 billion (exhibit-99-1.txt:15) and the record annual revenue of $34.45 billion (exhibit-99-1.txt:21). The deciding number, the 43.99 price-to-earnings ratio (calculations.json:price_to_earnings), changes the risk-reward conclusion because it requires the annual growth rate to rapidly increase to match the quarterly pace; if the annual growth remains near 4.39% (calculations.json:revenue_growth), the multiple is too high to compensate for the downside risk of a mean reversion in growth rates.\n\n---\n\nThis is a learning exercise, not financial advice.\n\nAI assistance: OpenAI Codex, CrewAI, and Purdue GenAI Studio. I verified the sources myself; the judgments are mine.\n\nAny remaining errors are my own.\n",
+  "saved_facts": {
+    "reference_fiscal_year": {
+      "fiscal_year": 2025,
+      "period_start": "2024-10-28",
+      "period_end": "2025-10-26",
+      "selected_revenue_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    "concepts": {
+      "total_revenue": {
+        "label": "Total revenue",
+        "selected_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "current": {
+          "value": 28368000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-10-28",
+          "period_end": "2025-10-26",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        },
+        "prior": {
+          "value": 27176000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2023-10-30",
+          "period_end": "2024-10-27",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        }
+      },
+      "operating_income": {
+        "label": "Operating income",
+        "selected_tag": "us-gaap:OperatingIncomeLoss",
+        "current": {
+          "value": 8289000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-10-28",
+          "period_end": "2025-10-26",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        },
+        "prior": {
+          "value": 7867000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2023-10-30",
+          "period_end": "2024-10-27",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        }
+      },
+      "net_income": {
+        "label": "Net income",
+        "selected_tag": "us-gaap:NetIncomeLoss",
+        "current": {
+          "value": 6998000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-10-28",
+          "period_end": "2025-10-26",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:NetIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        },
+        "prior": {
+          "value": 7177000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2023-10-30",
+          "period_end": "2024-10-27",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:NetIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        }
+      },
+      "diluted_eps": {
+        "label": "Diluted earnings per share",
+        "selected_tag": "us-gaap:EarningsPerShareDiluted",
+        "current": {
+          "value": 8.66,
+          "unit": "USD/share",
+          "source_unit_key": "USD/shares",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-10-28",
+          "period_end": "2025-10-26",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        },
+        "prior": {
+          "value": 8.61,
+          "unit": "USD/share",
+          "source_unit_key": "USD/shares",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2023-10-30",
+          "period_end": "2024-10-27",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        }
+      },
+      "stockholders_equity": {
+        "label": "Stockholders' equity",
+        "selected_tag": "us-gaap:StockholdersEquity",
+        "current": {
+          "value": 20415000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2025-10-26",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": null,
+          "xbrl_tag": "us-gaap:StockholdersEquity",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        },
+        "prior": {
+          "value": 19001000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2024-10-27",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": null,
+          "xbrl_tag": "us-gaap:StockholdersEquity",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        }
+      },
+      "long_term_debt": {
+        "label": "Long-term debt",
+        "selected_tag": "us-gaap:LongTermDebtNoncurrent",
+        "current": {
+          "value": 6455000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2025-10-26",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": null,
+          "xbrl_tag": "us-gaap:LongTermDebtNoncurrent",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        },
+        "prior": {
+          "value": 5460000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2024-10-27",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2024Q3I",
+          "xbrl_tag": "us-gaap:LongTermDebtNoncurrent",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        }
+      },
+      "current_long_term_debt": {
+        "label": "Current portion of long-term debt",
+        "selected_tag": "us-gaap:ShortTermBorrowings",
+        "current": {
+          "value": 100000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2025-10-26",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": null,
+          "xbrl_tag": "us-gaap:ShortTermBorrowings",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        },
+        "prior": {
+          "value": 799000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2024-10-27",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2024Q3I",
+          "xbrl_tag": "us-gaap:ShortTermBorrowings",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        }
+      },
+      "cash_from_operations": {
+        "label": "Net cash provided by operating activities",
+        "selected_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+        "current": {
+          "value": 7958000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-10-28",
+          "period_end": "2025-10-26",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        },
+        "prior": {
+          "value": 8677000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2023-10-30",
+          "period_end": "2024-10-27",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        }
+      },
+      "property_equipment_additions": {
+        "label": "Additions to property and equipment",
+        "selected_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+        "current": {
+          "value": 2260000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-10-28",
+          "period_end": "2025-10-26",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        },
+        "prior": {
+          "value": 1190000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2023-10-30",
+          "period_end": "2024-10-27",
+          "filing_form": "10-K",
+          "filing_date": "2025-12-12",
+          "accession_number": "0001628280-25-056742",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/0001628280-25-056742-index.html"
+        }
+      }
+    },
+    "earnings_release_extraction": {
+      "source_filename": "exhibit-99-1.txt",
+      "claims": {
+        "total_revenue": {
+          "label": "Quarterly total revenue",
+          "status": "found",
+          "quoted_source_text": "Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368",
+          "source_line_start": 148,
+          "source_line_end": 148,
+          "candidates": [
+            {
+              "line_start": 148,
+              "line_end": 148,
+              "text": "Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368",
+              "score": 12
+            }
+          ],
+          "note": "Quoted source text; no value was calculated, inferred, or paraphrased."
+        },
+        "diluted_eps": {
+          "label": "Quarterly diluted EPS",
+          "status": "candidate_ambiguity",
+          "quoted_source_text": null,
+          "source_line_start": null,
+          "source_line_end": null,
+          "candidates": [
+            {
+              "line_start": 91,
+              "line_end": 91,
+              "text": "This outlook for non-GAAP diluted EPS excludes known charges related to completed acquisitions of $0.01 per share and includes a net income tax benefit related to intra-entity intangible asset transfers of $0.04 per share, but does not reflect any items that are unknown at this time, such as any additional charges related to acquisitions or other non-operational or unusual items, as well as other tax-related items, which we are not able to predict without unreasonable efforts due to their inherent uncertainty.",
+              "score": 9
+            },
+            {
+              "line_start": 318,
+              "line_end": 318,
+              "text": "GAAP reported earnings per diluted share | $ | 3.40 | $ | 2.38 | $ | 12.62 | $ | 8.66",
+              "score": 9
+            },
+            {
+              "line_start": 330,
+              "line_end": 330,
+              "text": "Non-GAAP earnings per diluted share | $ | 4.16 | $ | 2.17 | $ | 12.89 | $ | 9.42",
+              "score": 9
+            }
+          ],
+          "note": "Quoted source text; no value was calculated, inferred, or paraphrased."
+        }
+      }
+    }
+  },
+  "supplemental_faskills_metrics": {
+    "status": "not present"
+  },
+  "supplemental_tavily_research": {
+    "status": "not present"
+  },
+  "code_marks": [
+    {
+      "claim": "1. Total revenue, latest fiscal year",
+      "report_said": "Annual total revenue was $28.368 billion (facts.json:total_revenue).",
+      "filing_says": "$28.368 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "2. Revenue growth versus prior year",
+      "report_said": "Annual revenue growth was 4.3862% (calculations.json:revenue_growth).",
+      "filing_says": "4.3862%",
+      "mark": "Correct",
+      "evidence": "(28368000000 - 27176000000) / 27176000000"
+    },
+    {
+      "claim": "3. Operating income and operating margin",
+      "report_said": "Annual operating income was $8.289 billion (facts.json:operating_income). Annual operating margin was 29.2195% (calculations.json:operating_margin).",
+      "filing_says": "$8.289 billion; 29.2195%",
+      "mark": "Correct",
+      "evidence": "us-gaap:OperatingIncomeLoss; 8289000000 / 28368000000"
+    },
+    {
+      "claim": "4. Net income attributable to the company",
+      "report_said": "Annual net income attributable to the company was $6.998 billion (facts.json:net_income).",
+      "filing_says": "$6.998 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:NetIncomeLoss; period 2025-10-26"
+    },
+    {
+      "claim": "5. Diluted earnings per share, GAAP",
+      "report_said": "Annual GAAP diluted EPS was $8.66 (facts.json:diluted_eps).",
+      "filing_says": "$8.66",
+      "mark": "Correct",
+      "evidence": "us-gaap:EarningsPerShareDiluted; period 2025-10-26; 10-k.txt:2442: Diluted | $ | 8.66 | $ | 8.61 | $ | 8.11"
+    },
+    {
+      "claim": "6. Return on average equity",
+      "report_said": "Return on average equity was 35.5084% (calculations.json:return_on_average_equity).",
+      "filing_says": "35.5084%",
+      "mark": "Correct",
+      "evidence": "6998000000 / ((20415000000 + 19001000000) / 2)"
+    },
+    {
+      "claim": "7. Debt to equity, including current debt",
+      "report_said": "Debt to equity was 0.3211x (calculations.json:debt_to_equity).",
+      "filing_says": "0.3211",
+      "mark": "Correct",
+      "evidence": "(6455000000 + 100000000) / 20415000000"
+    },
+    {
+      "claim": "8. Free cash flow",
+      "report_said": "Free cash flow was $5.698 billion (calculations.json:free_cash_flow).",
+      "filing_says": "$5.698 billion",
+      "mark": "Correct",
+      "evidence": "7958000000 - 2260000000"
+    },
+    {
+      "claim": "9. Latest-quarter revenue",
+      "report_said": "Quarter total revenue was $10.409 billion (exhibit-99-1.txt:148).",
+      "filing_says": "$10.409 billion",
+      "mark": "Correct",
+      "evidence": "Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368"
+    },
+    {
+      "claim": "10. Quarter revenue growth versus the same quarter last year",
+      "report_said": "Quarter revenue growth was 53.0735% (calculations.json:quarter_revenue_growth).",
+      "filing_says": "53.0735%",
+      "mark": "Correct",
+      "evidence": "(1.0409e+10 - 6.8e+09) / 6.8e+09"
+    },
+    {
+      "claim": "11. Quarter diluted EPS, GAAP",
+      "report_said": "Quarter GAAP diluted EPS was $3.40 (exhibit-99-1.txt:166).",
+      "filing_says": "$3.40",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:166: Diluted | $ | 3.40 | $ | 2.38 | $ | 12.62 | $ | 8.66"
+    },
+    {
+      "claim": "Insight 1",
+      "report_said": "The 53.07% quarter revenue growth (calculations.json:quarter_revenue_growth) contrasts with the 4.39% annual revenue growth (calculations.json:revenue_growth), highlighting a significant acceleration in the most recent quarter that is not reflected in the full-year 2025 figures. This acceleration is supported by the record quarterly revenue of $10.41 billion (exhibit-99-1.txt:15) and the record annual revenue of $34.45 billion (exhibit-99-1.txt:21).",
+      "filing_says": "Record quarterly revenue $10.41 billion, up 53 percent year over year | Record annual revenue $34.45 billion, up 21 percent year over year | quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {} | revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {}",
+      "mark": "Correct",
+      "evidence": "Record quarterly revenue $10.41 billion, up 53 percent year over year | Record annual revenue $34.45 billion, up 21 percent year over year | quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {} | revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {}"
+    },
+    {
+      "claim": "Insight 2",
+      "report_said": "The shift of the AGS segment to a subscription agreement model, as stated in (10-k.txt:2074), is a strategic move that enhances revenue predictability and customer retention, which is a key driver of the company’s long-term growth and competitive advantage.",
+      "filing_says": "The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream.",
+      "mark": "Correct",
+      "evidence": "The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream."
+    },
+    {
+      "claim": "Insight 3",
+      "report_said": "The 53.07% quarter revenue growth (calculations.json:quarter_revenue_growth) contrasts with the 4.39% annual revenue growth (calculations.json:revenue_growth), highlighting a significant acceleration in the most recent quarter that is not reflected in the full-year 2025 figures. This acceleration is supported by the record quarterly revenue of $10.41 billion (exhibit-99-1.txt:15) and the record annual revenue of $34.45 billion (exhibit-99-1.txt:21). The deciding number, the 43.99 price-to-earnings ratio (calculations.json:price_to_earnings), changes the risk-reward conclusion because it requires the annual growth rate to rapidly increase to match the quarterly pace; if the annual growth remains near 4.39% (calculations.json:revenue_growth), the multiple is too high to compensate for the downside risk of a mean reversion in growth rates.",
+      "filing_says": "Record quarterly revenue $10.41 billion, up 53 percent year over year | Record annual revenue $34.45 billion, up 21 percent year over year | quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {} | revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | price_to_earnings: 380.95 / 8.66; result 43.9896; periods {\"diluted_eps_period_end\": \"2025-10-26\"}; sources {} | revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {}",
+      "mark": "Correct",
+      "evidence": "Record quarterly revenue $10.41 billion, up 53 percent year over year | Record annual revenue $34.45 billion, up 21 percent year over year | quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {} | revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | price_to_earnings: 380.95 / 8.66; result 43.9896; periods {\"diluted_eps_period_end\": \"2025-10-26\"}; sources {} | revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {}"
+    },
+    {
+      "claim": "Other number L6.1",
+      "report_said": "$28,368 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1614-1614: Applied Materials, Inc. is the leader in the materials engineering solutions used to produce virtually every semiconductor in the world. Semiconductors provide the foundation for advances in technology that are reshaping the global economy, including artificial intelligence, the internet of things, robotics, electric and autonomous vehicles, and clean energy. We are experts in the design, development, production, and servicing of the critical wafer fabrication tools our customers need to manufacture semiconductors. Our customers’ products are used across personal computing devices, mobile phones, artificial intelligence (AI) and data center servers, automobiles, connected devices, industrial applications and consumer electronics. We are well positioned to address the increasing complexity in manufacturing semiconductors, by leveraging the semiconductor capital equipment industry’s most comprehensive portfolio of products to connect and co-optimize our technologies. This enables our customers to evolve their semiconductor technology roadmaps and achieve superior results in their products. | 10-k.txt:1615-1615: Incorporated in 1967, we are a Delaware corporation. Our fiscal year ends on the last Sunday in October. We operate in two reportable segments: Semiconductor Systems and Applied Global Services® (AGS). The Semiconductor Systems segment represents the largest contributor to our net revenue. A summary of financial information for each reportable segment is found in Note 15 of Notes to Consolidated Financial Statements. A discussion of factors that could affect operations is set forth under “Risk Factors” in Item 1A, which is incorporated herein by reference. | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192 | 10-k.txt:2099-2099: Semiconductor Systems | $ | 20,798 | 73% | $ | 19,911 | 73% | 4 | % | 10-k.txt:2100-2100: Applied Global Services | 6,385 | 23% | 6,225 | 23% | 3 | % | 10-k.txt:1617-1617: Our Semiconductor Systems segment designs, develops, manufactures and sells a wide range of equipment used to fabricate semiconductor chips, also referred to as integrated circuits (ICs). The Semiconductor Systems segment consists of the semiconductor capital equipment industry’s most comprehensive portfolio of products used in the chip making process. Our products address steps across materials engineering, process control and advanced packaging, including the conversion of patterns into device structures, transistor and interconnect fabrication, metrology, inspection and review, and packaging technologies for connecting finished IC die. In addition to providing equipment for individual process steps, we have the ability to combine, co-optimize and integrate our technologies to develop highly differentiated solutions for our customers. Our equipment helps customers improve the power, performance, yield and costs of semiconductor devices."
+    },
+    {
+      "claim": "Other number L6.2",
+      "report_said": "73%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1614-1614: Applied Materials, Inc. is the leader in the materials engineering solutions used to produce virtually every semiconductor in the world. Semiconductors provide the foundation for advances in technology that are reshaping the global economy, including artificial intelligence, the internet of things, robotics, electric and autonomous vehicles, and clean energy. We are experts in the design, development, production, and servicing of the critical wafer fabrication tools our customers need to manufacture semiconductors. Our customers’ products are used across personal computing devices, mobile phones, artificial intelligence (AI) and data center servers, automobiles, connected devices, industrial applications and consumer electronics. We are well positioned to address the increasing complexity in manufacturing semiconductors, by leveraging the semiconductor capital equipment industry’s most comprehensive portfolio of products to connect and co-optimize our technologies. This enables our customers to evolve their semiconductor technology roadmaps and achieve superior results in their products. | 10-k.txt:1615-1615: Incorporated in 1967, we are a Delaware corporation. Our fiscal year ends on the last Sunday in October. We operate in two reportable segments: Semiconductor Systems and Applied Global Services® (AGS). The Semiconductor Systems segment represents the largest contributor to our net revenue. A summary of financial information for each reportable segment is found in Note 15 of Notes to Consolidated Financial Statements. A discussion of factors that could affect operations is set forth under “Risk Factors” in Item 1A, which is incorporated herein by reference. | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192 | 10-k.txt:2099-2099: Semiconductor Systems | $ | 20,798 | 73% | $ | 19,911 | 73% | 4 | % | 10-k.txt:2100-2100: Applied Global Services | 6,385 | 23% | 6,225 | 23% | 3 | % | 10-k.txt:1617-1617: Our Semiconductor Systems segment designs, develops, manufactures and sells a wide range of equipment used to fabricate semiconductor chips, also referred to as integrated circuits (ICs). The Semiconductor Systems segment consists of the semiconductor capital equipment industry’s most comprehensive portfolio of products used in the chip making process. Our products address steps across materials engineering, process control and advanced packaging, including the conversion of patterns into device structures, transistor and interconnect fabrication, metrology, inspection and review, and packaging technologies for connecting finished IC die. In addition to providing equipment for individual process steps, we have the ability to combine, co-optimize and integrate our technologies to develop highly differentiated solutions for our customers. Our equipment helps customers improve the power, performance, yield and costs of semiconductor devices."
+    },
+    {
+      "claim": "Other number L6.3",
+      "report_said": "23%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1614-1614: Applied Materials, Inc. is the leader in the materials engineering solutions used to produce virtually every semiconductor in the world. Semiconductors provide the foundation for advances in technology that are reshaping the global economy, including artificial intelligence, the internet of things, robotics, electric and autonomous vehicles, and clean energy. We are experts in the design, development, production, and servicing of the critical wafer fabrication tools our customers need to manufacture semiconductors. Our customers’ products are used across personal computing devices, mobile phones, artificial intelligence (AI) and data center servers, automobiles, connected devices, industrial applications and consumer electronics. We are well positioned to address the increasing complexity in manufacturing semiconductors, by leveraging the semiconductor capital equipment industry’s most comprehensive portfolio of products to connect and co-optimize our technologies. This enables our customers to evolve their semiconductor technology roadmaps and achieve superior results in their products. | 10-k.txt:1615-1615: Incorporated in 1967, we are a Delaware corporation. Our fiscal year ends on the last Sunday in October. We operate in two reportable segments: Semiconductor Systems and Applied Global Services® (AGS). The Semiconductor Systems segment represents the largest contributor to our net revenue. A summary of financial information for each reportable segment is found in Note 15 of Notes to Consolidated Financial Statements. A discussion of factors that could affect operations is set forth under “Risk Factors” in Item 1A, which is incorporated herein by reference. | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192 | 10-k.txt:2099-2099: Semiconductor Systems | $ | 20,798 | 73% | $ | 19,911 | 73% | 4 | % | 10-k.txt:2100-2100: Applied Global Services | 6,385 | 23% | 6,225 | 23% | 3 | % | 10-k.txt:1617-1617: Our Semiconductor Systems segment designs, develops, manufactures and sells a wide range of equipment used to fabricate semiconductor chips, also referred to as integrated circuits (ICs). The Semiconductor Systems segment consists of the semiconductor capital equipment industry’s most comprehensive portfolio of products used in the chip making process. Our products address steps across materials engineering, process control and advanced packaging, including the conversion of patterns into device structures, transistor and interconnect fabrication, metrology, inspection and review, and packaging technologies for connecting finished IC die. In addition to providing equipment for individual process steps, we have the ability to combine, co-optimize and integrate our technologies to develop highly differentiated solutions for our customers. Our equipment helps customers improve the power, performance, yield and costs of semiconductor devices."
+    },
+    {
+      "claim": "Other number L8.1",
+      "report_said": "$15,002 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:2074-2074: The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream. | 10-k.txt:1637-1637: Total | 15,002 | 100 | % | 10-k.txt:1638-1638: Of the total backlog as of October 26, 2025, approximately 31% is not reasonably expected to be filled within the next 12 months. | 10-k.txt:1644-1644: Our long-term growth strategy requires continued development of new materials engineering solutions, including products and platforms that enable expansion into new and adjacent markets. Our significant investments in RD&E must generally enable us to deliver new products and technologies before the emergence of strong demand, thus allowing customers to incorporate these products into their manufacturing plans during early-stage technology selection. We work closely with our global customers and ecosystem partners to design systems and processes that meet planned technical and production requirements. Our product development and engineering, and process support are performed primarily in the United States, India and Israel. Our customer demonstrations are performed primarily in the United States, China, Taiwan, Israel and South Korea."
+    },
+    {
+      "claim": "Other number L8.2",
+      "report_said": "31%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:2074-2074: The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream. | 10-k.txt:1637-1637: Total | 15,002 | 100 | % | 10-k.txt:1638-1638: Of the total backlog as of October 26, 2025, approximately 31% is not reasonably expected to be filled within the next 12 months. | 10-k.txt:1644-1644: Our long-term growth strategy requires continued development of new materials engineering solutions, including products and platforms that enable expansion into new and adjacent markets. Our significant investments in RD&E must generally enable us to deliver new products and technologies before the emergence of strong demand, thus allowing customers to incorporate these products into their manufacturing plans during early-stage technology selection. We work closely with our global customers and ecosystem partners to design systems and processes that meet planned technical and production requirements. Our product development and engineering, and process support are performed primarily in the United States, India and Israel. Our customer demonstrations are performed primarily in the United States, China, Taiwan, Israel and South Korea."
+    },
+    {
+      "claim": "Other number L8.3",
+      "report_said": "12",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:2074-2074: The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream. | 10-k.txt:1637-1637: Total | 15,002 | 100 | % | 10-k.txt:1638-1638: Of the total backlog as of October 26, 2025, approximately 31% is not reasonably expected to be filled within the next 12 months. | 10-k.txt:1644-1644: Our long-term growth strategy requires continued development of new materials engineering solutions, including products and platforms that enable expansion into new and adjacent markets. Our significant investments in RD&E must generally enable us to deliver new products and technologies before the emergence of strong demand, thus allowing customers to incorporate these products into their manufacturing plans during early-stage technology selection. We work closely with our global customers and ecosystem partners to design systems and processes that meet planned technical and production requirements. Our product development and engineering, and process support are performed primarily in the United States, India and Israel. Our customer demonstrations are performed primarily in the United States, China, Taiwan, Israel and South Korea."
+    },
+    {
+      "claim": "Other number L12.1",
+      "report_said": "$1,192 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1652-1652: The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions. | 10-k.txt:1652-1652: The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions. | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192 | 10-k.txt:2102-2102: Total | $ | 28,368 | 100% | $ | 27,176 | 100% | 4 | % | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192 | 10-k.txt:2090-2090: Gross margin | 48.7 | % | 47.5 | % | 1.2 points | 10-k.txt:2090-2090: Gross margin | 48.7 | % | 47.5 | % | 1.2 points | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192"
+    },
+    {
+      "claim": "Other number L12.2",
+      "report_said": "4%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1652-1652: The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions. | 10-k.txt:1652-1652: The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions. | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192 | 10-k.txt:2102-2102: Total | $ | 28,368 | 100% | $ | 27,176 | 100% | 4 | % | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192 | 10-k.txt:2090-2090: Gross margin | 48.7 | % | 47.5 | % | 1.2 points | 10-k.txt:2090-2090: Gross margin | 48.7 | % | 47.5 | % | 1.2 points | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192"
+    },
+    {
+      "claim": "Other number L12.3",
+      "report_said": "1.2",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1652-1652: The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions. | 10-k.txt:1652-1652: The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions. | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192 | 10-k.txt:2102-2102: Total | $ | 28,368 | 100% | $ | 27,176 | 100% | 4 | % | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192 | 10-k.txt:2090-2090: Gross margin | 48.7 | % | 47.5 | % | 1.2 points | 10-k.txt:2090-2090: Gross margin | 48.7 | % | 47.5 | % | 1.2 points | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192"
+    },
+    {
+      "claim": "Other number L12.4",
+      "report_said": "48.7%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1652-1652: The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions. | 10-k.txt:1652-1652: The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions. | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192 | 10-k.txt:2102-2102: Total | $ | 28,368 | 100% | $ | 27,176 | 100% | 4 | % | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192 | 10-k.txt:2090-2090: Gross margin | 48.7 | % | 47.5 | % | 1.2 points | 10-k.txt:2090-2090: Gross margin | 48.7 | % | 47.5 | % | 1.2 points | 10-k.txt:2089-2089: Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192"
+    },
+    {
+      "claim": "Other number L14.1",
+      "report_said": "4%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1614-1614: Applied Materials, Inc. is the leader in the materials engineering solutions used to produce virtually every semiconductor in the world. Semiconductors provide the foundation for advances in technology that are reshaping the global economy, including artificial intelligence, the internet of things, robotics, electric and autonomous vehicles, and clean energy. We are experts in the design, development, production, and servicing of the critical wafer fabrication tools our customers need to manufacture semiconductors. Our customers’ products are used across personal computing devices, mobile phones, artificial intelligence (AI) and data center servers, automobiles, connected devices, industrial applications and consumer electronics. We are well positioned to address the increasing complexity in manufacturing semiconductors, by leveraging the semiconductor capital equipment industry’s most comprehensive portfolio of products to connect and co-optimize our technologies. This enables our customers to evolve their semiconductor technology roadmaps and achieve superior results in their products. | 10-k.txt:2099-2099: Semiconductor Systems | $ | 20,798 | 73% | $ | 19,911 | 73% | 4 | % | 10-k.txt:2105-2105: Foundry, logic and other | 67 | % | 68 | % | 10-k.txt:2100-2100: Applied Global Services | 6,385 | 23% | 6,225 | 23% | 3 | % | 10-k.txt:2074-2074: The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream. | 10-k.txt:1637-1637: Total | 15,002 | 100 | % | 10-k.txt:1634-1634: Semiconductor Systems | $ | 7,105 | 47 | % | 10-k.txt:1635-1635: Applied Global Services | 7,141 | 48 | %"
+    },
+    {
+      "claim": "Other number L14.2",
+      "report_said": "67%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1614-1614: Applied Materials, Inc. is the leader in the materials engineering solutions used to produce virtually every semiconductor in the world. Semiconductors provide the foundation for advances in technology that are reshaping the global economy, including artificial intelligence, the internet of things, robotics, electric and autonomous vehicles, and clean energy. We are experts in the design, development, production, and servicing of the critical wafer fabrication tools our customers need to manufacture semiconductors. Our customers’ products are used across personal computing devices, mobile phones, artificial intelligence (AI) and data center servers, automobiles, connected devices, industrial applications and consumer electronics. We are well positioned to address the increasing complexity in manufacturing semiconductors, by leveraging the semiconductor capital equipment industry’s most comprehensive portfolio of products to connect and co-optimize our technologies. This enables our customers to evolve their semiconductor technology roadmaps and achieve superior results in their products. | 10-k.txt:2099-2099: Semiconductor Systems | $ | 20,798 | 73% | $ | 19,911 | 73% | 4 | % | 10-k.txt:2105-2105: Foundry, logic and other | 67 | % | 68 | % | 10-k.txt:2100-2100: Applied Global Services | 6,385 | 23% | 6,225 | 23% | 3 | % | 10-k.txt:2074-2074: The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream. | 10-k.txt:1637-1637: Total | 15,002 | 100 | % | 10-k.txt:1634-1634: Semiconductor Systems | $ | 7,105 | 47 | % | 10-k.txt:1635-1635: Applied Global Services | 7,141 | 48 | %"
+    },
+    {
+      "claim": "Other number L14.3",
+      "report_said": "3%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1614-1614: Applied Materials, Inc. is the leader in the materials engineering solutions used to produce virtually every semiconductor in the world. Semiconductors provide the foundation for advances in technology that are reshaping the global economy, including artificial intelligence, the internet of things, robotics, electric and autonomous vehicles, and clean energy. We are experts in the design, development, production, and servicing of the critical wafer fabrication tools our customers need to manufacture semiconductors. Our customers’ products are used across personal computing devices, mobile phones, artificial intelligence (AI) and data center servers, automobiles, connected devices, industrial applications and consumer electronics. We are well positioned to address the increasing complexity in manufacturing semiconductors, by leveraging the semiconductor capital equipment industry’s most comprehensive portfolio of products to connect and co-optimize our technologies. This enables our customers to evolve their semiconductor technology roadmaps and achieve superior results in their products. | 10-k.txt:2099-2099: Semiconductor Systems | $ | 20,798 | 73% | $ | 19,911 | 73% | 4 | % | 10-k.txt:2105-2105: Foundry, logic and other | 67 | % | 68 | % | 10-k.txt:2100-2100: Applied Global Services | 6,385 | 23% | 6,225 | 23% | 3 | % | 10-k.txt:2074-2074: The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream. | 10-k.txt:1637-1637: Total | 15,002 | 100 | % | 10-k.txt:1634-1634: Semiconductor Systems | $ | 7,105 | 47 | % | 10-k.txt:1635-1635: Applied Global Services | 7,141 | 48 | %"
+    },
+    {
+      "claim": "Other number L14.4",
+      "report_said": "$15,002 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1614-1614: Applied Materials, Inc. is the leader in the materials engineering solutions used to produce virtually every semiconductor in the world. Semiconductors provide the foundation for advances in technology that are reshaping the global economy, including artificial intelligence, the internet of things, robotics, electric and autonomous vehicles, and clean energy. We are experts in the design, development, production, and servicing of the critical wafer fabrication tools our customers need to manufacture semiconductors. Our customers’ products are used across personal computing devices, mobile phones, artificial intelligence (AI) and data center servers, automobiles, connected devices, industrial applications and consumer electronics. We are well positioned to address the increasing complexity in manufacturing semiconductors, by leveraging the semiconductor capital equipment industry’s most comprehensive portfolio of products to connect and co-optimize our technologies. This enables our customers to evolve their semiconductor technology roadmaps and achieve superior results in their products. | 10-k.txt:2099-2099: Semiconductor Systems | $ | 20,798 | 73% | $ | 19,911 | 73% | 4 | % | 10-k.txt:2105-2105: Foundry, logic and other | 67 | % | 68 | % | 10-k.txt:2100-2100: Applied Global Services | 6,385 | 23% | 6,225 | 23% | 3 | % | 10-k.txt:2074-2074: The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream. | 10-k.txt:1637-1637: Total | 15,002 | 100 | % | 10-k.txt:1634-1634: Semiconductor Systems | $ | 7,105 | 47 | % | 10-k.txt:1635-1635: Applied Global Services | 7,141 | 48 | %"
+    },
+    {
+      "claim": "Other number L14.5",
+      "report_said": "47%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1614-1614: Applied Materials, Inc. is the leader in the materials engineering solutions used to produce virtually every semiconductor in the world. Semiconductors provide the foundation for advances in technology that are reshaping the global economy, including artificial intelligence, the internet of things, robotics, electric and autonomous vehicles, and clean energy. We are experts in the design, development, production, and servicing of the critical wafer fabrication tools our customers need to manufacture semiconductors. Our customers’ products are used across personal computing devices, mobile phones, artificial intelligence (AI) and data center servers, automobiles, connected devices, industrial applications and consumer electronics. We are well positioned to address the increasing complexity in manufacturing semiconductors, by leveraging the semiconductor capital equipment industry’s most comprehensive portfolio of products to connect and co-optimize our technologies. This enables our customers to evolve their semiconductor technology roadmaps and achieve superior results in their products. | 10-k.txt:2099-2099: Semiconductor Systems | $ | 20,798 | 73% | $ | 19,911 | 73% | 4 | % | 10-k.txt:2105-2105: Foundry, logic and other | 67 | % | 68 | % | 10-k.txt:2100-2100: Applied Global Services | 6,385 | 23% | 6,225 | 23% | 3 | % | 10-k.txt:2074-2074: The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream. | 10-k.txt:1637-1637: Total | 15,002 | 100 | % | 10-k.txt:1634-1634: Semiconductor Systems | $ | 7,105 | 47 | % | 10-k.txt:1635-1635: Applied Global Services | 7,141 | 48 | %"
+    },
+    {
+      "claim": "Other number L14.6",
+      "report_said": "48%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1614-1614: Applied Materials, Inc. is the leader in the materials engineering solutions used to produce virtually every semiconductor in the world. Semiconductors provide the foundation for advances in technology that are reshaping the global economy, including artificial intelligence, the internet of things, robotics, electric and autonomous vehicles, and clean energy. We are experts in the design, development, production, and servicing of the critical wafer fabrication tools our customers need to manufacture semiconductors. Our customers’ products are used across personal computing devices, mobile phones, artificial intelligence (AI) and data center servers, automobiles, connected devices, industrial applications and consumer electronics. We are well positioned to address the increasing complexity in manufacturing semiconductors, by leveraging the semiconductor capital equipment industry’s most comprehensive portfolio of products to connect and co-optimize our technologies. This enables our customers to evolve their semiconductor technology roadmaps and achieve superior results in their products. | 10-k.txt:2099-2099: Semiconductor Systems | $ | 20,798 | 73% | $ | 19,911 | 73% | 4 | % | 10-k.txt:2105-2105: Foundry, logic and other | 67 | % | 68 | % | 10-k.txt:2100-2100: Applied Global Services | 6,385 | 23% | 6,225 | 23% | 3 | % | 10-k.txt:2074-2074: The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream. | 10-k.txt:1637-1637: Total | 15,002 | 100 | % | 10-k.txt:1634-1634: Semiconductor Systems | $ | 7,105 | 47 | % | 10-k.txt:1635-1635: Applied Global Services | 7,141 | 48 | %"
+    },
+    {
+      "claim": "Other number L20.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L20.2",
+      "report_said": "4.39%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: Record quarterly revenue $10.41 billion, up 53 percent year over year | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | calculations.json:quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {}"
+    },
+    {
+      "claim": "Other number L20.3",
+      "report_said": "53.07%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: Record quarterly revenue $10.41 billion, up 53 percent year over year | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | calculations.json:quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {}"
+    },
+    {
+      "claim": "Other number L20.4",
+      "report_said": "$10.41 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: Record quarterly revenue $10.41 billion, up 53 percent year over year | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | calculations.json:quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {}"
+    },
+    {
+      "claim": "Other number L21.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L21.2",
+      "report_said": "29.22%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:30-30: Applied generated record revenue of $10.41 billion. On a GAAP basis, the company reported gross margin of 50.4 percent, record operating income of $3.66 billion or 35.1 percent of revenue, and earnings per share (EPS) of $3.40. | calculations.json:operating_margin: 8289000000 / 28368000000; result 0.292195; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:operating_income:current: 8289000000; tag us-gaap:OperatingIncomeLoss; period 2025-10-26; accession 0001628280-25-056742 | facts.json:total_revenue:current: 28368000000; tag us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L21.3",
+      "report_said": "$8,289,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:30-30: Applied generated record revenue of $10.41 billion. On a GAAP basis, the company reported gross margin of 50.4 percent, record operating income of $3.66 billion or 35.1 percent of revenue, and earnings per share (EPS) of $3.40. | calculations.json:operating_margin: 8289000000 / 28368000000; result 0.292195; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:operating_income:current: 8289000000; tag us-gaap:OperatingIncomeLoss; period 2025-10-26; accession 0001628280-25-056742 | facts.json:total_revenue:current: 28368000000; tag us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L21.4",
+      "report_said": "$28,368,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:30-30: Applied generated record revenue of $10.41 billion. On a GAAP basis, the company reported gross margin of 50.4 percent, record operating income of $3.66 billion or 35.1 percent of revenue, and earnings per share (EPS) of $3.40. | calculations.json:operating_margin: 8289000000 / 28368000000; result 0.292195; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:operating_income:current: 8289000000; tag us-gaap:OperatingIncomeLoss; period 2025-10-26; accession 0001628280-25-056742 | facts.json:total_revenue:current: 28368000000; tag us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L21.5",
+      "report_said": "$3.66 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:30-30: Applied generated record revenue of $10.41 billion. On a GAAP basis, the company reported gross margin of 50.4 percent, record operating income of $3.66 billion or 35.1 percent of revenue, and earnings per share (EPS) of $3.40. | calculations.json:operating_margin: 8289000000 / 28368000000; result 0.292195; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:operating_income:current: 8289000000; tag us-gaap:OperatingIncomeLoss; period 2025-10-26; accession 0001628280-25-056742 | facts.json:total_revenue:current: 28368000000; tag us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L21.6",
+      "report_said": "35.1%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:30-30: Applied generated record revenue of $10.41 billion. On a GAAP basis, the company reported gross margin of 50.4 percent, record operating income of $3.66 billion or 35.1 percent of revenue, and earnings per share (EPS) of $3.40. | calculations.json:operating_margin: 8289000000 / 28368000000; result 0.292195; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:operating_income:current: 8289000000; tag us-gaap:OperatingIncomeLoss; period 2025-10-26; accession 0001628280-25-056742 | facts.json:total_revenue:current: 28368000000; tag us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L22.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L22.2",
+      "report_said": "$5,698,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:free_cash_flow: 7958000000 - 2260000000; result 5.698e+09; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:cash_from_operations:current: 7958000000; tag us-gaap:NetCashProvidedByUsedInOperatingActivities; period 2025-10-26; accession 0001628280-25-056742 | facts.json:property_equipment_additions:current: 2260000000; tag us-gaap:PaymentsToAcquirePropertyPlantAndEquipment; period 2025-10-26; accession 0001628280-25-056742 | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L22.3",
+      "report_said": "$7,958,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:free_cash_flow: 7958000000 - 2260000000; result 5.698e+09; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:cash_from_operations:current: 7958000000; tag us-gaap:NetCashProvidedByUsedInOperatingActivities; period 2025-10-26; accession 0001628280-25-056742 | facts.json:property_equipment_additions:current: 2260000000; tag us-gaap:PaymentsToAcquirePropertyPlantAndEquipment; period 2025-10-26; accession 0001628280-25-056742 | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L22.4",
+      "report_said": "$2,260,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:free_cash_flow: 7958000000 - 2260000000; result 5.698e+09; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:cash_from_operations:current: 7958000000; tag us-gaap:NetCashProvidedByUsedInOperatingActivities; period 2025-10-26; accession 0001628280-25-056742 | facts.json:property_equipment_additions:current: 2260000000; tag us-gaap:PaymentsToAcquirePropertyPlantAndEquipment; period 2025-10-26; accession 0001628280-25-056742 | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L22.5",
+      "report_said": "$6,998,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:free_cash_flow: 7958000000 - 2260000000; result 5.698e+09; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:cash_from_operations:current: 7958000000; tag us-gaap:NetCashProvidedByUsedInOperatingActivities; period 2025-10-26; accession 0001628280-25-056742 | facts.json:property_equipment_additions:current: 2260000000; tag us-gaap:PaymentsToAcquirePropertyPlantAndEquipment; period 2025-10-26; accession 0001628280-25-056742 | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L23.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L23.2",
+      "report_said": "35.51%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:return_on_average_equity: 6998000000 / ((20415000000 + 19001000000) / 2); result 0.355084; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L23.3",
+      "report_said": "$6,998,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:return_on_average_equity: 6998000000 / ((20415000000 + 19001000000) / 2); result 0.355084; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L23.4",
+      "report_said": "$20,415,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:return_on_average_equity: 6998000000 / ((20415000000 + 19001000000) / 2); result 0.355084; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L23.5",
+      "report_said": "$19,001,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:return_on_average_equity: 6998000000 / ((20415000000 + 19001000000) / 2); result 0.355084; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L24.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L24.2",
+      "report_said": "0.32",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:debt_to_equity: (6455000000 + 100000000) / 20415000000; result 0.321087; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:long_term_debt:current: 6455000000; tag us-gaap:LongTermDebtNoncurrent; period 2025-10-26; accession 0001628280-25-056742 | facts.json:current_long_term_debt:current: 100000000; tag us-gaap:ShortTermBorrowings; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L24.3",
+      "report_said": "$6,455,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:debt_to_equity: (6455000000 + 100000000) / 20415000000; result 0.321087; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:long_term_debt:current: 6455000000; tag us-gaap:LongTermDebtNoncurrent; period 2025-10-26; accession 0001628280-25-056742 | facts.json:current_long_term_debt:current: 100000000; tag us-gaap:ShortTermBorrowings; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L24.4",
+      "report_said": "$100,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:debt_to_equity: (6455000000 + 100000000) / 20415000000; result 0.321087; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:long_term_debt:current: 6455000000; tag us-gaap:LongTermDebtNoncurrent; period 2025-10-26; accession 0001628280-25-056742 | facts.json:current_long_term_debt:current: 100000000; tag us-gaap:ShortTermBorrowings; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L24.5",
+      "report_said": "$20,415,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:debt_to_equity: (6455000000 + 100000000) / 20415000000; result 0.321087; periods {\"period_end\": \"2025-10-26\"}; sources {} | facts.json:long_term_debt:current: 6455000000; tag us-gaap:LongTermDebtNoncurrent; period 2025-10-26; accession 0001628280-25-056742 | facts.json:current_long_term_debt:current: 100000000; tag us-gaap:ShortTermBorrowings; period 2025-10-26; accession 0001628280-25-056742 | facts.json:stockholders_equity:current: 20415000000; tag us-gaap:StockholdersEquity; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L25.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L25.2",
+      "report_said": "$8.87 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:38-38: The company generated record cash from operations of $8.87 billion and distributed $4.75 billion to shareholders through $3.18 billion in share repurchases and $1.57 billion in dividends. | exhibit-99-1.txt:38-38: The company generated record cash from operations of $8.87 billion and distributed $4.75 billion to shareholders through $3.18 billion in share repurchases and $1.57 billion in dividends. | calculations.json:debt_to_equity: (6455000000 + 100000000) / 20415000000; result 0.321087; periods {\"period_end\": \"2025-10-26\"}; sources {}"
+    },
+    {
+      "claim": "Other number L25.3",
+      "report_said": "$4.75 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:38-38: The company generated record cash from operations of $8.87 billion and distributed $4.75 billion to shareholders through $3.18 billion in share repurchases and $1.57 billion in dividends. | exhibit-99-1.txt:38-38: The company generated record cash from operations of $8.87 billion and distributed $4.75 billion to shareholders through $3.18 billion in share repurchases and $1.57 billion in dividends. | calculations.json:debt_to_equity: (6455000000 + 100000000) / 20415000000; result 0.321087; periods {\"period_end\": \"2025-10-26\"}; sources {}"
+    },
+    {
+      "claim": "Other number L25.4",
+      "report_said": "0.32",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:38-38: The company generated record cash from operations of $8.87 billion and distributed $4.75 billion to shareholders through $3.18 billion in share repurchases and $1.57 billion in dividends. | exhibit-99-1.txt:38-38: The company generated record cash from operations of $8.87 billion and distributed $4.75 billion to shareholders through $3.18 billion in share repurchases and $1.57 billion in dividends. | calculations.json:debt_to_equity: (6455000000 + 100000000) / 20415000000; result 0.321087; periods {\"period_end\": \"2025-10-26\"}; sources {}"
+    },
+    {
+      "claim": "Other number L26.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L26.2",
+      "report_said": "$8.66",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:30-30: Applied generated record revenue of $10.41 billion. On a GAAP basis, the company reported gross margin of 50.4 percent, record operating income of $3.66 billion or 35.1 percent of revenue, and earnings per share (EPS) of $3.40. | exhibit-99-1.txt:25-25: Record annual GAAP EPS $12.62 and record non-GAAP EPS $12.89, up 46 percent and 37 percent year over year, respectively | facts.json:diluted_eps:current: 8.66; tag us-gaap:EarningsPerShareDiluted; period 2025-10-26; accession 0001628280-25-056742 | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L26.3",
+      "report_said": "$3.40",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:30-30: Applied generated record revenue of $10.41 billion. On a GAAP basis, the company reported gross margin of 50.4 percent, record operating income of $3.66 billion or 35.1 percent of revenue, and earnings per share (EPS) of $3.40. | exhibit-99-1.txt:25-25: Record annual GAAP EPS $12.62 and record non-GAAP EPS $12.89, up 46 percent and 37 percent year over year, respectively | facts.json:diluted_eps:current: 8.66; tag us-gaap:EarningsPerShareDiluted; period 2025-10-26; accession 0001628280-25-056742 | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L26.4",
+      "report_said": "$6,998,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:30-30: Applied generated record revenue of $10.41 billion. On a GAAP basis, the company reported gross margin of 50.4 percent, record operating income of $3.66 billion or 35.1 percent of revenue, and earnings per share (EPS) of $3.40. | exhibit-99-1.txt:25-25: Record annual GAAP EPS $12.62 and record non-GAAP EPS $12.89, up 46 percent and 37 percent year over year, respectively | facts.json:diluted_eps:current: 8.66; tag us-gaap:EarningsPerShareDiluted; period 2025-10-26; accession 0001628280-25-056742 | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L26.5",
+      "report_said": "$12.62",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:30-30: Applied generated record revenue of $10.41 billion. On a GAAP basis, the company reported gross margin of 50.4 percent, record operating income of $3.66 billion or 35.1 percent of revenue, and earnings per share (EPS) of $3.40. | exhibit-99-1.txt:25-25: Record annual GAAP EPS $12.62 and record non-GAAP EPS $12.89, up 46 percent and 37 percent year over year, respectively | facts.json:diluted_eps:current: 8.66; tag us-gaap:EarningsPerShareDiluted; period 2025-10-26; accession 0001628280-25-056742 | facts.json:net_income:current: 6998000000; tag us-gaap:NetIncomeLoss; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "Other number L27.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L27.2",
+      "report_said": "43.99",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 380.95 / 8.66; result 43.9896; periods {\"diluted_eps_period_end\": \"2025-10-26\"}; sources {} | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | calculations.json:quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {} | facts.json:diluted_eps:current: 8.66; tag us-gaap:EarningsPerShareDiluted; period 2025-10-26; accession 0001628280-25-056742 | manifest.json:price: 380.95"
+    },
+    {
+      "claim": "Other number L27.3",
+      "report_said": "$380.95",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 380.95 / 8.66; result 43.9896; periods {\"diluted_eps_period_end\": \"2025-10-26\"}; sources {} | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | calculations.json:quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {} | facts.json:diluted_eps:current: 8.66; tag us-gaap:EarningsPerShareDiluted; period 2025-10-26; accession 0001628280-25-056742 | manifest.json:price: 380.95"
+    },
+    {
+      "claim": "Other number L27.4",
+      "report_said": "$8.66",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 380.95 / 8.66; result 43.9896; periods {\"diluted_eps_period_end\": \"2025-10-26\"}; sources {} | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | calculations.json:quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {} | facts.json:diluted_eps:current: 8.66; tag us-gaap:EarningsPerShareDiluted; period 2025-10-26; accession 0001628280-25-056742 | manifest.json:price: 380.95"
+    },
+    {
+      "claim": "Other number L27.5",
+      "report_said": "4.39%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 380.95 / 8.66; result 43.9896; periods {\"diluted_eps_period_end\": \"2025-10-26\"}; sources {} | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | calculations.json:quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {} | facts.json:diluted_eps:current: 8.66; tag us-gaap:EarningsPerShareDiluted; period 2025-10-26; accession 0001628280-25-056742 | manifest.json:price: 380.95"
+    },
+    {
+      "claim": "Other number L27.6",
+      "report_said": "53.07%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 380.95 / 8.66; result 43.9896; periods {\"diluted_eps_period_end\": \"2025-10-26\"}; sources {} | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {} | calculations.json:quarter_revenue_growth: (1.0409e+10 - 6.8e+09) / 6.8e+09; result 0.530735; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {} | facts.json:diluted_eps:current: 8.66; tag us-gaap:EarningsPerShareDiluted; period 2025-10-26; accession 0001628280-25-056742 | manifest.json:price: 380.95"
+    },
+    {
+      "claim": "Other number L33.1",
+      "report_said": "$10.41 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: Record quarterly revenue $10.41 billion, up 53 percent year over year | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {}"
+    },
+    {
+      "claim": "Other number L33.2",
+      "report_said": "53",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: Record quarterly revenue $10.41 billion, up 53 percent year over year | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {}"
+    },
+    {
+      "claim": "Other number L33.3",
+      "report_said": "4.39%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: Record quarterly revenue $10.41 billion, up 53 percent year over year | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {}"
+    },
+    {
+      "claim": "Other number L33.4",
+      "report_said": "53%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: Record quarterly revenue $10.41 billion, up 53 percent year over year | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {}"
+    },
+    {
+      "claim": "Other number L33.5",
+      "report_said": "4.39%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: Record quarterly revenue $10.41 billion, up 53 percent year over year | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {}"
+    },
+    {
+      "claim": "Other number L33.6",
+      "report_said": "$10,409 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: Record quarterly revenue $10.41 billion, up 53 percent year over year | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {}"
+    },
+    {
+      "claim": "Other number L33.7",
+      "report_said": "$6,800 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: Record quarterly revenue $10.41 billion, up 53 percent year over year | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | exhibit-99-1.txt:148-148: Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368 | calculations.json:revenue_growth: (28368000000 - 27176000000) / 27176000000; result 0.0438622; periods {\"current\": \"2025-10-26\", \"prior\": \"2024-10-27\"}; sources {}"
+    },
+    {
+      "claim": "Other number L37.1",
+      "report_said": "29.22%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:operating_margin: 8289000000 / 28368000000; result 0.292195; periods {\"period_end\": \"2025-10-26\"}; sources {} | calculations.json:price_to_earnings: 380.95 / 8.66; result 43.9896; periods {\"diluted_eps_period_end\": \"2025-10-26\"}; sources {}"
+    },
+    {
+      "claim": "Other number L37.2",
+      "report_said": "43.99",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:operating_margin: 8289000000 / 28368000000; result 0.292195; periods {\"period_end\": \"2025-10-26\"}; sources {} | calculations.json:price_to_earnings: 380.95 / 8.66; result 43.9896; periods {\"diluted_eps_period_end\": \"2025-10-26\"}; sources {}"
+    },
+    {
+      "claim": "Other number L60.1",
+      "report_said": "15",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:64-64: Announced four new EPIC Center partnerships, bringing the total to 15 announced to date. | exhibit-99-1.txt:66-66: Intel will join EPIC as a founding partner to accelerate development of chipmaking innovations for next-generation transistors, interconnects and advanced packaging technologies. The collaboration will bring together cutting-edge capabilities from Applied’s EPIC Center and Intel’s R&D campus in Hillsboro, Oregon to shorten time-to-market of advanced semiconductor technologies essential to AI computing. | exhibit-99-1.txt:66-66: Intel will join EPIC as a founding partner to accelerate development of chipmaking innovations for next-generation transistors, interconnects and advanced packaging technologies. The collaboration will bring together cutting-edge capabilities from Applied’s EPIC Center and Intel’s R&D campus in Hillsboro, Oregon to shorten time-to-market of advanced semiconductor technologies essential to AI computing. | exhibit-99-1.txt:77-77: Introduced the VeritySEM™ 20 metrology system, a next-generation critical dimension scanning electron microscope (CD-SEM). The VeritySEM 20 system is engineered to address the patterning control challenges of high-NA EUV by using advanced eBeam metrology innovations and AI-driven process efficiencies to accurately measure thinner photoresists, support tighter process windows and enable faster recipe creation."
+    },
+    {
+      "claim": "Other number L60.2",
+      "report_said": "20",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:64-64: Announced four new EPIC Center partnerships, bringing the total to 15 announced to date. | exhibit-99-1.txt:66-66: Intel will join EPIC as a founding partner to accelerate development of chipmaking innovations for next-generation transistors, interconnects and advanced packaging technologies. The collaboration will bring together cutting-edge capabilities from Applied’s EPIC Center and Intel’s R&D campus in Hillsboro, Oregon to shorten time-to-market of advanced semiconductor technologies essential to AI computing. | exhibit-99-1.txt:66-66: Intel will join EPIC as a founding partner to accelerate development of chipmaking innovations for next-generation transistors, interconnects and advanced packaging technologies. The collaboration will bring together cutting-edge capabilities from Applied’s EPIC Center and Intel’s R&D campus in Hillsboro, Oregon to shorten time-to-market of advanced semiconductor technologies essential to AI computing. | exhibit-99-1.txt:77-77: Introduced the VeritySEM™ 20 metrology system, a next-generation critical dimension scanning electron microscope (CD-SEM). The VeritySEM 20 system is engineered to address the patterning control challenges of high-NA EUV by using advanced eBeam metrology innovations and AI-driven process efficiencies to accurately measure thinner photoresists, support tighter process windows and enable faster recipe creation."
+    },
+    {
+      "claim": "Other number L65.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L66.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L67.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L68.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L69.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L70.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L71.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    }
+  ],
+  "cited_filing_lines": [
+    {
+      "citation": "10-k.txt:1614",
+      "report_sentence": "(AMAT) operates as the leader in materials engineering solutions for semiconductor manufacturing, providing equipment, services, and software to the semiconductor and related industries (",
+      "source_line": "Applied Materials, Inc. is the leader in the materials engineering solutions used to produce virtually every semiconductor in the world. Semiconductors provide the foundation for advances in technology that are reshaping the global economy, including artificial intelligence, the internet of things, robotics, electric and autonomous vehicles, and clean energy. We are experts in the design, development, production, and servicing of the critical wafer fabrication tools our customers need to manufacture semiconductors. Our customers’ products are used across personal computing devices, mobile phones, artificial intelligence (AI) and data center servers, automobiles, connected devices, industrial applications and consumer electronics. We are well positioned to address the increasing complexity in manufacturing semiconductors, by leveraging the semiconductor capital equipment industry’s most comprehensive portfolio of products to connect and co-optimize our technologies. This enables our customers to evolve their semiconductor technology roadmaps and achieve superior results in their products.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1615",
+      "report_sentence": "The company’s business model is anchored in two reportable segments: Semiconductor Systems, which designs and sells wafer fabrication tools, and Applied Global Services (AGS), which provides services, spares, and factory automation software to support the installed base (",
+      "source_line": "Incorporated in 1967, we are a Delaware corporation. Our fiscal year ends on the last Sunday in October. We operate in two reportable segments: Semiconductor Systems and Applied Global Services® (AGS). The Semiconductor Systems segment represents the largest contributor to our net revenue. A summary of financial information for each reportable segment is found in Note 15 of Notes to Consolidated Financial Statements. A discussion of factors that could affect operations is set forth under “Risk Factors” in Item 1A, which is incorporated herein by reference.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2089",
+      "report_sentence": "In fiscal 2025, net revenue was $28,368 million (",
+      "source_line": "Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2099",
+      "report_sentence": "In fiscal 2025, net revenue was $28,368 million (10-k.txt:2089), with Semiconductor Systems contributing 73% (",
+      "source_line": "Semiconductor Systems | $ | 20,798 | 73% | $ | 19,911 | 73% | 4 | %",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2100",
+      "report_sentence": "In fiscal 2025, net revenue was $28,368 million (10-k.txt:2089), with Semiconductor Systems contributing 73% (10-k.txt:2099) and AGS contributing 23% (",
+      "source_line": "Applied Global Services | 6,385 | 23% | 6,225 | 23% | 3 | %",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1617",
+      "report_sentence": "The company’s competitive position is supported by a comprehensive product portfolio that addresses critical steps in chip fabrication, including patterning, transistor and interconnect fabrication, process control, and advanced packaging (",
+      "source_line": "Our Semiconductor Systems segment designs, develops, manufactures and sells a wide range of equipment used to fabricate semiconductor chips, also referred to as integrated circuits (ICs). The Semiconductor Systems segment consists of the semiconductor capital equipment industry’s most comprehensive portfolio of products used in the chip making process. Our products address steps across materials engineering, process control and advanced packaging, including the conversion of patterns into device structures, transistor and interconnect fabrication, metrology, inspection and review, and packaging technologies for connecting finished IC die. In addition to providing equipment for individual process steps, we have the ability to combine, co-optimize and integrate our technologies to develop highly differentiated solutions for our customers. Our equipment helps customers improve the power, performance, yield and costs of semiconductor devices.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2074",
+      "report_sentence": "The business model demonstrates strong durability through a shift toward subscription-based service agreements in the AGS segment, which provides a more predictable revenue stream (",
+      "source_line": "The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1637",
+      "report_sentence": "Additionally, the company maintains a significant backlog of $15,002 million as of October 26, 2025 (",
+      "source_line": "Total | 15,002 | 100 | %",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1638",
+      "report_sentence": "Additionally, the company maintains a significant backlog of $15,002 million as of October 26, 2025 (10-k.txt:1637), with approximately 31% not expected to be filled within the next 12 months (",
+      "source_line": "Of the total backlog as of October 26, 2025, approximately 31% is not reasonably expected to be filled within the next 12 months.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1644",
+      "report_sentence": "The company’s strategic focus on research, development, and engineering (RD&E) allows it to deliver new products before strong demand emerges, enabling customers to integrate these technologies into their manufacturing plans during early-stage technology selection (",
+      "source_line": "Our long-term growth strategy requires continued development of new materials engineering solutions, including products and platforms that enable expansion into new and adjacent markets. Our significant investments in RD&E must generally enable us to deliver new products and technologies before the emergence of strong demand, thus allowing customers to incorporate these products into their manufacturing plans during early-stage technology selection. We work closely with our global customers and ecosystem partners to design systems and processes that meet planned technical and production requirements. Our product development and engineering, and process support are performed primarily in the United States, India and Israel. Our customer demonstrations are performed primarily in the United States, China, Taiwan, Israel and South Korea.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1652",
+      "report_sentence": "# Market Positioning and Growth Outlook\n\nApplied Materials holds a dominant market position in the semiconductor capital equipment industry, characterized by rapid technological change and high competition (",
+      "source_line": "The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1652",
+      "report_sentence": "The company’s ability to compete depends on its capacity to commercialize technology in a timely manner and continually improve products to meet evolving customer requirements (",
+      "source_line": "The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2089",
+      "report_sentence": "In fiscal 2025, net revenue increased by $1,192 million (",
+      "source_line": "Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2102",
+      "report_sentence": "In fiscal 2025, net revenue increased by $1,192 million (10-k.txt:2089), or 4% (",
+      "source_line": "Total | $ | 28,368 | 100% | $ | 27,176 | 100% | 4 | %",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2089",
+      "report_sentence": "In fiscal 2025, net revenue increased by $1,192 million (10-k.txt:2089), or 4% (10-k.txt:2102), compared to fiscal 2024, driven by higher net revenue and favorable changes in customer and product mix (",
+      "source_line": "Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2090",
+      "report_sentence": "Gross margin improved by 1.2 points (",
+      "source_line": "Gross margin | 48.7 | % | 47.5 | % | 1.2 points",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2090",
+      "report_sentence": "Gross margin improved by 1.2 points (10-k.txt:2090) to 48.7% (",
+      "source_line": "Gross margin | 48.7 | % | 47.5 | % | 1.2 points",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2089",
+      "report_sentence": "Gross margin improved by 1.2 points (10-k.txt:2090) to 48.7% (10-k.txt:2090) in fiscal 2025, reflecting operational efficiency and mix improvements (",
+      "source_line": "Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1614",
+      "report_sentence": "The growth outlook is bolstered by the increasing complexity in semiconductor manufacturing, particularly in the areas of artificial intelligence (AI), data centers, and advanced packaging (",
+      "source_line": "Applied Materials, Inc. is the leader in the materials engineering solutions used to produce virtually every semiconductor in the world. Semiconductors provide the foundation for advances in technology that are reshaping the global economy, including artificial intelligence, the internet of things, robotics, electric and autonomous vehicles, and clean energy. We are experts in the design, development, production, and servicing of the critical wafer fabrication tools our customers need to manufacture semiconductors. Our customers’ products are used across personal computing devices, mobile phones, artificial intelligence (AI) and data center servers, automobiles, connected devices, industrial applications and consumer electronics. We are well positioned to address the increasing complexity in manufacturing semiconductors, by leveraging the semiconductor capital equipment industry’s most comprehensive portfolio of products to connect and co-optimize our technologies. This enables our customers to evolve their semiconductor technology roadmaps and achieve superior results in their products.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2099",
+      "report_sentence": "The company’s Semiconductor Systems segment saw a 4% (",
+      "source_line": "Semiconductor Systems | $ | 20,798 | 73% | $ | 19,911 | 73% | 4 | %",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2105",
+      "report_sentence": "The company’s Semiconductor Systems segment saw a 4% (10-k.txt:2099) increase in net revenue in fiscal 2025, with foundry, logic, and other markets accounting for 67% (",
+      "source_line": "Foundry, logic and other | 67 | % | 68 | %",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2100",
+      "report_sentence": "The AGS segment, which benefits from the growing installed base of equipment, grew by 3% (",
+      "source_line": "Applied Global Services | 6,385 | 23% | 6,225 | 23% | 3 | %",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2074",
+      "report_sentence": "The AGS segment, which benefits from the growing installed base of equipment, grew by 3% (10-k.txt:2100) in fiscal 2025, with a strategic shift toward subscription models enhancing revenue predictability (",
+      "source_line": "The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1637",
+      "report_sentence": "The company’s backlog of $15,002 million (",
+      "source_line": "Total | 15,002 | 100 | %",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1634",
+      "report_sentence": "The company’s backlog of $15,002 million (10-k.txt:1637) as of October 26, 2025, provides a strong foundation for future revenue, with Semiconductor Systems and AGS each contributing approximately 47% (",
+      "source_line": "Semiconductor Systems | $ | 7,105 | 47 | %",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1635",
+      "report_sentence": "The company’s backlog of $15,002 million (10-k.txt:1637) as of October 26, 2025, provides a strong foundation for future revenue, with Semiconductor Systems and AGS each contributing approximately 47% (10-k.txt:1634) and 48% (",
+      "source_line": "Applied Global Services | 7,141 | 48 | %",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:15",
+      "report_sentence": "# Valuation Insights\n\n**Criterion Scores**\n\n*   **Revenue-growth quality: 5** Evidence: Annual revenue growth of 4.39% (calculations.json:revenue_growth) and quarter revenue growth of 53.07% (calculations.json:quarter_revenue_growth) indicate accelerating demand, supported by record quarterly revenue of $10.41 billion (",
+      "source_line": "Record quarterly revenue $10.41 billion, up 53 percent year over year",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:30",
+      "report_sentence": "The quarterly release notes record operating income of $3.66 billion or 35.1% of revenue for Q4 FY2026 (",
+      "source_line": "Applied generated record revenue of $10.41 billion. On a GAAP basis, the company reported gross margin of 50.4 percent, record operating income of $3.66 billion or 35.1 percent of revenue, and earnings per share (EPS) of $3.40.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:38",
+      "report_sentence": "*   **Financial flexibility: 4** Evidence: The company generated record cash from operations of $8.87 billion for fiscal year 2026 (",
+      "source_line": "The company generated record cash from operations of $8.87 billion and distributed $4.75 billion to shareholders through $3.18 billion in share repurchases and $1.57 billion in dividends.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:38",
+      "report_sentence": "*   **Financial flexibility: 4** Evidence: The company generated record cash from operations of $8.87 billion for fiscal year 2026 (exhibit-99-1.txt:38) and distributed $4.75 billion to shareholders (",
+      "source_line": "The company generated record cash from operations of $8.87 billion and distributed $4.75 billion to shareholders through $3.18 billion in share repurchases and $1.57 billion in dividends.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:30",
+      "report_sentence": "*   **GAAP diluted-EPS quality: 4** Evidence: Annual GAAP diluted EPS of $8.66 (facts.json:diluted_eps) and quarter GAAP diluted EPS of $3.40 (",
+      "source_line": "Applied generated record revenue of $10.41 billion. On a GAAP basis, the company reported gross margin of 50.4 percent, record operating income of $3.66 billion or 35.1 percent of revenue, and earnings per share (EPS) of $3.40.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:25",
+      "report_sentence": "The quarterly release highlights record annual GAAP EPS of $12.62 (",
+      "source_line": "Record annual GAAP EPS $12.62 and record non-GAAP EPS $12.89, up 46 percent and 37 percent year over year, respectively",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:15",
+      "report_sentence": "**Relationship Between Sourced Numbers**\n\nThe headline reports record quarterly revenue of $10.41 billion, up 53 percent year over year (",
+      "source_line": "Record quarterly revenue $10.41 billion, up 53 percent year over year",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:148",
+      "report_sentence": "The quarterly release shows that the fourth quarter of fiscal 2026 revenue of $10,409 million (",
+      "source_line": "Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:148",
+      "report_sentence": "The quarterly release shows that the fourth quarter of fiscal 2026 revenue of $10,409 million (exhibit-99-1.txt:148) is significantly higher than the fourth quarter of fiscal 2025 revenue of $6,800 million (",
+      "source_line": "Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:148",
+      "report_sentence": "Quarter total revenue was $10.409 billion (",
+      "source_line": "Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:166",
+      "report_sentence": "Quarter GAAP diluted EPS was $3.40 (",
+      "source_line": "Diluted | $ | 3.40 | $ | 2.38 | $ | 12.62 | $ | 8.66",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:15",
+      "report_sentence": "This acceleration is supported by the record quarterly revenue of $10.41 billion (",
+      "source_line": "Record quarterly revenue $10.41 billion, up 53 percent year over year",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:21",
+      "report_sentence": "This acceleration is supported by the record quarterly revenue of $10.41 billion (exhibit-99-1.txt:15) and the record annual revenue of $34.45 billion (",
+      "source_line": "Record annual revenue $34.45 billion, up 21 percent year over year",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2073",
+      "report_sentence": "# Future Developments and Strategic Recommendations\n\nApplied Materials is positioned to capitalize on the next wave of growth driven by AI, the internet of things, robotics, and smart vehicles (",
+      "source_line": "The Semiconductor Systems segment is comprised primarily of capital equipment used to fabricate semiconductor chips. Spending by semiconductor customers, which include companies that operate in the foundry, logic, memory, and other semiconductor chip markets, is driven by demand for products such as smartphones, mobile devices, personal computers (PC), servers for artificial intelligence (AI) and data centers, automobiles, clean energy, storage, and other products, and the nature and timing of technological advances in fabrication processes. The growth of data and emerging end-market drivers such as AI, the internet of things, robotics and smart vehicles are also creating the next wave of growth for the industry. As a result, products within the Semiconductor Systems segment are subject to significant changes in customer requirements, including transitions to smaller dimensions, increasingly complex chip architectures, new materials and an increasing number of applications. Spending can also depend on customer facility readiness and timeline for installation of capital equipment at customer sites. Development efforts are focused on solving customers’ key technical challenges in patterning, transistor, interconnect, process control, and packaging performance.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2066",
+      "report_sentence": "The company’s strategic priorities include developing products that solve customers’ challenges at technology inflections, growing the service business, and expanding served market opportunities (",
+      "source_line": "Our strategic priorities include developing products that help solve customers’ challenges at technology inflections, growing our service business, and expanding our served market opportunities in the semiconductor industry. Our long-term growth strategy requires continued development of new materials engineering capabilities, including products and platforms that enable expansion into new and adjacent markets. Our significant investments in research, development and engineering (RD&E) are intended to enable us to deliver new products and technologies before the emergence of strong demand, allowing customers to incorporate these products into their manufacturing plans during early-stage technology selection. We collaborate closely with our global customers to design systems and processes to meet their technical and production requirements.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:62",
+      "report_sentence": "The unveiling of the EPIC Center in Silicon Valley, the world’s largest facility dedicated to collaborative semiconductor process technology and manufacturing equipment R&D, is a significant catalyst for future innovation (",
+      "source_line": "Unveiled the EPIC Center in Silicon Valley, the world’s largest facility dedicated to collaborative semiconductor process technology and manufacturing equipment R&D. By bringing chipmakers, equipment partners and university researchers into the same building as Applied’s scientists and engineers, EPIC enables parallel rather than sequential development of materials, equipment and process technology, resulting in shorter learning cycles and faster commercialization of the innovations that will power the AI era.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:62",
+      "report_sentence": "This facility enables parallel development of materials, equipment, and process technology, resulting in shorter learning cycles and faster commercialization (",
+      "source_line": "Unveiled the EPIC Center in Silicon Valley, the world’s largest facility dedicated to collaborative semiconductor process technology and manufacturing equipment R&D. By bringing chipmakers, equipment partners and university researchers into the same building as Applied’s scientists and engineers, EPIC enables parallel rather than sequential development of materials, equipment and process technology, resulting in shorter learning cycles and faster commercialization of the innovations that will power the AI era.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:64",
+      "report_sentence": "The company has announced four new EPIC Center partnerships, bringing the total to 15 (",
+      "source_line": "Announced four new EPIC Center partnerships, bringing the total to 15 announced to date.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:66",
+      "report_sentence": "The company has announced four new EPIC Center partnerships, bringing the total to 15 (exhibit-99-1.txt:64), including collaborations with Intel, KIOXIA, Besi, and UCLA (",
+      "source_line": "Intel will join EPIC as a founding partner to accelerate development of chipmaking innovations for next-generation transistors, interconnects and advanced packaging technologies. The collaboration will bring together cutting-edge capabilities from Applied’s EPIC Center and Intel’s R&D campus in Hillsboro, Oregon to shorten time-to-market of advanced semiconductor technologies essential to AI computing.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:66",
+      "report_sentence": "These partnerships are expected to accelerate the development of next-generation transistors, interconnects, and advanced packaging technologies, which are essential for AI computing (",
+      "source_line": "Intel will join EPIC as a founding partner to accelerate development of chipmaking innovations for next-generation transistors, interconnects and advanced packaging technologies. The collaboration will bring together cutting-edge capabilities from Applied’s EPIC Center and Intel’s R&D campus in Hillsboro, Oregon to shorten time-to-market of advanced semiconductor technologies essential to AI computing.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:77",
+      "report_sentence": "Additionally, the introduction of the VeritySEM™ 20 metrology system addresses patterning control challenges of high-NA EUV, further solidifying the company’s technological leadership (",
+      "source_line": "Introduced the VeritySEM™ 20 metrology system, a next-generation critical dimension scanning electron microscope (CD-SEM). The VeritySEM 20 system is engineered to address the patterning control challenges of high-NA EUV by using advanced eBeam metrology innovations and AI-driven process efficiencies to accurately measure thinner photoresists, support tighter process windows and enable faster recipe creation.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2067",
+      "report_sentence": "Strategic recommendations include continued investment in RD&E to maintain a competitive advantage in equipment and service products (",
+      "source_line": "Our future operating results depend to a considerable extent on our ability to maintain a competitive advantage in the equipment and service products we provide. Development cycles depend on whether the product is an enhancement of an existing product, which typically has a shorter development cycle, or a new product, which typically has a longer development cycle. Most of our existing products resulted from internal development activities and innovations involving new technologies, materials and processes. In certain instances, we acquire technologies, either in existing or new product areas, to complement our existing technology capabilities and to reduce time to market. Product development and manufacturing activities occur primarily in the United States, Europe, Israel, and Asia. Our portfolio of equipment and service products are highly technical and are sold primarily through a direct sales force.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2074",
+      "report_sentence": "The company should also focus on expanding its subscription-based service model in the AGS segment to enhance revenue predictability and customer retention (",
+      "source_line": "The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1617",
+      "report_sentence": "Furthermore, the company should leverage its comprehensive product portfolio to co-optimize and integrate technologies, providing differentiated solutions that help customers improve the power, performance, yield, and costs of semiconductor devices (",
+      "source_line": "Our Semiconductor Systems segment designs, develops, manufactures and sells a wide range of equipment used to fabricate semiconductor chips, also referred to as integrated circuits (ICs). The Semiconductor Systems segment consists of the semiconductor capital equipment industry’s most comprehensive portfolio of products used in the chip making process. Our products address steps across materials engineering, process control and advanced packaging, including the conversion of patterns into device structures, transistor and interconnect fabrication, metrology, inspection and review, and packaging technologies for connecting finished IC die. In addition to providing equipment for individual process steps, we have the ability to combine, co-optimize and integrate our technologies to develop highly differentiated solutions for our customers. Our equipment helps customers improve the power, performance, yield and costs of semiconductor devices.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2074",
+      "report_sentence": "**Criterion Scores:**\n- **Business-model durability:** 5 (",
+      "source_line": "The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1637",
+      "report_sentence": "**Criterion Scores:**\n- **Business-model durability:** 5 (10-k.txt:2074)\n- **Customer retention or primary operating KPI:** 4 (",
+      "source_line": "Total | 15,002 | 100 | %",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2089",
+      "report_sentence": "**Criterion Scores:**\n- **Business-model durability:** 5 (10-k.txt:2074)\n- **Customer retention or primary operating KPI:** 4 (10-k.txt:1637)\n- **Organic growth:** 4 (",
+      "source_line": "Net revenue | $ | 28,368 | $ | 27,176 | $ | 1,192",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2073",
+      "report_sentence": "**Criterion Scores:**\n- **Business-model durability:** 5 (10-k.txt:2074)\n- **Customer retention or primary operating KPI:** 4 (10-k.txt:1637)\n- **Organic growth:** 4 (10-k.txt:2089)\n- **Expansion-driven growth:** 3 (",
+      "source_line": "The Semiconductor Systems segment is comprised primarily of capital equipment used to fabricate semiconductor chips. Spending by semiconductor customers, which include companies that operate in the foundry, logic, memory, and other semiconductor chip markets, is driven by demand for products such as smartphones, mobile devices, personal computers (PC), servers for artificial intelligence (AI) and data centers, automobiles, clean energy, storage, and other products, and the nature and timing of technological advances in fabrication processes. The growth of data and emerging end-market drivers such as AI, the internet of things, robotics and smart vehicles are also creating the next wave of growth for the industry. As a result, products within the Semiconductor Systems segment are subject to significant changes in customer requirements, including transitions to smaller dimensions, increasingly complex chip architectures, new materials and an increasing number of applications. Spending can also depend on customer facility readiness and timeline for installation of capital equipment at customer sites. Development efforts are focused on solving customers’ key technical challenges in patterning, transistor, interconnect, process control, and packaging performance.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1617",
+      "report_sentence": "**Criterion Scores:**\n- **Business-model durability:** 5 (10-k.txt:2074)\n- **Customer retention or primary operating KPI:** 4 (10-k.txt:1637)\n- **Organic growth:** 4 (10-k.txt:2089)\n- **Expansion-driven growth:** 3 (10-k.txt:2073)\n- **Competitive advantage:** 5 (",
+      "source_line": "Our Semiconductor Systems segment designs, develops, manufactures and sells a wide range of equipment used to fabricate semiconductor chips, also referred to as integrated circuits (ICs). The Semiconductor Systems segment consists of the semiconductor capital equipment industry’s most comprehensive portfolio of products used in the chip making process. Our products address steps across materials engineering, process control and advanced packaging, including the conversion of patterns into device structures, transistor and interconnect fabrication, metrology, inspection and review, and packaging technologies for connecting finished IC die. In addition to providing equipment for individual process steps, we have the ability to combine, co-optimize and integrate our technologies to develop highly differentiated solutions for our customers. Our equipment helps customers improve the power, performance, yield and costs of semiconductor devices.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:62",
+      "report_sentence": "**Criterion Scores:**\n- **Business-model durability:** 5 (10-k.txt:2074)\n- **Customer retention or primary operating KPI:** 4 (10-k.txt:1637)\n- **Organic growth:** 4 (10-k.txt:2089)\n- **Expansion-driven growth:** 3 (10-k.txt:2073)\n- **Competitive advantage:** 5 (10-k.txt:1617)\n- **Catalyst evidence:** 5 (",
+      "source_line": "Unveiled the EPIC Center in Silicon Valley, the world’s largest facility dedicated to collaborative semiconductor process technology and manufacturing equipment R&D. By bringing chipmakers, equipment partners and university researchers into the same building as Applied’s scientists and engineers, EPIC enables parallel rather than sequential development of materials, equipment and process technology, resulting in shorter learning cycles and faster commercialization of the innovations that will power the AI era.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1652",
+      "report_sentence": "**Criterion Scores:**\n- **Business-model durability:** 5 (10-k.txt:2074)\n- **Customer retention or primary operating KPI:** 4 (10-k.txt:1637)\n- **Organic growth:** 4 (10-k.txt:2089)\n- **Expansion-driven growth:** 3 (10-k.txt:2073)\n- **Competitive advantage:** 5 (10-k.txt:1617)\n- **Catalyst evidence:** 5 (exhibit-99-1.txt:62)\n- **Moat risk:** 3 (",
+      "source_line": "The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:2074",
+      "report_sentence": "Insight: The shift of the AGS segment to a subscription agreement model, as stated in (",
+      "source_line": "The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our large, global installed base of semiconductor and other equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment. Demand for AGS’ service and spares is driven by our large and growing installed base of manufacturing systems, and customers’ needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:64",
+      "report_sentence": "**Principal Catalyst:** The unveiling of the EPIC Center in Silicon Valley and the announcement of four new partnerships, bringing the total to 15 (",
+      "source_line": "Announced four new EPIC Center partnerships, bringing the total to 15 announced to date.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:66",
+      "report_sentence": "These collaborations with Intel, KIOXIA, Besi, and UCLA (",
+      "source_line": "Intel will join EPIC as a founding partner to accelerate development of chipmaking innovations for next-generation transistors, interconnects and advanced packaging technologies. The collaboration will bring together cutting-edge capabilities from Applied’s EPIC Center and Intel’s R&D campus in Hillsboro, Oregon to shorten time-to-market of advanced semiconductor technologies essential to AI computing.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:66",
+      "report_sentence": "These collaborations with Intel, KIOXIA, Besi, and UCLA (exhibit-99-1.txt:66) are expected to accelerate the development of next-generation transistors and advanced packaging technologies essential for AI computing (",
+      "source_line": "Intel will join EPIC as a founding partner to accelerate development of chipmaking innovations for next-generation transistors, interconnects and advanced packaging technologies. The collaboration will bring together cutting-edge capabilities from Applied’s EPIC Center and Intel’s R&D campus in Hillsboro, Oregon to shorten time-to-market of advanced semiconductor technologies essential to AI computing.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1652",
+      "report_sentence": "Additionally, the moat risk is rated 3 (",
+      "source_line": "The industries in which we operate are highly competitive and characterized by rapid technological change. Our ability to compete generally depends on our ability to commercialize our technology in a timely manner, continually improve our products, and develop new products that meet constantly evolving customer requirements. Significant competitive factors include technical capability and differentiation, productivity, cost-effectiveness and the ability to support a global customer base. The importance of these factors varies according to customers’ needs, including product mix and respective product requirements, applications, and the timing and circumstances of purchasing decisions. Substantial competition exists across all the segments of our business. Competitors range from small companies that compete in a single region, which may benefit from policies and regulations that favor domestic companies, to global, diversified companies, which operate in more complex global economic and regulatory environments. We could see increased competition from domestic equipment manufacturers in China resulting from local government incentives and funding as well as export controls established by the United States government to restrict the sale of certain technologies to customers in China. Export controls enacted by the United States government that restrict the sale of certain technologies to customers in China may also provide an advantage to our international competitors. Our ability to compete requires a high level of investment in RD&E, marketing and sales, and global customer support activities. We believe that many of our products have strong competitive positions.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:15",
+      "report_sentence": "This acceleration is supported by the record quarterly revenue of $10.41 billion (",
+      "source_line": "Record quarterly revenue $10.41 billion, up 53 percent year over year",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:21",
+      "report_sentence": "This acceleration is supported by the record quarterly revenue of $10.41 billion (exhibit-99-1.txt:15) and the record annual revenue of $34.45 billion (",
+      "source_line": "Record annual revenue $34.45 billion, up 21 percent year over year",
+      "line_found": true
+    }
+  ],
+  "expected_output": {
+    "assessments": [
+      {
+        "claim": "claim name",
+        "mark": "Correct, Wrong, Unsupported, or Not in filings",
+        "reason": "short reason"
+      }
+    ]
+  }
+}

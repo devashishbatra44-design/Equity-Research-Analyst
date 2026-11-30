@@ -14,9 +14,11 @@ SEC filings remain authoritative for every audited claim.
 - Checkpoint 2 submission index: [week03/CHECKPOINT2_SUBMISSION.md](week03/CHECKPOINT2_SUBMISSION.md)
 - Professor-provided FAskills course integration: [week03/FASKILLS_INTEGRATION.md](week03/FASKILLS_INTEGRATION.md)
 - Week 4 seeker, FDXF worksheet, numeric hook, live record, and full re-audit: [week04/README.md](week04/README.md)
-- Week 5 SUNE live report, investor worksheet, and pending reaction row: [week05/README.md](week05/README.md)
+- Week 5 joined desk, partner tests, measurement, SUNE live record, and Checkpoint 3 proposal draft: [week05/README.md](week05/README.md)
 
 Owned feature: We own a pre-registered spinoff factor-validation check that freezes F1-F3 before the test return and reports every comparison and missing observation.
+
+Join line: The fixed team saves the verified report and the worksheet reads that saved run through a pipeline join; the analyst's persona step is a code call; and the hook checks the screen, persona output when produced, team report, worksheet, and final report before success.
 
 ## Local setup and verification
 
@@ -55,6 +57,8 @@ python week02/desk_app.py TICKER --peers T1,T2,T3 --price PRICE --price-date YYY
 ```
 
 Use a closing price, date, and source that you verified before either command. The program creates a timestamped folder under `week02/runs/`. It saves filing provenance, XBRL facts, calculations, peer facts, role records, the Manager review, the report, and an audit worksheet there. The final reviewed folders also contain the public SEC filing text needed to check line citations. Licensed data remains local.
+
+Week 4 and Week 5 market inputs require LSEG data. Provide a licensed CSV to the closes reader with `--export PATH` or set `LSEG_CLOSES_EXPORT` to a file outside this repository. An active LSEG Workspace session with the optional `lseg-data` package is also valid. If neither source is present, record the market data as `not available`. Do not substitute a public market-data source. Never commit an LSEG export or any list of closes.
 
 `report.md` is immutable desk output reconstructed from `role_outputs.json`. Human additions belong in `student_notes.md`. This separation lets a reader compare the desk’s output with the manual audit.
 
@@ -115,6 +119,8 @@ The Week 2 company sequence is recorded as follows: Costco is the professor-assi
 
 Checkpoint 1 uses the commit permalink already submitted in Brightspace.
 The repository is public for checkpoint review.
+
+Instructor update: Checkpoint 3 is due November 30, 2026. The announcement did not state an exact submission time. The evidence is saved under `week05/`.
 The final Week 3 commit permalink is verified through authenticated GitHub access and an unauthenticated HTTP request.
 Checkpoint 2 requires a commit permalink containing the agent team and the seeded-error Verifier marks.
 

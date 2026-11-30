@@ -1126,12 +1126,14 @@ def calculate_measures(facts: dict[str, Any], price: float | None) -> dict[str, 
     debt = value_at(facts, "long_term_debt")
     current_debt = value_at(facts, "current_long_term_debt")
     debt_tag = facts["concepts"]["long_term_debt"].get("selected_tag")
-    if debt is not None and current_debt is not None and equity not in (None, 0):
+    if debt is not None and equity not in (None, 0) and (
+        debt_tag == "us-gaap:LongTermDebt" or current_debt is not None
+    ):
         if debt_tag == "us-gaap:LongTermDebt":
             result = debt / equity
             results["debt_to_equity"] = calculation(
                 "Debt to equity", "Long-term debt including current portion / Stockholders' equity",
-                {"long_term_debt_including_current_portion": debt, "current_portion_disclosed_separately": current_debt, "stockholders_equity": equity},
+                {"long_term_debt_including_current_portion": debt, "stockholders_equity": equity},
                 {"period_end": period_at(facts, "stockholders_equity")}, "ratio",
                 f"{debt} / {equity}", result,
                 note="The selected us-gaap:LongTermDebt fact includes the current portion. The current fact is not added again.",

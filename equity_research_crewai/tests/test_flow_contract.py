@@ -204,6 +204,22 @@ def test_score_heading_is_joined_to_its_cited_evidence_paragraph() -> None:
     ]
 
 
+def test_score_ratio_heading_is_joined_to_its_cited_evidence_paragraph() -> None:
+    output = (
+        "**Business-Model Durability: 5/5**\n"
+        "The filing supports the assessment (10-k.txt:729)."
+    )
+    normalized = main._join_score_evidence_lines(output)
+    assert normalized.splitlines() == [
+        "**Business-Model Durability: 5/5** The filing supports the assessment (10-k.txt:729)."
+    ]
+
+
+def test_live_close_provider_defaults_to_lseg() -> None:
+    args = main.build_parser().parse_args(["TEST"])
+    assert args.closes_provider == "lseg"
+
+
 def test_insight_normalization_preserves_source_supported_period_year_and_citation() -> None:
     output = "Insight: In 2026, the filing line supports the claim. (10-k.txt:2025)"
     normalized = main._normalize_insight_prefix(output)

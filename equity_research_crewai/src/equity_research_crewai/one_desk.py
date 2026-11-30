@@ -1,0 +1,577 @@
+"""Join the saved screen, agent team, worksheet, hook, and final report.
+
+The coordinator contains the order.  A model cannot reorder the parts.  Prepared
+runs reuse local filings.  A fresh run delegates only the filing and agent-team
+work to the existing fixed CrewAI Flow, then returns to this coordinator.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import shutil
+import time
+from dataclasses import dataclass
+from datetime import datetime
+from pathlib import Path
+from typing import Any, Callable
+
+from equity_research_crewai.investor_worksheet import spin_sections_for_ticker
+from equity_research_crewai.joined_output_hook import OutputVerification, compare_text
+from equity_research_crewai.numeric_hook import verify_file
+
+
+REPOSITORY_ROOT = Path(__file__).resolve().parents[3]
+DEFAULT_REGISTRY = REPOSITORY_ROOT / "week04" / "runs" / "seeker_20261119_full" / "registry.json"
+DEFAULT_RUNS_ROOT = REPOSITORY_ROOT / "week05" / "runs"
+PART_ORDER = ("screen", "pick", "team", "worksheet", "hook", "report-with-view")
+ACCESSION = re.compile(r"\b\d{10}-\d{2}-\d{6}\b")
+
+
+@dataclass(frozen=True)
+class DeskResult:
+    run_folder: Path
+    report_path: Path
+    part_order: tuple[str, ...]
+    timings_seconds: dict[str, float]
+
+
+def _load_json(path: Path) -> dict[str, Any]:
+    value = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(value, dict):
+        raise ValueError(f"Expected a JSON object in {path}.")
+    return value
+
+
+def _ticker_from_run(run: Path) -> str:
+    for name in ("worksheet_profile.json", "manifest.json", "agent_team_manifest.json"):
+        path = run / name
+        if not path.exists():
+            continue
+        payload = _load_json(path)
+        ticker = (
+            payload.get("ticker")
+            or payload.get("main_ticker")
+            or payload.get("company", {}).get("ticker")
+        )
+        if ticker:
+            return str(ticker).upper()
+    raise ValueError(f"Could not determine a ticker from {run}.")
+
+
+def _copy_run(source: Path, destination: Path) -> None:
+    if not source.is_dir():
+        raise FileNotFoundError(f"Prepared run does not exist: {source}")
+
+    def compact_filing_copy(folder: str, names: list[str]) -> set[str]:
+        path = Path(folder)
+        if path.name != "filings":
+            return set()
+        return {
+            name
+            for name in names
+            if name.endswith(".htm") or (name.endswith(".txt") and not name.endswith(".normalized.txt"))
+        }
+
+    shutil.copytree(source, destination, dirs_exist_ok=True, ignore=compact_filing_copy)
+
+
+def _copy_worksheet_run(source: Path, destination: Path) -> None:
+    protected_team_files = {
+        "calculations.json",
+        "facts.csv",
+        "facts.json",
+        "filings.json",
+        "manager_review.json",
+        "manifest.json",
+        "node_order.json",
+        "node_records.json",
+        "peers.csv",
+        "peers.json",
+        "report.md",
+        "role_outputs.json",
+        "verified_report.md",
+        "verifier_input.json",
+        "verifier_output.json",
+    }
+
+    def worksheet_copy_filter(folder: str, names: list[str]) -> set[str]:
+        path = Path(folder)
+        ignored: set[str] = set()
+        if path.resolve() == source.resolve():
+            ignored.update(name for name in names if name in protected_team_files)
+        if path.name == "filings":
+            ignored.update(
+                name
+                for name in names
+                if name.endswith(".htm") or (name.endswith(".txt") and not name.endswith(".normalized.txt"))
+            )
+        return ignored
+
+    shutil.copytree(source, destination, dirs_exist_ok=True, ignore=worksheet_copy_filter)
+
+
+def _report_candidate(run: Path) -> Path:
+    for name in (
+        "agent_team_verified_report.md",
+        "verified_report_corrected.md",
+        "verified_report.md",
+        "verified_report_rerun_20261121_024747.md",
+        "live_report.md",
+        "agent_team_report.md",
+        "report.md",
+    ):
+        path = run / name
+        if path.exists():
+            return path
+    raise FileNotFoundError(f"No team report exists in {run}.")
+
+
+def _raw_report_candidate(run: Path) -> Path | None:
+    for name in ("team_report_source.md", "agent_team_report.md", "report.md"):
+        path = run / name
+        if path.exists():
+            return path
+    return None
+
+
+def _refresh_code_built_claims(run: Path, ticker: str) -> str | None:
+    raw_path = _raw_report_candidate(run)
+    required = ("facts.json", "calculations.json", "manifest.json", "10-k.txt", "exhibit-99-1.txt")
+    if raw_path is None or any(not (run / name).exists() for name in required):
+        return None
+
+    peers_path = run / "peers.json"
+    if not peers_path.exists():
+        peers_path.write_text(
+            json.dumps(
+                {
+                    "definition": "No peer tickers were supplied for this prepared run.",
+                    "peers": [],
+                },
+                indent=2,
+            )
+            + "\n",
+            encoding="utf-8",
+        )
+
+    from equity_research_crewai import main as team
+    from equity_research_crewai.verifier import verify_saved_run
+
+    team._save_quarter_revenue_growth_calculation(run)
+    report = raw_path.read_text(encoding="utf-8", errors="replace")
+    match = re.search(r"^#\s+Valuation Insights\s*$", report, flags=re.I | re.M)
+    if not match:
+        return None
+    next_heading = re.search(r"^#\s+", report[match.end() :], flags=re.M)
+    end = match.end() + next_heading.start() if next_heading else len(report)
+    section = report[match.start() : end].strip()
+    context = team._context(run, team.TeamState(ticker=ticker))
+    rebuilt_section = team._attach_quantitative_source_notes(section, context)
+    rebuilt = report[: match.start()] + rebuilt_section + "\n\n" + report[end:].lstrip()
+    (run / "team_report_source.md").write_text(rebuilt, encoding="utf-8")
+    (run / "report.md").write_text(rebuilt, encoding="utf-8")
+    verified_path, _, _, _ = verify_saved_run(run, output_name="team_report.md")
+    return verified_path.read_text(encoding="utf-8", errors="replace")
+
+
+def _filing_inventory(run: Path, team_report: str) -> list[tuple[str, str]]:
+    found: dict[str, str] = {}
+
+    for name in ("manifest.json", "agent_team_manifest.json"):
+        path = run / name
+        if not path.exists():
+            continue
+        filings = _load_json(path).get("filings", {})
+        if not isinstance(filings, dict):
+            continue
+        for key, value in filings.items():
+            if not isinstance(value, dict):
+                continue
+            accession = str(value.get("accession_number") or value.get("accession") or "")
+            if ACCESSION.fullmatch(accession):
+                found.setdefault(accession, str(value.get("form") or key).upper())
+
+    source_manifest = run / "source_manifest.md"
+    if source_manifest.exists():
+        for line in source_manifest.read_text(encoding="utf-8", errors="replace").splitlines():
+            match = ACCESSION.search(line)
+            if not match:
+                continue
+            cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+            form = cells[1] if len(cells) > 2 else "filing"
+            found.setdefault(match.group(0), form)
+
+    for accession in ACCESSION.findall(team_report.splitlines()[0] if team_report else ""):
+        prefix = team_report.split(accession, 1)[0].rsplit(";", 1)[-1]
+        form_match = re.search(r"(10-K|10-Q|8-K|10-12B(?:/A)?|Form 4)", prefix, flags=re.I)
+        found.setdefault(accession, form_match.group(1).upper() if form_match else "filing")
+
+    ownership = run / "ownership_audit.json"
+    if ownership.exists():
+        reviewed = _load_json(ownership).get("reviewed_filings", [])
+        if isinstance(reviewed, list):
+            for item in reviewed:
+                if not isinstance(item, dict):
+                    continue
+                accession = str(item.get("accession") or "")
+                if ACCESSION.fullmatch(accession):
+                    found.setdefault(accession, "Form 4/4-A")
+
+    return sorted(((form, accession) for accession, form in found.items()), key=lambda item: item[1])
+
+
+def _filings_line(inventory: list[tuple[str, str]]) -> str:
+    if not inventory:
+        return "Filings read: no accession inventory was available in the prepared run."
+    joined = "; ".join(f"{form} accession {accession}" for form, accession in inventory)
+    return f"Filings read: {joined}."
+
+
+def _screen_text(ticker: str, status: dict[str, Any]) -> str:
+    if status["applicable"]:
+        return (
+            f"# Saved seeker result for {ticker}\n\n"
+            "Registry status: applicable.\n\n"
+            f"Parent: {status['parent']}.\n\n"
+            f"Form 10 accession: {status['form10_accession']}.\n\n"
+            "This is a screen, not a recommendation.\n"
+        )
+    return (
+        f"# Saved seeker result for {ticker}\n\n"
+        "Registry status: not applicable.\n\n"
+        "Parent, distribution, Form 10, spin financing, and spin restrictions: not applicable.\n\n"
+        "The remaining desk parts still run. This is a screen, not a recommendation.\n"
+    )
+
+
+def _write_screen(run: Path, ticker: str, registry_path: Path) -> dict[str, Any]:
+    registry = _load_json(registry_path)
+    status = spin_sections_for_ticker(registry, ticker)
+    (run / "screen.md").write_text(_screen_text(ticker, status), encoding="utf-8")
+    (run / "screen.json").write_text(json.dumps(status, indent=2) + "\n", encoding="utf-8")
+    return status
+
+
+def _write_pick(run: Path, ticker: str, status: dict[str, Any]) -> None:
+    payload = {
+        "ticker": ticker,
+        "selection": "prepared command input",
+        "spinoff_registry_status": "applicable" if status["applicable"] else "not applicable",
+        "model_selected_ticker": False,
+    }
+    (run / "pick.json").write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+
+
+def _write_generic_worksheet(run: Path, ticker: str, status: dict[str, Any]) -> None:
+    registry_text = "applicable" if status["applicable"] else "not applicable"
+    text = (
+        f"# {ticker} joined-desk worksheet\n\n"
+        f"Spin-off registry sections: {registry_text}.\n\n"
+        "Owner cash flow: not known because a prepared, human-frozen worksheet was not supplied.\n\n"
+        "Liquidity: not computed.\n\n"
+        "Release view: not computed.\n\n"
+        "Deciding number: not computed.\n\n"
+        "The fixed agent-team report remains available and the desk verifier still controls its financial claims.\n"
+    )
+    (run / "worksheet.md").write_text(text, encoding="utf-8")
+    (run / "worksheet.json").write_text(
+        json.dumps({"worksheet_file": "worksheet.md", "numeric_claims": []}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+
+def _team_hook_errors(run: Path, team_report: str) -> list[str]:
+    header = team_report[:5000]
+    summary = re.search(
+        r"Wrong:\s*(\d+)\.\s*Unsupported:\s*(\d+)\.\s*Missing:\s*(\d+)",
+        header,
+        flags=re.I,
+    )
+    if summary and any(int(value) for value in summary.groups()):
+        return [
+            "team verifier reports "
+            f"wrong={summary.group(1)}, unsupported={summary.group(2)}, missing={summary.group(3)}"
+        ]
+    if summary:
+        return []
+    verifier_output = run / "verifier_output.json"
+    if verifier_output.exists():
+        payload = _load_json(verifier_output)
+        marks = payload.get("marks") or payload.get("assessments") or []
+        if isinstance(marks, list):
+            bad = [item for item in marks if isinstance(item, dict) and item.get("mark") not in {"Correct", "Not in filings"}]
+            return [f"team verifier contains {len(bad)} non-passing marks"] if bad else []
+    return ["team verifier result was not found in the prepared run"]
+
+
+def _extract_view(worksheet: str) -> tuple[str, str]:
+    judgment = re.search(r"(?:Judgment|Release view):\s*([^\.\n]+)", worksheet, flags=re.I)
+    deciding = re.search(r"(?:deciding (?:number|gap)):\s*([^\.\n]+)", worksheet, flags=re.I)
+    if not deciding:
+        deciding = re.search(r"The low value[^\n]+", worksheet, flags=re.I)
+    return (
+        judgment.group(1).strip() if judgment else "not computed",
+        (deciding.group(1) if deciding.lastindex else deciding.group(0)).strip()
+        if deciding
+        else "not computed",
+    )
+
+
+def _build_report_text(run: Path, ticker: str, team_report: str) -> str:
+    worksheet = (run / "worksheet.md").read_text(encoding="utf-8", errors="replace")
+    view, deciding = _extract_view(worksheet)
+    view_line = view if view.endswith((".", "!", "?")) else view + "."
+    deciding_line = deciding if deciding.endswith((".", "!", "?")) else deciding + "."
+    inventory = _filing_inventory(run, team_report)
+    return (
+        _filings_line(inventory)
+        + "\n\n"
+        + f"# Joined desk report for {ticker}\n\n"
+        + f"Release view: {view_line}\n\n"
+        + f"Deciding number: {deciding_line}\n\n"
+        + "## Saved seeker result\n\n"
+        + (run / "screen.md").read_text(encoding="utf-8")
+        + "\n## Verified agent-team report\n\n"
+        + team_report
+        + "\n## Investor worksheet\n\n"
+        + worksheet
+    )
+
+
+def _source_run_from_manifest(run: Path, field: str = "source_run") -> Path | None:
+    manifest_path = run / "one_desk_manifest.json"
+    if not manifest_path.exists():
+        return None
+    value = _load_json(manifest_path).get(field)
+    if not value:
+        return None
+    source = Path(str(value))
+    return source if source.is_absolute() else REPOSITORY_ROOT / source
+
+
+def verify_saved_outputs(
+    run: Path,
+    *,
+    report_path: Path | None = None,
+    screen_path: Path | None = None,
+    persona_path: Path | None = None,
+    source_run: Path | None = None,
+) -> OutputVerification:
+    """Verify the saved Markdown outputs that surround the numeric hook."""
+
+    errors: list[str] = []
+    ticker = _ticker_from_run(run)
+    status = _load_json(run / "screen.json")
+    screen_result = compare_text(screen_path or run / "screen.md", _screen_text(ticker, status), "screen.md")
+    errors.extend(screen_result.errors)
+
+    persona_candidate = persona_path or run / "persona_output.md"
+    if persona_candidate.exists():
+        original_run = (
+            source_run
+            or _source_run_from_manifest(run, "worksheet_run")
+            or _source_run_from_manifest(run)
+        )
+        original_persona = original_run / "persona_output.md" if original_run else None
+        if original_persona and original_persona.exists() and original_persona.resolve() != persona_candidate.resolve():
+            persona_result = compare_text(
+                persona_candidate,
+                original_persona.read_text(encoding="utf-8", errors="replace"),
+                "persona_output.md",
+            )
+            errors.extend(persona_result.errors)
+        else:
+            errors.append("persona_output.md: the saved source output is not available for comparison")
+
+    team_report_path = run / "team_report.md"
+    should_check_report = report_path is not None or (run / "one_desk_manifest.json").exists()
+    if should_check_report and team_report_path.exists() and (report_path or run / "report.md").exists():
+        team_report = team_report_path.read_text(encoding="utf-8", errors="replace")
+        report_result = compare_text(
+            report_path or run / "report.md",
+            _build_report_text(run, ticker, team_report),
+            "report.md",
+        )
+        errors.extend(report_result.errors)
+
+    return OutputVerification(not errors, tuple(errors))
+
+
+def _run_part(name: str, operation: Callable[[], Any], timings: dict[str, float]) -> Any:
+    started = time.perf_counter()
+    try:
+        return operation()
+    finally:
+        seconds = time.perf_counter() - started
+        timings[name] = seconds
+        print(f"Part: {name} | seconds: {seconds:.3f}", flush=True)
+
+
+def run_prepared_desk(
+    *,
+    ticker: str,
+    source_run: Path,
+    worksheet_run: Path | None = None,
+    output_root: Path = DEFAULT_RUNS_ROOT,
+    registry_path: Path = DEFAULT_REGISTRY,
+    stamp: str | None = None,
+) -> DeskResult:
+    clean_ticker = ticker.strip().upper()
+    if not clean_ticker:
+        raise ValueError("Ticker is required.")
+    stamp = stamp or datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
+    run = output_root / f"desk_{clean_ticker}_{stamp}"
+    if run.exists():
+        raise FileExistsError(f"Run folder already exists: {run}")
+    run.mkdir(parents=True)
+    timings: dict[str, float] = {}
+    hook_checks: dict[str, str] = {}
+
+    def write_hook_record(errors: list[str]) -> None:
+        (run / "hook_result.json").write_text(
+            json.dumps({"ok": not errors, "checks": hook_checks, "errors": errors}, indent=2) + "\n",
+            encoding="utf-8",
+        )
+
+    try:
+        _copy_run(source_run, run)
+        if (source_run / "one_desk_manifest.json").exists():
+            for stale_name in (
+                "hook_result.json",
+                "one_desk_failure.json",
+                "one_desk_manifest.json",
+                "report.md",
+            ):
+                (run / stale_name).unlink(missing_ok=True)
+        if worksheet_run and worksheet_run.resolve() != source_run.resolve():
+            _copy_worksheet_run(worksheet_run, run)
+
+        status = _run_part("screen", lambda: _write_screen(run, clean_ticker, registry_path), timings)
+        _run_part("pick", lambda: _write_pick(run, clean_ticker, status), timings)
+
+        source_report_path = _report_candidate(source_run)
+        team_report_holder: dict[str, str] = {}
+
+        def prepare_team() -> None:
+            refreshed_report = _refresh_code_built_claims(run, clean_ticker)
+            team_report = refreshed_report or source_report_path.read_text(encoding="utf-8", errors="replace")
+            team_report_holder["text"] = team_report
+            (run / "team_report.md").write_text(team_report, encoding="utf-8")
+
+        _run_part("team", prepare_team, timings)
+        team_report = team_report_holder["text"]
+
+        def prepare_worksheet() -> None:
+            if worksheet_run and (worksheet_run / "worksheet.md").exists() and (worksheet_run / "worksheet.json").exists():
+                return
+            if (source_run / "worksheet.md").exists() and (source_run / "worksheet.json").exists():
+                return
+            _write_generic_worksheet(run, clean_ticker, status)
+
+        _run_part("worksheet", prepare_worksheet, timings)
+
+        def run_hooks() -> None:
+            numeric = verify_file(run / "worksheet.json")
+            team_errors = _team_hook_errors(run, team_report)
+            output_result = verify_saved_outputs(run, source_run=worksheet_run or source_run)
+            errors = list(numeric.errors) + team_errors + list(output_result.errors)
+            hook_checks["screen.md"] = "pass" if not any("screen.md" in error for error in output_result.errors) else "refused"
+            hook_checks["persona_output.md"] = (
+                "pass" if (run / "persona_output.md").exists() and not any("persona_output.md" in error for error in output_result.errors)
+                else "not produced" if not (run / "persona_output.md").exists()
+                else "refused"
+            )
+            hook_checks["team_report.md"] = "pass" if not team_errors else "refused"
+            hook_checks["worksheet.json"] = "pass" if numeric.ok else "refused"
+            write_hook_record(errors)
+            if errors:
+                raise RuntimeError("Joined-desk hook refused completion: " + "; ".join(errors))
+
+        _run_part("hook", run_hooks, timings)
+
+        def write_report() -> Path:
+            path = run / "report.md"
+            expected = _build_report_text(run, clean_ticker, team_report)
+            path.write_text(expected, encoding="utf-8")
+            report_result = compare_text(path, expected, "report.md")
+            hook_checks["report.md"] = "pass" if report_result.ok else "refused"
+            write_hook_record(list(report_result.errors))
+            if not report_result.ok:
+                raise RuntimeError("Joined-desk hook refused completion: " + "; ".join(report_result.errors))
+            return path
+
+        report_path = _run_part("report-with-view", write_report, timings)
+        manifest = {
+            "ticker": clean_ticker,
+            "status": "success",
+            "part_order": list(PART_ORDER),
+            "timings_seconds": {name: round(timings[name], 6) for name in PART_ORDER},
+            "one_run_folder": True,
+            "saved_filings_reused": True,
+            "new_fetches": 0,
+            "source_run": str(source_run),
+            "worksheet_run": str(worksheet_run or source_run),
+            "final_report": "report.md",
+        }
+        (run / "one_desk_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+        return DeskResult(run, report_path, PART_ORDER, timings)
+    except Exception as exc:
+        failure = {
+            "ticker": clean_ticker,
+            "status": "failed",
+            "completed_parts": [name for name in PART_ORDER if name in timings],
+            "error": f"{type(exc).__name__}: {exc}",
+            "folder_retained": True,
+        }
+        (run / "one_desk_failure.json").write_text(json.dumps(failure, indent=2) + "\n", encoding="utf-8")
+        raise
+
+
+def _fresh_agent_run(ticker: str, peers: list[str]) -> Path:
+    from equity_research_crewai.main import EquityResearchTeamFlow
+
+    flow = EquityResearchTeamFlow()
+    flow.kickoff(inputs={"ticker": ticker, "peers": peers})
+    run = Path(flow.state.run_folder)
+    if not run.exists():
+        raise RuntimeError("The fixed agent flow did not return a run folder.")
+    return run
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("ticker", nargs="?", help="U.S. company ticker")
+    parser.add_argument("--source-run", type=Path, help="Prepared filing and agent-team run")
+    parser.add_argument("--worksheet-run", type=Path, help="Prepared worksheet run; defaults to --source-run")
+    parser.add_argument("--replay", type=Path, help="Replay a saved joined or prepared run without network access")
+    parser.add_argument("--peers", default="", help="Comma-separated peers for a fresh agent run")
+    parser.add_argument("--output-root", type=Path, default=DEFAULT_RUNS_ROOT)
+    parser.add_argument("--registry", type=Path, default=DEFAULT_REGISTRY)
+    parser.add_argument("--stamp", help="Deterministic output-folder suffix for tests")
+    return parser
+
+
+def main() -> None:
+    args = build_parser().parse_args()
+    source = args.replay or args.source_run
+    ticker = str(args.ticker or (_ticker_from_run(source) if source else "")).upper()
+    if not ticker:
+        raise SystemExit("Ticker is required when a replay or prepared run does not supply it.")
+    if source is None:
+        source = _fresh_agent_run(ticker, [item.strip().upper() for item in args.peers.split(",") if item.strip()])
+    result = run_prepared_desk(
+        ticker=ticker,
+        source_run=source,
+        worksheet_run=args.worksheet_run,
+        output_root=args.output_root,
+        registry_path=args.registry,
+        stamp=args.stamp,
+    )
+    print(f"Run folder: {result.run_folder}")
+    print(f"Final report: {result.report_path}")
+
+
+if __name__ == "__main__":
+    main()

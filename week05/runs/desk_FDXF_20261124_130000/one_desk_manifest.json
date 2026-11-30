@@ -1,0 +1,26 @@
+{
+  "ticker": "FDXF",
+  "status": "success",
+  "part_order": [
+    "screen",
+    "pick",
+    "team",
+    "worksheet",
+    "hook",
+    "report-with-view"
+  ],
+  "timings_seconds": {
+    "screen": 0.003436,
+    "pick": 0.000756,
+    "team": 9.850881,
+    "worksheet": 0.00027,
+    "hook": 0.050769,
+    "report-with-view": 0.004509
+  },
+  "one_run_folder": true,
+  "saved_filings_reused": true,
+  "new_fetches": 0,
+  "source_run": "week03/runs/FedEx_Freight_Holding_Company_Inc_FDXF_20261122_213231",
+  "worksheet_run": "week04/runs/worksheet_FDXF_20261120_023851",
+  "final_report": "report.md"
+}

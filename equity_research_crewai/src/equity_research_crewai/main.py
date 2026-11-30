@@ -82,7 +82,7 @@ class TeamState(BaseModel):
     price_instrument: str = ""
     closes_export: str = ""
     closes_source: str = "LSEG Workspace export"
-    closes_provider: str = "nasdaq"
+    closes_provider: str = "lseg"
     saved_run: str = ""
     faskills: bool = False
     tavily: bool = False
@@ -399,7 +399,7 @@ def _render_required_course_claims(context: dict[str, Any]) -> str:
     run_folder = Path(context["run_folder"])
     saved_facts = desk_app.load_json(run_folder / "facts.json")
     quarter_revenue, _, _ = _release_quarter_revenues(run_folder, saved_facts)
-    quarter_eps, _ = _quarter_eps(saved_facts)
+    quarter_eps, eps_quote = _quarter_eps(saved_facts, run_folder)
     release_claims = context["quarterly_release_claims"]
 
     def fact_value(name: str) -> float:
@@ -431,6 +431,9 @@ def _render_required_course_claims(context: dict[str, Any]) -> str:
         f"Free cash flow was {_report_money(float(free_cash_flow['result']))} (calculations.json:free_cash_flow)."
     )
     revenue_line = release_claims.get("total_revenue", {}).get("source_line_start")
+    if not isinstance(revenue_line, int):
+        parsed_revenue_line = re.search(r"exhibit-99-1\.txt:(\d+):", _release_quarter_revenues(run_folder, saved_facts)[2])
+        revenue_line = int(parsed_revenue_line.group(1)) if parsed_revenue_line else None
     if quarter_revenue is not None and isinstance(revenue_line, int):
         lines.append(
             f"Quarter total revenue was {_report_money(quarter_revenue)} (exhibit-99-1.txt:{revenue_line})."
@@ -442,6 +445,9 @@ def _render_required_course_claims(context: dict[str, Any]) -> str:
             "(calculations.json:quarter_revenue_growth)."
         )
     eps_line = release_claims.get("diluted_eps", {}).get("source_line_start")
+    if not isinstance(eps_line, int):
+        parsed_eps_line = re.search(r"exhibit-99-1\.txt:(\d+):", eps_quote)
+        eps_line = int(parsed_eps_line.group(1)) if parsed_eps_line else None
     if quarter_eps is not None and isinstance(eps_line, int):
         lines.append(
             f"Quarter GAAP diluted EPS was ${quarter_eps:.2f} (exhibit-99-1.txt:{eps_line})."
@@ -468,7 +474,7 @@ def _join_score_evidence_lines(output: str) -> str:
     while index < len(lines):
         line = lines[index]
         next_line = lines[index + 1] if index + 1 < len(lines) else ""
-        if re.search(r":\s*[1-5]\s*\*{0,2}\s*$", line.strip()) and (
+        if re.search(r":\s*[1-5](?:/5)?\s*\*{0,2}\s*$", line.strip()) and (
             re.search(r"\bevidence\s*:", next_line, flags=re.IGNORECASE)
             or re.search(
                 r"(?:10-k|10-q|8-k|exhibit-99-1)\.txt:\d+|(?:facts|calculations|peers|manifest)\.json:",
@@ -501,7 +507,7 @@ def _bind_financial_score_sources(output: str) -> str:
     bound: list[str] = []
     for line in output.splitlines():
         lower = line.lower()
-        if re.search(r":\s*[1-5]\s*\*{0,2}\s*$", line.strip()) and not any(
+        if re.search(r":\s*[1-5](?:/5)?\s*\*{0,2}\s*$", line.strip()) and not any(
             pattern.search(line)
             for pattern in (
                 re.compile(r"(?:10-k|10-q|8-k|exhibit-99-1)\.txt:\d+", flags=re.IGNORECASE),
@@ -1023,6 +1029,7 @@ def _retry_financial_core_claims(
             "Rewrite the complete Valuation Insights section once. Repair every listed core-claim issue. "
             "State all eleven course claims explicitly. Use only supplied facts and code calculations. "
             "Do not derive a percentage that the supplied code did not calculate. "
+            "Do not use 100% or any other numerical benchmark unless the supplied context explicitly provides it. "
             "Do not relabel the FAskills fcf_conversion metric; its supplied formula is authoritative. "
             "The final Insight must compare only the supplied current-quarter revenue-growth result with the supplied "
             "latest-fiscal-year revenue-growth result. State which is higher without calculating their difference. "
@@ -1063,6 +1070,7 @@ def _retry_role_numbers(
         (
             "Rewrite the complete role output once. Repair every listed numerical-source issue. "
             "Put the exact source token immediately after each number. Remove a number when the supplied context has no exact source. "
+            "Do not use 100% or any other numerical benchmark unless the supplied context explicitly provides it. "
             "Do not use a web number or a vendor-derived score. Put the evidence citation on the same line as every numerical criterion score. "
             "Preserve the required report headings and final Insight line. "
             "If the final Insight uses a calculations.json result, include at least one reported input and its exact filing-line citation."
@@ -1287,6 +1295,7 @@ class EquityResearchTeamFlow(Flow[TeamState]):
                 "methodology_file": "faskills_methodology.json",
                 "reused_without_vendor_request": True,
             }
+        _save_quarter_revenue_growth_calculation(run_folder)
         self.state.run_folder = str(run_folder)
         if self.state.filed_at:
             manifest["live_price"] = {
@@ -1901,7 +1910,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--closes-provider",
         choices=("nasdaq", "lseg"),
-        default="nasdaq",
+        default="lseg",
         help="Official-close provider used behind the common closes reader when no export is supplied",
     )
     parser.add_argument("--saved-run", type=Path, help="Reuse a successful saved data run")

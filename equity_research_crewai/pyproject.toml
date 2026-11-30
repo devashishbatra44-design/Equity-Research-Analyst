@@ -21,6 +21,7 @@ closes_reader = "equity_research_crewai.closes_reader:main"
 numeric_hook = "equity_research_crewai.numeric_hook:main"
 hit_rate = "equity_research_crewai.hit_rate:main"
 factor_validation = "equity_research_crewai.factor_validation:main"
+one_desk = "equity_research_crewai.one_desk:main"
 
 [build-system]
 requires = ["hatchling"]

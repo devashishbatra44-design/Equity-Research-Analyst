@@ -108,6 +108,22 @@ class DeskStepsTests(unittest.TestCase):
         self.assertEqual(item["result"], 0.5)
         self.assertEqual(item["arithmetic"], "25 / 50")
 
+    def test_inclusive_long_term_debt_does_not_require_separate_current_fact(self):
+        concepts = {
+            "total_revenue": {"current": observation(120), "prior": observation(100, "2025-08-31", "2024-09-02")},
+            "operating_income": {"current": observation(12)},
+            "net_income": {"current": observation(8)},
+            "diluted_eps": {"current": observation(4)},
+            "stockholders_equity": {"current": observation(50), "prior": observation(40, "2025-08-31")},
+            "long_term_debt": {"selected_tag": "us-gaap:LongTermDebt", "current": observation(25)},
+            "current_long_term_debt": {"status": "unavailable", "current": None},
+            "cash_from_operations": {"current": observation(15)},
+            "property_equipment_additions": {"current": observation(3)},
+        }
+        item = calculate_measures({"concepts": concepts}, 40)["calculations"]["debt_to_equity"]
+        self.assertEqual(item["result"], 0.5)
+        self.assertEqual(item["inputs"]["long_term_debt_including_current_portion"], 25)
+
     def test_explicit_no_principal_due_supports_zero_current_portion(self):
         facts = {
             "reference_fiscal_year": {"fiscal_year": 2025, "period_end": "2025-12-31"},

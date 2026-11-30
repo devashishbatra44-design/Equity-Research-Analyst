@@ -43,14 +43,14 @@ The market-cap ratio does not require a separate parent share count because the 
 
 The frozen F1 threshold is 10% or less. A 27.575% ratio makes F1 false.
 
-[Licensed provider value removed from Git history.]
+A licensed transaction export was checked outside the repository. Its transaction-page field did not equal the official Nasdaq regular close. The frozen rule requires the first regular close, so the licensed value was not used and is not reproduced here.
 
 Sources and periods:
 
 - FDXF: $149.53 USD regular close on June 1, 2026. Nasdaq official historical endpoint, <https://api.nasdaq.com/api/quote/FDXF/historical?assetclass=stocks&fromdate=2026-01-01&todate=2026-11-19&limit=5000>.
 - FDX: $338.49 USD regular close on June 1, 2026. Nasdaq official historical endpoint, <https://api.nasdaq.com/api/quote/FDX/historical?assetclass=stocks&fromdate=2026-01-01&todate=2026-11-19&limit=5000>.
 - Distribution terms: FedEx Freight Final Information Statement dated May 13, 2026, `Questions and Answers About the Spin-Off` and `The Spin-Off`, accession 0001104659-26-060223.
-- Capital IQ cross-check: `FedEx Freight Holding Company Inc NYSE FDXF Transaction Details Spin Off Split Off.rtf`, exported November 19, 2026. The licensed raw export remains outside Git.
+- Licensed cross-check: reviewed locally on November 19, 2026. The provider value and raw export remain outside Git.
 
 ### F2 — false; 0 points
 

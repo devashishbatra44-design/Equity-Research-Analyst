@@ -41,6 +41,7 @@ Owned feature: We own a pre-registered spinoff factor-validation check that free
 | Request samples | Complete | `LINK_AUDIT.md` |
 | Instructor live-report clarification | Recorded and applied | `INSTRUCTOR_CLARIFICATION.md` |
 | Data and licensing rules | Complete | `LINK_AUDIT.md` and `REQUIREMENTS.md` |
+| Historical licensed/raw blobs | Disclosed; destructive history rewrite needs an explicit human decision | `LICENSED_DATA_HISTORY_DECISION.md` |
 | Required reading map | Complete | `LINK_AUDIT.md` |
 | Human chapter notes | Complete and approved by Devashish | `HUMAN_PREWORK.md` |
 | Two hand-found Form 10 examples | Complete and approved by Devashish | `HUMAN_PREWORK.md` |
@@ -51,7 +52,7 @@ Owned feature: We own a pre-registered spinoff factor-validation check that free
 | Seeker skill | Complete locally; the final report has 10 scored names, 2 trading unranked names, 5 registered watch names, and 220 dropped registrants | `.agents/skills/fin67110-spinoff-seeker/SKILL.md`, `REQUIREMENTS.md`, and `runs/seeker_20261119_full/` |
 | Worksheet skill | Built, synthetic-tested, and run on FDXF with saved SEC and Nasdaq evidence | `.agents/skills/fin67110-investor-worksheet/SKILL.md`, `REQUIREMENTS.md`, and `runs/worksheet_FDXF_20261120_023851/` |
 | Numeric hook | Generic, seeded-copy tested, enabled, and trusted as a project Stop hook | `.codex/hooks.json`, `week04/run_numeric_hook.sh`, and `HOOK_REVIEW.md` |
-| First live report | Complete and pushed within the 24-hour deadline for WFCF | `runs/live/WFCF_20261114_144628/` and `LIVE_RECORD.md` |
+| First live report | Historical report pushed within the 24-hour deadline; later provenance and verifier correction disclosed | `runs/live/WFCF_20261114_144628/REPORT_CORRECTION.md`, current verifier output, and `LIVE_RECORD.md` |
 | Live-record index | Week 4 permanent commit link recorded | `LIVE_RECORD.md` |
 | Hit-rate table | Reproducible; WFCF reaction is available but its original direction is `not computed` | `HIT_RATE.md` and `equity_research_crewai.hit_rate` |
 | Week 4 page evidence | Seeker and worksheet shown side by side | `equity_research_crewai/src/equity_research_crewai/ui.py` |

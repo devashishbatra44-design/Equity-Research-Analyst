@@ -17,8 +17,8 @@ Status: approved for this FDXF worksheet run
 
 - Provider: S&P Capital IQ licensed local export.
 - As-of date: November 19, 2026.
-- Close: 126.58 USD per share.
-- Result: The Capital IQ close equals the Nasdaq close for November 19, 2026.
+- Value: not reproduced in the repository.
+- Result: The licensed local cross-check matched the public Nasdaq close for November 19, 2026.
 - Limitation: The supplied Capital IQ workbooks do not contain a daily volume series.
 
 ## Human approval

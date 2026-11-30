@@ -1,0 +1,1004 @@
+{
+  "task": "Check whether each cited line or XBRL fact states the report's number for the stated period and definition. Use the mark Not in filings when the code mark says Not in filings and the report does not invent a value. Do not assess the Investment Advisor's thesis. For an Insight line, check its numbers, periods, definitions, and cited evidence only; do not grade whether its analytical inference is persuasive. Mark an Insight Correct when its numbers, periods, definitions, and citations are correct, even when the relationship or implication is the analyst's inference rather than a sentence stated verbatim in a filing. Every code mark represents one numerical statement outside the Investment Advisor thesis. Web numbers, vendor-derived metrics, and uncited numbers are Unsupported. Never override those fail-closed marks. For a qualitative supplementary web claim, check only the saved Tavily excerpt cited by the exact URL. Never accept Tavily as a replacement for filing evidence. Return JSON only.",
+  "compiled_report": "# SUNation Energy, Inc. (SUNE) — filings read: 10-K accession 0000022701-26-000003; 10-Q accession 0000022701-26-000010; 8-K accession 0001213900-26-122794\n# Run time: 2026-11-21T02:29:18.814307-05:00\n\n# Overview\n\nSUNation Energy, Inc. (Nasdaq: SUNE) operates as a domestic consolidator of residential solar, battery storage, and grid services, with primary operations in New York and Hawaii (10-k.txt:1805). The company’s business model relies on acquiring and integrating local solar installers to achieve economies of scale, leveraging a high referral rate of approximately 35% of installed jobs in 2025 to lower customer acquisition costs (10-k.txt:1822). In 2025, 85% of consolidated revenue was derived from residential photovoltaic solar energy systems and batteries (10-k.txt:1847). The company’s competitive position is currently under severe stress due to the expiration of the Section 25D federal residential tax credit at the end of 2025 under the One Big Beautiful Bill Act, which has caused a 52% year-over-year decline in residential contract revenue in Q3 2026 (exhibit-99-1.txt:57). To mitigate this, management is pivoting toward commercial solar, battery storage, and service revenue, which together represented approximately 33% of consolidated revenue in Q3 2026, up from 18% in Q3 2025 (exhibit-99-1.txt:58). The company is also pursuing a reverse merger with Suniva, Inc., anticipated to close in Q1 2027, to address liquidity constraints and strategic positioning (exhibit-99-1.txt:47).\n\n# Market Positioning and Growth Outlook\n\n**Business-Model Durability: 2/5**\nThe business model is currently deteriorating due to the loss of the primary federal tax incentive that drove residential demand. Consolidated revenue declined 41% year-over-year in Q3 2026 to $11.20 million, with residential contract revenue falling 52% to $7.53 million (exhibit-99-1.txt:112). The company recorded $9.82 million in non-cash goodwill and intangible asset impairment charges in Q3 2026, reflecting a material reduction in forecast revenue and operating results (exhibit-99-1.txt:114). The reliance on residential homeowners, who historically preferred ownership models financed through loans, has left the company vulnerable to policy shifts that alter customer economics (10-k.txt:1848).\n\n**Customer Retention / Primary Operating KPI: 3/5**\nThe company maintains a strong customer acquisition channel through referrals, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers (10-k.txt:1822). However, the primary operating KPI of installation volume is declining sharply. Residential revenue declined 52% year-over-year in Q3 2026, indicating that while customer loyalty and referral rates remain a structural strength, the overall market demand for new installations has contracted significantly (exhibit-99-1.txt:57). Hawaii Energy Connection’s battery attachment rates increased 13% year-over-year during Q3 2026, suggesting some resilience in storage adoption despite the residential slowdown (exhibit-99-1.txt:71).\n\n**Organic Growth: 2/5**\nOrganic growth is negative. Consolidated revenue for the nine months ended September 30, 2026, was $26.56 million, compared with $44.69 million in the prior-year period (exhibit-99-1.txt:117). The expiration of the Section 25D tax credit has directly impacted installation volumes and financing economics, leading to lower activity levels in both New York and Hawaii (exhibit-99-1.txt:66). The company is experiencing fixed labor and overhead costs that are declining more slowly than sales volume, compressing gross margins (exhibit-99-1.txt:113).\n\n**Expansion-Driven Growth: 3/5**\nCommercial revenue increased 20% year-over-year to $2.66 million in Q3 2026, primarily driven by growth in New York (exhibit-99-1.txt:51). This represents a positive expansion vector as the company diversifies away from residential. However, the scale of commercial growth is currently insufficient to offset the residential decline, as commercial and service revenue together only represented 33% of consolidated revenue in Q3 2026 (exhibit-99-1.txt:58). The company’s strategy to capitalize on industry consolidation remains intact, but the current market environment limits the immediate accretive potential of new acquisitions without significant capital infusion.\n\n**Competitive Advantage: 3/5**\nSUNation Energy’s competitive advantages include a customer-centric approach leading to lower customer acquisition costs, relationships with leading solar product providers such as Enphase and Tesla, and a seasoned management team with over 100 years of combined solar industry experience (10-k.txt:1841). The company is also expanding its product offering to include the Generac full home ecosystem in 2026 (10-k.txt:1838). However, these advantages are being eroded by the broader market decline in residential solar demand, which affects all competitors in the sector. The company’s proprietary technology in Hawaii’s virtual power plant and grid services provides a differentiated edge in that specific market (10-k.txt:1845).\n\n**Catalyst Evidence: 4/5**\nThe proposed reverse merger with Suniva, Inc. is a significant catalyst, with closing anticipated in Q1 2027 (exhibit-99-1.txt:47). The merger agreement was amended during Q3 2026 to address financing, stockholder approvals, and closing requirements (exhibit-99-1.txt:54). Additionally, the company extended its $1.5 million affiliated revolving credit facility maturity to April 15, 2027, providing short-term liquidity relief (exhibit-99-1.txt:126). The expansion into the Generac ecosystem and continued focus on battery storage in Hawaii also provide near-term operational catalysts (10-k.txt:1838).\n\n**Moat Risk: 2/5**\nThe moat is weakening due to the structural change in the residential solar market caused by the expiration of the Section 25D tax credit (exhibit-99-1.txt:33). The company’s liquidity position is fragile, with cash and cash equivalents of $2.79 million at September 30, 2026, and a working capital deficit of $5.35 million (exhibit-99-1.txt:124). The company explicitly states that it requires additional capital to meet its obligations and operating needs (exhibit-99-1.txt:79). The $9.82 million impairment charge indicates that the carrying value of the company’s acquired assets no longer reflects their recoverable value, signaling a significant reduction in the expected future cash flows from the business (exhibit-99-1.txt:114).\n\n# Valuation Insights\n\n**Criterion Scores**\n\n*   **Debt capacity: Not scored**\n*   **Financial flexibility: 3** The company generated positive free cash flow of $906,384.00 (calculations.json:free_cash_flow) and holds long-term debt of $6,643,856 (facts.json:long_term_debt). However, the Q3 2026 release highlights a focus on \"liquidity, cost management\" (exhibit-99-1.txt:15) and reports a net loss of $11.8 million (exhibit-99-1.txt:43), suggesting that while current cash generation is positive, the ongoing operational losses and impairment charges constrain long-term flexibility.\n*   **Valuation support: 1** The price-to-earnings ratio is -0.39 (calculations.json:price_to_earnings), which is not economically meaningful due to negative earnings. The share price of $1.71 (manifest.json:price) is not supported by current GAAP profitability, as the company is reporting significant net losses and impairments.\n*   **Peer-definition consistency: Not scored**\n    No peer data was supplied in the hand-off (peers.json:peers is empty).\n\n**Relationship Between Sourced Numbers**\n\nThe annual free cash flow of $906,384.00 (calculations.json:free_cash_flow) stands in contrast to the annual net income of -$10,892,833 (facts.json:net_income). This divergence is explained by the non-cash nature of the expenses driving the net loss, specifically the $9.8 million in goodwill and intangible asset impairment charges reported in Q3 2026 (exhibit-99-1.txt:13), which reduce GAAP net income but do not impact operating cash flow.\n\n**What would change my view**\n\nA measurable change in the direction of operating cash flow from positive to negative in the next filing, or a reduction in the magnitude of non-cash impairment charges that allows GAAP net income to align more closely with free cash flow, would change the view on cash conversion quality.\n\n### Required Course Claims — Code-Built Audit Block\n\nAnnual total revenue was $71.906 million (facts.json:total_revenue).\nAnnual revenue growth was 26.4568% (calculations.json:revenue_growth).\nAnnual operating income was $-1.673 million (facts.json:operating_income).\nAnnual operating margin was -2.3267% (calculations.json:operating_margin).\nAnnual net income attributable to the company was $-10.893 million (facts.json:net_income).\nAnnual GAAP diluted EPS was $-4.38 (facts.json:diluted_eps).\nReturn on average equity was -66.2331% (calculations.json:return_on_average_equity).\nDebt to equity was not stated in the supplied filings because the required inputs were unavailable.\nFree cash flow was $906,384.00 (calculations.json:free_cash_flow).\n\nInsight: The positive free cash flow of $906,384.00 (calculations.json:free_cash_flow) is sustained by operating cash flow of $954,978 (facts.json:cash_from_operations) despite a net loss of -$10,892,833 (facts.json:net_income), a gap largely attributable to the $9.8 million in non-cash impairment charges disclosed in the Q3 2026 release (exhibit-99-1.txt:13).\n\n# Future Developments and Strategic Recommendations\n\nThe company’s strategic focus is on liquidity preservation, cost management, and the execution of the Suniva merger. Management has reduced SG&A expense by 37% year-over-year to $4.33 million in Q3 2026, reflecting lower selling and marketing expenses and personnel cost reductions (exhibit-99-1.txt:52). The company is prioritizing commercial projects, battery storage, service work, and adjacent energy opportunities to diversify revenue away from the residential segment (exhibit-99-1.txt:90). The proposed merger with Suniva is expected to provide a strategic platform for growth and potentially address the company’s capital constraints, although the availability, timing, and terms of any additional funding remain undetermined (exhibit-99-1.txt:134).\n\n**What would change my view:**\nA measurable operating result in the next filing that would strengthen my conclusion is a sequential increase in commercial and service revenue that exceeds 50% of total consolidated revenue, demonstrating a successful pivot away from the declining residential segment. A weakening signal would be a further decline in gross margin below 25% in Q4 2026, indicating that cost reductions are not keeping pace with the revenue decline.\n\nInsight: The 13% year-over-year increase in Hawaii Energy Connection’s battery attachment rates (exhibit-99-1.txt:71) suggests that storage adoption is becoming a more critical driver of customer value and revenue resilience in the face of the residential solar demand collapse, potentially shifting the company’s primary operating KPI from installation volume to storage penetration.\n\n# Investment Recommendation\n\n**Recommendation:** Sell\n\n**Deciding Number:** The 52% year-over-year decline in residential contract revenue in Q3 2026 (exhibit-99-1.txt:57).\n\n**Principal Catalyst:** The anticipated closing of the reverse merger with Suniva, Inc. in Q1 2027 (exhibit-99-1.txt:47).\n\n**Principal Risk:** The structural collapse of the primary residential solar demand driver due to the expiration of the Section 25D federal tax credit, evidenced by the 52% year-over-year decline in residential contract revenue in Q3 2026 (exhibit-99-1.txt:57) and the $9.82 million in non-cash goodwill and intangible asset impairment charges in Q3 2026 (exhibit-99-1.txt:114).\n\n**Valuation Limitation:** The price-to-earnings ratio is -0.39 (calculations.json:price_to_earnings), which is not economically meaningful due to negative earnings, and the share price of $1.71 (manifest.json:price) is not supported by current GAAP profitability given the annual net income attributable to the company was $-10.893 million (facts.json:net_income).\n\n**Result in Next Filing That Would Change Recommendation:** A sequential increase in commercial and service revenue that exceeds 50% of total consolidated revenue, demonstrating a successful pivot away from the declining residential segment.\n\nInsight: The 52% year-over-year decline in residential contract revenue in Q3 2026 (exhibit-99-1.txt:57) changes the risk-reward conclusion because it confirms that the loss of the Section 25D tax credit has structurally impaired the core business model, rendering the current valuation unsupported by GAAP profitability (facts.json:net_income) and exposing the company to severe downside risk from liquidity constraints (exhibit-99-1.txt:124) before the Suniva merger catalyst can materialize.\n\n---\n\nThis is a learning exercise, not financial advice.\n\nAI assistance: OpenAI Codex, CrewAI, and Purdue GenAI Studio. I verified the sources myself; the judgments are mine.\n\nAny remaining errors are my own.\n",
+  "saved_facts": {
+    "reference_fiscal_year": {
+      "fiscal_year": 2025,
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "selected_revenue_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+    },
+    "concepts": {
+      "total_revenue": {
+        "label": "Total revenue",
+        "selected_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "current": {
+          "value": 71905527,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        },
+        "prior": {
+          "value": 56861753,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        }
+      },
+      "operating_income": {
+        "label": "Operating income",
+        "selected_tag": "us-gaap:OperatingIncomeLoss",
+        "current": {
+          "value": -1673037,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        },
+        "prior": {
+          "value": -12317403,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        }
+      },
+      "net_income": {
+        "label": "Net income",
+        "selected_tag": "us-gaap:NetIncomeLoss",
+        "current": {
+          "value": -10892833,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:NetIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        },
+        "prior": {
+          "value": -15849805,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:NetIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        }
+      },
+      "diluted_eps": {
+        "label": "Diluted earnings per share",
+        "selected_tag": "us-gaap:EarningsPerShareDiluted",
+        "current": {
+          "value": -4.38,
+          "unit": "USD/share",
+          "source_unit_key": "USD/shares",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        },
+        "prior": {
+          "value": -10110.93,
+          "unit": "USD/share",
+          "source_unit_key": "USD/shares",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        }
+      },
+      "stockholders_equity": {
+        "label": "Stockholders' equity",
+        "selected_tag": "us-gaap:StockholdersEquity",
+        "current": {
+          "value": 24345006,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2025-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": null,
+          "xbrl_tag": "us-gaap:StockholdersEquity",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        },
+        "prior": {
+          "value": 8547416,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2024-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": null,
+          "xbrl_tag": "us-gaap:StockholdersEquity",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        }
+      },
+      "long_term_debt": {
+        "label": "Long-term debt",
+        "selected_tag": "us-gaap:LongTermDebt",
+        "current": {
+          "value": 6643856,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2025-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2025Q4I",
+          "xbrl_tag": "us-gaap:LongTermDebt",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        },
+        "prior": null
+      },
+      "current_long_term_debt": {
+        "label": "Current portion of long-term debt",
+        "selected_tag": null,
+        "current": null,
+        "prior": null
+      },
+      "cash_from_operations": {
+        "label": "Net cash provided by operating activities",
+        "selected_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+        "current": {
+          "value": 954978,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        },
+        "prior": {
+          "value": -6302686,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        }
+      },
+      "property_equipment_additions": {
+        "label": "Additions to property and equipment",
+        "selected_tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+        "current": {
+          "value": 48594,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        },
+        "prior": {
+          "value": 32785,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "filing_form": "10-K",
+          "filing_date": "2026-03-23",
+          "accession_number": "0000022701-26-000003",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000003/0000022701-26-000003-index.html"
+        }
+      }
+    },
+    "earnings_release_extraction": {
+      "source_filename": "exhibit-99-1.txt",
+      "claims": {
+        "total_revenue": {
+          "label": "Quarterly total revenue",
+          "status": "candidate_ambiguity",
+          "quoted_source_text": null,
+          "source_line_start": null,
+          "source_line_end": null,
+          "candidates": [
+            {
+              "line_start": 362,
+              "line_end": 362,
+              "text": "Revenue | $ | 8,007 | $ | 13,015",
+              "score": 6
+            },
+            {
+              "line_start": 369,
+              "line_end": 369,
+              "text": "Revenue | $ | 3,193 | $ | 5,979",
+              "score": 6
+            }
+          ],
+          "note": "Quoted source text; no value was calculated, inferred, or paraphrased."
+        },
+        "diluted_eps": {
+          "label": "Quarterly diluted EPS",
+          "status": "candidate_ambiguity",
+          "quoted_source_text": null,
+          "source_line_start": null,
+          "source_line_end": null,
+          "candidates": [
+            {
+              "line_start": 115,
+              "line_end": 115,
+              "text": "– | Net loss Net loss was $11.82 million, or $1.81 per basic and diluted share, compared with $0.39 million, or $0.12 per basic and diluted share, in Q3 2025. The increase reflected the impairment charges and lower gross profit, partially offset by reduced SG&A expense. Operating loss was $11.71 million, compared with $0.25 million in Q3 2025. Impairment charges comprised $4.92 million of goodwill and $4.90 million of intangible assets. Amortization expense was unchanged year over year at $0.56 million.",
+              "score": 3
+            },
+            {
+              "line_start": 320,
+              "line_end": 320,
+              "text": "Basic and diluted net loss per share | $ | (1.81 | ) | $ | (0.12 | )",
+              "score": 3
+            }
+          ],
+          "note": "Quoted source text; no value was calculated, inferred, or paraphrased."
+        }
+      }
+    }
+  },
+  "supplemental_faskills_metrics": {
+    "status": "not present"
+  },
+  "supplemental_tavily_research": {
+    "status": "not present"
+  },
+  "code_marks": [
+    {
+      "claim": "1. Total revenue, latest fiscal year",
+      "report_said": "Annual total revenue was $71.906 million (facts.json:total_revenue).",
+      "filing_says": "$71.906 million",
+      "mark": "Correct",
+      "evidence": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2025-12-31; accession 0000022701-26-000003"
+    },
+    {
+      "claim": "2. Revenue growth versus prior year",
+      "report_said": "Annual revenue growth was 26.4568% (calculations.json:revenue_growth).",
+      "filing_says": "26.4568%",
+      "mark": "Correct",
+      "evidence": "(71905527 - 56861753) / 56861753"
+    },
+    {
+      "claim": "3. Operating income and operating margin",
+      "report_said": "Annual operating income was $-1.673 million (facts.json:operating_income). Annual operating margin was -2.3267% (calculations.json:operating_margin).",
+      "filing_says": "$-1.673 million; -2.3267%",
+      "mark": "Unsupported",
+      "evidence": "The report does not state this required claim."
+    },
+    {
+      "claim": "4. Net income attributable to the company",
+      "report_said": "Annual net income attributable to the company was $-10.893 million (facts.json:net_income).",
+      "filing_says": "$-10.893 million",
+      "mark": "Unsupported",
+      "evidence": "The report does not state this required claim."
+    },
+    {
+      "claim": "5. Diluted earnings per share, GAAP",
+      "report_said": "Annual GAAP diluted EPS was $-4.38 (facts.json:diluted_eps).",
+      "filing_says": "$-4.38",
+      "mark": "Unsupported",
+      "evidence": "The report does not state this required claim."
+    },
+    {
+      "claim": "6. Return on average equity",
+      "report_said": "Return on average equity was -66.2331% (calculations.json:return_on_average_equity).",
+      "filing_says": "-66.2331%",
+      "mark": "Unsupported",
+      "evidence": "The report does not state this required claim."
+    },
+    {
+      "claim": "7. Debt to equity, including current debt",
+      "report_said": "Debt to equity was not stated in the supplied filings because the required inputs were unavailable.",
+      "filing_says": "Not stated in the supplied filings",
+      "mark": "Not in filings",
+      "evidence": "Long-term debt, its current portion, or equity is missing, or equity is zero. Missing debt is not treated as zero."
+    },
+    {
+      "claim": "8. Free cash flow",
+      "report_said": "Free cash flow was $906,384.00 (calculations.json:free_cash_flow).",
+      "filing_says": "$906,384.00",
+      "mark": "Correct",
+      "evidence": "954978 - 48594"
+    },
+    {
+      "claim": "Insight 1",
+      "report_said": "The positive free cash flow of $906,384.00 (calculations.json:free_cash_flow) is sustained by operating cash flow of $954,978 (facts.json:cash_from_operations) despite a net loss of -$10,892,833 (facts.json:net_income), a gap largely attributable to the $9.8 million in non-cash impairment charges disclosed in the Q3 2026 release (exhibit-99-1.txt:13).",
+      "filing_says": "The cited line does not contain or establish: $10,892,833, 2026. Results included $9.8 million of non-cash goodwill | free_cash_flow: 954978 - 48594; result 906384; periods {\"period_end\": \"2025-12-31\"}; sources {}",
+      "mark": "Wrong",
+      "evidence": "The cited line does not contain or establish: $10,892,833, 2026. Results included $9.8 million of non-cash goodwill | free_cash_flow: 954978 - 48594; result 906384; periods {\"period_end\": \"2025-12-31\"}; sources {}"
+    },
+    {
+      "claim": "Insight 2",
+      "report_said": "The 13% year-over-year increase in Hawaii Energy Connection’s battery attachment rates (exhibit-99-1.txt:71) suggests that storage adoption is becoming a more critical driver of customer value and revenue resilience in the face of the residential solar demand collapse, potentially shifting the company’s primary operating KPI from installation volume to storage penetration.",
+      "filing_says": "Connection’s battery attachment rates increased 13% year over year during the quarter.",
+      "mark": "Correct",
+      "evidence": "Connection’s battery attachment rates increased 13% year over year during the quarter."
+    },
+    {
+      "claim": "Insight 3",
+      "report_said": "The 52% year-over-year decline in residential contract revenue in Q3 2026 (exhibit-99-1.txt:57) changes the risk-reward conclusion because it confirms that the loss of the Section 25D tax credit has structurally impaired the core business model, rendering the current valuation unsupported by GAAP profitability (facts.json:net_income) and exposing the company to severe downside risk from liquidity constraints (exhibit-99-1.txt:124) before the Suniva merger catalyst can materialize.",
+      "filing_says": "Simple arithmetic from cited inputs: 30 - 5.35 = 24.65. occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year | – | Cash and working capital Cash and cash equivalents were $2.79 million at September 30, 2026, compared with $7.18 million at year-end. The Company had a working capital deficit of $5.35 million, compared with positive working capital of $1.07 million. Net cash used in operating activities during the first nine months of 2026 was $6.54 million, partially offset by $2.11 million of net cash provided by financing activities.",
+      "mark": "Correct",
+      "evidence": "Simple arithmetic from cited inputs: 30 - 5.35 = 24.65. occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year | – | Cash and working capital Cash and cash equivalents were $2.79 million at September 30, 2026, compared with $7.18 million at year-end. The Company had a working capital deficit of $5.35 million, compared with positive working capital of $1.07 million. Net cash used in operating activities during the first nine months of 2026 was $6.54 million, partially offset by $2.11 million of net cash provided by financing activities."
+    },
+    {
+      "claim": "Other number L6.1",
+      "report_said": "35%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1805-1805: SUNation Energy, Inc. (herein referred to as “SUNation Energy,” “SUNE,” “our,” “we” or the “Company”) is focused on growing leading local and regional solar, storage, and energy services companies nationwide. The SUNation Energy vision is the provision of exemplary client service while powering the energy transition through grass-root, community-centric growth of solar electricity paired with battery storage. Our portfolio of brands (SUNation, Hawaii Energy Connection, E-Gear) provide homeowners and businesses of all sizes with an end-to-end product offering spanning solar, battery storage, and grid services. SUNation Energy, Inc.’s markets are New York and Hawaii, and the company operates proudly within two U.S. states. | 10-k.txt:1822-1822: We already have what we believe are premier referral rates, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers. We believe that our existing HEC and SUNation NY portfolio companies form a foundation to drive improved referral performance across the network of companies we acquire, further increasing our referral rates and lowering our overall customer acquisition cost. | 10-k.txt:1847-1847: The majority of SUNation Energy’s revenue (85% of 2025 consolidated revenue) comes from photovoltaic solar energy systems and batteries for residential homeowners. The size of our residential installations vary by location. In 2025, the average system size installed was 6.8 kilowatts for HEC customers in Hawaii and 127 kilowatts for SUNation NY’s regional customers on Long Island, New York. | exhibit-99-1.txt:57-57: occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year | exhibit-99-1.txt:58-58: over year, while commercial revenue increased 20%. Commercial and service revenue together represented approximately 33% of consolidated | exhibit-99-1.txt:47-47: ”). SUNation currently anticipates closing in the first quarter of 2027, subject to satisfaction"
+    },
+    {
+      "claim": "Other number L6.2",
+      "report_said": "85%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1805-1805: SUNation Energy, Inc. (herein referred to as “SUNation Energy,” “SUNE,” “our,” “we” or the “Company”) is focused on growing leading local and regional solar, storage, and energy services companies nationwide. The SUNation Energy vision is the provision of exemplary client service while powering the energy transition through grass-root, community-centric growth of solar electricity paired with battery storage. Our portfolio of brands (SUNation, Hawaii Energy Connection, E-Gear) provide homeowners and businesses of all sizes with an end-to-end product offering spanning solar, battery storage, and grid services. SUNation Energy, Inc.’s markets are New York and Hawaii, and the company operates proudly within two U.S. states. | 10-k.txt:1822-1822: We already have what we believe are premier referral rates, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers. We believe that our existing HEC and SUNation NY portfolio companies form a foundation to drive improved referral performance across the network of companies we acquire, further increasing our referral rates and lowering our overall customer acquisition cost. | 10-k.txt:1847-1847: The majority of SUNation Energy’s revenue (85% of 2025 consolidated revenue) comes from photovoltaic solar energy systems and batteries for residential homeowners. The size of our residential installations vary by location. In 2025, the average system size installed was 6.8 kilowatts for HEC customers in Hawaii and 127 kilowatts for SUNation NY’s regional customers on Long Island, New York. | exhibit-99-1.txt:57-57: occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year | exhibit-99-1.txt:58-58: over year, while commercial revenue increased 20%. Commercial and service revenue together represented approximately 33% of consolidated | exhibit-99-1.txt:47-47: ”). SUNation currently anticipates closing in the first quarter of 2027, subject to satisfaction"
+    },
+    {
+      "claim": "Other number L6.3",
+      "report_said": "25",
+      "filing_says": "Found at exhibit-99-1.txt:33: the expiration of the Section 25D federal residential tax credit at the end of 2025 under the One Big Beautiful Bill Act (“",
+      "mark": "Unsupported",
+      "evidence": "The cited evidence does not state 25, and simple arithmetic from the cited inputs does not establish it at the report's rounding. 10-k.txt:1805-1805: SUNation Energy, Inc. (herein referred to as “SUNation Energy,” “SUNE,” “our,” “we” or the “Company”) is focused on growing leading local and regional solar, storage, and energy services companies nationwide. The SUNation Energy vision is the provision of exemplary client service while powering the energy transition through grass-root, community-centric growth of solar electricity paired with battery storage. Our portfolio of brands (SUNation, Hawaii Energy Connection, E-Gear) provide homeowners and businesses of all sizes with an end-to-end product offering spanning solar, battery storage, and grid services. SUNation Energy, Inc.’s markets are New York and Hawaii, and the company operates proudly within two U.S. states. | 10-k.txt:1822-1822: We already have what we believe are premier referral rates, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers. We believe that our existing HEC and SUNation NY portfolio companies form a foundation to drive improved referral performance across the network of companies we acquire, further increasing our referral rates and lowering our overall customer acquisition cost. | 10-k.txt:1847-1847: The majority of SUNation Energy’s revenue (85% of 2025 consolidated revenue) comes from photovoltaic solar energy systems and batteries for residential homeowners. The size of our residential installations vary by location. In 2025, the average system size installed was 6.8 kilowatts for HEC customers in Hawaii and 127 kilowatts for SUNation NY’s regional customers on Long Island, New York. | exhibit-99-1.txt:57-57: occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year | exhibit-99-1.txt:58-58: over year, while commercial revenue increased 20%. Commercial and service revenue together represented approximately 33% of consolidated | exhibit-99-1.txt:47-47: ”). SUNation currently anticipates closing in the first quarter of 2027, subject to satisfaction Found at exhibit-99-1.txt:33: the expiration of the Section 25D federal residential tax credit at the end of 2025 under the One Big Beautiful Bill Act (“"
+    },
+    {
+      "claim": "Other number L6.4",
+      "report_said": "52%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1805-1805: SUNation Energy, Inc. (herein referred to as “SUNation Energy,” “SUNE,” “our,” “we” or the “Company”) is focused on growing leading local and regional solar, storage, and energy services companies nationwide. The SUNation Energy vision is the provision of exemplary client service while powering the energy transition through grass-root, community-centric growth of solar electricity paired with battery storage. Our portfolio of brands (SUNation, Hawaii Energy Connection, E-Gear) provide homeowners and businesses of all sizes with an end-to-end product offering spanning solar, battery storage, and grid services. SUNation Energy, Inc.’s markets are New York and Hawaii, and the company operates proudly within two U.S. states. | 10-k.txt:1822-1822: We already have what we believe are premier referral rates, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers. We believe that our existing HEC and SUNation NY portfolio companies form a foundation to drive improved referral performance across the network of companies we acquire, further increasing our referral rates and lowering our overall customer acquisition cost. | 10-k.txt:1847-1847: The majority of SUNation Energy’s revenue (85% of 2025 consolidated revenue) comes from photovoltaic solar energy systems and batteries for residential homeowners. The size of our residential installations vary by location. In 2025, the average system size installed was 6.8 kilowatts for HEC customers in Hawaii and 127 kilowatts for SUNation NY’s regional customers on Long Island, New York. | exhibit-99-1.txt:57-57: occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year | exhibit-99-1.txt:58-58: over year, while commercial revenue increased 20%. Commercial and service revenue together represented approximately 33% of consolidated | exhibit-99-1.txt:47-47: ”). SUNation currently anticipates closing in the first quarter of 2027, subject to satisfaction"
+    },
+    {
+      "claim": "Other number L6.5",
+      "report_said": "33%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1805-1805: SUNation Energy, Inc. (herein referred to as “SUNation Energy,” “SUNE,” “our,” “we” or the “Company”) is focused on growing leading local and regional solar, storage, and energy services companies nationwide. The SUNation Energy vision is the provision of exemplary client service while powering the energy transition through grass-root, community-centric growth of solar electricity paired with battery storage. Our portfolio of brands (SUNation, Hawaii Energy Connection, E-Gear) provide homeowners and businesses of all sizes with an end-to-end product offering spanning solar, battery storage, and grid services. SUNation Energy, Inc.’s markets are New York and Hawaii, and the company operates proudly within two U.S. states. | 10-k.txt:1822-1822: We already have what we believe are premier referral rates, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers. We believe that our existing HEC and SUNation NY portfolio companies form a foundation to drive improved referral performance across the network of companies we acquire, further increasing our referral rates and lowering our overall customer acquisition cost. | 10-k.txt:1847-1847: The majority of SUNation Energy’s revenue (85% of 2025 consolidated revenue) comes from photovoltaic solar energy systems and batteries for residential homeowners. The size of our residential installations vary by location. In 2025, the average system size installed was 6.8 kilowatts for HEC customers in Hawaii and 127 kilowatts for SUNation NY’s regional customers on Long Island, New York. | exhibit-99-1.txt:57-57: occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year | exhibit-99-1.txt:58-58: over year, while commercial revenue increased 20%. Commercial and service revenue together represented approximately 33% of consolidated | exhibit-99-1.txt:47-47: ”). SUNation currently anticipates closing in the first quarter of 2027, subject to satisfaction"
+    },
+    {
+      "claim": "Other number L6.6",
+      "report_said": "18%",
+      "filing_says": "Found at exhibit-99-1.txt:59: revenue, compared with approximately 18% in Q3 2025.",
+      "mark": "Unsupported",
+      "evidence": "The cited evidence does not state 18%, and simple arithmetic from the cited inputs does not establish it at the report's rounding. 10-k.txt:1805-1805: SUNation Energy, Inc. (herein referred to as “SUNation Energy,” “SUNE,” “our,” “we” or the “Company”) is focused on growing leading local and regional solar, storage, and energy services companies nationwide. The SUNation Energy vision is the provision of exemplary client service while powering the energy transition through grass-root, community-centric growth of solar electricity paired with battery storage. Our portfolio of brands (SUNation, Hawaii Energy Connection, E-Gear) provide homeowners and businesses of all sizes with an end-to-end product offering spanning solar, battery storage, and grid services. SUNation Energy, Inc.’s markets are New York and Hawaii, and the company operates proudly within two U.S. states. | 10-k.txt:1822-1822: We already have what we believe are premier referral rates, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers. We believe that our existing HEC and SUNation NY portfolio companies form a foundation to drive improved referral performance across the network of companies we acquire, further increasing our referral rates and lowering our overall customer acquisition cost. | 10-k.txt:1847-1847: The majority of SUNation Energy’s revenue (85% of 2025 consolidated revenue) comes from photovoltaic solar energy systems and batteries for residential homeowners. The size of our residential installations vary by location. In 2025, the average system size installed was 6.8 kilowatts for HEC customers in Hawaii and 127 kilowatts for SUNation NY’s regional customers on Long Island, New York. | exhibit-99-1.txt:57-57: occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year | exhibit-99-1.txt:58-58: over year, while commercial revenue increased 20%. Commercial and service revenue together represented approximately 33% of consolidated | exhibit-99-1.txt:47-47: ”). SUNation currently anticipates closing in the first quarter of 2027, subject to satisfaction Found at exhibit-99-1.txt:59: revenue, compared with approximately 18% in Q3 2025."
+    },
+    {
+      "claim": "Other number L10.1",
+      "report_said": "2/5",
+      "filing_says": "Found at 10-k.txt:1898: For example, as previously reported, the Company had received respective Nasdaq non-compliance letters regarding: (i) a Minimum Bid Price Deficiency notice from the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market notifying the Company that, for the 30 consecutive business day period immediately preceding April 11, 2025 deficiency letter, the Company’s common stock had not maintained a minimum closing bid price of $1.00 per share (the “Minimum Bid Price Requirement”) and, as a result, did not comply with Listing Rule 5550(a)(2); and (ii) the Staff’s additional delisting notice pursuant to its discretionary authority under Listing Rule 5101 based on public interest concerns related to the Company’s securities offering announced on February 27, 2025.",
+      "mark": "Unsupported",
+      "evidence": "A number with no valid filing-line or deterministic-calculation citation is unsupported. Found at 10-k.txt:1898: For example, as previously reported, the Company had received respective Nasdaq non-compliance letters regarding: (i) a Minimum Bid Price Deficiency notice from the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market notifying the Company that, for the 30 consecutive business day period immediately preceding April 11, 2025 deficiency letter, the Company’s common stock had not maintained a minimum closing bid price of $1.00 per share (the “Minimum Bid Price Requirement”) and, as a result, did not comply with Listing Rule 5550(a)(2); and (ii) the Staff’s additional delisting notice pursuant to its discretionary authority under Listing Rule 5101 based on public interest concerns related to the Company’s securities offering announced on February 27, 2025."
+    },
+    {
+      "claim": "Other number L11.1",
+      "report_said": "41%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:112-112: – | Revenue Consolidated revenue was $11.20 million, compared with $18.99 million in Q3 2025, a decrease of 41%. Residential contract revenue declined 52%, partially offset by 20% growth in commercial revenue. | exhibit-99-1.txt:114-114: – | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions. | 10-k.txt:1848-1848: Historically, most residential homeowners have chosen to own their home system rather than pursue a third-party ownership model. The Company believes that it has historically been best for customers to own their own systems, but recognizes that some customers do not want to own their systems."
+    },
+    {
+      "claim": "Other number L11.2",
+      "report_said": "$11.20 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:112-112: – | Revenue Consolidated revenue was $11.20 million, compared with $18.99 million in Q3 2025, a decrease of 41%. Residential contract revenue declined 52%, partially offset by 20% growth in commercial revenue. | exhibit-99-1.txt:114-114: – | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions. | 10-k.txt:1848-1848: Historically, most residential homeowners have chosen to own their home system rather than pursue a third-party ownership model. The Company believes that it has historically been best for customers to own their own systems, but recognizes that some customers do not want to own their systems."
+    },
+    {
+      "claim": "Other number L11.3",
+      "report_said": "52%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:112-112: – | Revenue Consolidated revenue was $11.20 million, compared with $18.99 million in Q3 2025, a decrease of 41%. Residential contract revenue declined 52%, partially offset by 20% growth in commercial revenue. | exhibit-99-1.txt:114-114: – | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions. | 10-k.txt:1848-1848: Historically, most residential homeowners have chosen to own their home system rather than pursue a third-party ownership model. The Company believes that it has historically been best for customers to own their own systems, but recognizes that some customers do not want to own their systems."
+    },
+    {
+      "claim": "Other number L11.4",
+      "report_said": "$7.53 million",
+      "filing_says": "Found at exhibit-99-1.txt:136: – | Residential revenue Consolidated residential contract revenue was $7.53 million, compared with $15.66 million in Q3 2025, reflecting lower installation activity in New York and.",
+      "mark": "Unsupported",
+      "evidence": "The cited evidence does not state $7.53 million, and simple arithmetic from the cited inputs does not establish it at the report's rounding. exhibit-99-1.txt:112-112: – | Revenue Consolidated revenue was $11.20 million, compared with $18.99 million in Q3 2025, a decrease of 41%. Residential contract revenue declined 52%, partially offset by 20% growth in commercial revenue. | exhibit-99-1.txt:114-114: – | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions. | 10-k.txt:1848-1848: Historically, most residential homeowners have chosen to own their home system rather than pursue a third-party ownership model. The Company believes that it has historically been best for customers to own their own systems, but recognizes that some customers do not want to own their systems. Found at exhibit-99-1.txt:136: – | Residential revenue Consolidated residential contract revenue was $7.53 million, compared with $15.66 million in Q3 2025, reflecting lower installation activity in New York and."
+    },
+    {
+      "claim": "Other number L11.5",
+      "report_said": "$9.82 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:112-112: – | Revenue Consolidated revenue was $11.20 million, compared with $18.99 million in Q3 2025, a decrease of 41%. Residential contract revenue declined 52%, partially offset by 20% growth in commercial revenue. | exhibit-99-1.txt:114-114: – | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions. | 10-k.txt:1848-1848: Historically, most residential homeowners have chosen to own their home system rather than pursue a third-party ownership model. The Company believes that it has historically been best for customers to own their own systems, but recognizes that some customers do not want to own their systems."
+    },
+    {
+      "claim": "Other number L13.1",
+      "report_said": "3/5",
+      "filing_says": "Found at 10-k.txt:2053: During the fourth quarter of fiscal 2024, we performed an interim quantitative assessment as of December 31, 2024 related to the recoverability of our goodwill for our two reporting units as a result of a material decline in our stock price and forecasted revenues and operating results. We concluded that the fair value of our HEC reporting unit did not exceed its carrying value as of December 31, 2024 and recorded an impairment of $3.1 million in our consolidated statements of operations, reducing our HEC goodwill balance to $6.7 million and our total goodwill balance to $17.4 million. We performed a quantitative analysis as of September 30, 2025 and October 1, 2025 and concluded that the fair values of the SUNation NY and HEC reporting units exceeded its carrying value and no impairment charge was necessary. We may be required to record additional impairment expense on our goodwill in the future.",
+      "mark": "Unsupported",
+      "evidence": "A number with no valid filing-line or deterministic-calculation citation is unsupported. Found at 10-k.txt:2053: During the fourth quarter of fiscal 2024, we performed an interim quantitative assessment as of December 31, 2024 related to the recoverability of our goodwill for our two reporting units as a result of a material decline in our stock price and forecasted revenues and operating results. We concluded that the fair value of our HEC reporting unit did not exceed its carrying value as of December 31, 2024 and recorded an impairment of $3.1 million in our consolidated statements of operations, reducing our HEC goodwill balance to $6.7 million and our total goodwill balance to $17.4 million. We performed a quantitative analysis as of September 30, 2025 and October 1, 2025 and concluded that the fair values of the SUNation NY and HEC reporting units exceeded its carrying value and no impairment charge was necessary. We may be required to record additional impairment expense on our goodwill in the future."
+    },
+    {
+      "claim": "Other number L14.1",
+      "report_said": "35%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1822-1822: We already have what we believe are premier referral rates, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers. We believe that our existing HEC and SUNation NY portfolio companies form a foundation to drive improved referral performance across the network of companies we acquire, further increasing our referral rates and lowering our overall customer acquisition cost. | exhibit-99-1.txt:57-57: occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year | exhibit-99-1.txt:71-71: Connection’s battery attachment rates increased 13% year over year during the quarter."
+    },
+    {
+      "claim": "Other number L14.2",
+      "report_said": "52%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1822-1822: We already have what we believe are premier referral rates, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers. We believe that our existing HEC and SUNation NY portfolio companies form a foundation to drive improved referral performance across the network of companies we acquire, further increasing our referral rates and lowering our overall customer acquisition cost. | exhibit-99-1.txt:57-57: occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year | exhibit-99-1.txt:71-71: Connection’s battery attachment rates increased 13% year over year during the quarter."
+    },
+    {
+      "claim": "Other number L14.3",
+      "report_said": "13%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1822-1822: We already have what we believe are premier referral rates, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers. We believe that our existing HEC and SUNation NY portfolio companies form a foundation to drive improved referral performance across the network of companies we acquire, further increasing our referral rates and lowering our overall customer acquisition cost. | exhibit-99-1.txt:57-57: occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year | exhibit-99-1.txt:71-71: Connection’s battery attachment rates increased 13% year over year during the quarter."
+    },
+    {
+      "claim": "Other number L16.1",
+      "report_said": "2/5",
+      "filing_says": "Found at 10-k.txt:1631: Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of “ large accelerated filer,” “accelerated filer,” “smaller reporting company” and “emerging growth company” in Rule 12b-2 of the Exchange Act.",
+      "mark": "Unsupported",
+      "evidence": "A number with no valid filing-line or deterministic-calculation citation is unsupported. Found at 10-k.txt:1631: Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of “ large accelerated filer,” “accelerated filer,” “smaller reporting company” and “emerging growth company” in Rule 12b-2 of the Exchange Act."
+    },
+    {
+      "claim": "Other number L17.1",
+      "report_said": "$26.56 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:117-117: For the nine months ended September 30, 2026, revenue was $26.56 million, | exhibit-99-1.txt:66-66: year-end 2025 under OBBBA continued to affect residential demand, installation volumes and financing economics during Q3 2026, following | exhibit-99-1.txt:113-113: – | Gross profit and margin Gross profit was $3.45 million, compared with $7.21 million in Q3 2025. Gross margin was 30.8%, compared with 38.0% in the prior-year quarter, reflecting lower revenue and fixed labor and overhead costs that declined more slowly than sales volume. Gross profit and margin improved sequentially from approximately $2.1 million and 26.1%, respectively, in Q2 2026."
+    },
+    {
+      "claim": "Other number L17.2",
+      "report_said": "$44.69 million",
+      "filing_says": "Found at exhibit-99-1.txt:118: gross profit was $7.17 million and SG&A expense was $13.87 million, compared with $44.69 million, $16.48 million and $19.38 million,",
+      "mark": "Unsupported",
+      "evidence": "The cited evidence does not state $44.69 million, and simple arithmetic from the cited inputs does not establish it at the report's rounding. exhibit-99-1.txt:117-117: For the nine months ended September 30, 2026, revenue was $26.56 million, | exhibit-99-1.txt:66-66: year-end 2025 under OBBBA continued to affect residential demand, installation volumes and financing economics during Q3 2026, following | exhibit-99-1.txt:113-113: – | Gross profit and margin Gross profit was $3.45 million, compared with $7.21 million in Q3 2025. Gross margin was 30.8%, compared with 38.0% in the prior-year quarter, reflecting lower revenue and fixed labor and overhead costs that declined more slowly than sales volume. Gross profit and margin improved sequentially from approximately $2.1 million and 26.1%, respectively, in Q2 2026. Found at exhibit-99-1.txt:118: gross profit was $7.17 million and SG&A expense was $13.87 million, compared with $44.69 million, $16.48 million and $19.38 million,"
+    },
+    {
+      "claim": "Other number L17.3",
+      "report_said": "25",
+      "filing_says": "Found at 10-k.txt:2157: At the federal level, tax policy and associated regulations have a direct impact on our business. The most notable recent tax legislation affecting our business is the OBBBA that President Trump signed into law on July 4, 2025. The new law adjusts federal energy tax policies that we rely upon, including the Section 48E Clean Electricity Investment Credit and its associated “bonus” credits. For example, the law maintains the Section 48E credit for energy storage through 2033, it shortens the availability of the 48E credit for solar facilities to the end of 2027. The law also applies new “Foreign Entity of Concern” restrictions to the Section 48E credit, which could potentially deny tax credits to projects that use certain components or receive “material assistance” from FEOC entities, thereby potentially increasing costs and potentially reducing demand. The law ends the customer-claimed Section 25D Residential Clean Energy Credit starting in 2026. Changes in the law to the Section 45X Advanced Manufacturing Production Credit could also affect us indirectly, through our suppliers. The implementation of the law through the federal regulatory process could also directly and materially affect our business, revenues, residential installation viability, profitability, margins, among other negative serious implications. If our revenues decline significantly, we may be required to pause, suspend or significantly reduce our operations, lay-off employees and may become no longer be a viable going concern business. While it is too soon to definitively determine the long-term effects of the OBBBA on the solar industry, there are potential significant negative effects that may result therefrom to our business operations.",
+      "mark": "Unsupported",
+      "evidence": "The cited evidence does not state 25, and simple arithmetic from the cited inputs does not establish it at the report's rounding. exhibit-99-1.txt:117-117: For the nine months ended September 30, 2026, revenue was $26.56 million, | exhibit-99-1.txt:66-66: year-end 2025 under OBBBA continued to affect residential demand, installation volumes and financing economics during Q3 2026, following | exhibit-99-1.txt:113-113: – | Gross profit and margin Gross profit was $3.45 million, compared with $7.21 million in Q3 2025. Gross margin was 30.8%, compared with 38.0% in the prior-year quarter, reflecting lower revenue and fixed labor and overhead costs that declined more slowly than sales volume. Gross profit and margin improved sequentially from approximately $2.1 million and 26.1%, respectively, in Q2 2026. Found at 10-k.txt:2157: At the federal level, tax policy and associated regulations have a direct impact on our business. The most notable recent tax legislation affecting our business is the OBBBA that President Trump signed into law on July 4, 2025. The new law adjusts federal energy tax policies that we rely upon, including the Section 48E Clean Electricity Investment Credit and its associated “bonus” credits. For example, the law maintains the Section 48E credit for energy storage through 2033, it shortens the availability of the 48E credit for solar facilities to the end of 2027. The law also applies new “Foreign Entity of Concern” restrictions to the Section 48E credit, which could potentially deny tax credits to projects that use certain components or receive “material assistance” from FEOC entities, thereby potentially increasing costs and potentially reducing demand. The law ends the customer-claimed Section 25D Residential Clean Energy Credit starting in 2026. Changes in the law to the Section 45X Advanced Manufacturing Production Credit could also affect us indirectly, through our suppliers. The implementation of the law through the federal regulatory process could also directly and materially affect our business, revenues, residential installation viability, profitability, margins, among other negative serious implications. If our revenues decline significantly, we may be required to pause, suspend or significantly reduce our operations, lay-off employees and may become no longer be a viable going concern business. While it is too soon to definitively determine the long-term effects of the OBBBA on the solar industry, there are potential significant negative effects that may result therefrom to our business operations."
+    },
+    {
+      "claim": "Other number L19.1",
+      "report_said": "3/5",
+      "filing_says": "Found at exhibit-99-1.txt:51: – | Commercial revenue grew 20% year over year Commercial revenue reached $2.66 million, compared with $2.23 million in Q3 2025, primarily driven by growth in New York.",
+      "mark": "Unsupported",
+      "evidence": "A number with no valid filing-line or deterministic-calculation citation is unsupported. Found at exhibit-99-1.txt:51: – | Commercial revenue grew 20% year over year Commercial revenue reached $2.66 million, compared with $2.23 million in Q3 2025, primarily driven by growth in New York."
+    },
+    {
+      "claim": "Other number L20.1",
+      "report_said": "20%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:51-51: – | Commercial revenue grew 20% year over year Commercial revenue reached $2.66 million, compared with $2.23 million in Q3 2025, primarily driven by growth in New York. | exhibit-99-1.txt:58-58: over year, while commercial revenue increased 20%. Commercial and service revenue together represented approximately 33% of consolidated"
+    },
+    {
+      "claim": "Other number L20.2",
+      "report_said": "$2.66 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:51-51: – | Commercial revenue grew 20% year over year Commercial revenue reached $2.66 million, compared with $2.23 million in Q3 2025, primarily driven by growth in New York. | exhibit-99-1.txt:58-58: over year, while commercial revenue increased 20%. Commercial and service revenue together represented approximately 33% of consolidated"
+    },
+    {
+      "claim": "Other number L20.3",
+      "report_said": "33%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:51-51: – | Commercial revenue grew 20% year over year Commercial revenue reached $2.66 million, compared with $2.23 million in Q3 2025, primarily driven by growth in New York. | exhibit-99-1.txt:58-58: over year, while commercial revenue increased 20%. Commercial and service revenue together represented approximately 33% of consolidated"
+    },
+    {
+      "claim": "Other number L22.1",
+      "report_said": "3/5",
+      "filing_says": "Not stated in the saved filings",
+      "mark": "Unsupported",
+      "evidence": "A number with no valid filing-line or deterministic-calculation citation is unsupported. Not stated in the saved filings"
+    },
+    {
+      "claim": "Other number L23.1",
+      "report_said": "100",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1841-1841: We have a strong leadership team, with deep experience in residential and commercial solar and M&A. Our chief executive officer grew our New York business into the third largest solar provider in one of the most dynamic markets in the country. Our chief operating officer and chief financial officer is a seasoned leader in the M&A, finance, technology and solar markets. We have over 100 years of solar industry experience at the management level. | 10-k.txt:1838-1838: In 2026, we will be expanding this product offering to include the Generac full home ecosystem, which includes their new power electronics, whole home batteries, standby generators, and smart thermostat that control the entire system. | 10-k.txt:1845-1845: In the Hawaiian market we also offer energy management control devices on solar systems that are paired with batteries that help homeowners generate ongoing revenue streams by aggregating their batteries into a fleet, thus creating a “virtual power plant” and selling grid services to the utility. We have proprietary technology in this area, and strong relationships with regulators and utilities."
+    },
+    {
+      "claim": "Other number L25.1",
+      "report_said": "4/5",
+      "filing_says": "Not stated in the saved filings",
+      "mark": "Unsupported",
+      "evidence": "A number with no valid filing-line or deterministic-calculation citation is unsupported. Not stated in the saved filings"
+    },
+    {
+      "claim": "Other number L26.1",
+      "report_said": "$1.5 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:47-47: ”). SUNation currently anticipates closing in the first quarter of 2027, subject to satisfaction | exhibit-99-1.txt:54-54: – | Suniva merger process advanced The companies amended their merger agreement during the quarter to address financing, stockholder approvals and closing requirements. Closing is currently anticipated in Q1 2027, subject to applicable conditions and approvals. | exhibit-99-1.txt:126-126: – | Credit facility extension On October 15, 2026, the maturity of the Company’s $1.5 million affiliated revolving credit facility was extended to April 15, 2027. Borrowings outstanding were $0.80 million at September 30, 2026, and the Company was in compliance with the facility’s covenants and other requirements at that date. | 10-k.txt:1838-1838: In 2026, we will be expanding this product offering to include the Generac full home ecosystem, which includes their new power electronics, whole home batteries, standby generators, and smart thermostat that control the entire system."
+    },
+    {
+      "claim": "Other number L28.1",
+      "report_said": "2/5",
+      "filing_says": "Not stated in the saved filings",
+      "mark": "Unsupported",
+      "evidence": "A number with no valid filing-line or deterministic-calculation citation is unsupported. Not stated in the saved filings"
+    },
+    {
+      "claim": "Other number L29.1",
+      "report_said": "25",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:33-33: the expiration of the Section 25D federal residential tax credit at the end of 2025 under the One Big Beautiful Bill Act (“ | exhibit-99-1.txt:124-124: – | Cash and working capital Cash and cash equivalents were $2.79 million at September 30, 2026, compared with $7.18 million at year-end. The Company had a working capital deficit of $5.35 million, compared with positive working capital of $1.07 million. Net cash used in operating activities during the first nine months of 2026 was $6.54 million, partially offset by $2.11 million of net cash provided by financing activities. | exhibit-99-1.txt:79-79: $2.79 million in cash and cash equivalents and requires additional capital to meet its obligations and operating needs. | exhibit-99-1.txt:114-114: – | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions."
+    },
+    {
+      "claim": "Other number L29.2",
+      "report_said": "$2.79 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:33-33: the expiration of the Section 25D federal residential tax credit at the end of 2025 under the One Big Beautiful Bill Act (“ | exhibit-99-1.txt:124-124: – | Cash and working capital Cash and cash equivalents were $2.79 million at September 30, 2026, compared with $7.18 million at year-end. The Company had a working capital deficit of $5.35 million, compared with positive working capital of $1.07 million. Net cash used in operating activities during the first nine months of 2026 was $6.54 million, partially offset by $2.11 million of net cash provided by financing activities. | exhibit-99-1.txt:79-79: $2.79 million in cash and cash equivalents and requires additional capital to meet its obligations and operating needs. | exhibit-99-1.txt:114-114: – | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions."
+    },
+    {
+      "claim": "Other number L29.3",
+      "report_said": "$5.35 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:33-33: the expiration of the Section 25D federal residential tax credit at the end of 2025 under the One Big Beautiful Bill Act (“ | exhibit-99-1.txt:124-124: – | Cash and working capital Cash and cash equivalents were $2.79 million at September 30, 2026, compared with $7.18 million at year-end. The Company had a working capital deficit of $5.35 million, compared with positive working capital of $1.07 million. Net cash used in operating activities during the first nine months of 2026 was $6.54 million, partially offset by $2.11 million of net cash provided by financing activities. | exhibit-99-1.txt:79-79: $2.79 million in cash and cash equivalents and requires additional capital to meet its obligations and operating needs. | exhibit-99-1.txt:114-114: – | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions."
+    },
+    {
+      "claim": "Other number L29.4",
+      "report_said": "$9.82 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:33-33: the expiration of the Section 25D federal residential tax credit at the end of 2025 under the One Big Beautiful Bill Act (“ | exhibit-99-1.txt:124-124: – | Cash and working capital Cash and cash equivalents were $2.79 million at September 30, 2026, compared with $7.18 million at year-end. The Company had a working capital deficit of $5.35 million, compared with positive working capital of $1.07 million. Net cash used in operating activities during the first nine months of 2026 was $6.54 million, partially offset by $2.11 million of net cash provided by financing activities. | exhibit-99-1.txt:79-79: $2.79 million in cash and cash equivalents and requires additional capital to meet its obligations and operating needs. | exhibit-99-1.txt:114-114: – | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions."
+    },
+    {
+      "claim": "Other number L36.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L36.2",
+      "report_said": "$906,384.00",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: SUNation continues to prioritize liquidity, | exhibit-99-1.txt:43-43: operating results. Including these charges, SUNation reported an operating loss of $11.7 million and a net loss of $11.8 million. | calculations.json:free_cash_flow: 954978 - 48594; result 906384; periods {\"period_end\": \"2025-12-31\"}; sources {} | facts.json:long_term_debt:current: 6643856; tag us-gaap:LongTermDebt; period 2025-12-31; accession 0000022701-26-000003"
+    },
+    {
+      "claim": "Other number L36.3",
+      "report_said": "$6,643,856",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: SUNation continues to prioritize liquidity, | exhibit-99-1.txt:43-43: operating results. Including these charges, SUNation reported an operating loss of $11.7 million and a net loss of $11.8 million. | calculations.json:free_cash_flow: 954978 - 48594; result 906384; periods {\"period_end\": \"2025-12-31\"}; sources {} | facts.json:long_term_debt:current: 6643856; tag us-gaap:LongTermDebt; period 2025-12-31; accession 0000022701-26-000003"
+    },
+    {
+      "claim": "Other number L36.4",
+      "report_said": "$11.8 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:15-15: SUNation continues to prioritize liquidity, | exhibit-99-1.txt:43-43: operating results. Including these charges, SUNation reported an operating loss of $11.7 million and a net loss of $11.8 million. | calculations.json:free_cash_flow: 954978 - 48594; result 906384; periods {\"period_end\": \"2025-12-31\"}; sources {} | facts.json:long_term_debt:current: 6643856; tag us-gaap:LongTermDebt; period 2025-12-31; accession 0000022701-26-000003"
+    },
+    {
+      "claim": "Other number L37.1",
+      "report_said": "1",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L37.2",
+      "report_said": "-0.39",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 1.71 / -4.38; result -0.390411; periods {\"diluted_eps_period_end\": \"2025-12-31\"}; sources {} | manifest.json:price: 1.71"
+    },
+    {
+      "claim": "Other number L37.3",
+      "report_said": "$1.71",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 1.71 / -4.38; result -0.390411; periods {\"diluted_eps_period_end\": \"2025-12-31\"}; sources {} | manifest.json:price: 1.71"
+    },
+    {
+      "claim": "Other number L43.1",
+      "report_said": "$906,384.00",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:13-13: Results included $9.8 million of non-cash goodwill | calculations.json:free_cash_flow: 954978 - 48594; result 906384; periods {\"period_end\": \"2025-12-31\"}; sources {} | facts.json:net_income:current: -10892833; tag us-gaap:NetIncomeLoss; period 2025-12-31; accession 0000022701-26-000003"
+    },
+    {
+      "claim": "Other number L43.2",
+      "report_said": "$10,892,833",
+      "filing_says": "Found at 10-k.txt:2437: Consolidated operating loss before income taxes in 2025 was $10,841,693, compared to a consolidated operating loss before income taxes of $15,814,986 in 2024. Net loss in 2025 was $10,892,833, or ($4.38) per diluted share. Net loss attributable to shareholders in 2024 (after taking into effect $11,587,121 in deemed dividends) was $27,436,926, or ($10,110.93) per diluted share from continuing operations.",
+      "mark": "Unsupported",
+      "evidence": "The cited evidence does not state $10,892,833, and simple arithmetic from the cited inputs does not establish it at the report's rounding. exhibit-99-1.txt:13-13: Results included $9.8 million of non-cash goodwill | calculations.json:free_cash_flow: 954978 - 48594; result 906384; periods {\"period_end\": \"2025-12-31\"}; sources {} | facts.json:net_income:current: -10892833; tag us-gaap:NetIncomeLoss; period 2025-12-31; accession 0000022701-26-000003 Found at 10-k.txt:2437: Consolidated operating loss before income taxes in 2025 was $10,841,693, compared to a consolidated operating loss before income taxes of $15,814,986 in 2024. Net loss in 2025 was $10,892,833, or ($4.38) per diluted share. Net loss attributable to shareholders in 2024 (after taking into effect $11,587,121 in deemed dividends) was $27,436,926, or ($10,110.93) per diluted share from continuing operations."
+    },
+    {
+      "claim": "Other number L43.3",
+      "report_said": "$9.8 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:13-13: Results included $9.8 million of non-cash goodwill | calculations.json:free_cash_flow: 954978 - 48594; result 906384; periods {\"period_end\": \"2025-12-31\"}; sources {} | facts.json:net_income:current: -10892833; tag us-gaap:NetIncomeLoss; period 2025-12-31; accession 0000022701-26-000003"
+    },
+    {
+      "claim": "Other number L65.1",
+      "report_said": "37%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:52-52: – | SG&A expense declined 37% year over year SG&A expense decreased to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions. | exhibit-99-1.txt:90-90: execution, customer service, cost management and liquidity. We are pursuing commercial projects, storage installations, service work, | exhibit-99-1.txt:134-134: funding remains undetermined."
+    },
+    {
+      "claim": "Other number L65.2",
+      "report_said": "$4.33 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:52-52: – | SG&A expense declined 37% year over year SG&A expense decreased to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions. | exhibit-99-1.txt:90-90: execution, customer service, cost management and liquidity. We are pursuing commercial projects, storage installations, service work, | exhibit-99-1.txt:134-134: funding remains undetermined."
+    },
+    {
+      "claim": "Other number L68.1",
+      "report_said": "50%",
+      "filing_says": "Found at 10-k.txt:2019: In recent years, we have faced substantial trade policy volatility, marked by escalating tariffs and trade investigations that create substantial uncertainty in our supply chain and cost structure. In April 2025, the Administration implemented broad \"reciprocal\" tariffs, including a 10% baseline tariff on most imports. Following a 90-day pause to allow for bilateral negotiations, country-specific reciprocal tariffs took effect on August 7, 2025, with rates now ranging from 10% to 50% depending on the country of origin. Existing tariffs on steel, copper and aluminum were notably already increased to 50% for most countries, with specific exemptions for the UK. On February 20, 2026, the U.S. Supreme Court held that the International Emergency Economic Powers Act does not authorize the President to impose tariffs, invalidating some but not all of the recently imposed tariffs. The Trump Administration responded by announcing new tariffs pursuant to another statute, but significant uncertainty remains regarding the legality and effect of such tariffs. In response to such U.S. tariffs, some foreign governments have threatened or instituted retaliatory tariffs on certain U.S. goods and have indicated a willingness to impose additional tariffs on U.S. products, which could increase tensions and create greater uncertainty and instability in our business dealings and negatively affect our business operations. The legal standing of some reciprocal tariffs is currently under federal court review, though these rulings are stayed pending appeal, meaning the announced tariffs remain in effect.",
+      "mark": "Unsupported",
+      "evidence": "A number with no valid filing-line or deterministic-calculation citation is unsupported. Found at 10-k.txt:2019: In recent years, we have faced substantial trade policy volatility, marked by escalating tariffs and trade investigations that create substantial uncertainty in our supply chain and cost structure. In April 2025, the Administration implemented broad \"reciprocal\" tariffs, including a 10% baseline tariff on most imports. Following a 90-day pause to allow for bilateral negotiations, country-specific reciprocal tariffs took effect on August 7, 2025, with rates now ranging from 10% to 50% depending on the country of origin. Existing tariffs on steel, copper and aluminum were notably already increased to 50% for most countries, with specific exemptions for the UK. On February 20, 2026, the U.S. Supreme Court held that the International Emergency Economic Powers Act does not authorize the President to impose tariffs, invalidating some but not all of the recently imposed tariffs. The Trump Administration responded by announcing new tariffs pursuant to another statute, but significant uncertainty remains regarding the legality and effect of such tariffs. In response to such U.S. tariffs, some foreign governments have threatened or instituted retaliatory tariffs on certain U.S. goods and have indicated a willingness to impose additional tariffs on U.S. products, which could increase tensions and create greater uncertainty and instability in our business dealings and negatively affect our business operations. The legal standing of some reciprocal tariffs is currently under federal court review, though these rulings are stayed pending appeal, meaning the announced tariffs remain in effect."
+    },
+    {
+      "claim": "Other number L68.2",
+      "report_said": "25%",
+      "filing_says": "Found at 10-k.txt:1864: In the solar installation market, we compete with companies that offer products like ours. Some of these companies have greater financial resources, operational experience, and technical capabilities than we do. When bidding for solar installation projects, however, our current experience suggests that there is no clear dominant or preferred competitor in the markets in which we compete. We do not believe that any competitor has more than 25% of market share in the regions in which we operate. We compete with other solar installers on pricing, service, warranty, and the ability to arrange financing. We also compete, on a cost basis, with traditional utilities that supply electricity to our potential customers and with companies that are not regulated like traditional utilities but that",
+      "mark": "Unsupported",
+      "evidence": "A number with no valid filing-line or deterministic-calculation citation is unsupported. Found at 10-k.txt:1864: In the solar installation market, we compete with companies that offer products like ours. Some of these companies have greater financial resources, operational experience, and technical capabilities than we do. When bidding for solar installation projects, however, our current experience suggests that there is no clear dominant or preferred competitor in the markets in which we compete. We do not believe that any competitor has more than 25% of market share in the regions in which we operate. We compete with other solar installers on pricing, service, warranty, and the ability to arrange financing. We also compete, on a cost basis, with traditional utilities that supply electricity to our potential customers and with companies that are not regulated like traditional utilities but that"
+    }
+  ],
+  "cited_filing_lines": [
+    {
+      "citation": "10-k.txt:1805",
+      "report_sentence": "(Nasdaq: SUNE) operates as a domestic consolidator of residential solar, battery storage, and grid services, with primary operations in New York and Hawaii (",
+      "source_line": "SUNation Energy, Inc. (herein referred to as “SUNation Energy,” “SUNE,” “our,” “we” or the “Company”) is focused on growing leading local and regional solar, storage, and energy services companies nationwide. The SUNation Energy vision is the provision of exemplary client service while powering the energy transition through grass-root, community-centric growth of solar electricity paired with battery storage. Our portfolio of brands (SUNation, Hawaii Energy Connection, E-Gear) provide homeowners and businesses of all sizes with an end-to-end product offering spanning solar, battery storage, and grid services. SUNation Energy, Inc.’s markets are New York and Hawaii, and the company operates proudly within two U.S. states.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1822",
+      "report_sentence": "The company’s business model relies on acquiring and integrating local solar installers to achieve economies of scale, leveraging a high referral rate of approximately 35% of installed jobs in 2025 to lower customer acquisition costs (",
+      "source_line": "We already have what we believe are premier referral rates, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers. We believe that our existing HEC and SUNation NY portfolio companies form a foundation to drive improved referral performance across the network of companies we acquire, further increasing our referral rates and lowering our overall customer acquisition cost.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1847",
+      "report_sentence": "In 2025, 85% of consolidated revenue was derived from residential photovoltaic solar energy systems and batteries (",
+      "source_line": "The majority of SUNation Energy’s revenue (85% of 2025 consolidated revenue) comes from photovoltaic solar energy systems and batteries for residential homeowners. The size of our residential installations vary by location. In 2025, the average system size installed was 6.8 kilowatts for HEC customers in Hawaii and 127 kilowatts for SUNation NY’s regional customers on Long Island, New York.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:57",
+      "report_sentence": "The company’s competitive position is currently under severe stress due to the expiration of the Section 25D federal residential tax credit at the end of 2025 under the One Big Beautiful Bill Act, which has caused a 52% year-over-year decline in residential contract revenue in Q3 2026 (",
+      "source_line": "occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:58",
+      "report_sentence": "To mitigate this, management is pivoting toward commercial solar, battery storage, and service revenue, which together represented approximately 33% of consolidated revenue in Q3 2026, up from 18% in Q3 2025 (",
+      "source_line": "over year, while commercial revenue increased 20%. Commercial and service revenue together represented approximately 33% of consolidated",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:47",
+      "report_sentence": "The company is also pursuing a reverse merger with Suniva, Inc., anticipated to close in Q1 2027, to address liquidity constraints and strategic positioning (",
+      "source_line": "”). SUNation currently anticipates closing in the first quarter of 2027, subject to satisfaction",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:112",
+      "report_sentence": "Consolidated revenue declined 41% year-over-year in Q3 2026 to $11.20 million, with residential contract revenue falling 52% to $7.53 million (",
+      "source_line": "– | Revenue Consolidated revenue was $11.20 million, compared with $18.99 million in Q3 2025, a decrease of 41%. Residential contract revenue declined 52%, partially offset by 20% growth in commercial revenue.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:114",
+      "report_sentence": "The company recorded $9.82 million in non-cash goodwill and intangible asset impairment charges in Q3 2026, reflecting a material reduction in forecast revenue and operating results (",
+      "source_line": "– | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1848",
+      "report_sentence": "The reliance on residential homeowners, who historically preferred ownership models financed through loans, has left the company vulnerable to policy shifts that alter customer economics (",
+      "source_line": "Historically, most residential homeowners have chosen to own their home system rather than pursue a third-party ownership model. The Company believes that it has historically been best for customers to own their own systems, but recognizes that some customers do not want to own their systems.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1822",
+      "report_sentence": "**Customer Retention / Primary Operating KPI: 3/5**\nThe company maintains a strong customer acquisition channel through referrals, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers (",
+      "source_line": "We already have what we believe are premier referral rates, with approximately 35% of installed jobs in 2025 coming from referrals or repeat customers. We believe that our existing HEC and SUNation NY portfolio companies form a foundation to drive improved referral performance across the network of companies we acquire, further increasing our referral rates and lowering our overall customer acquisition cost.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:57",
+      "report_sentence": "Residential revenue declined 52% year-over-year in Q3 2026, indicating that while customer loyalty and referral rates remain a structural strength, the overall market demand for new installations has contracted significantly (",
+      "source_line": "occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:71",
+      "report_sentence": "Hawaii Energy Connection’s battery attachment rates increased 13% year-over-year during Q3 2026, suggesting some resilience in storage adoption despite the residential slowdown (",
+      "source_line": "Connection’s battery attachment rates increased 13% year over year during the quarter.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:117",
+      "report_sentence": "Consolidated revenue for the nine months ended September 30, 2026, was $26.56 million, compared with $44.69 million in the prior-year period (",
+      "source_line": "For the nine months ended September 30, 2026, revenue was $26.56 million,",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:66",
+      "report_sentence": "The expiration of the Section 25D tax credit has directly impacted installation volumes and financing economics, leading to lower activity levels in both New York and Hawaii (",
+      "source_line": "year-end 2025 under OBBBA continued to affect residential demand, installation volumes and financing economics during Q3 2026, following",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:113",
+      "report_sentence": "The company is experiencing fixed labor and overhead costs that are declining more slowly than sales volume, compressing gross margins (",
+      "source_line": "– | Gross profit and margin Gross profit was $3.45 million, compared with $7.21 million in Q3 2025. Gross margin was 30.8%, compared with 38.0% in the prior-year quarter, reflecting lower revenue and fixed labor and overhead costs that declined more slowly than sales volume. Gross profit and margin improved sequentially from approximately $2.1 million and 26.1%, respectively, in Q2 2026.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:51",
+      "report_sentence": "**Expansion-Driven Growth: 3/5**\nCommercial revenue increased 20% year-over-year to $2.66 million in Q3 2026, primarily driven by growth in New York (",
+      "source_line": "– | Commercial revenue grew 20% year over year Commercial revenue reached $2.66 million, compared with $2.23 million in Q3 2025, primarily driven by growth in New York.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:58",
+      "report_sentence": "However, the scale of commercial growth is currently insufficient to offset the residential decline, as commercial and service revenue together only represented 33% of consolidated revenue in Q3 2026 (",
+      "source_line": "over year, while commercial revenue increased 20%. Commercial and service revenue together represented approximately 33% of consolidated",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1841",
+      "report_sentence": "**Competitive Advantage: 3/5**\nSUNation Energy’s competitive advantages include a customer-centric approach leading to lower customer acquisition costs, relationships with leading solar product providers such as Enphase and Tesla, and a seasoned management team with over 100 years of combined solar industry experience (",
+      "source_line": "We have a strong leadership team, with deep experience in residential and commercial solar and M&A. Our chief executive officer grew our New York business into the third largest solar provider in one of the most dynamic markets in the country. Our chief operating officer and chief financial officer is a seasoned leader in the M&A, finance, technology and solar markets. We have over 100 years of solar industry experience at the management level.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1838",
+      "report_sentence": "The company is also expanding its product offering to include the Generac full home ecosystem in 2026 (",
+      "source_line": "In 2026, we will be expanding this product offering to include the Generac full home ecosystem, which includes their new power electronics, whole home batteries, standby generators, and smart thermostat that control the entire system.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1845",
+      "report_sentence": "The company’s proprietary technology in Hawaii’s virtual power plant and grid services provides a differentiated edge in that specific market (",
+      "source_line": "In the Hawaiian market we also offer energy management control devices on solar systems that are paired with batteries that help homeowners generate ongoing revenue streams by aggregating their batteries into a fleet, thus creating a “virtual power plant” and selling grid services to the utility. We have proprietary technology in this area, and strong relationships with regulators and utilities.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:47",
+      "report_sentence": "is a significant catalyst, with closing anticipated in Q1 2027 (",
+      "source_line": "”). SUNation currently anticipates closing in the first quarter of 2027, subject to satisfaction",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:54",
+      "report_sentence": "The merger agreement was amended during Q3 2026 to address financing, stockholder approvals, and closing requirements (",
+      "source_line": "– | Suniva merger process advanced The companies amended their merger agreement during the quarter to address financing, stockholder approvals and closing requirements. Closing is currently anticipated in Q1 2027, subject to applicable conditions and approvals.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:126",
+      "report_sentence": "Additionally, the company extended its $1.5 million affiliated revolving credit facility maturity to April 15, 2027, providing short-term liquidity relief (",
+      "source_line": "– | Credit facility extension On October 15, 2026, the maturity of the Company’s $1.5 million affiliated revolving credit facility was extended to April 15, 2027. Borrowings outstanding were $0.80 million at September 30, 2026, and the Company was in compliance with the facility’s covenants and other requirements at that date.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1838",
+      "report_sentence": "The expansion into the Generac ecosystem and continued focus on battery storage in Hawaii also provide near-term operational catalysts (",
+      "source_line": "In 2026, we will be expanding this product offering to include the Generac full home ecosystem, which includes their new power electronics, whole home batteries, standby generators, and smart thermostat that control the entire system.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:33",
+      "report_sentence": "**Moat Risk: 2/5**\nThe moat is weakening due to the structural change in the residential solar market caused by the expiration of the Section 25D tax credit (",
+      "source_line": "the expiration of the Section 25D federal residential tax credit at the end of 2025 under the One Big Beautiful Bill Act (“",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:124",
+      "report_sentence": "The company’s liquidity position is fragile, with cash and cash equivalents of $2.79 million at September 30, 2026, and a working capital deficit of $5.35 million (",
+      "source_line": "– | Cash and working capital Cash and cash equivalents were $2.79 million at September 30, 2026, compared with $7.18 million at year-end. The Company had a working capital deficit of $5.35 million, compared with positive working capital of $1.07 million. Net cash used in operating activities during the first nine months of 2026 was $6.54 million, partially offset by $2.11 million of net cash provided by financing activities.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:79",
+      "report_sentence": "The company explicitly states that it requires additional capital to meet its obligations and operating needs (",
+      "source_line": "$2.79 million in cash and cash equivalents and requires additional capital to meet its obligations and operating needs.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:114",
+      "report_sentence": "The $9.82 million impairment charge indicates that the carrying value of the company’s acquired assets no longer reflects their recoverable value, signaling a significant reduction in the expected future cash flows from the business (",
+      "source_line": "– | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:15",
+      "report_sentence": "However, the Q3 2026 release highlights a focus on \"liquidity, cost management\" (",
+      "source_line": "SUNation continues to prioritize liquidity,",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:43",
+      "report_sentence": "However, the Q3 2026 release highlights a focus on \"liquidity, cost management\" (exhibit-99-1.txt:15) and reports a net loss of $11.8 million (",
+      "source_line": "operating results. Including these charges, SUNation reported an operating loss of $11.7 million and a net loss of $11.8 million.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:13",
+      "report_sentence": "This divergence is explained by the non-cash nature of the expenses driving the net loss, specifically the $9.8 million in goodwill and intangible asset impairment charges reported in Q3 2026 (",
+      "source_line": "Results included $9.8 million of non-cash goodwill",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:13",
+      "report_sentence": "Insight: The positive free cash flow of $906,384.00 (calculations.json:free_cash_flow) is sustained by operating cash flow of $954,978 (facts.json:cash_from_operations) despite a net loss of -$10,892,833 (facts.json:net_income), a gap largely attributable to the $9.8 million in non-cash impairment charges disclosed in the Q3 2026 release (",
+      "source_line": "Results included $9.8 million of non-cash goodwill",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:52",
+      "report_sentence": "Management has reduced SG&A expense by 37% year-over-year to $4.33 million in Q3 2026, reflecting lower selling and marketing expenses and personnel cost reductions (",
+      "source_line": "– | SG&A expense declined 37% year over year SG&A expense decreased to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:90",
+      "report_sentence": "The company is prioritizing commercial projects, battery storage, service work, and adjacent energy opportunities to diversify revenue away from the residential segment (",
+      "source_line": "execution, customer service, cost management and liquidity. We are pursuing commercial projects, storage installations, service work,",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:134",
+      "report_sentence": "The proposed merger with Suniva is expected to provide a strategic platform for growth and potentially address the company’s capital constraints, although the availability, timing, and terms of any additional funding remain undetermined (",
+      "source_line": "funding remains undetermined.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:71",
+      "report_sentence": "Insight: The 13% year-over-year increase in Hawaii Energy Connection’s battery attachment rates (",
+      "source_line": "Connection’s battery attachment rates increased 13% year over year during the quarter.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:57",
+      "report_sentence": "# Investment Recommendation\n\n**Recommendation:** Sell\n\n**Deciding Number:** The 52% year-over-year decline in residential contract revenue in Q3 2026 (",
+      "source_line": "occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:47",
+      "report_sentence": "in Q1 2027 (",
+      "source_line": "”). SUNation currently anticipates closing in the first quarter of 2027, subject to satisfaction",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:57",
+      "report_sentence": "**Principal Risk:** The structural collapse of the primary residential solar demand driver due to the expiration of the Section 25D federal tax credit, evidenced by the 52% year-over-year decline in residential contract revenue in Q3 2026 (",
+      "source_line": "occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:114",
+      "report_sentence": "**Principal Risk:** The structural collapse of the primary residential solar demand driver due to the expiration of the Section 25D federal tax credit, evidenced by the 52% year-over-year decline in residential contract revenue in Q3 2026 (exhibit-99-1.txt:57) and the $9.82 million in non-cash goodwill and intangible asset impairment charges in Q3 2026 (",
+      "source_line": "– | Operating expenses and cost reductions Total operating expenses were $15.16 million, compared with $7.46 million in Q3 2025, including $9.82 million of non-cash goodwill and intangible asset impairment charges and $0.46 million of Suniva merger transaction costs. SG&A expense declined 37% to $4.33 million from $6.90 million, reflecting lower selling and marketing expenses and personnel cost reductions.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:57",
+      "report_sentence": "Insight: The 52% year-over-year decline in residential contract revenue in Q3 2026 (",
+      "source_line": "occurred within a residential market that continued to operate below prior-year activity levels. Residential revenue declined 52% year",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:124",
+      "report_sentence": "Insight: The 52% year-over-year decline in residential contract revenue in Q3 2026 (exhibit-99-1.txt:57) changes the risk-reward conclusion because it confirms that the loss of the Section 25D tax credit has structurally impaired the core business model, rendering the current valuation unsupported by GAAP profitability (facts.json:net_income) and exposing the company to severe downside risk from liquidity constraints (",
+      "source_line": "– | Cash and working capital Cash and cash equivalents were $2.79 million at September 30, 2026, compared with $7.18 million at year-end. The Company had a working capital deficit of $5.35 million, compared with positive working capital of $1.07 million. Net cash used in operating activities during the first nine months of 2026 was $6.54 million, partially offset by $2.11 million of net cash provided by financing activities.",
+      "line_found": true
+    }
+  ],
+  "expected_output": {
+    "assessments": [
+      {
+        "claim": "claim name",
+        "mark": "Correct, Wrong, Unsupported, or Not in filings",
+        "reason": "short reason"
+      }
+    ]
+  }
+}

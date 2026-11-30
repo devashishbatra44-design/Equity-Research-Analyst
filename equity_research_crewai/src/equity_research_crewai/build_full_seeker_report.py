@@ -255,7 +255,7 @@ def render_evidence(
         "",
         f"Run date: {registry['run_date']}",
         "",
-        "Scope: SEC Form 10/CERT discovery from January 1, 2024 through the November 19, 2026 index date, followed by filing review for distributions in the frozen trailing-year window.",
+        f"Scope: SEC Form 10/CERT discovery from {registry['discovery_lookback_start']} through the {registry['index_date']} index date, followed by filing review for distributions in the frozen trailing-year window.",
         "",
         "Missing facts remain missing. The audit does not estimate amounts, dates, prices, or transactions.",
     ]

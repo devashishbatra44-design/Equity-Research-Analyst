@@ -1,0 +1,58 @@
+# Week 5 requirement trace
+
+Checked: November 29, 2026
+
+## Lab 08: one desk
+
+| ID | Requirement | State | Evidence |
+|---|---|---|---|
+| D01 | One command accepts a U.S. ticker. | Complete | `one_desk TICKER`; a fresh ticker delegates to the existing fixed CrewAI Flow |
+| D02 | Code fixes the order. | Complete | `screen`, `pick`, `team`, `worksheet`, `hook`, `report-with-view` in `PART_ORDER` |
+| D03 | Use one run folder. | Complete | `runs/desk_FDXF_20261124_130000/` |
+| D04 | Reuse saved filings and avoid a duplicate fetch. | Complete | Manifest records saved-file reuse and zero new fetches |
+| D05 | Print seconds for each part. | Complete | The real run printed all six part timings; the team part took 9.851 seconds |
+| D06 | Keep non-spin sections `not applicable` while the rest runs. | Complete | Real `runs/desk_SUNE_20261124_140000/` run and automated non-registry test |
+| D07 | Stop on failure and retain the folder. | Complete | Automated hook-failure test |
+| D08 | Name every filing read on the first report line. | Complete | `runs/desk_FDXF_20261124_130000/report.md` |
+| D09 | Run the Lab 07 worksheet name. | Complete | FDXF joined run |
+| D10 | Run a name from the saved screen. | Complete | FDXF is in the saved seeker registry |
+| D11 | Replay with no network and produce the same report. | Complete | `LAB08_PROOF.md`; SHA-256 matched for the original and sandboxed replay |
+| D12 | Change one worksheet amount by one and refuse completion by claim and line. | Complete | `test_numeric_error_by_one_is_refused_with_claim_and_line` |
+| D13 | Print stable order. | Complete | `test_joined_desk_uses_fixed_order_one_folder_and_filing_first_line` |
+| D14 | Verify all eleven core claims. | Complete | The FDXF team report contains claims 1 through 11; all available claims are correct |
+
+## Lab 09: prove it together
+
+| ID | Requirement | State | Evidence or required action |
+|---|---|---|---|
+| P01 | Another team chooses two U.S. companies that reported in the prior 30 days. | Complete | Group 7 chose NVIDIA and Applied Materials; both reporting 8-K filings are recorded in `PARTNER_TEST_INPUT.md` |
+| P02 | At least one choice is from the Week 4 build-out set. | Complete | NVIDIA appears in the course's Week 4 AI build-out starting set |
+| P03 | Run both choices with one command. | Complete | The same `one_desk TICKER` command path completed NVDA and AMAT on November 29, 2026 |
+| P04 | Keep two folders and two reports. | Complete | Corrected `runs/desk_NVDA_20261129_154402/report.md` and `runs/desk_AMAT_20261129_151825/report.md` |
+| P05 | Spot-check the first filing line. | Complete | NVDA lists 10-K `0001045810-26-000021`, 10-Q `0001045810-26-000075`, and 8-K `0001045810-26-000088`; AMAT lists 10-K `0001628280-25-056742`, 10-Q `0001628280-26-058235`, and 8-K `0001628280-26-073360` |
+| P06 | Complete the three-column measurement. | Complete on partner-chosen NVDA | `THREE_COLUMN_MEASUREMENT_NVDA.md`; no measured row changed because no prepared NVIDIA investor worksheet was supplied |
+| P06A | Replay both partner runs without network or model calls. | Complete locally | `LAB09_REPLAY_AUDIT.md`; NVDA and AMAT replay reports are byte-identical to the saved reports |
+| P07 | Finish the Checkpoint 3 proposal. | Pending with Step 3 and team evidence | Add the human-drawn diagram; obtain Jason's own repository contribution; Jeenay, Jason, and Shivani have confirmed roles |
+| P08 | Save a Week 5 live report in the live folder. | Complete and pushed within 24 hours | `STEP7_LIVE_REPORT_AUDIT.md`; SUNE commit `f2d0bf4990adacd17c09ba8bdecc26add3e70854` reached `origin/main` 23 hours, 1 minute, and 42 seconds after EDGAR acceptance |
+| P09 | Update the README with the join and owned thing. | Complete locally and audited | Root README places the join directly below the owned feature; see `STEP8_README_AUDIT.md` |
+
+## Pre-session work
+
+| Item | State | Evidence or limit |
+|---|---|---|
+| Retain hit-rate and Lab 07 runs | Complete | Week 4 and Week 5 records remain saved; `STEP9_HIT_RATE_AUDIT.md` records the completed SUNE reaction |
+| Write one join line after reading skills and subagents | Complete | `JOIN_AND_READINGS.md` |
+| Step 3 pending bundle | Pending human-only work | Add the human-drawn desk diagram; all requested role confirmations are complete |
+| Step 10 | Pending by user request | Scope is not started; return to this step later without inventing completion evidence |
+| Costco eight-release WRDS/CRSP base rate | Licensed-data input required | `COSTCO_BASE_RATE_INPUT.md`; no licensed result is invented |
+| Select the Week 5 live release and runner | Complete | SUNE; Devashish Batra; pushed within 24 hours |
+
+## Checkpoint 3
+
+The proposal draft is complete. Brightspace upload is not complete.
+
+The original schedule stated November 19, 2026, at 11:59 PM Eastern. An instructor announcement posted on November 23, 2026, at 8:57 PM EST extended the due date to November 30, 2026. The announcement does not state an exact submission time.
+
+Evidence: `INSTRUCTOR_ANNOUNCEMENT_2026-11-23.md` and `evidence/checkpoint3_extension_announcement_2026-11-23.png`.
+
+Upload is an external academic submission and requires Devashish's explicit instruction after both Step 3 pending items are complete.

@@ -57,15 +57,20 @@
     },
     "debt_to_equity": {
       "measure": "Debt to equity",
-      "formula": "(Long-term debt + Current portion of long-term debt) / Stockholders' equity",
-      "inputs": {},
-      "fiscal_periods": {},
+      "formula": "Long-term debt including current portion / Stockholders' equity",
+      "inputs": {
+        "long_term_debt_including_current_portion": 6643856,
+        "stockholders_equity": 24345006
+      },
+      "fiscal_periods": {
+        "period_end": "2025-12-31"
+      },
       "unit": "ratio",
-      "arithmetic": "",
-      "result": null,
-      "validation_status": "unavailable",
-      "unavailable_reason": "Long-term debt, its current portion, or equity is missing, or equity is zero. Missing debt is not treated as zero.",
-      "note": null
+      "arithmetic": "6643856 / 24345006",
+      "result": 0.272904266279499,
+      "validation_status": "available",
+      "unavailable_reason": null,
+      "note": "The selected us-gaap:LongTermDebt fact includes the current portion. A separate current-debt fact is not required and is not added again."
     },
     "free_cash_flow": {
       "measure": "Free cash flow",
@@ -84,6 +89,24 @@
       "validation_status": "available",
       "unavailable_reason": null,
       "note": "The original SEC value is preserved. The calculation treats additions as a positive expenditure amount."
+    },
+    "quarter_revenue_growth": {
+      "measure": "Quarter revenue growth",
+      "formula": "(Current-quarter revenue - Prior-year same-quarter revenue) / Prior-year same-quarter revenue",
+      "inputs": {
+        "current_quarter_revenue": 11200000,
+        "prior_year_same_quarter_revenue": 18990000
+      },
+      "fiscal_periods": {
+        "current_quarter_end": "2026-09-30",
+        "prior_year_quarter_end": "2025-09-30"
+      },
+      "unit": "ratio",
+      "arithmetic": "(11200000 - 18990000) / 18990000",
+      "result": -0.4102159031068984,
+      "validation_status": "available",
+      "unavailable_reason": null,
+      "note": "Uses the earnings-release amounts stated in USD millions."
     },
     "price_to_earnings": {
       "measure": "Price-to-earnings ratio",

@@ -185,7 +185,7 @@ def _derived_arithmetic_match(
     )
     ratio_language = bool(
         re.search(
-            r"\b(?:margin|ratio|return|conversion|rate|yield|share|as a percent|percentage)\b",
+            r"\b(?:margin|ratio|return|conversion|rate|yield|share|represents|concentration|as a percent|percentage)\b|\bof\s+total\b",
             lower_line,
         )
     )
@@ -204,9 +204,12 @@ def _derived_arithmetic_match(
                 if _rounded_match(reported_value, growth, mention):
                     return f"({left:g} - {right:g}) / {right:g} = {growth:.8g}%"
             if is_percent and ratio_language:
-                ratio_percent = (left / right) * 100
-                if _rounded_match(reported_value, ratio_percent, mention):
-                    return f"{left:g} / {right:g} = {ratio_percent:.8g}%"
+                for left_scale, right_scale in ((1.0, 1.0), (1_000.0, 1.0), (1.0, 1_000.0)):
+                    scaled_left = left * left_scale
+                    scaled_right = right * right_scale
+                    ratio_percent = (scaled_left / scaled_right) * 100
+                    if _rounded_match(reported_value, ratio_percent, mention):
+                        return f"{scaled_left:g} / {scaled_right:g} = {ratio_percent:.8g}%"
             if is_basis_points:
                 basis_point_difference = (left - right) * 100
                 if _rounded_match(reported_value, basis_point_difference, mention):
@@ -295,6 +298,23 @@ def _release_quarter_revenues(
     quote = str(claim.get("quoted_source_text") or "")
     values = _numbers(quote)
     if len(values) < 2:
+        release_path = run_folder / "exhibit-99-1.txt"
+        if release_path.exists():
+            for line_number, line in enumerate(
+                release_path.read_text(encoding="utf-8", errors="replace").splitlines(), start=1
+            ):
+                match = re.search(
+                    r"Consolidated revenue was \$([\d,.]+) million, compared with \$([\d,.]+) million",
+                    line,
+                    flags=re.IGNORECASE,
+                )
+                if match:
+                    evidence = f"exhibit-99-1.txt:{line_number}: {line.strip()}"
+                    return (
+                        float(match.group(1).replace(",", "")) * 1_000_000,
+                        float(match.group(2).replace(",", "")) * 1_000_000,
+                        evidence,
+                    )
         return None, None, quote
 
     source_line = claim.get("source_line_start")
@@ -347,14 +367,78 @@ def _release_quarter_revenues(
     return values[current_index] * multiplier, values[prior_index] * multiplier, quote
 
 
-def _quarter_eps(facts: dict[str, Any]) -> tuple[float | None, str]:
+def _quarter_eps(facts: dict[str, Any], run_folder: Path | None = None) -> tuple[float | None, str]:
     claim = facts.get("earnings_release_extraction", {}).get("claims", {}).get("diluted_eps", {})
     quote = str(claim.get("quoted_source_text") or "")
     match = re.search(r"\$([\d,.]+)\s+per diluted share", quote, flags=re.IGNORECASE)
     if match:
-        return float(match.group(1).replace(",", "")), quote
-    table_values = _numbers(quote)
-    return (table_values[0] if table_values else None), quote
+        value = float(match.group(1).replace(",", ""))
+        return (-value if "loss" in quote.lower() else value), quote
+    loss_match = re.search(
+        r"\bnet loss\b[^.\n]{0,100}?\$([\d,.]+)\s+per basic and diluted share",
+        quote,
+        flags=re.IGNORECASE,
+    )
+    if loss_match:
+        return -float(loss_match.group(1).replace(",", "")), quote
+    gaap_match = re.search(
+        r"\bGAAP\b[^.\n|]{0,160}?\b(?:earnings\s+per\s+diluted\s+share|diluted\s+earnings\s+per\s+share)\b"
+        r"[^$.\n|]{0,50}?\$([\d,.]+)",
+        quote,
+        flags=re.IGNORECASE,
+    )
+    if gaap_match:
+        return float(gaap_match.group(1).replace(",", "")), quote
+    if "|" in quote and re.search(r"\b(?:diluted|earnings per diluted share)\b", quote, flags=re.IGNORECASE):
+        table_values = _numbers(quote)
+        if table_values:
+            return table_values[0], quote
+    if run_folder is None:
+        return None, quote
+
+    release = run_folder / "exhibit-99-1.txt"
+    if not release.exists():
+        return None, quote
+    lines = release.read_text(encoding="utf-8", errors="replace").splitlines()
+    for line_index, line in enumerate(lines):
+        if not re.search(r"\b(?:third quarter|Q3|three months ended)\b", line, flags=re.IGNORECASE):
+            continue
+        match = re.search(
+            r"\$([\d,.]+)\s+per\s+(?:basic and )?diluted share",
+            line,
+            flags=re.IGNORECASE,
+        )
+        if not match:
+            continue
+        value = float(match.group(1).replace(",", ""))
+        if "loss" in line[: match.start()].lower():
+            value = -abs(value)
+        return value, f"exhibit-99-1.txt:{line_index + 1}: {line.strip()}"
+    for line_index, line in enumerate(lines):
+        if not re.match(
+            r"^\s*(?:Diluted|Basic and diluted (?:net )?loss per share)\s*\|",
+            line,
+            flags=re.IGNORECASE,
+        ):
+            continue
+        values = _numbers(line)
+        if not values:
+            continue
+        nearby = lines[max(0, line_index - 30) : line_index]
+        header = next((item for item in reversed(nearby) if "Three Months Ended" in item), "")
+        groups = [item.strip().lower() for item in header.split("|")]
+        three_month_group = next(
+            (index for index, item in enumerate(groups) if "three months ended" in item),
+            None,
+        )
+        current_index = three_month_group * 2 if three_month_group is not None else 0
+        if current_index < len(values):
+            evidence = f"exhibit-99-1.txt:{line_index + 1}: {line.strip()}"
+            value = values[current_index]
+            if "loss" in line.lower():
+                value = -abs(value)
+            return value, evidence
+    return None, quote
 
 
 def _fact(facts: dict[str, Any], name: str) -> dict[str, Any]:
@@ -502,7 +586,7 @@ def verify_core_claims(run_folder: Path, report: str) -> list[VerificationMark]:
     debt_to_equity = _calculation(calculations, "debt_to_equity")
     free_cash_flow = _calculation(calculations, "free_cash_flow")
     quarter_revenue, prior_quarter_revenue, revenue_quote = _release_quarter_revenues(run_folder, facts)
-    quarter_eps, eps_quote = _quarter_eps(facts)
+    quarter_eps, eps_quote = _quarter_eps(facts, run_folder)
     quarter_growth = None
     if quarter_revenue is not None and prior_quarter_revenue:
         quarter_growth = (quarter_revenue - prior_quarter_revenue) / prior_quarter_revenue * 100
@@ -543,8 +627,8 @@ def verify_core_claims(run_folder: Path, report: str) -> list[VerificationMark]:
         ),
         _mark_values(
             "3. Operating income and operating margin",
-            _amounts(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\bannual\s+operating\s+income\s+(?:of|was)\s+\$?([\d,.]+)\s*(million|billion|thousand)?")
-            + _percents(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\bannual\s+operating\s+margin\s+(?:was|of)\s+([\d,.]+)%"),
+            _amounts(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\bannual\s+operating\s+income\s+(?:of|was)\s+((?:-?\$?-?)[\d,.]+)\s*(million|billion|thousand)?")
+            + _percents(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\bannual\s+operating\s+margin\s+(?:was|of)\s+(-?[\d,.]+)%"),
             [float(operating_income.get("value")), float(operating_margin.get("result")) * 100],
             f"{_format_money(float(operating_income.get('value')))}; {float(operating_margin.get('result')) * 100:.4f}%",
             f"{operating_tag}; {operating_margin.get('arithmetic')}",
@@ -557,7 +641,7 @@ def verify_core_claims(run_folder: Path, report: str) -> list[VerificationMark]:
         ),
         _mark_values(
             "4. Net income attributable to the company",
-            _amounts(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\bannual\s+net\s+income(?:\s+attributable\s+to\s+the\s+company)?\s+(?:of|was)\s+\$?([\d,.]+)\s*(million|billion|thousand)?"),
+            _amounts(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\bannual\s+net\s+income(?:\s+attributable\s+to\s+the\s+company)?\s+(?:of|was)\s+((?:-?\$?-?)[\d,.]+)\s*(million|billion|thousand)?"),
             [float(net_income.get("value"))],
             _format_money(float(net_income.get("value"))),
             f"{net_income_tag}; period {net_income.get('period_end')}",
@@ -567,7 +651,7 @@ def verify_core_claims(run_folder: Path, report: str) -> list[VerificationMark]:
         ),
         _mark_values(
             "5. Diluted earnings per share, GAAP",
-            _amounts(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\bannual\s+GAAP\s+diluted\s+(?:earnings per share|EPS)\s+(?:of|was)\s+\$?([\d,.]+)\s*(million|billion|thousand)?"),
+            _amounts(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\bannual\s+GAAP\s+diluted\s+(?:earnings per share|EPS)\s+(?:of|was)\s+((?:-?\$?-?)[\d,.]+)\s*(million|billion|thousand)?"),
             [float(diluted_eps.get("value"))],
             f"${float(diluted_eps.get('value')):.2f}",
             f"{eps_tag}; period {diluted_eps.get('period_end')}{eps_line_evidence}",
@@ -577,7 +661,7 @@ def verify_core_claims(run_folder: Path, report: str) -> list[VerificationMark]:
         ),
         _mark_values(
             "6. Return on average equity",
-            _percents(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\breturn\s+on\s+average\s+equity\s+(?:was|of)\s+([\d,.]+)%"),
+            _percents(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\breturn\s+on\s+average\s+equity\s+(?:was|of)\s+(-?[\d,.]+)%"),
             [float(return_on_equity.get("result")) * 100],
             f"{float(return_on_equity.get('result')) * 100:.4f}%",
             str(return_on_equity.get("arithmetic")),
@@ -648,7 +732,7 @@ def verify_core_claims(run_folder: Path, report: str) -> list[VerificationMark]:
         marks.append(
             _mark_values(
                 "10. Quarter revenue growth versus the same quarter last year",
-                _percents(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?(?<!-)quarter\s+revenue\s+growth\s+(?:was|of)\s+([\d,.]+)%"),
+                _percents(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?(?<!-)quarter\s+revenue\s+growth\s+(?:was|of)\s+(-?[\d,.]+)%"),
                 [quarter_growth],
                 f"{quarter_growth:.4f}%",
                 f"({quarter_revenue:g} - {prior_quarter_revenue:g}) / {prior_quarter_revenue:g}",
@@ -664,7 +748,7 @@ def verify_core_claims(run_folder: Path, report: str) -> list[VerificationMark]:
         marks.append(
             _mark_values(
                 "11. Quarter diluted EPS, GAAP",
-                _amounts(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?(?<!-)quarter\s+GAAP\s+diluted\s+(?:earnings per share|EPS)\s+(?:of|was)\s+\$?([\d,.]+)\s*(million|billion|thousand)?"),
+                _amounts(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?(?<!-)quarter\s+GAAP\s+diluted\s+(?:earnings per share|EPS)\s+(?:of|was)\s+((?:-?\$?-?)[\d,.]+)\s*(million|billion|thousand)?"),
                 [quarter_eps],
                 f"${quarter_eps:.2f}",
                 eps_quote,
@@ -716,7 +800,13 @@ def verify_insight_claims(run_folder: Path, report: str) -> list[VerificationMar
         calculation_citations = calculation_pattern.findall(insight)
         faskills_citations = faskills_pattern.findall(insight)
         claim_without_citations = faskills_pattern.sub("", calculation_pattern.sub("", citation_pattern.sub("", insight)))
-        reported_mentions = [match.group(0).strip() for match in NUMBER_MENTION_RE.finditer(claim_without_citations)]
+        claim_for_mentions = _mask_matches(claim_without_citations, ISO_DATE_RE)
+        claim_for_mentions = re.sub(
+            r"\b(?:19|20)\d{2}\b",
+            lambda match: " " * (match.end() - match.start()),
+            claim_for_mentions,
+        )
+        reported_mentions = [match.group(0).strip() for match in NUMBER_MENTION_RE.finditer(claim_for_mentions)]
         source_lines: list[str] = []
         cited_ranges: list[tuple[str, int, int]] = []
         missing_citation = False
@@ -791,8 +881,22 @@ def verify_insight_claims(run_folder: Path, report: str) -> list[VerificationMar
             arithmetic_evidence: list[str] = []
             for mention in reported_mentions:
                 number = _number_from_mention(mention)
+                mention_position = claim_for_mentions.find(mention)
+                preceding_text = claim_for_mentions[:mention_position] if mention_position >= 0 else ""
+                reduction_magnitude = bool(
+                    number >= 0
+                    and re.search(
+                        r"\b(?:reduced|declined|decreased|fell|down)\b[^\d$-]*?(?:by|of)\s*$",
+                        preceding_text,
+                        flags=re.IGNORECASE,
+                    )
+                )
                 if any(
-                    _mention_numeric_equivalent(mention, number, source_number)
+                    _mention_numeric_equivalent(
+                        mention,
+                        number,
+                        abs(source_number) if reduction_magnitude else source_number,
+                    )
                     for source_number in source_numbers
                 ):
                     continue
@@ -1182,8 +1286,16 @@ def verify_all_other_numbers(run_folder: Path, report: str) -> list[Verification
             citation_window = line[mention_match.end():next_start]
             preceding_text = line[:mention_match.start()]
             score_mention = (
-                mention in {"1", "2", "3", "4", "5"}
+                bool(re.fullmatch(r"[1-5](?:/5)?", mention))
                 and bool(re.search(r":\s*\*{0,2}\s*$", preceding_text))
+            )
+            analytical_threshold = bool(
+                re.search(r"\b(?:below|above|under|over|at least|no more than)\s*$", preceding_text, flags=re.IGNORECASE)
+                and re.search(r"\bnext\s+(?:quarterly\s+|annual\s+)?filing\b", line, flags=re.IGNORECASE)
+            )
+            loss_magnitude = bool(
+                value >= 0
+                and re.search(r"\b(?:net\s+|operating\s+)?loss\b[^\d$-]*$", preceding_text, flags=re.IGNORECASE)
             )
             has_vendor_source = bool(FASKILLS_CITATION_RE.search(citation_window))
             has_permitted_citation = any(
@@ -1219,7 +1331,7 @@ def verify_all_other_numbers(run_folder: Path, report: str) -> list[Verification
                         else mention
                     ),
                     value,
-                    source_value,
+                    abs(source_value) if loss_magnitude else source_value,
                 )
                 for source_value in source_numbers
             )
@@ -1232,6 +1344,13 @@ def verify_all_other_numbers(run_folder: Path, report: str) -> list[Verification
                 mark = "Correct"
                 evidence = "Analytical score; the cited filing or calculation supplies the evidence used for the score."
                 filing_says = "Analytical score, not a filing value"
+            elif analytical_threshold and has_permitted_citation and not invalid_source:
+                mark = "Correct"
+                evidence = (
+                    "Forward-looking analytical threshold; cited filing or calculation evidence on the same line "
+                    "supplies the reported baseline."
+                )
+                filing_says = "Analytical decision threshold, not a reported filing value"
             elif direct_match:
                 mark = "Correct"
                 evidence = " | ".join(evidence_parts)

@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/bin/zsh week04/run_numeric_hook.sh",
+            "command": "./week04/run_numeric_hook.sh",
             "timeout": 30,
             "statusMessage": "Verifying all saved worksheet numbers"
           }

@@ -1,0 +1,65 @@
+You are helping Kuan-Jie Liao (Jason) complete an independent FIN 67110 Week 4 seeker review for DJS Signal & Source Capital.
+
+Official repository:
+https://github.com/devashishbatra44-design/Equity-Research-Analyst
+
+Assigned GitHub issue:
+https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/1
+
+Required deliverable:
+week04/team_reviews/JASON_SEEKER_REVIEW.md
+
+Required branch:
+review/week4-jason-seeker
+
+Follow these controls.
+
+1. Work only through Jason's own GitHub account. Never use Devashish's account, credentials, token, email identity, or authorship.
+2. Run `gh auth status` and check the local Git author before making changes. Do not print or save any token. If the active account is not Jason's account, stop and ask Jason to sign in. If the Git email is missing or does not belong to Jason, ask him for his GitHub email or GitHub noreply email. Do not guess it.
+3. Read `AGENTS.md`, `.agents/skills/fin67110-spinoff-seeker/SKILL.md`, GitHub Issue #1, and `week04/README.md` completely before acting.
+4. Never commit `.env`, API keys, passwords, access tokens, raw licensed Capital IQ data, or raw market-data downloads.
+5. Preserve all existing work. Do not delete, reset, overwrite, or rewrite historical Week 4 evidence.
+6. If Jason does not have direct write access, explain that he needs a collaborator invitation or must fork the official repository under his own GitHub account. Do not use someone else's account as a workaround.
+
+Prepare the work as follows.
+
+1. Confirm that the worktree is clean. If it is not clean, stop and explain the existing changes. Do not discard them.
+2. Fetch the official repository. Switch to the latest `main`. Create `review/week4-jason-seeker` from that exact commit.
+3. Review `week04/runs/seeker_20261119_full/report.md` and the saved evidence and structured files used to produce it.
+4. Independently verify all of the following:
+   - the total population and the counts of scored, trading-but-unranked, watch, and dropped names;
+   - the reason and cited filing for each classification reviewed;
+   - whether each first regular close is strictly after the distribution date;
+   - the treatment of missing inputs as unranked;
+   - factor directions and equal weights for F1, F2, and F3;
+   - the saved zero-weight rerun and whether a zero weight changes only the relevant contribution;
+   - whether the report contains a run time and adequate source provenance;
+   - whether raw licensed data or secret material appears in the deliverable folders.
+5. Use only saved evidence and authoritative sources allowed by the repository. Do not invent missing facts. State `not verified` when evidence is insufficient.
+6. Run the relevant seeker tests and then the full offline test suite. Record the exact commands and results.
+7. Create only `week04/team_reviews/JASON_SEEKER_REVIEW.md`. Include:
+   - reviewer name and review date;
+   - base commit hash;
+   - files and evidence reviewed;
+   - a checklist of each required verification;
+   - every discrepancy, uncertainty, or limitation;
+   - exact file or evidence references for each material conclusion;
+   - test commands and results;
+   - a final conclusion that says whether the seeker is supported, supported with limitations, or requires correction.
+8. Do not silently correct existing Week 4 files. Record any proposed correction in the review and let Devashish decide how to handle it.
+
+Human checkpoint:
+
+Show Jason the complete review file, `git diff`, test results, and every limitation before committing. Ask Jason to confirm that he personally read and verified the review. Do not commit or push until Jason gives explicit approval. Record no fabricated approval.
+
+After Jason approves:
+
+1. Stage only `week04/team_reviews/JASON_SEEKER_REVIEW.md`.
+2. Run `git diff --cached --check` and a credential-pattern scan without printing secret values.
+3. Commit with Jason as the author using: `Review Week 4 spinoff seeker`.
+4. Push the branch through Jason's GitHub account.
+5. Open a pull request titled `Review Week 4 spinoff seeker`.
+6. In the pull-request description, summarize the evidence, tests, findings, limitations, and write `Closes #1`.
+7. Do not merge the pull request. Devashish must perform the independent audit in Issue #3.
+
+At the end, report the branch name, commit hash, pull-request URL, tests run, results, changed files, and unresolved findings. Do not claim completion if the push or pull request did not succeed.

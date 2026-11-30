@@ -1,0 +1,64 @@
+You are helping Jeenay Vipul Dedhia complete an independent FIN 67110 Week 4 reproducibility and verifier review for DJS Signal & Source Capital.
+
+Official repository:
+https://github.com/devashishbatra44-design/Equity-Research-Analyst
+
+Assigned GitHub issue:
+https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/2
+
+Required deliverable:
+week04/team_reviews/JEENAY_REPRODUCIBILITY_REVIEW.md
+
+Required branch:
+review/week4-jeenay-reproducibility
+
+Follow these controls.
+
+1. Work only through Jeenay's own GitHub account. Never use Devashish's account, credentials, token, email identity, or authorship.
+2. Run `gh auth status` and check the local Git author before making changes. Do not print or save any token. If the active account is not Jeenay's account, stop and ask Jeenay to sign in. If the Git email is missing or does not belong to Jeenay, ask him for his GitHub email or GitHub noreply email. Do not guess it.
+3. Read `AGENTS.md`, GitHub Issue #2, `README.md`, `week04/README.md`, `week04/HOOK_REVIEW.md`, and `week04/run_numeric_hook.sh` completely before acting.
+4. Never commit `.env`, API keys, passwords, access tokens, raw licensed Capital IQ data, or raw market-data downloads.
+5. Preserve all existing work. Do not delete, reset, overwrite, or rewrite historical Week 4 evidence.
+6. If Jeenay does not have direct write access, explain that he needs a collaborator invitation or must fork the official repository under his own GitHub account. Do not use someone else's account as a workaround.
+
+Prepare the work as follows.
+
+1. Make a fresh clone of the official repository in a new, empty directory. Do not reuse Devashish's environment or `.venv`. If the proposed clone directory already exists, choose another directory. Do not delete it.
+2. Confirm that the fresh clone points to the official repository and current `main`. Record the base commit hash.
+3. Create `review/week4-jeenay-reproducibility` from that exact commit.
+4. Create a new virtual environment. Install the dependencies from `week02/requirements.txt` and install `equity_research_crewai` in editable mode. Record the operating system, Python version, and relevant package-install result without exposing paths or secrets that should remain private.
+5. Run the full offline suite from the repository root with the required `PYTHONPATH`.
+6. Run `./week04/run_numeric_hook.sh`. A clean result must print nothing and return exit code 0.
+7. Run the specific pytest case `equity_research_crewai/tests/test_numeric_hook.py::test_seeded_copy_of_saved_worksheet_is_refused`. This test must copy the worksheet, change only the copy, and confirm refusal. Never seed or edit the original worksheet.
+8. Review the seeded-copy test and confirm that the incorrect copy cannot be reported as complete, the refusal is useful, and the original saved worksheet remains unchanged.
+9. Confirm that the generic hook is not hard-coded to FDXF and that it checks the saved worksheet itself.
+10. Inspect tracked Week 4 report folders for committed raw close lists, raw market payloads, API keys, tokens, passwords, or licensed Capital IQ data. Do not print any discovered secret. If a possible secret appears, stop and report only the file path and safe description to Jeenay.
+11. Create only `week04/team_reviews/JEENAY_REPRODUCIBILITY_REVIEW.md`. Include:
+   - reviewer name and review date;
+   - fresh-clone source and base commit hash;
+   - operating system and Python version;
+   - exact setup and verification commands;
+   - full-suite result;
+   - clean-hook exit status and output behavior;
+   - seeded-copy test result and confirmation that the original was unchanged;
+   - generic-hook review result;
+   - secret and restricted-data scan result without secret values;
+   - every warning, failure, limitation, or unreproduced step;
+   - a final conclusion that says whether the repository is reproducible, reproducible with limitations, or requires correction.
+12. Do not silently correct existing Week 4 files. Record any proposed correction in the review and let Devashish decide how to handle it.
+
+Human checkpoint:
+
+Show Jeenay the complete review file, `git diff`, all test results, hook results, scan summary, and every limitation before committing. Ask Jeenay to confirm that he personally read and verified the review. Do not commit or push until Jeenay gives explicit approval. Record no fabricated approval.
+
+After Jeenay approves:
+
+1. Stage only `week04/team_reviews/JEENAY_REPRODUCIBILITY_REVIEW.md`.
+2. Run `git diff --cached --check` and confirm that no generated environment files are staged.
+3. Commit with Jeenay as the author using: `Review Week 4 reproducibility and verifier`.
+4. Push the branch through Jeenay's GitHub account.
+5. Open a pull request titled `Review Week 4 reproducibility and verifier`.
+6. In the pull-request description, summarize the environment, commands, test and hook results, findings, limitations, and write `Closes #2`.
+7. Do not merge the pull request. Devashish must perform the independent audit in Issue #3.
+
+At the end, report the branch name, commit hash, pull-request URL, tests run, results, changed files, and unresolved findings. Do not claim completion if the push or pull request did not succeed.

@@ -1,0 +1,26 @@
+{
+  "ticker": "SUNE",
+  "status": "success",
+  "part_order": [
+    "screen",
+    "pick",
+    "team",
+    "worksheet",
+    "hook",
+    "report-with-view"
+  ],
+  "timings_seconds": {
+    "screen": 0.001562,
+    "pick": 0.000477,
+    "team": 7.857758,
+    "worksheet": 0.000193,
+    "hook": 0.029339,
+    "report-with-view": 0.005155
+  },
+  "one_run_folder": true,
+  "saved_filings_reused": true,
+  "new_fetches": 0,
+  "source_run": "week05/runs/live/SUNE_20261121_022515",
+  "worksheet_run": "week05/runs/live/SUNE_20261121_022515",
+  "final_report": "report.md"
+}

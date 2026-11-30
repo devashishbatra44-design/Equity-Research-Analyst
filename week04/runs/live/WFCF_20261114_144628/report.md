@@ -1,6 +1,8 @@
 # Where Food Comes From, Inc. (WFCF) — filings read: 10-K accession 0001493152-26-008155; 10-Q accession 0001493152-26-051355; 8-K accession 0001493152-26-051832
 # Run time: 2026-11-14T14:50:11.918033-05:00
 
+> Correction notice, November 29, 2026: this is a human-audited correction, not an exact reconstruction of the saved role outputs. The raw reconstruction, failed Manager status, and verifier-replay limitation are disclosed in `REPORT_CORRECTION.md`.
+
 # Overview
 
 Where Food Comes From, Inc. (WFCF) operates as a third-party verification provider for food production practices in North America, supporting approximately 17,500 customers including farmers, ranchers, processors, and retailers (10-k.txt:553). The company’s primary business involves conducting on-site and desk audits to verify claims regarding livestock, aquaculture, crops, and other food products, supplemented by professional consulting services and a retail labeling program (10-k.txt:556). For the fiscal year ended December 31, 2025, total revenues were $24,892,000, a decrease from $25,746,000 in 2024 (10-k.txt:1369). Verification and certification service revenue was $20,102,000 in 2025 compared with $20,552,000 in 2024 (10-k.txt:1366). Product sales were $3,616,000 in 2025 compared with $3,803,000 in 2024 (10-k.txt:1367). Management linked the revenue pressure primarily to supply-side dynamics in the cattle industry and smaller beef cow herd sizes (10-k.txt:1398). Gross margin for 2025 decreased to 38.8% from 41.9% in 2024, attributed to inflationary price increases from cattle ear tag manufacturers and competitive market conditions (10-k.txt:1431). Segment operating income declined to $1,206,000 in 2025 from $2,207,000 in 2024 (10-k.txt:1387).
@@ -55,6 +57,7 @@ Debt to equity was not stated in the supplied filings because the required input
 Free cash flow was $1.452 million (calculations.json:free_cash_flow).
 Quarter total revenue was $7.326 million (exhibit-99-1.txt:158).
 Quarter revenue growth was 4.4334% (calculations.json:quarter_revenue_growth).
+Quarter GAAP diluted EPS was $0.17 (exhibit-99-1.txt:67).
 
 Insight: Latest-quarter total revenue was $7.326 million compared with $7.015 million in the same quarter last year (exhibit-99-1.txt:158), while latest annual total revenue was $24.892 million compared with $25.746 million in the prior year (10-k.txt:1369). The latest quarter therefore improved relative to the latest annual direction.
 

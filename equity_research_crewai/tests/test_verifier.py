@@ -279,6 +279,101 @@ def test_release_parser_prefers_three_month_columns_over_transition_columns(tmp_
     assert prior == 2_259_000_000
 
 
+def test_release_parser_falls_back_to_consolidated_revenue_prose(tmp_path: Path) -> None:
+    run = tmp_path / "prose_revenue"
+    run.mkdir()
+    (run / "exhibit-99-1.txt").write_text(
+        "heading\nConsolidated revenue was $11.20 million, compared with $18.99 million in Q3 2025.\n",
+        encoding="utf-8",
+    )
+    facts = {"earnings_release_extraction": {"claims": {"total_revenue": {"quoted_source_text": None}}}}
+
+    current, prior, evidence = _release_quarter_revenues(run, facts)
+
+    assert current == 11_200_000
+    assert prior == 18_990_000
+    assert "exhibit-99-1.txt:2" in evidence
+
+
+def test_eps_parser_prefers_three_month_columns_when_saved_extraction_is_ambiguous(tmp_path: Path) -> None:
+    run = tmp_path / "transition_eps_table"
+    run.mkdir()
+    (run / "exhibit-99-1.txt").write_text(
+        "CONDENSED CONSOLIDATED STATEMENTS OF INCOME\n"
+        "One Month Ended | Three Months Ended | Four Months Ended\n"
+        "June 30, 2026 | June 30, 2025 | September 30, 2026 | September 30, 2025 | September 30, 2026 | September 30, 2025\n"
+        "Diluted | $ 0.56 | $ 0.76 | $ 0.98 | $ 1.95 | $ 1.54 | $ 2.70\n",
+        encoding="utf-8",
+    )
+    facts = {"earnings_release_extraction": {"claims": {"diluted_eps": {"quoted_source_text": None}}}}
+
+    eps, evidence = _quarter_eps(facts, run)
+
+    assert eps == 0.98
+    assert "exhibit-99-1.txt:4" in evidence
+
+
+def test_eps_parser_preserves_loss_sign_from_release_table(tmp_path: Path) -> None:
+    run = tmp_path / "loss_eps_table"
+    run.mkdir()
+    (run / "exhibit-99-1.txt").write_text(
+        "Three Months Ended\n"
+        "September 30, 2026 | September 30, 2025\n"
+        "Basic and diluted net loss per share | $ | (1.81) | $ | (0.12)\n",
+        encoding="utf-8",
+    )
+    facts = {"earnings_release_extraction": {"claims": {"diluted_eps": {"quoted_source_text": None}}}}
+
+    eps, evidence = _quarter_eps(facts, run)
+
+    assert eps == -1.81
+    assert "exhibit-99-1.txt:3" in evidence
+
+
+def test_eps_parser_ignores_date_and_reads_gaap_value_from_release_prose() -> None:
+    quote = (
+        "NVIDIA today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion. "
+        "For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively. "
+        "GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively."
+    )
+    facts = {
+        "earnings_release_extraction": {
+            "claims": {"diluted_eps": {"quoted_source_text": quote}}
+        }
+    }
+
+    eps, evidence = _quarter_eps(facts)
+
+    assert eps == 2.70
+    assert evidence == quote
+
+
+def test_core_verifier_accepts_negative_income_margin_eps_and_roe(tmp_path: Path) -> None:
+    run = copy_run(tmp_path, "negative_core")
+    facts = json.loads((run / "facts.json").read_text(encoding="utf-8"))
+    calculations = json.loads((run / "calculations.json").read_text(encoding="utf-8"))
+    facts["concepts"]["operating_income"]["current"]["value"] = -1_000_000
+    facts["concepts"]["net_income"]["current"]["value"] = -2_000_000
+    facts["concepts"]["diluted_eps"]["current"]["value"] = -0.50
+    calculations["calculations"]["operating_margin"]["result"] = -0.01
+    calculations["calculations"]["return_on_average_equity"]["result"] = -0.02
+    (run / "facts.json").write_text(json.dumps(facts), encoding="utf-8")
+    (run / "calculations.json").write_text(json.dumps(calculations), encoding="utf-8")
+    report = (
+        "# Valuation Insights\n\n"
+        "### Required Course Claims — Code-Built Audit Block\n\n"
+        "Annual operating income was $-1.000 million (facts.json:operating_income).\n"
+        "Annual operating margin was -1.0000% (calculations.json:operating_margin).\n"
+        "Annual net income attributable to the company was $-2.000 million (facts.json:net_income).\n"
+        "Annual GAAP diluted EPS was $-0.50 (facts.json:diluted_eps).\n"
+        "Return on average equity was -2.0000% (calculations.json:return_on_average_equity).\n"
+    )
+
+    marks = verify_core_claims(run, report)
+
+    assert all(mark_for(marks, prefix).mark == "Correct" for prefix in ("3.", "4.", "5.", "6."))
+
+
 def test_web_number_and_unsourced_number_are_unsupported() -> None:
     report = """# Test report
 # Overview
@@ -380,6 +475,74 @@ No number is checked here.
     score = next(mark for mark in marks if mark.report_said == "5")
     assert score.mark == "Correct"
     assert "Analytical score" in score.filing_says
+
+
+def test_persona_ratio_score_is_analytical_not_a_filing_value() -> None:
+    report = """# Test report
+# Overview
+* **Business-model durability: 5/5** Evidence supports the score (10-k.txt:1010).
+# Investment Recommendation
+No number is checked here.
+"""
+    marks = verify_all_other_numbers(CLEAN_RUN, report)
+    score = next(mark for mark in marks if mark.report_said == "5/5")
+    assert score.mark == "Correct"
+    assert "Analytical score" in score.filing_says
+
+
+def test_insight_accepts_cited_period_year_and_reduction_magnitude(tmp_path: Path) -> None:
+    run = tmp_path / "reduction"
+    run.mkdir()
+    (run / "10-k.txt").write_text(
+        "Gross margin | 71.1 | % | 75.0 | % | -3.9 pts\n",
+        encoding="utf-8",
+    )
+    (run / "calculations.json").write_text('{"calculations": {}}', encoding="utf-8")
+    (run / "facts.json").write_text("{}", encoding="utf-8")
+    insight = (
+        "Insight: The transition reduced gross margin by 3.9 points in fiscal year 2026 "
+        "(10-k.txt:1)."
+    )
+
+    mark = verify_insight_claims(run, insight)[0]
+
+    assert mark.mark == "Correct"
+
+
+def test_insight_accepts_ratio_calculated_from_two_cited_amounts(tmp_path: Path) -> None:
+    run = tmp_path / "ratio"
+    run.mkdir()
+    (run / "exhibit-99-1.txt").write_text(
+        "Data Center revenue was $107.6 billion.\n"
+        "Total revenue was $115,844 million.\n",
+        encoding="utf-8",
+    )
+    (run / "calculations.json").write_text('{"calculations": {}}', encoding="utf-8")
+    (run / "facts.json").write_text("{}", encoding="utf-8")
+    insight = (
+        "Insight: Data Center revenue of $107.6 billion (exhibit-99-1.txt:1) represents "
+        "92.9% of total revenue of $115,844 million (exhibit-99-1.txt:2)."
+    )
+
+    mark = verify_insight_claims(run, insight)[0]
+
+    assert mark.mark == "Correct"
+    assert "107.6" in mark.evidence
+
+
+def test_next_filing_threshold_is_analytical_not_a_reported_value() -> None:
+    report = """# Test report
+# Overview
+A decline from 10.14% (calculations.json:revenue_growth) to below 5% in the next filing would change my view.
+# Investment Recommendation
+No number is checked here.
+"""
+
+    marks = verify_all_other_numbers(CLEAN_RUN, report)
+    threshold = next(mark for mark in marks if mark.report_said == "5%")
+
+    assert threshold.mark == "Correct"
+    assert "Analytical decision threshold" in threshold.filing_says
 
 
 def test_xbrl_appendix_format_is_a_valid_source_and_metadata_is_not_a_claim() -> None:

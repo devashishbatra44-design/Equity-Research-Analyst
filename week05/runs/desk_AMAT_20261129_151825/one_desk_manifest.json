@@ -1,0 +1,26 @@
+{
+  "ticker": "AMAT",
+  "status": "success",
+  "part_order": [
+    "screen",
+    "pick",
+    "team",
+    "worksheet",
+    "hook",
+    "report-with-view"
+  ],
+  "timings_seconds": {
+    "screen": 0.001973,
+    "pick": 0.000533,
+    "team": 0.46684,
+    "worksheet": 0.000782,
+    "hook": 0.00195,
+    "report-with-view": 0.002389
+  },
+  "one_run_folder": true,
+  "saved_filings_reused": true,
+  "new_fetches": 0,
+  "source_run": "/Users/devashish/Desktop/The Boss DB/week02/runs/APPLIED_MATERIALS_INC_DE_AMAT_20261129_151607",
+  "worksheet_run": "/Users/devashish/Desktop/The Boss DB/week02/runs/APPLIED_MATERIALS_INC_DE_AMAT_20261129_151607",
+  "final_report": "report.md"
+}

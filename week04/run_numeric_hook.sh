@@ -1,8 +1,8 @@
-#!/bin/zsh
+#!/bin/sh
 set -eu
 
-task_script_dir=${0:A:h}
-task_repo_root=${task_script_dir:h}
+task_script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+task_repo_root=$(CDPATH= cd -- "$task_script_dir/.." && pwd)
 
 cd "$task_repo_root"
 PYTHONPATH=equity_research_crewai/src \

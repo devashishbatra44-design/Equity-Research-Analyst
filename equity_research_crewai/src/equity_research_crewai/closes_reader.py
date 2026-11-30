@@ -22,6 +22,7 @@ from dataclasses import dataclass
 from datetime import date, datetime, time
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
+from statistics import median
 from typing import Any, Iterable, Mapping, Sequence
 from zoneinfo import ZoneInfo
 
@@ -72,6 +73,56 @@ class CloseReaderResult:
             "records": [record.to_dict() for record in self.records],
             "message": self.message,
         }
+
+
+def build_market_summary(result: CloseReaderResult) -> dict[str, Any]:
+    """Build a derived summary only from available LSEG close records."""
+
+    if result.status != "available" or not result.records:
+        raise ValueError("market_summary.json requires available LSEG records.")
+    sources = {record.source for record in result.records}
+    if len(sources) != 1 or not next(iter(sources)).startswith("LSEG "):
+        raise ValueError("market_summary.json requires an LSEG source; public-site data is refused.")
+    instruments = {record.instrument for record in result.records}
+    currencies = {record.currency for record in result.records}
+    if len(instruments) != 1 or len(currencies) != 1:
+        raise ValueError("market_summary.json requires one instrument and one currency.")
+
+    records = tuple(sorted(result.records))
+    latest = records[-1]
+    dollar_volumes = [record.close * record.volume for record in records if record.volume is not None]
+    summary: dict[str, Any] = {
+        "status": "available",
+        "source": next(iter(sources)),
+        "instrument": next(iter(instruments)),
+        "period": {
+            "start": records[0].pricing_date.isoformat(),
+            "end": latest.pricing_date.isoformat(),
+            "observation_count": len(records),
+        },
+        "currency": next(iter(currencies)),
+        "units": {
+            "close": "currency per share",
+            "volume": "shares",
+            "daily_dollar_volume": "currency",
+        },
+        "latest_close": format(latest.close, "f"),
+        "latest_volume": format(latest.volume, "f") if latest.volume is not None else "not available",
+        "median_daily_dollar_volume": (
+            format(median(dollar_volumes), "f") if len(dollar_volumes) == len(records) else "not available"
+        ),
+        "daily_dollar_volume_formula": "official close multiplied by official volume",
+    }
+    return summary
+
+
+def write_market_summary(output: Path, result: CloseReaderResult) -> Path:
+    """Write a small derived summary and refuse a non-LSEG source."""
+
+    payload = build_market_summary(result)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    return output
 
 
 def _normalise_heading(value: Any) -> str:
@@ -419,6 +470,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument("--provider", choices=("lseg", "nasdaq"), default="lseg")
     parser.add_argument("--lookback-days", type=int, default=14, help="Calendar-day lookback for --filed")
+    parser.add_argument("--summary-output", type=Path, help="Write a derived LSEG-only market_summary.json")
     return parser
 
 
@@ -448,6 +500,11 @@ def main() -> None:
             )
     except ValueError as exc:
         raise SystemExit(str(exc)) from exc
+    if args.summary_output:
+        try:
+            write_market_summary(args.summary_output, result)
+        except ValueError as exc:
+            raise SystemExit(str(exc)) from exc
     print(json.dumps(result.to_dict(), indent=2))
 
 

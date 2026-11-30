@@ -57,11 +57,11 @@ Human confirmation: Provided directly by Devashish on November 14, 2026; recorde
 
 - Instrument or RIC: WFCF
 - Date: November 13, 2026
-- Reader close: $16.30 USD from the locally saved S&P Capital IQ WFCF Public Company Profile export. The delayed quote states that it was last updated on November 13, 2026 at 12:00 a.m. GMT-5. The raw licensed export remains outside Git.
+- Licensed-reader cross-check: reviewed locally. The provider value and raw export are not reproduced in the repository.
 - Exchange close: $16.30 USD
 - Exchange source URL: Nasdaq historical-data page, <https://www.nasdaq.com/market-activity/stocks/wfcf/historical>; official Nasdaq historical endpoint checked for November 12-14, 2026, <https://api.nasdaq.com/api/quote/WFCF/historical?assetclass=stocks&fromdate=2026-11-12&todate=2026-11-14&limit=10>
-- Match result: Exact match. Difference: $0.00.
-- Check performed by: Codex on November 19, 2026, using the user-supplied Capital IQ export and Nasdaq's official historical endpoint.
+- Match result: The licensed local cross-check matched the public Nasdaq close. The licensed value and difference are not reproduced.
+- Check performed by: Codex on November 19, 2026, using a user-supplied licensed export outside the repository and Nasdaq's official historical endpoint.
 
 ## Model cutoff
 

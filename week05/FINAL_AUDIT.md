@@ -1,57 +1,35 @@
-# Week 5 Final Pre-Push Audit
+# Week 5 remediation audit
 
-Audit time: November 21, 2026, at 4:27 PM Eastern.
+Audit date: November 29, 2026.
 
-Status: PASS for publication after Devashish Batra gives explicit push approval.
+Status: **PASS for the local deterministic controls listed below.** This status is not a course-grade prediction and is not a claim that human-only or GitHub actions are complete.
 
-Quality rating: 10/10 against the tested Week 5 live-report, worksheet, provenance, timing, and repository controls described below. This rating does not predict the course grade.
+This audit supersedes the November 21 pre-push audit retained in Git history. Later review found report-provenance, verifier, licensing, replay, and portability defects. The earlier perfect-score claim is withdrawn.
 
-## Filing window and report identity
+## Current deterministic results
 
-- Company: SUNation Energy, Inc. (`SUNE`).
-- Live filing: Form 8-K and Exhibit 99.1, accession `0001213900-26-122794`.
-- EDGAR Accepted time: November 20, 2026, at 5:26:25 PM Eastern.
-- Twenty-four-hour deadline: November 21, 2026, at 5:26:25 PM Eastern.
-- The first line of the combined report lists the annual, quarterly, and current-report accessions.
-- The complete investor worksheet appears below the desk report in `live_report.md`.
+- Full offline suite: 215 tests passed in 114.21 seconds.
+- `./week04/run_numeric_hook.sh`: exit code 0 with no output.
+- The hook is executable (`100755`) and uses portable POSIX `sh`.
+- WFCF provenance: `PASS WITH CORRECTION`; the raw model reconstruction and correction hashes are preserved.
+- SUNE provenance: `PASS WITH CORRECTION`; the raw model reconstruction and correction hashes are preserved.
+- WFCF verifier: 82 claims; 81 `Correct`, 1 `Not in filings`, 0 `Wrong`, 0 `Unsupported`, and 0 `Missing`.
+- SUNE verifier: 32 claims; all 32 `Correct`.
+- SUNE claims 3–6 accept supported negative values, and claims 9–11 are checked.
+- SUNE fiscal-year debt-to-equity is 0.2729x for the year ended December 31, 2025. It uses 6,643,856 USD of inclusive `us-gaap:LongTermDebt` divided by 24,345,006 USD of stockholders' equity from Form 10-K accession `0000022701-26-000003`.
+- The SUNE live report ends with the three required disclosure lines.
+- NVDA and AMAT replay without model or market-data calls. Each replay report is byte-identical to its saved report.
+- The licensed transaction value previously quoted in the current tree is removed.
+- Future live runs default to the LSEG closes reader and fail closed when LSEG is unavailable.
+- The retrospective timing of SUNE's worksheet configuration is disclosed and is not represented as pre-registration.
 
-## Financial and market checks
+## Open human-controlled actions
 
-- FY 2025 owner cash flow recomputes to negative 8.438312 USD millions: negative 10.892833 USD millions of net income plus 2.503115 USD millions of depreciation and amortization minus 0.048594 USD millions of capital expenditures. Sources: Form 10-K accession `0000022701-26-000003`, fiscal year ended December 31, 2025, saved lines 2437, 2909, and 2938.
-- Shares outstanding are 6.513108 million shares as of August 5, 2026. Source: Form 10-Q accession `0000022701-26-000010`, cover page, saved line 1205.
-- Cash was 2.79 USD millions, the working-capital deficit was 5.35 USD millions, and operating cash used was 6.54 USD millions for the stated September 30, 2026 periods. Source: Exhibit 99.1 to accession `0001213900-26-122794`, saved line 124.
-- The official November 20, 2026 Nasdaq close is 1.71 USD per share.
-- The 30-session median daily dollar volume is 108,724.220 USD per day for October 12 through November 20, 2026.
-- The 500,000 USD intended purchase equals 459.88% of median daily dollar volume and fails the frozen 5% limit.
-- The supported low value is 0 USD per share. The deciding gap is negative 1.71 USD per share. The release view is `less`, and conviction is `low`.
-- The Nasdaq raw-response SHA-256 is `5fc46a243669fc6b199cf34f216e59e3ef58a98e28b179a51ec94df24f359476`. The raw close list remains outside the repository. The committed summary contains only derived values.
+1. **Step 1 — Pending:** Shivani's pull request #10 was reviewed and merged on November 29, 2026. Pull request #11 remains open with changes requested. It can be completed after the NVDA and AMAT run folders are reviewed, committed, and pushed, and Shivani updates her review with the required filing and numeric-control evidence.
+2. **Step 2 — Pending:** Wait for Jason to respond and add his own seeker or filing-provenance contribution. The team must not fabricate it for him.
+3. Devashish must add the hand-drawn desk diagram. AI must not draw it.
+4. Devashish must decide whether the instructor requires a Git-history rewrite. The rewrite would change commit hashes and require a coordinated force-push.
+5. The local remediation and Lab 09 folders need a reviewed commit and push before an independent clean-clone replay can use a commit hash.
+6. Brightspace submission requires Devashish's explicit instruction after the diagram and contribution evidence are complete.
 
-## Human and model boundary
-
-- The human worksheet configuration and investor persona are frozen in the run folder.
-- One bounded persona call was made.
-- The worksheet rejects the model's incorrect favorable paragraph.
-- The deterministic calculation and liquidity rules control the view and conviction.
-- The worksheet includes the exact human-written condition for changing the view after a later filing.
-
-## Verification results
-
-- Full offline suite: 183 tests passed in 143.28 seconds.
-- Clean generic numeric hook: exit code zero with no output.
-- Seeded-error test: exit code two; the hook named claim `L042_T04` and worksheet line 42; the original worksheet remained unchanged.
-- Independent arithmetic checks passed for owner cash flow, market value, purchase percentage, and the valuation gap.
-- The final worksheet cites a source, period, unit, accession or market source, and saved filing line where applicable.
-- The saved desk verifier's preliminary table contains deterministic false negatives. Its model-definition section corrects those definition checks. The final worksheet and generic numeric hook are the controlling numeric publication controls.
-
-## Security and repository checks
-
-- The scan found no recognized API key, GitHub token, AWS access-key, or private-key pattern in the publication set.
-- The scan found no raw Nasdaq close array in the Week 5 run folder.
-- Unrelated untracked run folders, temporary files, and the two superseded verifier files are excluded from the commit.
-- GitHub has not received this commit.
-
-## Items that must remain pending
-
-- `LIVE_RECORD.md` must show `Pending push` until the commit is actually pushed.
-- The permanent GitHub commit link and push timestamp can be recorded only after the first push succeeds.
-- The hit-rate reaction remains pending until the first regular close after the filing.
+No file should claim a final `10/10` grade. The repository can prove its controls and disclose its limits; only the instructor assigns the grade. The withdrawn November 21 audit remains available in Git history.

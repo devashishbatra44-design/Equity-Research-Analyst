@@ -1,0 +1,26 @@
+{
+  "ticker": "NVDA",
+  "status": "success",
+  "part_order": [
+    "screen",
+    "pick",
+    "team",
+    "worksheet",
+    "hook",
+    "report-with-view"
+  ],
+  "timings_seconds": {
+    "screen": 0.001889,
+    "pick": 0.000429,
+    "team": 5.093332,
+    "worksheet": 0.000133,
+    "hook": 0.001497,
+    "report-with-view": 0.002829
+  },
+  "one_run_folder": true,
+  "saved_filings_reused": true,
+  "new_fetches": 0,
+  "source_run": "week05/runs/desk_NVDA_20261129_152238",
+  "worksheet_run": "week05/runs/desk_NVDA_20261129_152238",
+  "final_report": "report.md"
+}
