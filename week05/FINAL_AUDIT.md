@@ -8,7 +8,8 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 
 ## Current deterministic results
 
-- Full suite under the currently installed CrewAI 1.9.3 environment: 194 tests passed in 81.90 seconds.
+- Full suite under the currently installed CrewAI 1.9.3 environment before the rewrite: 194 tests passed in 81.90 seconds.
+- Full suite from rewritten commit `ff901c0`: 194 tests passed in 82.37 seconds.
 - The project now pins CrewAI 1.15.45. Installation and fresh-run validation remain delegated to Jason because the Intel Mac requires a LanceDB source build.
 - `./week04/run_numeric_hook.sh`: exit code 0 with no output.
 - The hook is executable (`100755`) and uses portable POSIX `sh`.
@@ -21,6 +22,7 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 - The SUNE live report ends with the three required disclosure lines.
 - NVDA and AMAT replay without model or market-data calls. Each replay report is byte-identical to its saved report.
 - The licensed transaction value previously quoted in the current tree is removed.
+- The six branches and tag `v0.3-checkpoint2` were rewritten and force-pushed on November 30, 2026. A fresh GitHub clone found zero reachable copies of the five removed raw/result files and zero licensed-value pattern hits on those branches and the tag.
 - Future live runs default to the LSEG closes reader and fail closed when LSEG is unavailable.
 - The retrospective timing of SUNE's worksheet configuration is disclosed and is not represented as pre-registration.
 - Devashish Batra supplied the human-drawn desk diagram on November 30, 2026, and it is embedded in `CHECKPOINT3_PROPOSAL.md`.
@@ -29,8 +31,8 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 
 1. **Step 1 — Pending:** Shivani's pull request #10 was reviewed and merged on November 29, 2026. Pull request #11 remains open with changes requested. It can be completed after the NVDA and AMAT run folders are reviewed, committed, and pushed, and Shivani updates her review with the required filing and numeric-control evidence.
 2. **Step 2 — Pending:** Jason was tagged in issue #7 with the CrewAI 1.15.45 installation, fresh AMAT and FDXF run, file-list, offline-replay, and pull-request requirements. Wait for his own evidence and contribution. The team must not fabricate it for him.
-3. Devashish must decide whether the instructor requires a Git-history rewrite. The rewrite would change commit hashes and require a coordinated force-push.
-4. The remediation is committed and pushed to `jason-crewai-run-20261130`. It is not merged into `main`. Jason's fresh-run evidence and any pull request still require review.
+3. **GitHub Support cleanup — Pending:** GitHub's internal refs for pull requests #8, #9, #10, and #11 still retain old history. Submit a Support request with the repository name, four affected pull requests, and first changed commit `6cc639ac0dba5468c6c819aa39201d1bf1a2675d`.
+4. The rewritten remediation is committed and pushed to `jason-crewai-run-20261130` at `ff901c0`. It is not merged into `main`. Jason's fresh-run evidence and any pull request still require review.
 5. Brightspace submission requires Devashish's explicit instruction after the contribution and review evidence are complete.
 
 No file should claim a final `10/10` grade. The repository can prove its controls and disclose its limits; only the instructor assigns the grade. The withdrawn November 21 audit remains available in Git history.

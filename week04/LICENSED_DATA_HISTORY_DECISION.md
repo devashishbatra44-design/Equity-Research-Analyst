@@ -1,6 +1,6 @@
 # Licensed and raw market-data history decision
 
-Checked: November 29, 2026.
+Checked: November 30, 2026.
 
 ## Current tree
 
@@ -8,19 +8,23 @@ The licensed transaction value previously quoted in `runs/seeker_20261119/eviden
 
 Raw licensed exports remain outside the repository and outside model prompts.
 
-## Git history
+## Git history rewrite
 
-Earlier public commits contain files that were later deleted from the current tree:
+Devashish authorized the history rewrite on November 30, 2026. The rewrite removed these items from all six branch histories and tag `v0.3-checkpoint2`:
 
-- a licensed-close reader result derived from a local provider export;
-- a raw FDXF Nasdaq response;
-- a raw WFCF Nasdaq response; and
-- a WFCF close list.
+- the licensed-close reader result derived from a local provider export;
+- the raw FDXF Nasdaq response;
+- the raw WFCF Nasdaq response;
+- the WFCF close list;
+- the saved official close-and-volume reader result; and
+- the Capital IQ line that quoted a licensed dollar value.
 
-Deleting files from the current tree does not remove them from Git history.
+The rewrite preserved the source-provenance line that names the external Capital IQ export. The licensed raw export remains outside Git.
 
-## Required human decision
+A fresh GitHub mirror clone found zero reachable copies of the five removed files and zero occurrences of the licensed-value pattern on every branch and tag. Git object verification passed. The full test suite from rewritten commit `ff901c0` passed: 194 tests in 82.37 seconds.
 
-A history rewrite would change commit hashes and require a coordinated force-push. It could invalidate permanent course links and collaborators' branches. It must not occur without explicit authorization from Devashish and a decision on whether the instructor requires removal from history.
+## Remaining GitHub cleanup
 
-Until that decision is made, this repository discloses the history limitation and does not claim that historical blobs were erased.
+GitHub still retains old history in internal pull-request refs for pull requests #8, #9, #10, and #11. These refs are not branches or tags, and contributors cannot force-push them. GitHub Support must remove or dereference those pull-request refs and cached views. The first changed commit reported by `git-filter-repo` is `6cc639ac0dba5468c6c819aa39201d1bf1a2675d`.
+
+Every collaborator must use a fresh clone. A merge or push from an old clone can restore removed history.
