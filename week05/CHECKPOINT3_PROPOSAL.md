@@ -63,12 +63,12 @@ Repository-contribution note: Jason supplied his seeker review in pull request [
 
 The saved FDXF run is `week05/runs/desk_FDXF_20261124_130000/`.
 
-Its verifier reports 52 checked claims, 0 wrong, 0 unsupported, 0 missing, and 1 correctly marked `Not in filings`.
+Its team-report verifier, `verifier_output_team_report.json`, reports 52 checked claims: 51 `Correct`, 1 `Not in filings`, and 0 `Wrong`, `Unsupported`, or missing.
 
 The partner-test reports are:
 
-- NVIDIA: `week05/runs/desk_NVDA_20261129_154402/report.md`. Its corrected verifier reports 69 checked claims, 0 wrong, 0 unsupported, 0 missing, and 0 not-in-filings marks.
-- Applied Materials: `week05/runs/desk_AMAT_20261129_151825/report.md`. Its verifier reports 88 checked claims, 0 wrong, 0 unsupported, 0 missing, and 0 not-in-filings marks.
+- NVIDIA: `week05/runs/desk_NVDA_20261129_154402/report.md`. Its team-report verifier, `verifier_output_team_report.json`, reports 69 checked claims, all `Correct`.
+- Applied Materials: `week05/runs/desk_AMAT_20261129_151825/report.md`. Its team-report verifier, `verifier_output_team_report.json`, reports 88 checked claims, all `Correct`.
 
 The partner-test three-column measurement is in `week05/THREE_COLUMN_MEASUREMENT_NVDA.md`. No measured NVIDIA row changed because no prepared, human-frozen NVIDIA investor worksheet was supplied. The joined run changed the workflow controls and packaging, not the measured answer.
 
