@@ -73,3 +73,9 @@ The partner-test reports are:
 The partner-test three-column measurement is in `week05/THREE_COLUMN_MEASUREMENT_NVDA.md`. No measured NVIDIA row changed because no prepared, human-frozen NVIDIA investor worksheet was supplied. The joined run changed the workflow controls and packaging, not the measured answer.
 
 The proposal is not ready for Brightspace until the correction disclosures are reviewed and Jason adds his own repository contribution.
+
+This is a learning exercise, not financial advice.
+
+AI assistance: OpenAI Codex, CrewAI, and Purdue GenAI Studio were used to build, test, and organize the desk and this proposal. I verified the sources myself; the judgments are mine.
+
+Any remaining errors are my own.
