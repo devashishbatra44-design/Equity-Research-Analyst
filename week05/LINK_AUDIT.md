@@ -2,6 +2,8 @@
 
 Checked: November 24, 2026
 
+Status correction, November 30: this file records the earlier reading/link audit. It does not prove technical acceptance. The independent replay failures and updated role contributions are recorded in `REPLAY_REMEDIATION_2026-11-30.md` and `TEAM_CONTRIBUTION_STATUS.md`.
+
 Scope: every Week 5 schedule link, every instruction page linked from those pages, and every required external reading linked from the Week 5 overview. Generic site navigation is recorded but is not treated as new Week 5 work.
 
 ## Course pages
@@ -12,7 +14,7 @@ Scope: every Week 5 schedule link, every instruction page linked from those page
 | [Week 5 overview](https://cinderzhang.github.io/FIN67110-Fall2026/week-05/index.html) | Pipeline, tool, and guard joins; one command; measurement; proposal; prework | `JOIN_AND_READINGS.md`, `THREE_COLUMN_MEASUREMENT.md`, and `CHECKPOINT3_PROPOSAL.md` |
 | [Lab 08](https://cinderzhang.github.io/FIN67110-Fall2026/week-05/lab-08-one-desk.html) | Fixed order, one folder, no duplicate fetch, timings, replay, non-spin branch, retained failures, and filing-first report | `equity_research_crewai.one_desk`, its tests, and `runs/desk_FDXF_20261124_130000/` |
 | [Lab 08 request](https://cinderzhang.github.io/FIN67110-Fall2026/week-05/requests.html#lab-08-one-desk) | ASD-STE100 version of the Lab 08 contract | The same command and test evidence |
-| [Lab 09](https://cinderzhang.github.io/FIN67110-Fall2026/week-05/lab-09-prove-it-together.html) | Two partner-chosen names, one build-out name, spot-check, measurement, proposal, live report, and README update | Technical work is complete. Partner choices remain human-only in `PARTNER_TEST_INPUT.md`. |
+| [Lab 09](https://cinderzhang.github.io/FIN67110-Fall2026/week-05/lab-09-prove-it-together.html) | Two partner-chosen names, one build-out name, spot-check, measurement, proposal, live report, and README update | Group 7 choices are recorded in `PARTNER_TEST_INPUT.md`; valid replacement runs, measurement and independent acceptance remain pending. |
 | [Project](https://cinderzhang.github.io/FIN67110-Fall2026/project.html) | One command behind the product, diagram, decision log, and live-record rule | Command, proposal draft, measurement, and live records |
 | [Audit checklist](https://cinderzhang.github.io/FIN67110-Fall2026/reference/audit-checklist.html) | Eleven fixed filing claims and the correct/wrong/unsupported/missing/not-in-filings marks | `runs/desk_FDXF_20261124_130000/team_report.md` |
 | [Working together](https://cinderzhang.github.io/FIN67110-Fall2026/reference/working-together.html) | Issues, branches, pull requests, and genuine teammate work | Week 4 issues and pending collaborator invitations |

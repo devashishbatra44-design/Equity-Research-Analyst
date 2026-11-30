@@ -1,12 +1,12 @@
 # Step 8 README audit
 
-Status: Complete locally.
+Status: README changes are committed and pushed on the handoff branch. Fresh-run acceptance and final merge remain pending.
 
 The root `README.md` states the owned feature near the top of the file.
 
 The next line states the join in one sentence:
 
-> The worksheet uses the pipeline join because saved files are deterministic and replayable; the team verifier guards the team report, the numeric hook guards the worksheet, and code writes the final report only after both pass.
+> The fixed team saves `verified_report.md` and the full worksheet reads that saved run through a pipeline join; the persona step is a code call; and the hook checks the screen, required persona output, team report, worksheet, and final `report.md` before success.
 
 The Week 5 README repeats the join line and links these records:
 
@@ -16,4 +16,4 @@ The Week 5 README repeats the join line and links these records:
 - The SUNE live report and Step 7 audit.
 - The Checkpoint 3 proposal draft.
 
-The README changes remain local. They have not been committed or pushed.
+The historical reports linked by the README are retained as evidence. They are not accepted replacement runs. The independent audit found failures, recorded in [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md).

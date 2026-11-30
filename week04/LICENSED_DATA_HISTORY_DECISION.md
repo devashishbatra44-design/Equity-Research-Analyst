@@ -28,3 +28,7 @@ A fresh GitHub mirror clone found zero reachable copies of the five removed file
 GitHub still retains old history in internal pull-request refs for pull requests #8, #9, #10, and #11. Jason later opened pull request #12 from an old fork branch based on the pre-rewrite history, so pull request #12 and that fork branch also require cleanup. Contributors cannot force-push GitHub's internal pull-request refs. GitHub Support must remove or dereference the affected pull-request refs and cached views. Jason must replace or remove the old fork branch. The first changed commit reported by `git-filter-repo` is `6cc639ac0dba5468c6c819aa39201d1bf1a2675d`.
 
 Every collaborator must use a fresh clone. A merge or push from an old clone can restore removed history.
+
+## Support request preparation
+
+A draft is saved locally in `Downloads/GitHub_History_Cleanup_Request_Draft.txt`. It has not been submitted. Confirm the old fork cleanup before requesting final server-side cleanup. GitHub decides whether the licensed-data exposure qualifies: its policy excludes non-sensitive data from Support removal. See [GitHub's current removal policy](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository). Do not record Support cleanup as complete until GitHub confirms the outcome.

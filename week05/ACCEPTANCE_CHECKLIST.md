@@ -1,0 +1,64 @@
+# Week 5 acceptance checklist
+
+Updated: November 30, 2026. This is a checklist, not a completion certificate.
+
+Checkpoint 3 submission was reported complete by Devashish. The submitted file and immutable commit do not update when this branch changes.
+
+## Work we can complete independently
+
+- [x] Correct the replay coordinator and preserve frozen run inputs; code commit `daf477a`.
+- [x] Test the controls offline: 236 full-suite tests under installed CrewAI 1.9.3, plus 23 final targeted tests. The numeric hook passes.
+- [x] Withdraw unsupported historical replay-success claims.
+- [x] Record Shivani's updated review and Jeenay's completed negative audit accurately.
+- [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.
+- [x] Name canonical `verified_report.md`, `verifier_output.json` and final `report.md` consistently in the current join instructions.
+- [x] Prepare the GitHub Support request draft in Devashish's Downloads. Eligibility and submission remain unresolved.
+- [ ] Implement and test the CLI `screen` route. The current CLI treats `screen` as a ticker; writing a per-ticker screen file does not satisfy this route.
+- [ ] Verify that the browser page invokes the joined command and displays its final report. Existing Week 3 UI evidence alone is insufficient.
+- [ ] Review the proposed merge against rewritten `main` and resolve conflicts without importing old history.
+
+## Fresh-run acceptance
+
+Record the exact commit, OS, Python and installed CrewAI version with every result. Do not copy the local test count as someone else's result.
+
+| Evidence | NVDA: partner choice | AMAT: partner choice | FDXF: spin regression |
+|---|---|---|---|
+| Fresh one-command run on CrewAI 1.15.45 | Pending | Pending | Pending |
+| Run-local approved persona and frozen configuration saved before execution | Pending | Pending | Pending |
+| Full worksheet with nonzero checked numeric claims | Pending | Pending | Pending |
+| Ownership audit and one valid bounded persona output | Pending | Pending | Pending |
+| Canonical verifier record and report have no failing marks | Pending | Pending | Pending |
+| LSEG input, or explicit unavailable price-dependent results | Pending | Pending | Pending |
+| Filing-first final report and saved hook checks | Pending | Pending | Pending |
+| Complete run file list; writer and reader mapped to file contract | Pending | Pending | Pending |
+| Network-off replay has an identical final report | Pending | Pending | Pending |
+| Changed final-report copy refused by line; original unchanged | Pending | Pending | Pending |
+
+Use `ONE_DESK_FILE_CONTRACT.md` for required files. Compare the full relative file lists, including nested evidence files. Explain every extra file. Do not assume matching top-level file counts prove the contract.
+
+The historical NVDA/AMAT runs have incomplete worksheets. NVDA, FDXF and SUNE also have failing canonical verifier evidence. A stronger refusal is a control fix; it does not turn those old records into valid completed runs. Preserve their provenance. See `REPLAY_REMEDIATION_2026-11-30.md`.
+
+## Independent reviews and integration
+
+- [ ] Jason supplies his clean contribution and replacement PR; PR #12's old history must not merge.
+- [ ] Shivani updates PR #11 against the replacement evidence and records filing spot-checks, actual numeric coverage and seeded-error refusal results.
+- [ ] Jeenay independently repeats NVDA/AMAT offline replay from a clean clone of the exact evidence commit. FDXF is the additional regression case.
+- [ ] Rebuild the thirteen-row partner measurement: eleven core claims, the view and the deciding number. Source every marked difference.
+- [ ] Manually compare the human diagram with actual run-folder files one to one. Any new hand-drawn correction belongs to Devashish.
+- [ ] Review approved contributions and merge the final integration into `main`.
+- [ ] Run final merged-state checks and update audit records with the actual environment and result.
+- [ ] Close only genuinely completed issues and verify permanent links.
+
+## Other unresolved records
+
+- [ ] Git history: coordinate removal/replacement of the old fork branch, then request GitHub's eligibility review for retained PR refs/cache cleanup. Preparing a draft does not complete cleanup.
+- [ ] Costco prework: obtain the licensed WRDS/CRSP results for the eight prior releases, calculate the median absolute reaction, and have Devashish recompute one row by hand. Keep raw licensed inputs outside Git.
+- [ ] Historical market-data deviation: retain the disclosed Nasdaq provenance. Any replacement LSEG calculation needs its real new date and source. It cannot establish a retroactive timely LSEG run.
+- [ ] Historical SUNE configuration timing: retain the post-run disclosure. A new approved configuration applies only to a new run.
+- [ ] Step 10 remains undefined and pending. Do not claim completion until its original scope is identified.
+
+This is a learning exercise, not financial advice.
+
+AI assistance: OpenAI Codex. I verified the sources myself; the judgments are mine.
+
+Any remaining errors are my own.

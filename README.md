@@ -18,7 +18,7 @@ SEC filings remain authoritative for every audited claim.
 
 Owned feature: We own a pre-registered spinoff factor-validation check that freezes F1-F3 before the test return and reports every comparison and missing observation.
 
-Join line: The fixed team saves the verified report and the worksheet reads that saved run through a pipeline join; the analyst's persona step is a code call; and the hook checks the screen, persona output when produced, team report, worksheet, and final report before success.
+Join line: The fixed team saves `verified_report.md` and the full worksheet reads that saved run through a pipeline join; the persona step is a code call; and the hook checks the screen, required persona output, team report, worksheet, and final `report.md` before success.
 
 ## Local setup and verification
 
@@ -28,9 +28,13 @@ Run these commands from this repository. Activating this repository's environmen
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r week02/requirements.txt
+python -m pip install -e equity_research_crewai
+python -c "from importlib.metadata import version; print('CrewAI:', version('crewai'))"
 PYTHONPATH=.:week01 python -m pytest -q
 python -m pip check
 ```
+
+Both dependency files require CrewAI 1.15.45. Report the installed version with every validation result. The Intel Mac's existing environment remains at 1.9.3; its passing tests do not prove 1.15.45 compatibility. See the [Week 5 corrective audit](week05/REPLAY_REMEDIATION_2026-11-30.md) for current acceptance limits.
 
 Run the Week 1 environment check with:
 

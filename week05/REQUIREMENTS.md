@@ -17,7 +17,7 @@ Current acceptance status: incomplete. The independent clean-clone audit superse
 | D07 | Stop on failure and retain the folder. | Complete | Automated hook-failure test |
 | D08 | Name every filing read on the first report line. | Complete | `runs/desk_FDXF_20261124_130000/report.md` |
 | D09 | Run the Lab 07 worksheet name. | Complete | FDXF joined run |
-| D10 | Run a name from the saved screen. | Complete | FDXF is in the saved seeker registry |
+| D10 | Run a name from the saved screen. | Routing implementation and proof required | Registry membership alone is insufficient. The current CLI does not route the word `screen` to a saved seeker pick; it treats it as a ticker. |
 | D11 | Replay with no network and produce the same report. | Failed on historical evidence; code regression tests pass | Independent replay refused FDXF and SUNE; fresh valid runs and independent confirmation remain required |
 | D12 | Change one worksheet amount by one and refuse completion by claim and line. | Complete | `test_numeric_error_by_one_is_refused_with_claim_and_line` |
 | D13 | Print stable order. | Complete | `test_joined_desk_uses_fixed_order_one_folder_and_filing_first_line` |
@@ -29,14 +29,14 @@ Current acceptance status: incomplete. The independent clean-clone audit superse
 |---|---|---|---|
 | P01 | Another team chooses two U.S. companies that reported in the prior 30 days. | Complete | Group 7 chose NVIDIA and Applied Materials; both reporting 8-K filings are recorded in `PARTNER_TEST_INPUT.md` |
 | P02 | At least one choice is from the Week 4 build-out set. | Complete | NVIDIA appears in the course's Week 4 AI build-out starting set |
-| P03 | Run both choices with one command. | Historical runs complete; fresh regression runs pending | The November 29 NVDA and AMAT runs exist. Jason was asked in issue #7 to run fresh AMAT and FDXF desks on CrewAI 1.15.45 without prepared or `_corrected` inputs. |
-| P04 | Keep two folders and two reports. | Historical evidence complete; fresh evidence pending | Existing NVDA and AMAT reports are saved. Jason must return the two fresh joined-run folders and file lists. |
+| P03 | Run both choices with one command. | Incomplete historical runs; replacements required | Replace NVDA and AMAT partner runs. FDXF is the additional spinoff regression run. Use CrewAI 1.15.45 and report the exact commit and commands. |
+| P04 | Keep two folders and two reports. | Historical folders retained; accepted replacements pending | The old folders exist but fail acceptance. Supply complete replacement NVDA/AMAT folders and reports, plus FDXF regression evidence. |
 | P05 | Spot-check the first filing line. | Complete | NVDA lists 10-K `0001045810-26-000021`, 10-Q `0001045810-26-000075`, and 8-K `0001045810-26-000088`; AMAT lists 10-K `0001628280-25-056742`, 10-Q `0001628280-26-058235`, and 8-K `0001628280-26-073360` |
 | P06 | Complete the three-column measurement. | Historical table exists; full remeasurement required | Historical NVDA worksheet has no numeric claims; measure a complete replacement workflow against the filing |
 | P06A | Replay both partner runs without network or model calls. | Failed independent check | Jeenay found NVDA refused and AMAT changed; repeat on complete replacement NVDA and AMAT runs |
 | P07 | Finish the Checkpoint 3 proposal. | Diagram complete; team evidence pending | The human-drawn diagram is embedded in `CHECKPOINT3_PROPOSAL.md`; obtain Jason's own repository contribution; Jeenay, Jason, and Shivani have confirmed roles. |
 | P08 | Save a Week 5 live report in the live folder. | Complete and pushed within 24 hours | `STEP7_LIVE_REPORT_AUDIT.md`; rewritten SUNE commit `92e0adc31145b54f1705f4501e2039ce5a5e3efd` reached `origin/main` 23 hours, 1 minute, and 42 seconds after EDGAR acceptance |
-| P09 | Update the README with the join and owned thing. | Complete on the handoff branch | Root README places the join directly below the owned feature; remediation commit `190f715` is on `jason-crewai-run-20261130`. |
+| P09 | Update the README with the join and owned thing. | Present on the handoff branch; final merge pending | Root README places the join directly below the owned feature and names canonical `verified_report.md`; see `STEP8_README_AUDIT.md`. |
 
 ## Pre-session work
 

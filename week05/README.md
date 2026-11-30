@@ -33,6 +33,7 @@ The fresh path uses the fixed CrewAI Flow. It needs the existing SEC and model c
 See [the file contract](ONE_DESK_FILE_CONTRACT.md) for each kept file's writer and reader.
 
 - [Requirement trace](REQUIREMENTS.md)
+- [Remaining acceptance checklist](ACCEPTANCE_CHECKLIST.md)
 - [Full link audit](LINK_AUDIT.md)
 - [Join and reading note](JOIN_AND_READINGS.md)
 - [FDXF three-column measurement](THREE_COLUMN_MEASUREMENT.md)
