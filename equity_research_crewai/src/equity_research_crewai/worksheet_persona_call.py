@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from pathlib import Path
 
 from .main import run_role
@@ -89,6 +90,17 @@ def run_persona(run: Path) -> Path:
     )
     if not output.strip():
         raise RuntimeError("The Investor Persona returned no output.")
+    headings = re.findall(r"(?m)^#{1,6}\s+(.+?)\s*$", output)
+    expected = [
+        "Why the security may be cheap",
+        "Why the security may not be cheap",
+        "What would change my view",
+    ]
+    if headings != expected:
+        raise RuntimeError("The Investor Persona must return the three required headings in order.")
+    bounded = re.sub(r"\b[FC]\d+\b|\bForm\s+4(?:/A)?\b|\b(?:10-[KQ]|8-K)\b", "", output, flags=re.I)
+    if re.search(r"(?<!\w)[+-]?\d", bounded):
+        raise RuntimeError("The Investor Persona repeated or calculated a number; use supplied evidence IDs only.")
     path = run / "persona_output.md"
     path.write_text(output.strip() + "\n", encoding="utf-8")
     return path

@@ -8,6 +8,7 @@ work to the existing fixed CrewAI Flow, then returns to this coordinator.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -309,26 +310,34 @@ def _team_hook_errors(run: Path, team_report: str) -> list[str]:
             "team verifier reports "
             f"wrong={summary.group(1)}, unsupported={summary.group(2)}, missing={summary.group(3)}"
         ]
-    if summary:
-        return []
     verifier_output = run / "verifier_output.json"
     if verifier_output.exists():
         payload = _load_json(verifier_output)
-        marks = payload.get("marks") or payload.get("assessments") or []
+        marks = payload.get("code_marks") or payload.get("marks") or payload.get("assessments") or []
         if isinstance(marks, list):
             bad = [item for item in marks if isinstance(item, dict) and item.get("mark") not in {"Correct", "Not in filings"}]
-            return [f"team verifier contains {len(bad)} non-passing marks"] if bad else []
+            if bad:
+                return [f"team verifier contains {len(bad)} non-passing marks"]
+            if marks or summary:
+                return []
+    if summary:
+        return []
     return ["team verifier result was not found in the prepared run"]
 
 
 def _extract_view(worksheet: str) -> tuple[str, str]:
-    judgment = re.search(r"(?:Judgment|Release view):\s*([^\.\n]+)", worksheet, flags=re.I)
-    deciding = re.search(r"(?:deciding (?:number|gap)):\s*([^\.\n]+)", worksheet, flags=re.I)
+    # Prefer the code's view over the qualitative Judgment paragraph.
+    judgment = re.search(r"^(?:Release view|View):\s*([^\n]+)", worksheet, flags=re.I | re.M)
+    if not judgment:
+        judgment = re.search(r"^Judgment:\s*([^\n]+)", worksheet, flags=re.I | re.M)
+    deciding = re.search(r"(?:deciding (?:number|gap)):\s*([^\n]+)", worksheet, flags=re.I)
     if not deciding:
         deciding = re.search(r"The low value[^\n]+", worksheet, flags=re.I)
+    if not deciding:
+        deciding = re.search(r"^Low value:\s*([^\n]+)", worksheet, flags=re.I | re.M)
     return (
-        judgment.group(1).strip() if judgment else "not computed",
-        (deciding.group(1) if deciding.lastindex else deciding.group(0)).strip()
+        judgment.group(1).strip().rstrip(".") if judgment else "not computed",
+        (deciding.group(1) if deciding.lastindex else deciding.group(0)).strip().rstrip(".")
         if deciding
         else "not computed",
     )
@@ -366,6 +375,11 @@ def _source_run_from_manifest(run: Path, field: str = "source_run") -> Path | No
     return source if source.is_absolute() else REPOSITORY_ROOT / source
 
 
+def _source_reference(source: Path) -> str:
+    resolved = source.resolve()
+    return str(resolved.relative_to(REPOSITORY_ROOT)) if resolved.is_relative_to(REPOSITORY_ROOT) else str(source)
+
+
 def verify_saved_outputs(
     run: Path,
     *,
@@ -384,6 +398,13 @@ def verify_saved_outputs(
 
     persona_candidate = persona_path or run / "persona_output.md"
     if persona_candidate.exists():
+        manifest_path = run / "one_desk_manifest.json"
+        expected_digest = (
+            _load_json(manifest_path).get("output_sha256", {}).get("persona_output.md")
+            if manifest_path.exists() else None
+        )
+        if expected_digest and hashlib.sha256(persona_candidate.read_bytes()).hexdigest() != expected_digest:
+            errors.append("persona_output.md: output differs from its saved SHA-256")
         original_run = (
             source_run
             or _source_run_from_manifest(run, "worksheet_run")
@@ -434,10 +455,14 @@ def run_prepared_desk(
     output_root: Path = DEFAULT_RUNS_ROOT,
     registry_path: Path = DEFAULT_REGISTRY,
     stamp: str | None = None,
+    replay: bool = False,
+    rebuild_worksheet: bool = False,
 ) -> DeskResult:
     clean_ticker = ticker.strip().upper()
     if not clean_ticker:
         raise ValueError("Ticker is required.")
+    if replay and (worksheet_run is not None or rebuild_worksheet):
+        raise ValueError("Offline replay cannot rebuild a worksheet or replace its saved inputs.")
     stamp = stamp or datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
     run = output_root / f"desk_{clean_ticker}_{stamp}"
     if run.exists():
@@ -453,8 +478,18 @@ def run_prepared_desk(
         )
 
     try:
-        _copy_run(source_run, run)
-        _remove_duplicate_outputs(run)
+        if replay:
+            shutil.copytree(source_run, run, dirs_exist_ok=True)
+            saved_manifest = _load_json(source_run / "one_desk_manifest.json") if (source_run / "one_desk_manifest.json").exists() else {}
+            for name in ("verified_report.md", "worksheet.md", "persona_output.md"):
+                digest = saved_manifest.get("output_sha256", {}).get(name)
+                if digest and hashlib.sha256((run / name).read_bytes()).hexdigest() != digest:
+                    raise ValueError(f"{name}: output differs from its saved SHA-256; replay refused")
+        else:
+            _copy_run(source_run, run)
+            _remove_duplicate_outputs(run)
+        # A new attempt must not inherit a previous attempt's failure marker.
+        (run / "one_desk_failure.json").unlink(missing_ok=True)
         if (source_run / "one_desk_manifest.json").exists():
             for stale_name in (
                 "hook_result.json",
@@ -465,10 +500,15 @@ def run_prepared_desk(
                 (run / stale_name).unlink(missing_ok=True)
         if worksheet_run and worksheet_run.resolve() != source_run.resolve():
             _copy_worksheet_run(worksheet_run, run)
-        copy_human_inputs(run)
+        if not replay:
+            copy_human_inputs(run)
 
-        status = _run_part("screen", lambda: _write_screen(run, clean_ticker, registry_path), timings)
-        _run_part("pick", lambda: _write_pick(run, clean_ticker, status), timings)
+        status = _run_part(
+            "screen",
+            lambda: _load_json(run / "screen.json") if replay else _write_screen(run, clean_ticker, registry_path),
+            timings,
+        )
+        _run_part("pick", lambda: None if replay else _write_pick(run, clean_ticker, status), timings)
 
         source_report_path = _report_candidate(source_run)
         team_report_holder: dict[str, str] = {}
@@ -480,14 +520,21 @@ def run_prepared_desk(
 
         _run_part("team", prepare_team, timings)
         team_report = team_report_holder["text"]
+        worksheet_built = False
 
         def prepare_worksheet() -> None:
-            if worksheet_run and (worksheet_run / "worksheet.md").exists() and (worksheet_run / "worksheet.json").exists():
+            nonlocal worksheet_built
+            if replay:
+                if not all((run / name).exists() for name in ("worksheet.md", "worksheet.json")):
+                    raise ValueError("Offline replay requires the saved worksheet.md and worksheet.json; it cannot fetch evidence or call the persona.")
                 return
-            if (source_run / "worksheet.md").exists() and (source_run / "worksheet.json").exists():
+            if not rebuild_worksheet and worksheet_run and (worksheet_run / "worksheet.md").exists() and (worksheet_run / "worksheet.json").exists():
+                return
+            if not rebuild_worksheet and (source_run / "worksheet.md").exists() and (source_run / "worksheet.json").exists():
                 return
             try:
                 build_full_worksheet(run, clean_ticker, status)
+                worksheet_built = True
             except Exception as exc:
                 if "persona" in str(exc).casefold() or (run / "model_input.md").exists():
                     raise RuntimeError(f"Persona part failed: {type(exc).__name__}: {exc}") from exc
@@ -498,8 +545,20 @@ def run_prepared_desk(
         def run_hooks() -> None:
             numeric = verify_file(run / "worksheet.json")
             team_errors = _team_hook_errors(run, team_report)
-            output_result = verify_saved_outputs(run, source_run=worksheet_run or source_run)
+            output_result = verify_saved_outputs(run, source_run=run if worksheet_built else worksheet_run or source_run)
             errors = list(numeric.errors) + team_errors + list(output_result.errors)
+            if (run / "facts.json").exists():
+                claims = _load_json(run / "worksheet.json").get("numeric_claims", [])
+                if not claims:
+                    errors.append("worksheet.json: no numeric claims; rebuild the full worksheet before claiming a completed desk run")
+                required = (
+                    "registry.json", "HUMAN_INVESTOR_PERSONA.md", "HUMAN_WORKSHEET_CONFIG.md",
+                    "frozen_numeric_config.json", "ownership_audit.json", "market_summary.json",
+                    "worksheet_calculations.json", "model_input.md", "persona_output.md",
+                )
+                missing = [name for name in required if not (run / name).is_file()]
+                if missing:
+                    errors.append("Full worksheet inputs or outputs missing: " + ", ".join(missing))
             hook_checks["screen.md"] = "pass" if not any("screen.md" in error for error in output_result.errors) else "refused"
             hook_checks["persona_output.md"] = (
                 "pass" if (run / "persona_output.md").exists() and not any("persona_output.md" in error for error in output_result.errors)
@@ -517,6 +576,17 @@ def run_prepared_desk(
         def write_report() -> Path:
             path = run / "report.md"
             expected = _build_report_text(run, clean_ticker, team_report)
+            if replay and (source_run / "one_desk_manifest.json").exists():
+                saved = source_run / "report.md"
+                consistency = compare_text(saved, expected, "saved report.md")
+                if not consistency.ok:
+                    hook_checks["report.md"] = "refused"
+                    write_hook_record(list(consistency.errors))
+                    raise RuntimeError("Saved report is inconsistent with its saved parts: " + "; ".join(consistency.errors))
+                if saved.read_bytes() != expected.encode("utf-8"):
+                    hook_checks["report.md"] = "refused"
+                    write_hook_record(["saved report.md: bytes differ from deterministic assembly"])
+                    raise RuntimeError("Saved report is inconsistent with its saved parts: report bytes differ")
             path.write_text(expected, encoding="utf-8")
             report_result = compare_text(path, expected, "report.md")
             hook_checks["report.md"] = "pass" if report_result.ok else "refused"
@@ -534,10 +604,15 @@ def run_prepared_desk(
             "one_run_folder": True,
             "saved_filings_reused": True,
             "new_fetches": 0,
-            "source_run": str(source_run),
-            "worksheet_run": str(worksheet_run or source_run),
+            "source_run": _source_reference(source_run),
+            "worksheet_run": _source_reference(worksheet_run or source_run),
             "final_report": "report.md",
             "verified_team_report": "verified_report.md",
+            "output_sha256": {
+                name: hashlib.sha256((run / name).read_bytes()).hexdigest()
+                for name in ("report.md", "verified_report.md", "worksheet.md", "persona_output.md")
+                if (run / name).is_file()
+            },
         }
         (run / "one_desk_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
         return DeskResult(run, report_path, PART_ORDER, timings)
@@ -574,11 +649,14 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--output-root", type=Path, default=DEFAULT_RUNS_ROOT)
     parser.add_argument("--registry", type=Path, default=DEFAULT_REGISTRY)
     parser.add_argument("--stamp", help="Deterministic output-folder suffix for tests")
+    parser.add_argument("--rebuild-worksheet", action="store_true", help="Build a new full worksheet from saved team evidence; may fetch ownership evidence and call the persona")
     return parser
 
 
 def main() -> None:
     args = build_parser().parse_args()
+    if args.replay and (args.rebuild_worksheet or args.worksheet_run):
+        raise SystemExit("--replay cannot rebuild a worksheet or replace its saved inputs.")
     source = args.replay or args.source_run
     fresh_source: Path | None = None
     ticker = str(args.ticker or (_ticker_from_run(source) if source else "")).upper()
@@ -594,6 +672,8 @@ def main() -> None:
         output_root=args.output_root,
         registry_path=args.registry,
         stamp=args.stamp,
+        replay=args.replay is not None,
+        rebuild_worksheet=args.rebuild_worksheet,
     )
     if fresh_source is not None:
         allowed_roots = (

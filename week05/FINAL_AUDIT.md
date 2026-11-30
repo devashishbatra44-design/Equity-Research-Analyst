@@ -2,7 +2,7 @@
 
 Audit date: November 30, 2026.
 
-Status: **PASS for the local deterministic controls listed below.** This status is not a course-grade prediction and is not a claim that human-only or GitHub actions are complete.
+Status: **NOT COMPLETE.** The independent clean-clone replay failed. Local coordinator fixes are in progress. Historical claims below are superseded where they conflict with [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md). This is not a course-grade prediction.
 
 This audit supersedes the November 21 pre-push audit retained in Git history. Later review found report-provenance, verifier, licensing, replay, and portability defects. The earlier perfect-score claim is withdrawn.
 
@@ -16,11 +16,11 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 - WFCF provenance: `PASS WITH CORRECTION`; the raw model reconstruction and correction hashes are preserved.
 - SUNE provenance: `PASS WITH CORRECTION`; the raw model reconstruction and correction hashes are preserved.
 - WFCF verifier: 82 claims; 81 `Correct`, 1 `Not in filings`, 0 `Wrong`, 0 `Unsupported`, and 0 `Missing`.
-- SUNE verifier: 32 claims; all 32 `Correct`.
+- SUNE alternate correction verifier: 32 claims; all 32 `Correct`. This does not validate canonical `desk_SUNE_20261124_140000/verifier_output.json`, which contains 20 non-passing marks and now blocks the joined desk.
 - SUNE claims 3–6 accept supported negative values, and claims 9–11 are checked.
 - SUNE fiscal-year debt-to-equity is 0.2729x for the year ended December 31, 2025. It uses 6,643,856 USD of inclusive `us-gaap:LongTermDebt` divided by 24,345,006 USD of stockholders' equity from Form 10-K accession `0000022701-26-000003`.
 - The SUNE live report ends with the three required disclosure lines.
-- NVDA and AMAT replay without model or market-data calls. Each replay report is byte-identical to its saved report.
+- Withdrawn: the claim that saved NVDA and AMAT reports replay byte-identically. Jeenay found NVDA refused and AMAT changed. Both historical partner worksheets contain zero numeric claims. Fresh complete runs and independent replay are required.
 - The licensed transaction value previously quoted in the current tree is removed.
 - The six branches and tag `v0.3-checkpoint2` were rewritten and force-pushed on November 30, 2026. A fresh GitHub clone found zero reachable copies of the five removed raw/result files and zero licensed-value pattern hits on those branches and the tag.
 - Future live runs default to the LSEG closes reader and fail closed when LSEG is unavailable.
@@ -33,6 +33,17 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 2. **Step 2 — Pending:** Jason opened pull request #12 with his independent review, but the branch retains pre-rewrite ancestry and has changes requested. He must recreate the review from rewritten `main`. He must also supply the CrewAI 1.15.45 installation, fresh AMAT and FDXF runs, file lists, offline replays, and current 194-test result. The team must not fabricate this evidence for him.
 3. **GitHub Support and fork cleanup — Pending:** GitHub's internal refs for pull requests #8, #9, #10, #11, and #12 retain old history. Submit a Support request with the repository name, the five affected pull requests, and first changed commit `6cc639ac0dba5468c6c819aa39201d1bf1a2675d`. Jason must also replace or remove the old fork branch used by pull request #12.
 4. The rewritten remediation and submission-link repairs are committed and pushed to `jason-crewai-run-20261130`. The branch is not merged into `main`. Jason's fresh-run evidence and replacement pull request still require review.
-5. Brightspace submission requires Devashish's explicit instruction after the contribution and review evidence are complete.
+5. Devashish reported that he submitted the Checkpoint 3 Markdown page. The immutable submitted version remains unchanged. Fresh-run and review work is still pending.
 
 No file should claim a final `10/10` grade. The repository can prove its controls and disclose its limits; only the instructor assigns the grade. The withdrawn November 21 audit remains available in Git history.
+
+## November 30 replay remediation verification
+
+- Final full suite with the macOS kernel network sandbox: **236 passed in 101.11 seconds** under CrewAI 1.9.3. Command: `sandbox-exec -p '(version 1)(allow default)(deny network*)' .venv/bin/python -m pytest -q -p no:cacheprovider`.
+- After the final source-path helper and replay argument check, the targeted coordinator, full-worksheet and replay suite passed **23 tests in 4.97 seconds**. The numeric hook remained silent with exit code 0.
+- The expanded full suite passed 235 tests in 133.28 seconds under the installed CrewAI 1.9.3 environment before the final persona-response regression was added.
+- The targeted coordinator, full-worksheet and replay regression suite then passed 23 tests in 7.83 seconds, including the persona-response regression.
+- The portable numeric hook returned exit code 0.
+- All four historical desk source folders were unchanged by the local reproduction and network-blocked replay checks.
+- Preserving each original frozen configuration fixes the FDXF and SUNE worksheet numeric refusals. It does not fix their failing team-verifier records.
+- A real AMAT rebuild reached the persona call after saving ownership evidence. Its first attempt failed at the model endpoint. Fresh completed real runs and CrewAI 1.15.45 validation remain required.

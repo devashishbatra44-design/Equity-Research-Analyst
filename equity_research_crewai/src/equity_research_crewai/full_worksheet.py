@@ -88,21 +88,30 @@ def _share_line(path: Path) -> tuple[int, str, Decimal]:
 
 
 def copy_human_inputs(run: Path) -> None:
-    shutil.copy2(HUMAN_PERSONA, run / HUMAN_PERSONA.name)
-    shutil.copy2(HUMAN_CONFIG, run / HUMAN_CONFIG.name)
-    freeze_numeric_config(run / HUMAN_CONFIG.name, run / "frozen_numeric_config.json")
+    # A saved run owns its approved inputs. Replaying it must never replace them
+    # with the current global rules (which can describe a different valuation).
+    for source in (HUMAN_PERSONA, HUMAN_CONFIG):
+        if not (run / source.name).exists():
+            shutil.copy2(source, run / source.name)
+    frozen = run / "frozen_numeric_config.json"
+    if not frozen.exists():
+        freeze_numeric_config(run / HUMAN_CONFIG.name, frozen)
 
 
 def _write_market_summary(run: Path, ticker: str, through_date: date) -> dict[str, Any]:
     path = run / "market_summary.json"
     if path.exists():
-        return _load(path)
+        saved = _load(path)
+        if not str(saved.get("source", "")).startswith("LSEG"):
+            raise ValueError("Saved market summary is not from LSEG. Retain the historical run and create a new run with LSEG or unavailable price inputs.")
+        return saved
     load_dotenv(REPOSITORY_ROOT / ".env", override=False)
     start_date = through_date - timedelta(days=45)
     result = official_daily_closes(ticker, start_date, through_date, provider="lseg")
     if result.status == "available":
         payload = build_market_summary(result)
     else:
+        print("LSEG close unavailable: price, median daily dollar volume, view, and conviction are not computed.", flush=True)
         payload = {
             "status": "not available",
             "source": "LSEG",
@@ -355,10 +364,13 @@ def build_full_worksheet(
             },
         )
     purchases = ownership.get("officer_or_director_code_p_purchases", [])
-    add(
-        "Form 4 purchases: qualifying officer or director transaction-code P purchases were "
-        + ("found; see ownership_audit.json." if purchases else "not found in the audited period.")
-    )
+    if not ownership.get("complete"):
+        add("Form 4 purchases: not known because the ownership audit is incomplete; see ownership_audit.json.")
+    else:
+        add(
+            "Form 4 purchases: qualifying officer or director transaction-code P purchases were "
+            + ("found; see ownership_audit.json." if purchases else "not found in the audited period.")
+        )
     if median_volume is None:
         add("Median daily dollar volume: not computed because no complete LSEG close-and-volume series is present.")
     else:
@@ -377,6 +389,8 @@ def build_full_worksheet(
     add(f"View: {view}.")
     add(f"Conviction: {conviction}.")
     missing = []
+    if not ownership.get("complete"):
+        missing.append("complete Form 4 purchase audit")
     if price is None:
         missing.append("official LSEG close")
     if median_volume is None:

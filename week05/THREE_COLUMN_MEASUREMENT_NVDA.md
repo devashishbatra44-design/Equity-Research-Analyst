@@ -1,5 +1,7 @@
 # Week 5 three-column measurement — NVIDIA
 
+**Historical comparison; acceptance pending.** The independent November 30 audit found that this run's worksheet has zero numeric claims and its canonical team verifier has failing marks. This table must be regenerated from a complete replacement run. The earlier zero-error conclusion below is superseded by [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md).
+
 Company: NVIDIA Corporation (`NVDA`)
 
 Run: `runs/desk_NVDA_20261129_154402/`

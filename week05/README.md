@@ -4,6 +4,8 @@ Instructor update: Checkpoint 3 is due November 30, 2026. The announcement does 
 
 ## Joined desk
 
+Current acceptance status: incomplete. Independent replay found invalid historical runs and zero-claim partner worksheets. See [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md). The code now refuses those incomplete inputs; fresh company runs and independent review remain required.
+
 The join line is: The fixed team saves `verified_report.md`; the worksheet reads that saved run through a pipeline join; the analyst's persona step is a code call; and the hook checks `screen.md`, `persona_output.md`, `verified_report.md`, `worksheet.json`, and the final `report.md` before success.
 
 Run the saved FDXF proof:
@@ -21,6 +23,8 @@ PYTHONPATH=equity_research_crewai/src .venv/bin/python -m equity_research_crewai
 ```
 
 The fresh path uses the fixed CrewAI Flow. It needs the existing SEC and model configuration. It also needs either `LSEG_CLOSES_EXPORT` pointing to a licensed export outside the repository or an active LSEG Workspace desktop session. If neither source is present, price, median daily dollar volume, view, and conviction print `not computed`. The desk does not use a public price source as a fallback.
+
+`--replay SAVED_RUN` uses only the saved run's screen, pick, human inputs, configuration, worksheet, and persona output. It cannot fill in missing evidence or call the model. Incomplete historical runs are refused. A new worksheet can be built explicitly with `--source-run SAVED_TEAM_RUN --rebuild-worksheet`; this may fetch ownership evidence and call the persona, and is not an offline replay. Keep the historical source folder unchanged.
 
 `screen.json` is the machine-readable seeker result. `screen.md` is its human-readable rendering. Every run contains both files and a local copy of `registry.json`.
 

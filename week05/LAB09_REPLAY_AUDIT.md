@@ -1,5 +1,7 @@
 # Lab 09 offline replay audit
 
+**SUPERSEDED — November 30, 2026.** The byte-identical success claims below did not reproduce in Jeenay's independent clean clone. NVDA was refused; AMAT completed with a changed report. Both historical worksheets lack full numeric coverage. See [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md). The earlier commands and results are retained as historical records, not current acceptance evidence.
+
 Checked: November 29, 2026.
 
 ## Command

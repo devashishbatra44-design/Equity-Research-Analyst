@@ -63,6 +63,8 @@ Permanent live-run folder: [week05/runs/live at the rewritten-record commit](htt
 
 ## Proof of the joined desk
 
+Correction recorded after submission on November 30, 2026: the independent audit did not reproduce the saved joined runs. The verifier counts below refer to historical alternate verifier artifacts; they do not establish that the canonical run passes. Canonical NVDA verification contains 2 Wrong and 1 Unsupported mark, and both partner worksheets contain zero numeric claims. Fresh complete runs and a repeated independent review remain required. See [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md). This repository update does not change the immutable submitted commit or the uploaded Markdown file.
+
 The saved FDXF run is `week05/runs/desk_FDXF_20261124_130000/`.
 
 Its team-report verifier, `verifier_output_team_report.json`, reports 52 checked claims: 51 `Correct`, 1 `Not in filings`, and 0 `Wrong`, `Unsupported`, or missing.

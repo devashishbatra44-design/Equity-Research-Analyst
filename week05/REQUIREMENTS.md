@@ -2,6 +2,8 @@
 
 Checked: November 30, 2026
 
+Current acceptance status: incomplete. The independent clean-clone audit supersedes earlier successful-run claims. See [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md).
+
 ## Lab 08: one desk
 
 | ID | Requirement | State | Evidence |
@@ -16,10 +18,10 @@ Checked: November 30, 2026
 | D08 | Name every filing read on the first report line. | Complete | `runs/desk_FDXF_20261124_130000/report.md` |
 | D09 | Run the Lab 07 worksheet name. | Complete | FDXF joined run |
 | D10 | Run a name from the saved screen. | Complete | FDXF is in the saved seeker registry |
-| D11 | Replay with no network and produce the same report. | Complete | `LAB08_PROOF.md`; SHA-256 matched for the original and sandboxed replay |
+| D11 | Replay with no network and produce the same report. | Failed on historical evidence; code regression tests pass | Independent replay refused FDXF and SUNE; fresh valid runs and independent confirmation remain required |
 | D12 | Change one worksheet amount by one and refuse completion by claim and line. | Complete | `test_numeric_error_by_one_is_refused_with_claim_and_line` |
 | D13 | Print stable order. | Complete | `test_joined_desk_uses_fixed_order_one_folder_and_filing_first_line` |
-| D14 | Verify all eleven core claims. | Complete | The FDXF team report contains claims 1 through 11; all available claims are correct |
+| D14 | Verify all eleven core claims. | Not accepted on historical FDXF evidence | Canonical verifier contains 8 Unsupported marks; resolve claims and rerun verifier |
 
 ## Lab 09: prove it together
 
@@ -30,8 +32,8 @@ Checked: November 30, 2026
 | P03 | Run both choices with one command. | Historical runs complete; fresh regression runs pending | The November 29 NVDA and AMAT runs exist. Jason was asked in issue #7 to run fresh AMAT and FDXF desks on CrewAI 1.15.45 without prepared or `_corrected` inputs. |
 | P04 | Keep two folders and two reports. | Historical evidence complete; fresh evidence pending | Existing NVDA and AMAT reports are saved. Jason must return the two fresh joined-run folders and file lists. |
 | P05 | Spot-check the first filing line. | Complete | NVDA lists 10-K `0001045810-26-000021`, 10-Q `0001045810-26-000075`, and 8-K `0001045810-26-000088`; AMAT lists 10-K `0001628280-25-056742`, 10-Q `0001628280-26-058235`, and 8-K `0001628280-26-073360` |
-| P06 | Complete the three-column measurement. | Complete on partner-chosen NVDA | `THREE_COLUMN_MEASUREMENT_NVDA.md`; no measured row changed because no prepared NVIDIA investor worksheet was supplied |
-| P06A | Replay both partner runs without network or model calls. | Historical replay complete; fresh replay pending | `LAB09_REPLAY_AUDIT.md` records the earlier byte-identical replay. Jason must repeat the replay for the new CrewAI 1.15.45 runs. |
+| P06 | Complete the three-column measurement. | Historical table exists; full remeasurement required | Historical NVDA worksheet has no numeric claims; measure a complete replacement workflow against the filing |
+| P06A | Replay both partner runs without network or model calls. | Failed independent check | Jeenay found NVDA refused and AMAT changed; repeat on complete replacement NVDA and AMAT runs |
 | P07 | Finish the Checkpoint 3 proposal. | Diagram complete; team evidence pending | The human-drawn diagram is embedded in `CHECKPOINT3_PROPOSAL.md`; obtain Jason's own repository contribution; Jeenay, Jason, and Shivani have confirmed roles. |
 | P08 | Save a Week 5 live report in the live folder. | Complete and pushed within 24 hours | `STEP7_LIVE_REPORT_AUDIT.md`; rewritten SUNE commit `92e0adc31145b54f1705f4501e2039ce5a5e3efd` reached `origin/main` 23 hours, 1 minute, and 42 seconds after EDGAR acceptance |
 | P09 | Update the README with the join and owned thing. | Complete on the handoff branch | Root README places the join directly below the owned feature; remediation commit `190f715` is on `jason-crewai-run-20261130`. |
@@ -49,10 +51,10 @@ Checked: November 30, 2026
 
 ## Checkpoint 3
 
-The proposal draft is complete. Brightspace upload is not complete.
+Devashish reported that he submitted the Checkpoint 3 Markdown page. The immutable submitted version remains unchanged. Repository acceptance work is still incomplete.
 
 The original schedule stated November 19, 2026, at 11:59 PM Eastern. An instructor announcement posted on November 23, 2026, at 8:57 PM EST extended the due date to November 30, 2026. The announcement does not state an exact submission time.
 
 Evidence: `INSTRUCTOR_ANNOUNCEMENT_2026-11-23.md` and `evidence/checkpoint3_extension_announcement_2026-11-23.png`.
 
-Upload is an external academic submission and requires Devashish's explicit instruction after both Step 3 pending items are complete.
+Devashish owns any later Brightspace resubmission. Repository changes do not update an uploaded file or immutable commit link.

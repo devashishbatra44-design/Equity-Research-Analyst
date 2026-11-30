@@ -19,6 +19,8 @@ Both companies are U.S. companies with reporting 8-K filings accepted during the
 
 ## Step 4 run results
 
+**Correction, November 30, 2026:** the zero-error and completed-run claims below are superseded. Canonical NVDA verification contains 2 Wrong and 1 Unsupported mark. Both saved partner worksheets have zero numeric claims and lack the full worksheet files. Jeenay did not reproduce the reports. Preserve the partner choices; replace the incomplete run evidence. See [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md).
+
 Both partner choices completed the same `one_desk TICKER` command path on November 29, 2026.
 
 - NVIDIA: `runs/desk_NVDA_20261129_154402/report.md`. The corrected replay fixed the quarter GAAP diluted-EPS parser. The verifier checked 69 claims. Wrong, unsupported, and missing counts were all zero.

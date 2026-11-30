@@ -1,5 +1,7 @@
 # Lab 08 proof
 
+**SUPERSEDED — November 30, 2026.** The saved FDXF and SUNE joined runs failed independent clean-clone replay. The earlier success statements below are historical claims, not current acceptance evidence. See [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md).
+
 Checked: November 24, 2026
 
 ## Real FDXF run
