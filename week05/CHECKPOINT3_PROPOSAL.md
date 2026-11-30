@@ -52,7 +52,7 @@ Devashish Batra is the confirmed human owner. The frozen method is in `week04/OW
 
 There is no remaining blank diagram section. Jason, Shivani, and Jeenay have confirmed their roles.
 
-Repository-contribution note: Jason must still add his own seeker or filing-provenance review. The team must not represent role confirmation alone as his repository contribution.
+Repository-contribution note: Jason supplied his seeker review in pull request [#12](https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/12), but that branch retains the pre-rewrite ancestry and cannot be merged. He must recreate the same contribution from rewritten `main`. The team must not represent the unsafe pull request as completed repository evidence.
 
 ## Live record completed so far
 
