@@ -1,6 +1,6 @@
 # Week 5 requirement trace
 
-Checked: November 29, 2026
+Checked: November 30, 2026
 
 ## Lab 08: one desk
 
@@ -27,14 +27,14 @@ Checked: November 29, 2026
 |---|---|---|---|
 | P01 | Another team chooses two U.S. companies that reported in the prior 30 days. | Complete | Group 7 chose NVIDIA and Applied Materials; both reporting 8-K filings are recorded in `PARTNER_TEST_INPUT.md` |
 | P02 | At least one choice is from the Week 4 build-out set. | Complete | NVIDIA appears in the course's Week 4 AI build-out starting set |
-| P03 | Run both choices with one command. | Complete | The same `one_desk TICKER` command path completed NVDA and AMAT on November 29, 2026 |
-| P04 | Keep two folders and two reports. | Complete | Corrected `runs/desk_NVDA_20261129_154402/report.md` and `runs/desk_AMAT_20261129_151825/report.md` |
+| P03 | Run both choices with one command. | Historical runs complete; fresh regression runs pending | The November 29 NVDA and AMAT runs exist. Jason was asked in issue #7 to run fresh AMAT and FDXF desks on CrewAI 1.15.45 without prepared or `_corrected` inputs. |
+| P04 | Keep two folders and two reports. | Historical evidence complete; fresh evidence pending | Existing NVDA and AMAT reports are saved. Jason must return the two fresh joined-run folders and file lists. |
 | P05 | Spot-check the first filing line. | Complete | NVDA lists 10-K `0001045810-26-000021`, 10-Q `0001045810-26-000075`, and 8-K `0001045810-26-000088`; AMAT lists 10-K `0001628280-25-056742`, 10-Q `0001628280-26-058235`, and 8-K `0001628280-26-073360` |
 | P06 | Complete the three-column measurement. | Complete on partner-chosen NVDA | `THREE_COLUMN_MEASUREMENT_NVDA.md`; no measured row changed because no prepared NVIDIA investor worksheet was supplied |
-| P06A | Replay both partner runs without network or model calls. | Complete locally | `LAB09_REPLAY_AUDIT.md`; NVDA and AMAT replay reports are byte-identical to the saved reports |
+| P06A | Replay both partner runs without network or model calls. | Historical replay complete; fresh replay pending | `LAB09_REPLAY_AUDIT.md` records the earlier byte-identical replay. Jason must repeat the replay for the new CrewAI 1.15.45 runs. |
 | P07 | Finish the Checkpoint 3 proposal. | Pending with Step 3 and team evidence | Add the human-drawn diagram; obtain Jason's own repository contribution; Jeenay, Jason, and Shivani have confirmed roles |
 | P08 | Save a Week 5 live report in the live folder. | Complete and pushed within 24 hours | `STEP7_LIVE_REPORT_AUDIT.md`; SUNE commit `f2d0bf4990adacd17c09ba8bdecc26add3e70854` reached `origin/main` 23 hours, 1 minute, and 42 seconds after EDGAR acceptance |
-| P09 | Update the README with the join and owned thing. | Complete locally and audited | Root README places the join directly below the owned feature; see `STEP8_README_AUDIT.md` |
+| P09 | Update the README with the join and owned thing. | Complete on the handoff branch | Root README places the join directly below the owned feature; remediation commit `190f715` is on `jason-crewai-run-20261130`. |
 
 ## Pre-session work
 

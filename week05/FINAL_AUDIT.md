@@ -1,6 +1,6 @@
 # Week 5 remediation audit
 
-Audit date: November 29, 2026.
+Audit date: November 30, 2026.
 
 Status: **PASS for the local deterministic controls listed below.** This status is not a course-grade prediction and is not a claim that human-only or GitHub actions are complete.
 
@@ -8,7 +8,8 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 
 ## Current deterministic results
 
-- Full offline suite: 215 tests passed in 114.21 seconds.
+- Full suite under the currently installed CrewAI 1.9.3 environment: 194 tests passed in 81.90 seconds.
+- The project now pins CrewAI 1.15.45. Installation and fresh-run validation remain delegated to Jason because the Intel Mac requires a LanceDB source build.
 - `./week04/run_numeric_hook.sh`: exit code 0 with no output.
 - The hook is executable (`100755`) and uses portable POSIX `sh`.
 - WFCF provenance: `PASS WITH CORRECTION`; the raw model reconstruction and correction hashes are preserved.
@@ -26,10 +27,10 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 ## Open human-controlled actions
 
 1. **Step 1 — Pending:** Shivani's pull request #10 was reviewed and merged on November 29, 2026. Pull request #11 remains open with changes requested. It can be completed after the NVDA and AMAT run folders are reviewed, committed, and pushed, and Shivani updates her review with the required filing and numeric-control evidence.
-2. **Step 2 — Pending:** Wait for Jason to respond and add his own seeker or filing-provenance contribution. The team must not fabricate it for him.
+2. **Step 2 — Pending:** Jason was tagged in issue #7 with the CrewAI 1.15.45 installation, fresh AMAT and FDXF run, file-list, offline-replay, and pull-request requirements. Wait for his own evidence and contribution. The team must not fabricate it for him.
 3. Devashish must add the hand-drawn desk diagram. AI must not draw it.
 4. Devashish must decide whether the instructor requires a Git-history rewrite. The rewrite would change commit hashes and require a coordinated force-push.
-5. The local remediation and Lab 09 folders need a reviewed commit and push before an independent clean-clone replay can use a commit hash.
+5. The remediation is committed as `190f715` and pushed to `jason-crewai-run-20261130`. It is not merged into `main`. Jason's fresh-run evidence and any pull request still require review.
 6. Brightspace submission requires Devashish's explicit instruction after the diagram and contribution evidence are complete.
 
 No file should claim a final `10/10` grade. The repository can prove its controls and disclose its limits; only the instructor assigns the grade. The withdrawn November 21 audit remains available in Git history.
