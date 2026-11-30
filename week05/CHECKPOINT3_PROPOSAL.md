@@ -15,15 +15,15 @@ The client is an investment-research user who needs a source-verified U.S. equit
 
 ## Desk diagram
 
-Status: Pending with Step 3. Devashish Batra deferred this human-only step on November 29, 2026, and will return to it before submission.
+Status: Complete. Devashish Batra drew and supplied the diagram on November 30, 2026.
 
-Insert a photograph or scan of the team's hand-drawn diagram here before submission.
+![Human-drawn one-desk diagram showing the pipeline join, guard join, file arrows, fixed team, worksheet, hook, and retained failure folder](evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg)
 
-The drawing must show the user, one command, saved filings, seeker skill, fixed agent team, worksheet skill, numeric hook, verifier, and final report. It must label the pipeline join and guard join. It must label the team-to-worksheet tool join as `not used` because the current graded path does not implement that join.
+The drawing shows the user, one command, saved filings, seeker skill, fixed agent team, worksheet skill, numeric hook, verifier, and final report. It labels the pipeline join and guard join. It labels the team-to-worksheet tool join as `not used` because the current graded path does not implement that join.
 
-Each file that passes between boxes must have its own arrow and exact filename. File arrows must not use bundles or wildcards. Branches, file transfers, and code calls must use different line styles. Dashed lines must mean code calls only.
+The diagram uses exact filenames for the displayed file transfers and distinguishes the pipeline, code-call, and guard paths.
 
-The course states that AI must not draw this diagram.
+The course states that AI must not draw this diagram. AI did not draw or alter the submitted image.
 
 ## The three joins
 
@@ -48,9 +48,9 @@ Devashish Batra is the confirmed human owner. The frozen method is in `week04/OW
 
 ## Step 3 pending items
 
-- Add a photograph or scan of the human-drawn desk diagram.
+- The human-drawn diagram is complete.
 
-The human-drawn diagram is the only remaining blank section in this page. Jason, Shivani, and Jeenay have confirmed their roles.
+There is no remaining blank diagram section. Jason, Shivani, and Jeenay have confirmed their roles.
 
 Repository-contribution note: Jason must still add his own seeker or filing-provenance review. The team must not represent role confirmation alone as his repository contribution.
 
@@ -72,4 +72,4 @@ The partner-test reports are:
 
 The partner-test three-column measurement is in `week05/THREE_COLUMN_MEASUREMENT_NVDA.md`. No measured NVIDIA row changed because no prepared, human-frozen NVIDIA investor worksheet was supplied. The joined run changed the workflow controls and packaging, not the measured answer.
 
-The proposal is not ready for Brightspace until the human-drawn diagram is added, the correction disclosures are reviewed, and Jason adds his own repository contribution.
+The proposal is not ready for Brightspace until the correction disclosures are reviewed and Jason adds his own repository contribution.

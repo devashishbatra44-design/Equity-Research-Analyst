@@ -23,14 +23,14 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 - The licensed transaction value previously quoted in the current tree is removed.
 - Future live runs default to the LSEG closes reader and fail closed when LSEG is unavailable.
 - The retrospective timing of SUNE's worksheet configuration is disclosed and is not represented as pre-registration.
+- Devashish Batra supplied the human-drawn desk diagram on November 30, 2026, and it is embedded in `CHECKPOINT3_PROPOSAL.md`.
 
 ## Open human-controlled actions
 
 1. **Step 1 — Pending:** Shivani's pull request #10 was reviewed and merged on November 29, 2026. Pull request #11 remains open with changes requested. It can be completed after the NVDA and AMAT run folders are reviewed, committed, and pushed, and Shivani updates her review with the required filing and numeric-control evidence.
 2. **Step 2 — Pending:** Jason was tagged in issue #7 with the CrewAI 1.15.45 installation, fresh AMAT and FDXF run, file-list, offline-replay, and pull-request requirements. Wait for his own evidence and contribution. The team must not fabricate it for him.
-3. Devashish must add the hand-drawn desk diagram. AI must not draw it.
-4. Devashish must decide whether the instructor requires a Git-history rewrite. The rewrite would change commit hashes and require a coordinated force-push.
-5. The remediation is committed as `190f715` and pushed to `jason-crewai-run-20261130`. It is not merged into `main`. Jason's fresh-run evidence and any pull request still require review.
-6. Brightspace submission requires Devashish's explicit instruction after the diagram and contribution evidence are complete.
+3. Devashish must decide whether the instructor requires a Git-history rewrite. The rewrite would change commit hashes and require a coordinated force-push.
+4. The remediation is committed and pushed to `jason-crewai-run-20261130`. It is not merged into `main`. Jason's fresh-run evidence and any pull request still require review.
+5. Brightspace submission requires Devashish's explicit instruction after the contribution and review evidence are complete.
 
 No file should claim a final `10/10` grade. The repository can prove its controls and disclose its limits; only the instructor assigns the grade. The withdrawn November 21 audit remains available in Git history.

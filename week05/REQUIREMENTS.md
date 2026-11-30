@@ -32,7 +32,7 @@ Checked: November 30, 2026
 | P05 | Spot-check the first filing line. | Complete | NVDA lists 10-K `0001045810-26-000021`, 10-Q `0001045810-26-000075`, and 8-K `0001045810-26-000088`; AMAT lists 10-K `0001628280-25-056742`, 10-Q `0001628280-26-058235`, and 8-K `0001628280-26-073360` |
 | P06 | Complete the three-column measurement. | Complete on partner-chosen NVDA | `THREE_COLUMN_MEASUREMENT_NVDA.md`; no measured row changed because no prepared NVIDIA investor worksheet was supplied |
 | P06A | Replay both partner runs without network or model calls. | Historical replay complete; fresh replay pending | `LAB09_REPLAY_AUDIT.md` records the earlier byte-identical replay. Jason must repeat the replay for the new CrewAI 1.15.45 runs. |
-| P07 | Finish the Checkpoint 3 proposal. | Pending with Step 3 and team evidence | Add the human-drawn diagram; obtain Jason's own repository contribution; Jeenay, Jason, and Shivani have confirmed roles |
+| P07 | Finish the Checkpoint 3 proposal. | Diagram complete; team evidence pending | The human-drawn diagram is embedded in `CHECKPOINT3_PROPOSAL.md`; obtain Jason's own repository contribution; Jeenay, Jason, and Shivani have confirmed roles. |
 | P08 | Save a Week 5 live report in the live folder. | Complete and pushed within 24 hours | `STEP7_LIVE_REPORT_AUDIT.md`; SUNE commit `f2d0bf4990adacd17c09ba8bdecc26add3e70854` reached `origin/main` 23 hours, 1 minute, and 42 seconds after EDGAR acceptance |
 | P09 | Update the README with the join and owned thing. | Complete on the handoff branch | Root README places the join directly below the owned feature; remediation commit `190f715` is on `jason-crewai-run-20261130`. |
 
@@ -42,7 +42,7 @@ Checked: November 30, 2026
 |---|---|---|
 | Retain hit-rate and Lab 07 runs | Complete | Week 4 and Week 5 records remain saved; `STEP9_HIT_RATE_AUDIT.md` records the completed SUNE reaction |
 | Write one join line after reading skills and subagents | Complete | `JOIN_AND_READINGS.md` |
-| Step 3 pending bundle | Pending human-only work | Add the human-drawn desk diagram; all requested role confirmations are complete |
+| Step 3 pending bundle | Diagram complete; contribution pending | The human-drawn desk diagram is saved; all requested role confirmations are complete; Jason's own repository contribution remains pending. |
 | Step 10 | Pending by user request | Scope is not started; return to this step later without inventing completion evidence |
 | Costco eight-release WRDS/CRSP base rate | Licensed-data input required | `COSTCO_BASE_RATE_INPUT.md`; no licensed result is invented |
 | Select the Week 5 live release and runner | Complete | SUNE; Devashish Batra; pushed within 24 hours |
