@@ -20,18 +20,35 @@ def test_persona_handoff_uses_saved_run_and_excludes_market_figures(tmp_path: Pa
     accession = "0000000001-27-000001"
     (tmp_path / "HUMAN_INVESTOR_PERSONA.md").write_text("Use a conservative view.\n", encoding="utf-8")
     (tmp_path / "manifest.json").write_text(
-        json.dumps({"filings": {"8-k": {"accession_number": accession}}}),
+        json.dumps({"filings": {"10-k": {"form": "10-K", "accession_number": accession}}}),
         encoding="utf-8",
     )
-    (tmp_path / "exhibit-99-1.txt").write_text(
-        "\n".join(
-            [
-                "The issuer requires additional capital to meet its obligations and operating needs.",
-                "The issuer had a working capital deficit. Net cash used in operating activities was reported.",
-                "Current and long-term loans payable and related interest were reported.",
-                "The merger remains subject to the required conditions and approvals.",
-            ]
+    current = {
+        "value": 1,
+        "period_end": "test period",
+        "filing_form": "10-K",
+        "accession_number": accession,
+        "source_url": "https://www.sec.gov/test",
+        "xbrl_tag": "test",
+    }
+    (tmp_path / "facts.json").write_text(
+        json.dumps(
+            {"concepts": {"net_income": {"current": current}, "property_equipment_additions": {"current": current}}}
         ),
+        encoding="utf-8",
+    )
+    (tmp_path / "worksheet_calculations.json").write_text(
+        json.dumps(
+            {
+                "owner_cash_flow_usd_millions": "1",
+                "low_value_usd_per_share": "2",
+                "mid_value_usd_per_share": "3",
+            }
+        ),
+        encoding="utf-8",
+    )
+    (tmp_path / "ownership_audit.json").write_text(
+        json.dumps({"complete": True}),
         encoding="utf-8",
     )
 
@@ -39,7 +56,7 @@ def test_persona_handoff_uses_saved_run_and_excludes_market_figures(tmp_path: Pa
     saved_input = json.dumps(handoff)
 
     assert accession in saved_input
-    assert "saved line 1" in saved_input
+    assert "Annual net income" in saved_input
     assert "31.75" not in saved_input
     assert "900000" not in saved_input
     assert "volume" not in saved_input.casefold()

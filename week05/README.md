@@ -4,7 +4,7 @@ Instructor update: Checkpoint 3 is due November 30, 2026. The announcement does 
 
 ## Joined desk
 
-The join line is: The fixed team saves the verified report and the worksheet reads that saved run through a pipeline join; the analyst's persona step is a code call; and the hook checks the screen, persona output when produced, team report, worksheet, and final report before success.
+The join line is: The fixed team saves `verified_report.md`; the worksheet reads that saved run through a pipeline join; the analyst's persona step is a code call; and the hook checks `screen.md`, `persona_output.md`, `verified_report.md`, `worksheet.json`, and the final `report.md` before success.
 
 Run the saved FDXF proof:
 
@@ -20,7 +20,13 @@ Run a fresh U.S. ticker:
 PYTHONPATH=equity_research_crewai/src .venv/bin/python -m equity_research_crewai.one_desk TICKER --peers PEER1,PEER2
 ```
 
-The fresh path uses the fixed CrewAI Flow. It needs the existing SEC and model configuration.
+The fresh path uses the fixed CrewAI Flow. It needs the existing SEC and model configuration. It also needs either `LSEG_CLOSES_EXPORT` pointing to a licensed export outside the repository or an active LSEG Workspace desktop session. If neither source is present, price, median daily dollar volume, view, and conviction print `not computed`. The desk does not use a public price source as a fallback.
+
+`screen.json` is the machine-readable seeker result. `screen.md` is its human-readable rendering. Every run contains both files and a local copy of `registry.json`.
+
+`verifier_input.json` is the structured claim snapshot supplied to the verifier. `verifier_output.json` contains the verifier marks. `verified_report.md` is the only verified team report. The joined final report is `report.md`. The joined desk removes the duplicate `facts.csv`, `peers.csv`, `team_report.md`, `verifier_input_team_report.json`, and `verifier_output_team_report.json` files.
+
+See [the file contract](ONE_DESK_FILE_CONTRACT.md) for each kept file's writer and reader.
 
 - [Requirement trace](REQUIREMENTS.md)
 - [Full link audit](LINK_AUDIT.md)

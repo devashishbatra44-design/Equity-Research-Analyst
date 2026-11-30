@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 from pathlib import Path
 
 from .main import run_role
@@ -19,35 +18,40 @@ Under each heading, write one short paragraph. Preserve the human next-filing co
 """
 
 
-def _saved_line(path: Path, pattern: str) -> int:
-    compiled = re.compile(pattern, re.IGNORECASE)
-    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
-        if compiled.search(line):
-            return number
-    raise ValueError(f"Required persona fact was not found in {path.name}: {pattern}")
-
-
 def build_handoff(run: Path) -> dict[str, object]:
+    """Build an issuer-neutral handoff with no close or volume figures."""
+
     persona = (run / "HUMAN_INVESTOR_PERSONA.md").read_text(encoding="utf-8")
     manifest = json.loads((run / "manifest.json").read_text(encoding="utf-8"))
-    release = run / "exhibit-99-1.txt"
-    accession = str(manifest["filings"]["8-k"]["accession_number"])
-    capital_line = _saved_line(release, r"requires additional capital to meet its obligations")
-    liquidity_line = _saved_line(release, r"working capital deficit.*net cash used in operating activities")
-    loans_line = _saved_line(release, r"current and long-term loans payable and related interest")
-    merger_line = _saved_line(release, r"merger.*subject to (?:the )?required conditions and approvals")
+    facts_document = json.loads((run / "facts.json").read_text(encoding="utf-8"))
+    calculations = json.loads((run / "worksheet_calculations.json").read_text(encoding="utf-8"))
+    ownership = json.loads((run / "ownership_audit.json").read_text(encoding="utf-8"))
+    annual = manifest["filings"]["10-k"]
+    concepts = facts_document["concepts"]
+    net = concepts["net_income"]["current"]
+    capex = concepts["property_equipment_additions"]["current"]
     facts = {
-        "F1": f"The earnings release states that the issuer requires additional capital to meet obligations and operating needs. Source: earnings release accession {accession}, saved line {capital_line}.",
-        "F2": f"The earnings release reports a working-capital deficit at the quarter end. Source: earnings release accession {accession}, saved line {liquidity_line}.",
-        "F3": f"The earnings release reports operating cash used for the reported year-to-date period. Source: earnings release accession {accession}, saved line {liquidity_line}.",
-        "F4": f"The earnings release reports current and long-term loans payable and related interest. Source: earnings release accession {accession}, saved line {loans_line}.",
-        "F5": "Two ownership reports contained officer or director transaction code P. The saved audit does not characterize them as open-market purchases. Source: ownership_audit.json.",
-        "F6": f"The proposed merger remains subject to required conditions and approvals. Source: earnings release accession {accession}, saved line {merger_line}.",
+        "F1": (
+            "Annual net income is saved in facts.json with period, units, form, accession, URL, "
+            f"and XBRL tag. Source accession: {net['accession_number']}."
+        ),
+        "F2": (
+            "Annual capital expenditures are saved in facts.json with period, units, form, accession, URL, "
+            f"and XBRL tag. Source accession: {capex['accession_number']}."
+        ),
+        "F3": (
+            "The annual filing is saved locally for the owner-cash-flow calculation. "
+            f"Source: {annual['form']} accession {annual['accession_number']}."
+        ),
+        "F4": (
+            "The ownership audit records whether officer or director transaction-code P purchases were found. "
+            f"Audit complete: {bool(ownership.get('complete'))}."
+        ),
     }
     code_results = {
-        "C1": "Course-formula owner cash flow is negative.",
-        "C2": "The human-approved low and mid values are both the zero equity floor because owner cash flow is negative.",
-        "C3": "The human-approved low value is below the official close, so the valuation test fails.",
+        "C1": f"Course-formula owner cash flow is {calculations['owner_cash_flow_usd_millions']} USD millions.",
+        "C2": f"The frozen low value is {calculations['low_value_usd_per_share']} USD per share.",
+        "C3": f"The frozen mid value is {calculations['mid_value_usd_per_share']} USD per share.",
     }
     return {
         "human_persona": persona,
@@ -66,12 +70,11 @@ def build_handoff(run: Path) -> dict[str, object]:
     }
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--run", required=True, type=Path)
-    args = parser.parse_args()
-    handoff = build_handoff(args.run)
-    (args.run / "model_input.md").write_text(
+def run_persona(run: Path) -> Path:
+    """Save the exact handoff, make one bounded call, and save its output."""
+
+    handoff = build_handoff(run)
+    (run / "model_input.md").write_text(
         "# Saved Persona-Call Input\n\n```json\n"
         + json.dumps(handoff, indent=2)
         + "\n```\n",
@@ -84,8 +87,18 @@ def main() -> None:
         model="",
         temperature=0.1,
     )
-    (args.run / "persona_output.md").write_text(output.strip() + "\n", encoding="utf-8")
-    print(args.run / "persona_output.md")
+    if not output.strip():
+        raise RuntimeError("The Investor Persona returned no output.")
+    path = run / "persona_output.md"
+    path.write_text(output.strip() + "\n", encoding="utf-8")
+    return path
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--run", required=True, type=Path)
+    args = parser.parse_args()
+    print(run_persona(args.run))
 
 
 if __name__ == "__main__":

@@ -11,28 +11,20 @@ from typing import Any
 
 
 BLOCK = re.compile(r"```frozen-numeric-config\s*\n(?P<body>.*?)\n```", flags=re.DOTALL)
-REQUIRED_KEYS = {
+COMMON_REQUIRED_KEYS = {
     "owner_cash_flow_method",
     "valuation_method",
-    "low_value_usd_per_share",
-    "mid_value_usd_per_share",
     "intended_purchase_size_usd",
     "maximum_purchase_fraction",
     "high_conviction_requires_valuation_pass",
     "high_conviction_requires_liquidity_pass",
     "missing_required_input_result",
-    "view_change_min_working_capital_usd",
-    "view_change_min_runway_months",
     "human_author",
     "human_frozen_date",
 }
-DECIMAL_KEYS = {
-    "low_value_usd_per_share",
-    "mid_value_usd_per_share",
+COMMON_DECIMAL_KEYS = {
     "intended_purchase_size_usd",
     "maximum_purchase_fraction",
-    "view_change_min_working_capital_usd",
-    "view_change_min_runway_months",
 }
 
 
@@ -48,10 +40,18 @@ def load_human_config(path: Path) -> dict[str, Any]:
         raise ValueError(f"The frozen-numeric-config block is invalid JSON: {exc}.") from exc
     if not isinstance(payload, dict):
         raise ValueError("The frozen-numeric-config block must be a JSON object.")
-    missing = sorted(REQUIRED_KEYS - payload.keys())
+    required = set(COMMON_REQUIRED_KEYS)
+    decimal_keys = set(COMMON_DECIMAL_KEYS)
+    if payload.get("valuation_method") == "multiple":
+        required.update({"low_multiple", "mid_multiple"})
+        decimal_keys.update({"low_multiple", "mid_multiple"})
+    else:
+        required.update({"low_value_usd_per_share", "mid_value_usd_per_share"})
+        decimal_keys.update({"low_value_usd_per_share", "mid_value_usd_per_share"})
+    missing = sorted(required - payload.keys())
     if missing:
         raise ValueError("The frozen numeric config is missing: " + ", ".join(missing) + ".")
-    for key in DECIMAL_KEYS:
+    for key in decimal_keys:
         try:
             value = Decimal(str(payload[key]))
         except (InvalidOperation, ValueError) as exc:

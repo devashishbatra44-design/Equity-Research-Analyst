@@ -85,7 +85,7 @@ def test_joined_desk_uses_fixed_order_one_folder_and_filing_first_line(tmp_path:
     assert hook["checks"] == {
         "screen.md": "pass",
         "persona_output.md": "pass",
-        "team_report.md": "pass",
+        "verified_report.md": "pass",
         "worksheet.json": "pass",
         "report.md": "pass",
     }

@@ -68,3 +68,19 @@ The fixed formula is:
 - First authorized commit containing the frozen record: `f7d90d8`.
 - November 22, 2026 resubmission: Devashish Batra resubmitted and approved the existing configuration without requesting a change. This confirmation does not alter the original wording provenance, calculations, or frozen decision rules.
 - Change rule after freeze: Preserve this frozen version for the first investor-worksheet run. Any later change requires a dated amendment approved by Devashish Batra and a new run. Do not use an amendment to rewrite an earlier result.
+
+```frozen-numeric-config
+{
+  "owner_cash_flow_method": "after-tax earnings plus depreciation and amortization minus capital expenditures",
+  "valuation_method": "multiple",
+  "low_multiple": "14.00",
+  "mid_multiple": "18.75",
+  "intended_purchase_size_usd": "500000",
+  "maximum_purchase_fraction": "0.05",
+  "high_conviction_requires_valuation_pass": true,
+  "high_conviction_requires_liquidity_pass": true,
+  "missing_required_input_result": "not computed",
+  "human_author": "Devashish Batra",
+  "human_frozen_date": "2026-11-20"
+}
+```

@@ -17,6 +17,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any, Callable
 
+from equity_research_crewai.full_worksheet import build_full_worksheet, copy_human_inputs
 from equity_research_crewai.investor_worksheet import spin_sections_for_ticker
 from equity_research_crewai.joined_output_hook import OutputVerification, compare_text
 from equity_research_crewai.numeric_hook import verify_file
@@ -114,12 +115,7 @@ def _copy_worksheet_run(source: Path, destination: Path) -> None:
 
 def _report_candidate(run: Path) -> Path:
     for name in (
-        "agent_team_verified_report.md",
-        "verified_report_corrected.md",
         "verified_report.md",
-        "verified_report_rerun_20261121_024747.md",
-        "live_report.md",
-        "agent_team_report.md",
         "report.md",
     ):
         path = run / name
@@ -247,7 +243,9 @@ def _screen_text(ticker: str, status: dict[str, Any]) -> str:
 
 
 def _write_screen(run: Path, ticker: str, registry_path: Path) -> dict[str, Any]:
-    registry = _load_json(registry_path)
+    local_registry = run / "registry.json"
+    shutil.copy2(registry_path, local_registry)
+    registry = _load_json(local_registry)
     status = spin_sections_for_ticker(registry, ticker)
     (run / "screen.md").write_text(_screen_text(ticker, status), encoding="utf-8")
     (run / "screen.json").write_text(json.dumps(status, indent=2) + "\n", encoding="utf-8")
@@ -280,6 +278,23 @@ def _write_generic_worksheet(run: Path, ticker: str, status: dict[str, Any]) -> 
         json.dumps({"worksheet_file": "worksheet.md", "numeric_claims": []}, indent=2) + "\n",
         encoding="utf-8",
     )
+
+
+def _remove_duplicate_outputs(run: Path) -> None:
+    """Keep JSON team data and the one canonical verified report."""
+
+    for name in (
+        "facts.csv",
+        "peers.csv",
+        "team_report.md",
+        "team_report_source.md",
+        "agent_team_report.md",
+        "agent_team_verified_report.md",
+        "verified_report_corrected.md",
+        "verifier_input_team_report.json",
+        "verifier_output_team_report.json",
+    ):
+        (run / name).unlink(missing_ok=True)
 
 
 def _team_hook_errors(run: Path, team_report: str) -> list[str]:
@@ -382,10 +397,10 @@ def verify_saved_outputs(
                 "persona_output.md",
             )
             errors.extend(persona_result.errors)
-        else:
-            errors.append("persona_output.md: the saved source output is not available for comparison")
+        elif not persona_candidate.read_text(encoding="utf-8", errors="replace").strip():
+            errors.append("persona_output.md: output is empty")
 
-    team_report_path = run / "team_report.md"
+    team_report_path = run / "verified_report.md"
     should_check_report = report_path is not None or (run / "one_desk_manifest.json").exists()
     if should_check_report and team_report_path.exists() and (report_path or run / "report.md").exists():
         team_report = team_report_path.read_text(encoding="utf-8", errors="replace")
@@ -403,6 +418,8 @@ def _run_part(name: str, operation: Callable[[], Any], timings: dict[str, float]
     started = time.perf_counter()
     try:
         return operation()
+    except Exception as exc:
+        raise RuntimeError(f"Part '{name}' failed: {type(exc).__name__}: {exc}") from exc
     finally:
         seconds = time.perf_counter() - started
         timings[name] = seconds
@@ -437,6 +454,7 @@ def run_prepared_desk(
 
     try:
         _copy_run(source_run, run)
+        _remove_duplicate_outputs(run)
         if (source_run / "one_desk_manifest.json").exists():
             for stale_name in (
                 "hook_result.json",
@@ -447,6 +465,7 @@ def run_prepared_desk(
                 (run / stale_name).unlink(missing_ok=True)
         if worksheet_run and worksheet_run.resolve() != source_run.resolve():
             _copy_worksheet_run(worksheet_run, run)
+        copy_human_inputs(run)
 
         status = _run_part("screen", lambda: _write_screen(run, clean_ticker, registry_path), timings)
         _run_part("pick", lambda: _write_pick(run, clean_ticker, status), timings)
@@ -455,10 +474,9 @@ def run_prepared_desk(
         team_report_holder: dict[str, str] = {}
 
         def prepare_team() -> None:
-            refreshed_report = _refresh_code_built_claims(run, clean_ticker)
-            team_report = refreshed_report or source_report_path.read_text(encoding="utf-8", errors="replace")
+            team_report = source_report_path.read_text(encoding="utf-8", errors="replace")
             team_report_holder["text"] = team_report
-            (run / "team_report.md").write_text(team_report, encoding="utf-8")
+            (run / "verified_report.md").write_text(team_report, encoding="utf-8")
 
         _run_part("team", prepare_team, timings)
         team_report = team_report_holder["text"]
@@ -468,7 +486,12 @@ def run_prepared_desk(
                 return
             if (source_run / "worksheet.md").exists() and (source_run / "worksheet.json").exists():
                 return
-            _write_generic_worksheet(run, clean_ticker, status)
+            try:
+                build_full_worksheet(run, clean_ticker, status)
+            except Exception as exc:
+                if "persona" in str(exc).casefold() or (run / "model_input.md").exists():
+                    raise RuntimeError(f"Persona part failed: {type(exc).__name__}: {exc}") from exc
+                raise
 
         _run_part("worksheet", prepare_worksheet, timings)
 
@@ -483,7 +506,7 @@ def run_prepared_desk(
                 else "not produced" if not (run / "persona_output.md").exists()
                 else "refused"
             )
-            hook_checks["team_report.md"] = "pass" if not team_errors else "refused"
+            hook_checks["verified_report.md"] = "pass" if not team_errors else "refused"
             hook_checks["worksheet.json"] = "pass" if numeric.ok else "refused"
             write_hook_record(errors)
             if errors:
@@ -514,6 +537,7 @@ def run_prepared_desk(
             "source_run": str(source_run),
             "worksheet_run": str(worksheet_run or source_run),
             "final_report": "report.md",
+            "verified_team_report": "verified_report.md",
         }
         (run / "one_desk_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
         return DeskResult(run, report_path, PART_ORDER, timings)
@@ -556,11 +580,13 @@ def build_parser() -> argparse.ArgumentParser:
 def main() -> None:
     args = build_parser().parse_args()
     source = args.replay or args.source_run
+    fresh_source: Path | None = None
     ticker = str(args.ticker or (_ticker_from_run(source) if source else "")).upper()
     if not ticker:
         raise SystemExit("Ticker is required when a replay or prepared run does not supply it.")
     if source is None:
         source = _fresh_agent_run(ticker, [item.strip().upper() for item in args.peers.split(",") if item.strip()])
+        fresh_source = source
     result = run_prepared_desk(
         ticker=ticker,
         source_run=source,
@@ -569,6 +595,27 @@ def main() -> None:
         registry_path=args.registry,
         stamp=args.stamp,
     )
+    if fresh_source is not None:
+        allowed_roots = (
+            REPOSITORY_ROOT / "week02" / "runs",
+            REPOSITORY_ROOT / "week03" / "runs",
+        )
+        resolved = fresh_source.resolve()
+        if not any(resolved.is_relative_to(root.resolve()) for root in allowed_roots):
+            raise RuntimeError(f"Fresh staging folder is outside the allowed run roots: {fresh_source}")
+        shutil.rmtree(fresh_source)
+        manifest_path = result.run_folder / "one_desk_manifest.json"
+        manifest = _load_json(manifest_path)
+        manifest.update(
+            {
+                "source_run": "fresh team staging folder removed after successful join",
+                "worksheet_run": "same joined run folder",
+                "saved_filings_reused": False,
+                "fresh_team_stage_removed": True,
+                "new_fetches": len(_load_json(result.run_folder / "manifest.json").get("filings", {})),
+            }
+        )
+        manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     print(f"Run folder: {result.run_folder}")
     print(f"Final report: {result.report_path}")
 

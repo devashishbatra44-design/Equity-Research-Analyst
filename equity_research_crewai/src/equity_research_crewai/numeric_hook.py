@@ -231,10 +231,11 @@ def _external_errors(document: Mapping[str, Any], base: Path) -> list[str]:
                     and decimal(record.get("close")) == decimal(claim.get("value"))
                 ]
                 if not matches and reader.get("instrument"):
+                    period = reader.get("period", {})
                     matches = [reader] if (
                         str(reader.get("instrument", "")).upper() == str(claim.get("instrument", "")).upper()
-                        and reader.get("end_date") == claim.get("price_date")
-                        and decimal(reader.get("end_date_close")) == decimal(claim.get("value"))
+                        and (reader.get("end_date") or period.get("end")) == claim.get("price_date")
+                        and decimal(reader.get("end_date_close") or reader.get("latest_close")) == decimal(claim.get("value"))
                     ) else []
                 if not matches:
                     errors.append(f"{claim_id}: price does not match the saved closes-reader record")
@@ -254,7 +255,7 @@ def _external_errors(document: Mapping[str, Any], base: Path) -> list[str]:
                     if str(reader.get("instrument", "")).upper() != str(claim.get("instrument", "")).upper():
                         errors.append(f"{claim_id}: market-summary instrument does not match")
                     elif metric == "observation_count":
-                        expected = decimal(reader.get("observation_count"))
+                        expected = decimal(reader.get("observation_count") or reader.get("period", {}).get("observation_count"))
                     elif metric == "median_daily_dollar_volume":
                         expected = decimal(reader.get("median_daily_dollar_volume"))
                 elif metric == "observation_count":
@@ -291,8 +292,18 @@ def _external_errors(document: Mapping[str, Any], base: Path) -> list[str]:
         )
         for number, line in enumerate(worksheet_lines, start=1):
             scan_line = re.sub(r"https?://\S+", "", line)
+            scan_line = re.sub(
+                r"\b(?:10-[KQ]|8-K)\b|\bForm\s+4(?:/A)?\b",
+                "",
+                scan_line,
+                flags=re.I,
+            )
             for match in token_pattern.finditer(scan_line):
                 token = match.group(0).replace(",", "")
+                if re.fullmatch(r"\d{4}-\d{2}-\d{2}", token) or re.fullmatch(
+                    r"\d{10}-\d{2}-\d{6}", token
+                ):
+                    continue
                 if (number, token) not in covered:
                     errors.append(f"worksheet line {number}: unclassified numeric token {match.group(0)!r}")
     return errors
