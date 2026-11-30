@@ -17,7 +17,7 @@ Current acceptance status: incomplete. The independent clean-clone audit superse
 | D07 | Stop on failure and retain the folder. | Complete | Automated hook-failure test |
 | D08 | Name every filing read on the first report line. | Complete | `runs/desk_FDXF_20261124_130000/report.md` |
 | D09 | Run the Lab 07 worksheet name. | Complete | FDXF joined run |
-| D10 | Run a name from the saved screen. | Routing implementation and proof required | Registry membership alone is insufficient. The current CLI does not route the word `screen` to a saved seeker pick; it treats it as a ticker. |
+| D10 | Run a name from the saved screen. | Route implemented; synthetic workflow tested; live acceptance pending | `one_desk screen` preserves the saved rank order, resolves its top ticker, and records selection provenance in `pick.json`; see `SCREEN_AND_UI_AUDIT.md`. |
 | D11 | Replay with no network and produce the same report. | Failed on historical evidence; code regression tests pass | Independent replay refused FDXF and SUNE; fresh valid runs and independent confirmation remain required |
 | D12 | Change one worksheet amount by one and refuse completion by claim and line. | Complete | `test_numeric_error_by_one_is_refused_with_claim_and_line` |
 | D13 | Print stable order. | Complete | `test_joined_desk_uses_fixed_order_one_folder_and_filing_first_line` |

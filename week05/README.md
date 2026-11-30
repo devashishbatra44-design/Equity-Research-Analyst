@@ -22,6 +22,22 @@ Run a fresh U.S. ticker:
 PYTHONPATH=equity_research_crewai/src .venv/bin/python -m equity_research_crewai.one_desk TICKER --peers PEER1,PEER2
 ```
 
+Run the first ranked name from the latest saved seeker report:
+
+```bash
+PYTHONPATH=equity_research_crewai/src .venv/bin/python -m equity_research_crewai.one_desk screen
+```
+
+The latest report is selected by its saved run timestamp, with its path as the tie-breaker. The command preserves the saved rank order and resolves the first ranked company through that report's registry. It does not rerank names or ask a model to choose. Use `--seeker-report PATH` to select a particular saved report. The pick records the source report's SHA-256. An empty screen stops before the team unless you explicitly provide `--fallback-ticker TICKER`; use a non-spinoff ticker to continue with spinoff sections not applicable. A missing ticker or mismatched registry is an error, not a reason to choose another ranked name.
+
+Open the joined desk page:
+
+```bash
+.venv/bin/python -m streamlit run equity_research_crewai/src/equity_research_crewai/ui.py
+```
+
+Choose `Ticker`, `Latest saved screen`, or `Offline replay`, then select `Run joined desk`. The page invokes the same `one_desk` command and displays its successful final `report.md`. Manual price fields belong to the separate legacy Week 3 controls. They are not required or passed to the joined desk. A failed run clears the previous displayed success report.
+
 The fresh path uses the fixed CrewAI Flow. It needs the existing SEC and model configuration. It also needs either `LSEG_CLOSES_EXPORT` pointing to a licensed export outside the repository or an active LSEG Workspace desktop session. If neither source is present, price, median daily dollar volume, view, and conviction print `not computed`. The desk does not use a public price source as a fallback.
 
 `--replay SAVED_RUN` uses only the saved run's screen, pick, human inputs, configuration, worksheet, and persona output. It cannot fill in missing evidence or call the model. Incomplete historical runs are refused. A new worksheet can be built explicitly with `--source-run SAVED_TEAM_RUN --rebuild-worksheet`; this may fetch ownership evidence and call the persona, and is not an offline replay. Keep the historical source folder unchanged.
@@ -34,6 +50,7 @@ See [the file contract](ONE_DESK_FILE_CONTRACT.md) for each kept file's writer a
 
 - [Requirement trace](REQUIREMENTS.md)
 - [Remaining acceptance checklist](ACCEPTANCE_CHECKLIST.md)
+- [Screen route and page verification](SCREEN_AND_UI_AUDIT.md)
 - [Full link audit](LINK_AUDIT.md)
 - [Join and reading note](JOIN_AND_READINGS.md)
 - [FDXF three-column measurement](THREE_COLUMN_MEASUREMENT.md)

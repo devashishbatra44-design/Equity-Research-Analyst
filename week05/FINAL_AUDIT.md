@@ -8,6 +8,8 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 
 ## Current deterministic results
 
+- Latest screen/UI integration suite: 250 tests passed in 105.58 seconds with network access blocked under installed CrewAI 1.9.3. Final screen/UI/source-reuse checks: 16 passed in 8.89 seconds. See `SCREEN_AND_UI_AUDIT.md`. This supersedes the earlier local suite counts for the current implementation; fresh company acceptance and CrewAI 1.15.45 validation remain pending.
+
 - Full suite under the currently installed CrewAI 1.9.3 environment before the rewrite: 194 tests passed in 81.90 seconds.
 - Full suite from rewritten commit `ff901c0`: 194 tests passed in 82.37 seconds.
 - The project now pins CrewAI 1.15.45. Installation and fresh-run validation remain delegated to Jason because the Intel Mac requires a LanceDB source build.

@@ -23,7 +23,7 @@ The fresh command writes one joined run folder. The table covers the required, n
 | `registry.json` | Joined-desk screen step copies the frozen registry | Screen step and worksheet builder |
 | `screen.json` | Joined-desk screen step | Hook and audit review |
 | `screen.md` | Joined-desk screen step | Hook and final-report assembly |
-| `pick.json` | Joined-desk pick step | Audit review |
+| `pick.json` | Joined-desk pick step; screen mode includes saved report path/hash, selected company and selection method | Offline replay and audit review |
 | `HUMAN_INVESTOR_PERSONA.md` | Worksheet step copies the frozen human file | Persona call and numeric hook |
 | `HUMAN_WORKSHEET_CONFIG.md` | Worksheet step copies the frozen human file | Configuration freezer and audit review |
 | `frozen_numeric_config.json` | Deterministic configuration freezer | Worksheet builder and numeric hook |

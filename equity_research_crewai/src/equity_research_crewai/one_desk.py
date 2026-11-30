@@ -14,7 +14,7 @@ import re
 import shutil
 import time
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable
 
@@ -29,6 +29,62 @@ DEFAULT_REGISTRY = REPOSITORY_ROOT / "week04" / "runs" / "seeker_20261119_full" 
 DEFAULT_RUNS_ROOT = REPOSITORY_ROOT / "week05" / "runs"
 PART_ORDER = ("screen", "pick", "team", "worksheet", "hook", "report-with-view")
 ACCESSION = re.compile(r"\b\d{10}-\d{2}-\d{6}\b")
+TICKER = re.compile(r"[A-Z][A-Z0-9.-]{0,14}")
+
+
+def latest_seeker_report() -> Path:
+    reports = list((REPOSITORY_ROOT / "week04" / "runs").glob("seeker_*/report.md"))
+    if not reports:
+        raise ValueError("No saved seeker report exists; run the seeker or supply a ticker.")
+    def saved_time(path: Path) -> tuple[float, str]:
+        lines = path.read_text(encoding="utf-8").splitlines()
+        first = lines[0] if lines else ""
+        match = re.search(r"Run time:\s*([^|]+)", first)
+        if match is None:
+            match = re.search(r"Run date:\s*([^|]+)", first)
+        try:
+            stamp = datetime.fromisoformat(match.group(1).strip()) if match else None
+            if stamp is not None and stamp.tzinfo is None:
+                stamp = stamp.replace(tzinfo=timezone.utc)
+        except ValueError:
+            stamp = None
+        return (stamp.timestamp() if stamp else 0, str(path))
+    return max(reports, key=saved_time)
+
+
+def select_screen(report: Path, registry_path: Path, fallback: str = "") -> tuple[str, dict[str, Any]]:
+    """Select the first ranked name as saved; never rescore or ask a model."""
+    text = report.read_text(encoding="utf-8")
+    if not text.rstrip().endswith("screens, not recommendations"):
+        raise ValueError("Saved seeker report is incomplete: missing its screen-only closing line.")
+    match = re.search(r"^## Ranked\s*\n(.*?)(?=^## |\Z)", text, flags=re.M | re.S)
+    if match is None:
+        raise ValueError("Saved seeker report has no Ranked section.")
+    rows = [line[2:].split(" | ", 1)[0].strip() for line in match.group(1).splitlines()
+            if line.startswith("- ") and "unranked:" not in line.casefold()
+            and line.strip().casefold() not in {"- none", "- none."}]
+    metadata = {
+        "selection": "top ranked name from saved seeker report",
+        "seeker_report": _source_reference(report),
+        "seeker_report_sha256": hashlib.sha256(report.read_bytes()).hexdigest(),
+        "screen_empty": not rows,
+    }
+    if not rows:
+        ticker = fallback.strip().upper()
+        if not TICKER.fullmatch(ticker):
+            raise ValueError("Seeker screen is empty: spinoff selection is not applicable. Supply a ticker or --fallback-ticker to run the remaining desk.")
+        metadata["selection"] = "explicit fallback ticker after empty seeker screen"
+        return ticker, metadata
+    name = rows[0]
+    entries = _load_json(registry_path).get("included_distributions", [])
+    matches = [row for row in entries if isinstance(row, dict) and row.get("child") == name]
+    if len(matches) != 1:
+        raise ValueError("Top ranked company does not have one matching registry row; repair the saved seeker inputs.")
+    ticker = str(matches[0].get("child_ticker") or "").strip().upper()
+    if not TICKER.fullmatch(ticker):
+        raise ValueError("Top ranked company has no valid saved ticker; do not substitute a different name.")
+    metadata["selected_company"] = name
+    return ticker, metadata
 
 
 @dataclass(frozen=True)
@@ -253,13 +309,15 @@ def _write_screen(run: Path, ticker: str, registry_path: Path) -> dict[str, Any]
     return status
 
 
-def _write_pick(run: Path, ticker: str, status: dict[str, Any]) -> None:
+def _write_pick(run: Path, ticker: str, status: dict[str, Any], selection: dict[str, Any] | None = None) -> None:
     payload = {
         "ticker": ticker,
         "selection": "prepared command input",
         "spinoff_registry_status": "applicable" if status["applicable"] else "not applicable",
         "model_selected_ticker": False,
     }
+    if selection:
+        payload.update(selection)
     (run / "pick.json").write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
 
 
@@ -457,6 +515,7 @@ def run_prepared_desk(
     stamp: str | None = None,
     replay: bool = False,
     rebuild_worksheet: bool = False,
+    selection: dict[str, Any] | None = None,
 ) -> DeskResult:
     clean_ticker = ticker.strip().upper()
     if not clean_ticker:
@@ -508,7 +567,7 @@ def run_prepared_desk(
             lambda: _load_json(run / "screen.json") if replay else _write_screen(run, clean_ticker, registry_path),
             timings,
         )
-        _run_part("pick", lambda: None if replay else _write_pick(run, clean_ticker, status), timings)
+        _run_part("pick", lambda: None if replay else _write_pick(run, clean_ticker, status, selection), timings)
 
         source_report_path = _report_candidate(source_run)
         team_report_holder: dict[str, str] = {}
@@ -641,13 +700,15 @@ def _fresh_agent_run(ticker: str, peers: list[str]) -> Path:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("ticker", nargs="?", help="U.S. company ticker")
+    parser.add_argument("ticker", nargs="?", help="U.S. company ticker or screen")
     parser.add_argument("--source-run", type=Path, help="Prepared filing and agent-team run")
     parser.add_argument("--worksheet-run", type=Path, help="Prepared worksheet run; defaults to --source-run")
     parser.add_argument("--replay", type=Path, help="Replay a saved joined or prepared run without network access")
     parser.add_argument("--peers", default="", help="Comma-separated peers for a fresh agent run")
     parser.add_argument("--output-root", type=Path, default=DEFAULT_RUNS_ROOT)
-    parser.add_argument("--registry", type=Path, default=DEFAULT_REGISTRY)
+    parser.add_argument("--registry", type=Path, help="Registry; defaults to the selected seeker's registry or the frozen registry")
+    parser.add_argument("--seeker-report", type=Path, help="Saved seeker report to use with screen; defaults to latest saved report")
+    parser.add_argument("--fallback-ticker", default="", help="Explicit ticker to use only if the saved screen has no ranked name")
     parser.add_argument("--stamp", help="Deterministic output-folder suffix for tests")
     parser.add_argument("--rebuild-worksheet", action="store_true", help="Build a new full worksheet from saved team evidence; may fetch ownership evidence and call the persona")
     return parser
@@ -660,8 +721,26 @@ def main() -> None:
     source = args.replay or args.source_run
     fresh_source: Path | None = None
     ticker = str(args.ticker or (_ticker_from_run(source) if source else "")).upper()
+    selection = None
+    registry_path = args.registry or DEFAULT_REGISTRY
+    if ticker == "SCREEN":
+        if args.replay:
+            raise SystemExit("Replay uses its saved ticker and pick; do not combine screen and --replay.")
+        try:
+            report = args.seeker_report or latest_seeker_report()
+            registry_path = args.registry or report.parent / "registry.json"
+            ticker, selection = select_screen(report, registry_path, args.fallback_ticker)
+        except (OSError, ValueError) as exc:
+            raise SystemExit(str(exc)) from exc
+        print(f"Screen selected ticker: {ticker}")
+    elif args.seeker_report or args.fallback_ticker:
+        raise SystemExit("--seeker-report and --fallback-ticker require screen mode.")
     if not ticker:
         raise SystemExit("Ticker is required when a replay or prepared run does not supply it.")
+    if not TICKER.fullmatch(ticker):
+        raise SystemExit("Enter a valid ticker or screen.")
+    if source is not None and _ticker_from_run(source) != ticker:
+        raise SystemExit("Selected ticker does not match the saved run; do not combine filings from different issuers.")
     if source is None:
         source = _fresh_agent_run(ticker, [item.strip().upper() for item in args.peers.split(",") if item.strip()])
         fresh_source = source
@@ -670,10 +749,11 @@ def main() -> None:
         source_run=source,
         worksheet_run=args.worksheet_run,
         output_root=args.output_root,
-        registry_path=args.registry,
+        registry_path=registry_path,
         stamp=args.stamp,
         replay=args.replay is not None,
         rebuild_worksheet=args.rebuild_worksheet,
+        selection=selection,
     )
     if fresh_source is not None:
         allowed_roots = (

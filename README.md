@@ -97,6 +97,8 @@ Start the browser page with:
 .venv/bin/python -m streamlit run equity_research_crewai/src/equity_research_crewai/ui.py
 ```
 
+The page's primary `Run joined desk` control launches the Week 5 coordinator. It accepts a ticker, the latest saved seeker screen, or offline replay. It displays the joined final `report.md` after success. The separate `Run agent team` control retains the legacy Week 3 workflow. See the [joined-desk commands and acceptance limits](week05/README.md).
+
 Week 3 verification artifacts:
 
 - [Fresh final-instruction Costco graph report](week03/runs/COSTCO_WHOLESALE_CORP_NEW_COST_20261112_004037/verified_report.md): every saved role and operating-rules hash matches the current files. The report is unchanged after the graph. The mandatory Verifier shows 67 Correct, 0 Wrong, 2 Unsupported, and 0 Missing marks. Both unsupported claims remain visible with filing corrections; the harness does not hide or delete them.

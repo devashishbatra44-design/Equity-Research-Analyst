@@ -7,14 +7,14 @@ Checkpoint 3 submission was reported complete by Devashish. The submitted file a
 ## Work we can complete independently
 
 - [x] Correct the replay coordinator and preserve frozen run inputs; code commit `daf477a`.
-- [x] Test the controls offline: 236 full-suite tests under installed CrewAI 1.9.3, plus 23 final targeted tests. The numeric hook passes.
+- [x] Test the controls offline: the latest full suite passes 250 tests under installed CrewAI 1.9.3, with 16 final screen/UI/source-reuse checks. The numeric hook passes. Earlier replay-fix results remain documented in the corrective audit.
 - [x] Withdraw unsupported historical replay-success claims.
 - [x] Record Shivani's updated review and Jeenay's completed negative audit accurately.
 - [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.
 - [x] Name canonical `verified_report.md`, `verifier_output.json` and final `report.md` consistently in the current join instructions.
 - [x] Prepare the GitHub Support request draft in Devashish's Downloads. Eligibility and submission remain unresolved.
-- [ ] Implement and test the CLI `screen` route. The current CLI treats `screen` as a ticker; writing a per-ticker screen file does not satisfy this route.
-- [ ] Verify that the browser page invokes the joined command and displays its final report. Existing Week 3 UI evidence alone is insufficient.
+- [x] Implement and test the CLI `screen` route. Selection preserves the saved rank order and records the top ticker and input hash. Fresh real-model screen-run acceptance remains pending.
+- [x] Verify with Streamlit AppTest that the page invokes the joined command in all three modes, displays its final report, and clears a stale success on failure. Real-model acceptance remains pending. See `SCREEN_AND_UI_AUDIT.md`.
 - [ ] Review the proposed merge against rewritten `main` and resolve conflicts without importing old history.
 
 ## Fresh-run acceptance
