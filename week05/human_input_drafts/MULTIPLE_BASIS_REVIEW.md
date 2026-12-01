@@ -1,6 +1,8 @@
 # NVDA and AMAT owner-cash-flow multiple review
 
-Status: research preparation only. No peer list, selection statistic or numerical valuation multiple is approved or frozen by this file. The client, persona scope and annual-period policies have separate approvals.
+Status: proceeding with peer-comparison preparation. No peer list, selection statistic or numerical valuation multiple is approved or frozen by this file. The client, persona scope and annual-period policies have separate approvals.
+
+Continuation record: Devashish replied `Okay confirm and next` after the comparison route and data requirements were presented. Recorded December 1, 2026, at 18:48:49 UTC (1:48:49 PM Eastern). This records permission to continue the evidence work, not a specific answer about licensed access or a choice of any numerical multiple. LSEG source availability remains unanswered.
 
 ## Inputs still needed
 
@@ -36,6 +38,8 @@ The linked filings were checked December 1, 2026 for these business descriptions
 ## Data availability and alternative input
 
 The local configuration check on December 1 found no configured `LSEG_CLOSES_EXPORT` and no installed `lseg-data` SDK. No export path, credential or market value was printed. This does not prove that Devashish or a teammate lacks licensed access elsewhere. It does mean this check did not obtain a usable LSEG comparison dataset.
+
+The concrete [input request](LSEG_INPUT_REQUEST.md) separates benchmark equity-value inputs from the daily close/volume data used by a fresh desk run. It states the fields and limits without requesting passwords or keys. A copy is saved in Downloads as `LSEG_Benchmark_Input_Request.txt`.
 
 If Devashish already has justified course assumptions, he can provide the four multiples and their rationale instead of deriving new ones from this proposed comparison. Record them as human assumptions, with their actual basis; do not describe them as peer-derived unless supporting observations exist. A general confirmation of this review does not choose any numeric value.
 
