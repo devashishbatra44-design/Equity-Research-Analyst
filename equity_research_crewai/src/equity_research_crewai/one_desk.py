@@ -342,7 +342,7 @@ def _write_generic_worksheet(run: Path, ticker: str, status: dict[str, Any]) -> 
 def _remove_duplicate_outputs(run: Path) -> None:
     """Keep JSON team data and the one canonical verified report."""
 
-    for name in (
+    duplicates = (
         "facts.csv",
         "peers.csv",
         "team_report.md",
@@ -352,11 +352,24 @@ def _remove_duplicate_outputs(run: Path) -> None:
         "verified_report_corrected.md",
         "verifier_input_team_report.json",
         "verifier_output_team_report.json",
-    ):
+    )
+    for name in duplicates:
         (run / name).unlink(missing_ok=True)
+    manifest_path = run / "manifest.json"
+    if manifest_path.exists():
+        manifest = _load_json(manifest_path)
+        if isinstance(manifest.get("output_filenames"), list):
+            manifest["output_filenames"] = [name for name in manifest["output_filenames"] if name not in duplicates]
+            manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 
 
 def _team_hook_errors(run: Path, team_report: str) -> list[str]:
+    manager_errors: list[str] = []
+    manager = run / "manager_review.json"
+    if manager.exists():
+        status = str(_load_json(manager).get("status", "")).lower()
+        if status not in {"pass", "passed", "success"}:
+            manager_errors.append(f"Strategy Manager did not pass: {status or 'missing status'}")
     header = team_report[:5000]
     summary = re.search(
         r"Wrong:\s*(\d+)\.\s*Unsupported:\s*(\d+)\.\s*Missing:\s*(\d+)",
@@ -364,7 +377,7 @@ def _team_hook_errors(run: Path, team_report: str) -> list[str]:
         flags=re.I,
     )
     if summary and any(int(value) for value in summary.groups()):
-        return [
+        return manager_errors + [
             "team verifier reports "
             f"wrong={summary.group(1)}, unsupported={summary.group(2)}, missing={summary.group(3)}"
         ]
@@ -375,12 +388,12 @@ def _team_hook_errors(run: Path, team_report: str) -> list[str]:
         if isinstance(marks, list):
             bad = [item for item in marks if isinstance(item, dict) and item.get("mark") not in {"Correct", "Not in filings"}]
             if bad:
-                return [f"team verifier contains {len(bad)} non-passing marks"]
+                return manager_errors + [f"team verifier contains {len(bad)} non-passing marks"]
             if marks or summary:
-                return []
+                return manager_errors
     if summary:
-        return []
-    return ["team verifier result was not found in the prepared run"]
+        return manager_errors
+    return manager_errors + ["team verifier result was not found in the prepared run"]
 
 
 def _extract_view(worksheet: str) -> tuple[str, str]:
@@ -508,7 +521,7 @@ def _run_part(name: str, operation: Callable[[], Any], timings: dict[str, float]
 def run_prepared_desk(
     *,
     ticker: str,
-    source_run: Path,
+    source_run: Path | None,
     worksheet_run: Path | None = None,
     output_root: Path = DEFAULT_RUNS_ROOT,
     registry_path: Path = DEFAULT_REGISTRY,
@@ -516,13 +529,20 @@ def run_prepared_desk(
     replay: bool = False,
     rebuild_worksheet: bool = False,
     selection: dict[str, Any] | None = None,
+    team_runner: Callable[[Path, str], Path] | None = None,
+    started_at: datetime | None = None,
 ) -> DeskResult:
     clean_ticker = ticker.strip().upper()
     if not clean_ticker:
         raise ValueError("Ticker is required.")
     if replay and (worksheet_run is not None or rebuild_worksheet):
         raise ValueError("Offline replay cannot rebuild a worksheet or replace its saved inputs.")
-    stamp = stamp or datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
+    if source_run is None and (team_runner is None or replay or worksheet_run):
+        raise ValueError("A fresh run requires a team runner and cannot replace replay or worksheet inputs.")
+    if source_run is not None and team_runner is not None:
+        raise ValueError("A prepared run cannot also start a fresh team.")
+    command_start = started_at or datetime.now().astimezone()
+    stamp = stamp or command_start.strftime("%Y%m%d_%H%M%S")
     run = output_root / f"desk_{clean_ticker}_{stamp}"
     if run.exists():
         raise FileExistsError(f"Run folder already exists: {run}")
@@ -540,16 +560,18 @@ def run_prepared_desk(
         if replay:
             shutil.copytree(source_run, run, dirs_exist_ok=True)
             saved_manifest = _load_json(source_run / "one_desk_manifest.json") if (source_run / "one_desk_manifest.json").exists() else {}
-            for name in ("verified_report.md", "worksheet.md", "persona_output.md"):
+            for name in ("verified_report.md", "worksheet.md", "worksheet.json", "persona_output.md"):
                 digest = saved_manifest.get("output_sha256", {}).get(name)
+                if digest and not (run / name).is_file():
+                    raise RuntimeError(f"Offline replay requires the saved {name}; no replacement may be fetched or generated.")
                 if digest and hashlib.sha256((run / name).read_bytes()).hexdigest() != digest:
                     raise ValueError(f"{name}: output differs from its saved SHA-256; replay refused")
-        else:
+        elif source_run is not None:
             _copy_run(source_run, run)
             _remove_duplicate_outputs(run)
         # A new attempt must not inherit a previous attempt's failure marker.
         (run / "one_desk_failure.json").unlink(missing_ok=True)
-        if (source_run / "one_desk_manifest.json").exists():
+        if source_run is not None and (source_run / "one_desk_manifest.json").exists():
             for stale_name in (
                 "hook_result.json",
                 "one_desk_failure.json",
@@ -557,7 +579,7 @@ def run_prepared_desk(
                 "report.md",
             ):
                 (run / stale_name).unlink(missing_ok=True)
-        if worksheet_run and worksheet_run.resolve() != source_run.resolve():
+        if worksheet_run and source_run is not None and worksheet_run.resolve() != source_run.resolve():
             _copy_worksheet_run(worksheet_run, run)
         if not replay:
             copy_human_inputs(run)
@@ -569,14 +591,21 @@ def run_prepared_desk(
         )
         _run_part("pick", lambda: None if replay else _write_pick(run, clean_ticker, status, selection), timings)
 
-        source_report_path = _report_candidate(source_run)
         team_report_holder: dict[str, str] = {}
 
         def prepare_team() -> None:
+            if team_runner is not None:
+                produced = team_runner(run, command_start.isoformat())
+                if produced.resolve() != run.resolve():
+                    raise ValueError("The fresh team must write directly into the coordinator's one run folder.")
+            source_report_path = _report_candidate(source_run or run)
             team_report = source_report_path.read_text(encoding="utf-8", errors="replace")
             team_report_holder["text"] = team_report
             # Keep the verified artifact and its checksum identical across hosts.
-            (run / "verified_report.md").write_bytes(source_report_path.read_bytes())
+            if source_report_path.resolve() != (run / "verified_report.md").resolve():
+                (run / "verified_report.md").write_bytes(source_report_path.read_bytes())
+            if source_run is None:
+                _remove_duplicate_outputs(run)
 
         _run_part("team", prepare_team, timings)
         team_report = team_report_holder["text"]
@@ -590,7 +619,7 @@ def run_prepared_desk(
                 return
             if not rebuild_worksheet and worksheet_run and (worksheet_run / "worksheet.md").exists() and (worksheet_run / "worksheet.json").exists():
                 return
-            if not rebuild_worksheet and (source_run / "worksheet.md").exists() and (source_run / "worksheet.json").exists():
+            if not rebuild_worksheet and source_run is not None and (source_run / "worksheet.md").exists() and (source_run / "worksheet.json").exists():
                 return
             try:
                 build_full_worksheet(run, clean_ticker, status)
@@ -672,41 +701,48 @@ def run_prepared_desk(
             "part_order": list(PART_ORDER),
             "timings_seconds": {name: round(timings[name], 6) for name in PART_ORDER},
             "one_run_folder": True,
-            "saved_filings_reused": True,
-            "new_fetches": 0,
-            "source_run": _source_reference(source_run),
-            "worksheet_run": _source_reference(worksheet_run or source_run),
+            "saved_filings_reused": source_run is not None,
+            "new_fetches": 0 if source_run is not None else None,
+            "fetch_count_status": "no new fetches" if source_run is not None else "not measured for fresh runs",
+            "source_run": _source_reference(source_run) if source_run else "same joined run folder",
+            "worksheet_run": _source_reference(worksheet_run or source_run or run),
+            "command_started_at": command_start.isoformat(),
             "final_report": "report.md",
             "verified_team_report": "verified_report.md",
             "output_sha256": {
                 name: hashlib.sha256((run / name).read_bytes()).hexdigest()
-                for name in ("report.md", "verified_report.md", "worksheet.md", "persona_output.md")
+                for name in ("report.md", "verified_report.md", "worksheet.md", "worksheet.json", "persona_output.md")
                 if (run / name).is_file()
             },
         }
         (run / "one_desk_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
         return DeskResult(run, report_path, PART_ORDER, timings)
     except Exception as exc:
+        failed = re.search(r"Part '([^']+)' failed", str(exc))
+        failed_part = failed.group(1) if failed else "bootstrap"
         failure = {
             "ticker": clean_ticker,
             "status": "failed",
-            "completed_parts": [name for name in PART_ORDER if name in timings],
+            "completed_parts": [name for name in PART_ORDER if name in timings and name != failed_part],
+            "attempted_parts": [name for name in PART_ORDER if name in timings],
+            "failed_part": failed_part,
             "error": f"{type(exc).__name__}: {exc}",
             "folder_retained": True,
+            "command_started_at": command_start.isoformat(),
         }
         (run / "one_desk_failure.json").write_text(json.dumps(failure, indent=2) + "\n", encoding="utf-8")
         raise
 
 
-def _fresh_agent_run(ticker: str, peers: list[str]) -> Path:
+def _fresh_agent_run(ticker: str, peers: list[str], run: Path, started_at: str) -> Path:
     from equity_research_crewai.main import EquityResearchTeamFlow
 
     flow = EquityResearchTeamFlow()
-    flow.kickoff(inputs={"ticker": ticker, "peers": peers})
-    run = Path(flow.state.run_folder)
-    if not run.exists():
+    flow.kickoff(inputs={"ticker": ticker, "peers": peers, "output_run": str(run.resolve()), "started_at": started_at})
+    actual = Path(flow.state.run_folder)
+    if not actual.exists():
         raise RuntimeError("The fixed agent flow did not return a run folder.")
-    return run
+    return actual
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -726,11 +762,11 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main() -> None:
+    command_started = datetime.now().astimezone()
     args = build_parser().parse_args()
     if args.replay and (args.rebuild_worksheet or args.worksheet_run):
         raise SystemExit("--replay cannot rebuild a worksheet or replace its saved inputs.")
     source = args.replay or args.source_run
-    fresh_source: Path | None = None
     ticker = str(args.ticker or (_ticker_from_run(source) if source else "")).upper()
     selection = None
     registry_path = args.registry or DEFAULT_REGISTRY
@@ -752,9 +788,7 @@ def main() -> None:
         raise SystemExit("Enter a valid ticker or screen.")
     if source is not None and _ticker_from_run(source) != ticker:
         raise SystemExit("Selected ticker does not match the saved run; do not combine filings from different issuers.")
-    if source is None:
-        source = _fresh_agent_run(ticker, [item.strip().upper() for item in args.peers.split(",") if item.strip()])
-        fresh_source = source
+    peers = [item.strip().upper() for item in args.peers.split(",") if item.strip()]
     result = run_prepared_desk(
         ticker=ticker,
         source_run=source,
@@ -765,28 +799,9 @@ def main() -> None:
         replay=args.replay is not None,
         rebuild_worksheet=args.rebuild_worksheet,
         selection=selection,
+        team_runner=(lambda run, started: _fresh_agent_run(ticker, peers, run, started)) if source is None else None,
+        started_at=command_started,
     )
-    if fresh_source is not None:
-        allowed_roots = (
-            REPOSITORY_ROOT / "week02" / "runs",
-            REPOSITORY_ROOT / "week03" / "runs",
-        )
-        resolved = fresh_source.resolve()
-        if not any(resolved.is_relative_to(root.resolve()) for root in allowed_roots):
-            raise RuntimeError(f"Fresh staging folder is outside the allowed run roots: {fresh_source}")
-        shutil.rmtree(fresh_source)
-        manifest_path = result.run_folder / "one_desk_manifest.json"
-        manifest = _load_json(manifest_path)
-        manifest.update(
-            {
-                "source_run": "fresh team staging folder removed after successful join",
-                "worksheet_run": "same joined run folder",
-                "saved_filings_reused": False,
-                "fresh_team_stage_removed": True,
-                "new_fetches": len(_load_json(result.run_folder / "manifest.json").get("filings", {})),
-            }
-        )
-        manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     print(f"Run folder: {result.run_folder}")
     print(f"Final report: {result.report_path}")
 

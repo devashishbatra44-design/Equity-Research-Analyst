@@ -48,6 +48,16 @@ The fresh path uses the fixed CrewAI Flow. It needs the existing SEC and model c
 
 See [the file contract](ONE_DESK_FILE_CONTRACT.md) for each kept file's writer and reader.
 
+Fresh execution now creates the joined folder before the team starts. The team writes into that same folder. The manifest records the command start, actual part timings, and hashes of the five checked outputs, including `worksheet.json`. A failure retains the folder and names the failed part. Fresh network-request counts are recorded as unmeasured rather than inferred from filing counts.
+
+Audit a completed replacement folder without fetching data or calling a model:
+
+```bash
+python -m equity_research_crewai.audit_desk_run week05/runs/NEW_RUN
+```
+
+The audit prints the relative file list, writer/reader inventory, missing files and acceptance errors. Exit code 0 means ready for independent review. Human filing checks, configuration approval, diagram comparison and independent replay remain separate requirements. See [the coordinator audit](COORDINATOR_ACCEPTANCE_2026-12-01.md).
+
 - [Requirement trace](REQUIREMENTS.md)
 - [Remaining acceptance checklist](ACCEPTANCE_CHECKLIST.md)
 - [Screen route and page verification](SCREEN_AND_UI_AUDIT.md)

@@ -1649,12 +1649,18 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--price-date", help="Date of the supplied closing share price (YYYY-MM-DD)")
     parser.add_argument("--price-source", help="Source URL or label for the supplied closing share price")
     parser.add_argument("--step", type=int, choices=range(1, 8), help="Run one step only")
+    parser.add_argument("--run-folder", type=Path, help="Coordinator-owned folder for a fresh full run")
+    parser.add_argument("--started-at", help="Coordinator command start time, ISO format")
     return parser
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
+    if args.run_folder and args.step:
+        parser.error("--run-folder is only valid for a full fresh run")
+    if args.started_at and not args.run_folder:
+        parser.error("--started-at requires --run-folder")
     if args.price is not None and args.price <= 0:
         parser.error("--price must be greater than zero")
     if args.price_date and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.price_date):
@@ -1683,8 +1689,15 @@ def main(argv: list[str] | None = None) -> int:
 
         print_step(1)
         company = resolve_ticker(client, args.ticker)
-        now = datetime.now().astimezone()
-        run_folder = create_run_folder(company, now)
+        now = datetime.fromisoformat(args.started_at) if args.started_at else datetime.now().astimezone()
+        if args.run_folder:
+            run_folder = args.run_folder.resolve()
+            bootstrap = {"registry.json", "screen.json", "screen.md", "pick.json", "HUMAN_INVESTOR_PERSONA.md", "HUMAN_WORKSHEET_CONFIG.md", "frozen_numeric_config.json"}
+            if run_folder.exists() and any(path.name not in bootstrap for path in run_folder.iterdir()):
+                raise DeskError("The coordinator folder already contains data; refusing to overwrite it.")
+            run_folder.mkdir(parents=True, exist_ok=True)
+        else:
+            run_folder = create_run_folder(company, now)
         manifest = new_manifest(company, args, now)
         print(f"Ticker: {company.ticker} | Company: {company.name} | CIK: {company.cik} ({company.cik10})")
         mark_step(manifest, 1, "success")

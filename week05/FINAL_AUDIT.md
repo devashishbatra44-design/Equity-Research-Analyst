@@ -1,6 +1,6 @@
 # Week 5 remediation audit
 
-Audit date: November 30, 2026.
+Audit date: December 1, 2026.
 
 Status: **NOT COMPLETE.** The independent clean-clone replay failed. Local coordinator fixes are in progress. Historical claims below are superseded where they conflict with [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md). This is not a course-grade prediction.
 
@@ -8,7 +8,7 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 
 ## Current deterministic results
 
-- Latest full suite after the Windows replay correction: **255 tests passed in 92.49 seconds** with network access blocked under installed CrewAI 1.9.3. Targeted replay/full-worksheet/coordinator tests: **28 passed in 11.42 seconds**. Native Windows retest remains pending. See `WINDOWS_REPLAY_FIX_2026-12-01.md`.
+- Latest full suite after the one-folder coordinator and acceptance-auditor changes: **267 tests passed in 88.23 seconds** with the macOS kernel network sandbox and startup Python socket guard under installed CrewAI 1.9.3/Python 3.12.10. The saved worksheet hook returned exit code 0. Windows/Linux CI on CrewAI 1.15.45 and independent company-run acceptance remain pending. See `COORDINATOR_ACCEPTANCE_2026-12-01.md`.
 - Screen/UI integration baseline: 250 tests passed in 105.58 seconds with network access blocked under installed CrewAI 1.9.3. Final screen/UI/source-reuse checks: 16 passed in 8.89 seconds. See `SCREEN_AND_UI_AUDIT.md`. Fresh company acceptance remains pending.
 - Independent CrewAI 1.15.45 evidence: Jeenay reported 236 passing offline tests at `daf477a` on macOS. Shivani reviewed through `a114706` on Windows and identified the CRLF defect corrected here. Neither result is native acceptance of this corrected commit.
 
@@ -34,11 +34,11 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 ## Open human-controlled actions
 
 1. **Shivani — Review updated; acceptance pending:** PR #10 is merged. PR #11 now contains review commit `85da1fc`, including her Windows/CrewAI 1.15.45 checks through `a114706` and two CRLF replay failures. Retest the Windows correction, then review valid replacement company evidence before final approval.
-2. **Jason — Pending:** PR #12 retains pre-rewrite ancestry and has changes requested. Recreate the contribution on a clean branch. Supply CrewAI 1.15.45 validation, actual full-suite results, fresh AMAT/FDXF runs and complete replacement NVDA evidence, file lists and offline replay results. The current local baseline is 236 tests under 1.9.3; Jason must report his own result.
+2. **Jason — Pending:** PR #12 retains pre-rewrite ancestry and has changes requested. Recreate the contribution on a clean branch. Supply CrewAI 1.15.45 validation, actual full-suite results, fresh AMAT/FDXF runs and complete replacement NVDA evidence, file lists and offline replay results. The current local baseline is 267 tests under 1.9.3; Jason must report his own result.
 3. **GitHub Support and fork cleanup — Pending:** GitHub's internal refs for pull requests #8, #9, #10, #11, and #12 retain old history. Submit a Support request with the repository name, the five affected pull requests, and first changed commit `6cc639ac0dba5468c6c819aa39201d1bf1a2675d`. Jason must also replace or remove the old fork branch used by pull request #12.
 4. The rewritten remediation and submission-link repairs are committed and pushed to `jason-crewai-run-20261130`. The branch is not merged into `main`. Jason's fresh-run evidence and replacement pull request still require review.
 5. Devashish reported that he submitted the Checkpoint 3 Markdown page. The immutable submitted version remains unchanged. Fresh-run and review work is still pending.
-6. **Jeenay — Independent audit and control review performed; acceptance pending:** Her follow-up confirmed the `daf477a` controls and 236 offline tests on CrewAI 1.15.45. Repeat independent replay after valid replacement NVDA/AMAT runs are published; include FDXF as a regression check when available.
+6. **Jeenay — Independent audit and control review performed; acceptance pending:** His follow-up confirmed the `daf477a` controls and 236 offline tests on CrewAI 1.15.45. Repeat independent replay after valid replacement NVDA/AMAT runs are published; include FDXF as a regression check when available.
 
 No file should claim a final `10/10` grade. The repository can prove its controls and disclose its limits; only the instructor assigns the grade. The withdrawn November 21 audit remains available in Git history.
 

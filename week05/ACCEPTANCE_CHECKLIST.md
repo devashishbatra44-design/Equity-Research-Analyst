@@ -8,7 +8,11 @@ Checkpoint 3 submission was reported complete by Devashish. The submitted file a
 
 - [x] Correct the replay coordinator and preserve frozen run inputs; code commit `daf477a`.
 - [x] Correct the Windows CRLF report-writer defect and protect saved snapshots from Git newline conversion; simulated Windows tests pass. Native Windows retest remains pending in `WINDOWS_REPLAY_FIX_2026-12-01.md`.
-- [x] Test the controls offline: the latest full suite passes 255 tests under installed CrewAI 1.9.3, with 28 targeted replay/full-worksheet/coordinator checks. The numeric hook passes. Earlier screen/UI and replay-fix results remain documented in their audits.
+- [x] Test the controls offline: 267 tests passed in 88.23 seconds under installed CrewAI 1.9.3/Python 3.12.10 with the macOS kernel network sandbox and startup Python socket guard. The numeric hook passes.
+- [x] Run the fresh team directly in the coordinator's one folder; retain actual team timing and command-start timestamp. Refuse overwrite and retain named failure evidence.
+- [x] Add `worksheet.json` to new saved-output hashes; reject changes during replay. Do not manufacture missing hashes for historical runs.
+- [x] Add a read-only acceptance inventory with each file's writer and reader; reject missing files, duplicate outputs, unmapped extras, empty worksheets and failed Manager/verifier evidence.
+- [x] Add Windows/Linux CI pinned to CrewAI 1.15.45, including dependency checks, offline Python tests and the numeric hook. A workflow definition is not a passing CI result.
 - [x] Withdraw unsupported historical replay-success claims.
 - [x] Record Shivani's updated review and Jeenay's completed negative audit accurately.
 - [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.
@@ -44,6 +48,7 @@ The historical NVDA/AMAT runs have incomplete worksheets. NVDA, FDXF and SUNE al
 Jeenay confirmed the earlier control fixes on macOS/CrewAI 1.15.45. Shivani reviewed through `a114706` on Windows/CrewAI 1.15.45 and found the CRLF defect now corrected locally. These reviews count as contributions. They do not substitute for valid replacement company runs.
 
 - [ ] Shivani repeats the two failing replay tests and the new newline regressions on native Windows at the correction commit.
+- [ ] Obtain passing Windows/Linux CrewAI 1.15.45 CI results for the current integration commit.
 
 - [ ] Jason supplies his clean contribution and replacement PR; PR #12's old history must not merge.
 - [ ] Shivani updates PR #11 against the replacement evidence and records filing spot-checks, actual numeric coverage and seeded-error refusal results.
@@ -58,6 +63,7 @@ Jeenay confirmed the earlier control fixes on macOS/CrewAI 1.15.45. Shivani revi
 
 - [ ] Git history: coordinate removal/replacement of the old fork branch, then request GitHub's eligibility review for retained PR refs/cache cleanup. Preparing a draft does not complete cleanup.
 - [ ] Costco prework: obtain the licensed WRDS/CRSP results for the eight prior releases, calculate the median absolute reaction, and have Devashish recompute one row by hand. Keep raw licensed inputs outside Git.
+- [ ] Confirm human worksheet configuration scope for every fresh issuer. The current prose refers to FDXF and its fiscal period. Copying it into AMAT/NVDA does not establish suitable company-specific approval.
 - [ ] Historical market-data deviation: retain the disclosed Nasdaq provenance. Any replacement LSEG calculation needs its real new date and source. It cannot establish a retroactive timely LSEG run.
 - [ ] Historical SUNE configuration timing: retain the post-run disclosure. A new approved configuration applies only to a new run.
 - [ ] Step 10 remains undefined and pending. Do not claim completion until its original scope is identified.

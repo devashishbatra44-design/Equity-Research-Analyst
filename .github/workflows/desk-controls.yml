@@ -1,0 +1,36 @@
+name: Desk controls on CrewAI 1.15.45
+
+on:
+  push:
+    branches: [jason-crewai-run-20261130, main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Install one consistent dependency set
+        run: python -m pip install -r week02/requirements.txt -e equity_research_crewai
+      - name: Check dependency consistency and CrewAI version
+        run: |
+          python -m pip check
+          python -c "from importlib.metadata import version; assert version('crewai') == '1.15.45'; print('CrewAI 1.15.45')"
+      - name: Run tests with a startup network guard
+        run: python tools/run_offline_tests.py
+      - name: Run saved worksheet numeric hook
+        run: python -m equity_research_crewai.numeric_hook_runner

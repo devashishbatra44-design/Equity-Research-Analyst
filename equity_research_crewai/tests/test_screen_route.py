@@ -58,14 +58,15 @@ def test_incomplete_report_is_refused(tmp_path):
 def test_screen_cli_routes_selected_ticker_and_saves_pick(tmp_path, monkeypatch):
     report, reg = saved_screen(tmp_path)
     source = prepared_run(tmp_path)
-    staging = tmp_path / "week03/runs/staging"
-    shutil.copytree(source, staging)
     calls = []
-    def fresh(ticker, peers):
+    def fresh(ticker, peers, run, started_at):
         calls.append((ticker, peers))
-        return staging
+        assert (run / "pick.json").exists()
+        shutil.copytree(source, run, dirs_exist_ok=True)
+        return run
     monkeypatch.setattr(one_desk, "REPOSITORY_ROOT", tmp_path)
     monkeypatch.setattr(one_desk, "_fresh_agent_run", fresh)
+    monkeypatch.setattr(one_desk, "build_full_worksheet", lambda run, *args: run / "worksheet.md")
     monkeypatch.setattr(sys, "argv", ["one_desk", "screen", "--seeker-report", str(report), "--output-root", str(tmp_path / "runs"), "--stamp", "screen_test", "--peers", "AAA,BBB"])
     one_desk.main()
     assert calls == [("TEST", ["AAA", "BBB"])]

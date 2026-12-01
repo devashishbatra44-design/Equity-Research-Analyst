@@ -30,7 +30,7 @@ source .venv/bin/activate
 python -m pip install -r week02/requirements.txt
 python -m pip install -e equity_research_crewai
 python -c "from importlib.metadata import version; print('CrewAI:', version('crewai'))"
-PYTHONPATH=.:week01 python -m pytest -q
+python tools/run_offline_tests.py
 python -m pip check
 ```
 

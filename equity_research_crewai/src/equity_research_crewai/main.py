@@ -89,6 +89,8 @@ class TeamState(BaseModel):
     tavily_depth: str = "advanced"
     reuse_tavily: bool = False
     run_folder: str = ""
+    output_run: str = ""
+    started_at: str = ""
     node_order: list[str] = Field(default_factory=list)
     node_records: dict[str, list[dict[str, Any]]] = Field(default_factory=dict)
     research_output: str = ""
@@ -1149,6 +1151,8 @@ class EquityResearchTeamFlow(Flow[TeamState]):
         if not ticker:
             raise RuntimeError("Ticker is required.")
         if self.state.saved_run:
+            if self.state.output_run:
+                raise RuntimeError("An output folder is only supported for a fresh run, not --saved-run.")
             source_run = Path(self.state.saved_run).resolve()
             manifest = desk_app.load_json(source_run / "manifest.json")
             if manifest.get("run_status") != "success" or manifest.get("main_ticker") != ticker:
@@ -1170,9 +1174,13 @@ class EquityResearchTeamFlow(Flow[TeamState]):
                 command.extend(["--price-date", self.state.price_date])
             if self.state.price_source:
                 command.extend(["--price-source", self.state.price_source])
-            before = set(RUNS_ROOT.iterdir()) if RUNS_ROOT.exists() else set()
+            if self.state.output_run:
+                command.extend(["--run-folder", self.state.output_run])
+                if self.state.started_at:
+                    command.extend(["--started-at", self.state.started_at])
+            before = set(RUNS_ROOT.iterdir()) if not self.state.output_run and RUNS_ROOT.exists() else set()
             subprocess.run(command, cwd=REPOSITORY_ROOT, check=True)
-            run_folder = desk_app.newest_successful_run(ticker, before)
+            run_folder = Path(self.state.output_run) if self.state.output_run else desk_app.newest_successful_run(ticker, before)
         manifest = desk_app.load_json(run_folder / "manifest.json")
         accepted = str(manifest.get("filings", {}).get("8-k", {}).get("accepted_timestamp") or "")
         if not self.state.filed_at and accepted:
