@@ -16,7 +16,11 @@ Primary references: [course Week 4 instructions](https://cinderzhang.github.io/F
 
 This session has no available LSEG/Capital IQ connector. The computer-use inventory returned no apps or browsers; the native service and browser host were unavailable. This is an agent connection failure, not evidence that the user's subscriptions or portals fail.
 
-The prior local check found no configured LSEG export and no installed LSEG SDK. No credentials or market values were printed. Devashish has been asked which interface or machine he uses. That answer and an actual private export or supported working connection remain pending.
+Devashish subsequently replied exactly `LSEG BROWSER ON THIS MAC`. Recorded December 1, 2026, at 18:59:20 UTC (1:59:20 PM Eastern), as a recording time rather than a claimed message timestamp. The interface and machine are now identified: LSEG Workspace in a browser on this Mac. This is not a desktop-app or API-connection confirmation.
+
+The browser bridge still returned no available browser host. The alternate Orca desktop probe returned `unsupported_capability`: `computer-use has no native provider for darwin because Orca Computer Use.app was not found or this macOS version is unsupported.` No browser tab, account credential or licensed table was inspected. Do not treat this automation failure as a failed LSEG login. No Orca installation or restart was performed.
+
+The prior local check found no configured LSEG export and no installed LSEG SDK. No credentials or market values were printed. A private browser export is the working intake route for now. Its actual receipt and validation remain pending.
 
 The task's private intake folder is `/Users/devashish/Downloads/Equity_Research_Private_Inputs`. Keep raw licensed exports there or another private path outside the repository. Do not include them or any close list in Git, GitHub comments or logs. Do not request passwords or API keys in chat.
 

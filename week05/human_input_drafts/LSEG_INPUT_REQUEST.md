@@ -2,7 +2,17 @@
 
 Status: input specification only. No licensed dataset has been received or processed by this request. Candidate peers and numerical multiples remain undecided.
 
-Devashish has reported access to both LSEG and Capital IQ; see [the access record](LICENSED_ACCESS_RECORD.md). Next identify the interface/machine or provide an actual private export. A path to an existing local file is sufficient for inspection. Do not send passwords, API keys or account credentials.
+Devashish has reported access to both LSEG and Capital IQ and confirmed LSEG browser access on this Mac; see [the access record](LICENSED_ACCESS_RECORD.md). Next provide an actual private browser export. A path to an existing local file is sufficient for inspection. Do not send passwords, API keys or account credentials.
+
+## Browser route
+
+1. In the existing LSEG Workspace browser session, search for `Screener` and open that app. LSEG documents searching for Screener in Workspace and an Excel export control in [its screening guide](https://developers.lseg.com/en/article-catalog/article/ai-de-universe-screening). This session's automation tools cannot inspect the user's actual layout or entitlement.
+2. Prepare a research list containing the subjects NVDA/AMAT and the prospective comparison companies AMD/AVGO/LRCX/KLAC. Match each company and exchange. This is an intake universe, not an approved final peer set.
+3. Include company name, instrument identifier, company equity market capitalization, currency, scale and the actual as-of date. Use a consistent valuation date. Preserve the source definition and retrieval time. Enterprise value is a different measure.
+4. If the available export permits it, save a static Excel or CSV table with its original headings. Do not rely on live formulas that require a different user's account to refresh. If the menu provides only formula export or the app is unavailable, record the exact available options before assuming another route works.
+5. Save the permitted export under `/Users/devashish/Downloads/Equity_Research_Private_Inputs`, for example `LSEG_Peer_Snapshot.xlsx`, then provide its local path. Do not paste the table or values into chat or GitHub. No valuation multiple will be calculated from the file until definitions, periods, eligibility and the peer set are settled.
+
+These steps describe the documented workflow and our requested fields. They do not certify that a particular button or data entitlement was observed in the user's session. No export has been received yet.
 
 ## Benchmark inputs
 
