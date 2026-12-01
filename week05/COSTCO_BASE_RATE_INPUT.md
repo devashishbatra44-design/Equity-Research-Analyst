@@ -17,3 +17,31 @@ Formula: `reaction = post-release close / pre-release close - 1`.
 Median: the median of the eight absolute reactions.
 
 Every completed value needs the release accession, price dates, USD-per-share units, and the WRDS/CRSP source label.
+
+## Private calculation command
+
+The deterministic calculator is implemented. It does not fetch licensed data, choose release dates or certify a human hand check.
+
+Keep the input and output outside this repository. Run:
+
+```sh
+python -m equity_research_crewai.release_base_rate \
+  --input /PRIVATE/PATH/costco_wrds_input.json \
+  --output /PRIVATE/PATH/costco_base_rate_result.json
+```
+
+The input is a JSON object with these fields:
+
+- `source`: exactly `WRDS/CRSP`; `currency`: `USD`; `ticker`: the selected issuer; `permno`: its verified CRSP identifier.
+- `reference_run_at`: the original reference run's timestamp with an explicit UTC offset.
+- `events`: exactly eight prior releases, each with `accession`, `accepted_at` and the matching HTTPS SEC `filing_url`. The human must verify that these are the required eight earnings releases.
+- `regular_closes`: the complete regular-session extract across the event windows. Each observation has `close_at`, positive `prc`, positive `cfacpr`, and `regular_session: true`. Use the actual session closing time, including early closes. A date-only export needs a checked exchange-calendar mapping first.
+- `complete_session_extract`: set to `true` only after checking that no intervening regular sessions were omitted. The program cannot prove coverage from a sparse extract alone.
+
+The calculator chooses the last regular close before each accepted time and the first regular close after it, both available before the reference run. It computes each percentage reaction, its absolute value and the median of eight absolute reactions. It rejects duplicate events, missing close pairs, negative or zero prices, non-finite values, unexplained gaps and split-factor changes. It retains the input hash and leaves every hand-check field pending.
+
+Negative CRSP prices can denote bid/ask averages rather than actual closing trades. This calculator refuses them. It also refuses raw-price comparisons across a change in cumulative price-adjustment factor. See [CRSP's stock database guide](https://www.crsp.org/wp-content/uploads/2023/10/crsp_us_stock.pdf) and [the WRDS CRSP query fields](https://wrds-www.wharton.upenn.edu/demo/crsp/form/).
+
+The result contains licensed close values. The command refuses repository-local input or output paths, never prints close values, and refuses to overwrite an earlier result. Do not upload this private result to GitHub. Prepare any course-facing derived table only after checking the course and license requirements.
+
+Still pending: the actual licensed extract, verified eight-release selection, calculated company result, and Devashish's one-row hand check.

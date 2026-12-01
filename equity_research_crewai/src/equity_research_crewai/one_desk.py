@@ -531,6 +531,8 @@ def run_prepared_desk(
     selection: dict[str, Any] | None = None,
     team_runner: Callable[[Path, str], Path] | None = None,
     started_at: datetime | None = None,
+    persona_file: Path | None = None,
+    config_file: Path | None = None,
 ) -> DeskResult:
     clean_ticker = ticker.strip().upper()
     if not clean_ticker:
@@ -541,6 +543,8 @@ def run_prepared_desk(
         raise ValueError("A fresh run requires a team runner and cannot replace replay or worksheet inputs.")
     if source_run is not None and team_runner is not None:
         raise ValueError("A prepared run cannot also start a fresh team.")
+    if source_run is not None and (persona_file or config_file):
+        raise ValueError("Explicit human inputs are only valid for a fresh run; saved evidence cannot be replaced.")
     command_start = started_at or datetime.now().astimezone()
     stamp = stamp or command_start.strftime("%Y%m%d_%H%M%S")
     run = output_root / f"desk_{clean_ticker}_{stamp}"
@@ -582,7 +586,7 @@ def run_prepared_desk(
         if worksheet_run and source_run is not None and worksheet_run.resolve() != source_run.resolve():
             _copy_worksheet_run(worksheet_run, run)
         if not replay:
-            copy_human_inputs(run)
+            copy_human_inputs(run, persona_file=persona_file, config_file=config_file)
 
         status = _run_part(
             "screen",
@@ -606,6 +610,11 @@ def run_prepared_desk(
                 (run / "verified_report.md").write_bytes(source_report_path.read_bytes())
             if source_run is None:
                 _remove_duplicate_outputs(run)
+                errors = _team_hook_errors(run, team_report)
+                if errors:
+                    hook_checks["verified_report.md"] = "refused"
+                    write_hook_record(errors)
+                    raise RuntimeError("Fresh team output refused: " + "; ".join(errors))
 
         _run_part("team", prepare_team, timings)
         team_report = team_report_holder["text"]
@@ -752,6 +761,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--worksheet-run", type=Path, help="Prepared worksheet run; defaults to --source-run")
     parser.add_argument("--replay", type=Path, help="Replay a saved joined or prepared run without network access")
     parser.add_argument("--peers", default="", help="Comma-separated peers for a fresh agent run")
+    parser.add_argument("--persona-file", type=Path, help="Human-approved persona for a fresh run; copied before team execution")
+    parser.add_argument("--worksheet-config", type=Path, help="Human-approved worksheet configuration for a fresh run; frozen before team execution")
     parser.add_argument("--output-root", type=Path, default=DEFAULT_RUNS_ROOT)
     parser.add_argument("--registry", type=Path, help="Registry; defaults to the selected seeker's registry or the frozen registry")
     parser.add_argument("--seeker-report", type=Path, help="Saved seeker report to use with screen; defaults to latest saved report")
@@ -767,6 +778,8 @@ def main() -> None:
     if args.replay and (args.rebuild_worksheet or args.worksheet_run):
         raise SystemExit("--replay cannot rebuild a worksheet or replace its saved inputs.")
     source = args.replay or args.source_run
+    if source is not None and (args.persona_file or args.worksheet_config):
+        raise SystemExit("Explicit human inputs require a fresh run; do not replace saved evidence.")
     ticker = str(args.ticker or (_ticker_from_run(source) if source else "")).upper()
     selection = None
     registry_path = args.registry or DEFAULT_REGISTRY
@@ -801,6 +814,8 @@ def main() -> None:
         selection=selection,
         team_runner=(lambda run, started: _fresh_agent_run(ticker, peers, run, started)) if source is None else None,
         started_at=command_started,
+        persona_file=args.persona_file,
+        config_file=args.worksheet_config,
     )
     print(f"Run folder: {result.run_folder}")
     print(f"Final report: {result.report_path}")

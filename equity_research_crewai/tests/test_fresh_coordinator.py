@@ -88,3 +88,36 @@ def test_existing_replay_folder_is_refused_without_changing_files(tmp_path):
         one_desk.run_prepared_desk(ticker="TEST", source_run=source, output_root=tmp_path / "out", registry_path=registry(tmp_path), stamp="existing", replay=True)
     assert sentinel.read_text() == "Existing evidence"
     assert list(existing.iterdir()) == [sentinel]
+
+
+def test_explicit_human_inputs_are_frozen_before_fresh_team(tmp_path):
+    from equity_research_crewai.full_worksheet import HUMAN_CONFIG
+    persona = tmp_path / "approved-persona.md"
+    persona.write_text("Human supplied synthetic persona.")
+    config = tmp_path / "approved-config.md"
+    config.write_bytes(HUMAN_CONFIG.read_bytes())
+    def team(run, started):
+        assert (run / "HUMAN_INVESTOR_PERSONA.md").read_text() == persona.read_text()
+        assert (run / "HUMAN_WORKSHEET_CONFIG.md").read_bytes() == config.read_bytes()
+        assert (run / "frozen_numeric_config.json").exists()
+        raise RuntimeError("synthetic stop after checking inputs")
+    with pytest.raises(RuntimeError, match="synthetic stop"):
+        one_desk.run_prepared_desk(ticker="TEST", source_run=None, output_root=tmp_path / "out", registry_path=registry(tmp_path), team_runner=team, persona_file=persona, config_file=config)
+
+
+def test_replay_cannot_replace_human_inputs(tmp_path):
+    with pytest.raises(ValueError, match="only valid for a fresh run"):
+        one_desk.run_prepared_desk(ticker="TEST", source_run=tmp_path, replay=True, persona_file=tmp_path / "new.md")
+
+
+def test_fresh_failed_manager_stops_before_persona(tmp_path, monkeypatch):
+    source = prepared_run(tmp_path)
+    def team(run, started):
+        shutil.copytree(source, run, dirs_exist_ok=True)
+        write_json(run / "manager_review.json", {"status": "failed_after_one_retry"})
+        return run
+    def refuse(*a):
+        pytest.fail("Worksheet must not run after team refusal")
+    monkeypatch.setattr(one_desk, "build_full_worksheet", refuse)
+    with pytest.raises(RuntimeError, match="Part 'team' failed.*Strategy Manager"):
+        one_desk.run_prepared_desk(ticker="TEST", source_run=None, output_root=tmp_path / "out", registry_path=registry(tmp_path), team_runner=team)

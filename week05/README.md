@@ -40,6 +40,8 @@ Choose `Ticker`, `Latest saved screen`, or `Offline replay`, then select `Run jo
 
 The fresh path uses the fixed CrewAI Flow. It needs the existing SEC and model configuration. It also needs either `LSEG_CLOSES_EXPORT` pointing to a licensed export outside the repository or an active LSEG Workspace desktop session. If neither source is present, price, median daily dollar volume, view, and conviction print `not computed`. The desk does not use a public price source as a fallback.
 
+Use `--persona-file PATH --worksheet-config PATH` to supply the human-approved inputs for a fresh issuer. They are copied under the standard run-local names and the numeric configuration is frozen before the team starts. These options cannot replace saved inputs in replay or prepared runs. The default worksheet prose refers to FDXF; do not treat copying it as issuer-specific approval for NVDA or AMAT.
+
 `--replay SAVED_RUN` uses only the saved run's screen, pick, human inputs, configuration, worksheet, and persona output. It cannot fill in missing evidence or call the model. Incomplete historical runs are refused. A new worksheet can be built explicitly with `--source-run SAVED_TEAM_RUN --rebuild-worksheet`; this may fetch ownership evidence and call the persona, and is not an offline replay. Keep the historical source folder unchanged.
 
 `screen.json` is the machine-readable seeker result. `screen.md` is its human-readable rendering. Every run contains both files and a local copy of `registry.json`.

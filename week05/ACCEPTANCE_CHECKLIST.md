@@ -13,6 +13,8 @@ Checkpoint 3 submission was reported complete by Devashish. The submitted file a
 - [x] Add `worksheet.json` to new saved-output hashes; reject changes during replay. Do not manufacture missing hashes for historical runs.
 - [x] Add a read-only acceptance inventory with each file's writer and reader; reject missing files, duplicate outputs, unmapped extras, empty worksheets and failed Manager/verifier evidence.
 - [x] Add Windows/Linux CI pinned to CrewAI 1.15.45, including dependency checks, offline Python tests and the numeric hook. A workflow definition is not a passing CI result.
+- [x] Allow explicit human persona/configuration files on fresh runs; copy and freeze them before the team. Reject replacement of saved evidence.
+- [x] Implement the private eight-release WRDS/CRSP base-rate calculator. Actual licensed input, human event selection and the hand check remain pending.
 - [x] Withdraw unsupported historical replay-success claims.
 - [x] Record Shivani's updated review and Jeenay's completed negative audit accurately.
 - [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.

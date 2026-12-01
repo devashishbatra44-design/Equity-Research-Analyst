@@ -87,12 +87,15 @@ def _share_line(path: Path) -> tuple[int, str, Decimal]:
     raise ValueError(f"Could not find diluted weighted-average shares in {path.name}.")
 
 
-def copy_human_inputs(run: Path) -> None:
+def copy_human_inputs(run: Path, *, persona_file: Path | None = None, config_file: Path | None = None) -> None:
     # A saved run owns its approved inputs. Replaying it must never replace them
     # with the current global rules (which can describe a different valuation).
-    for source in (HUMAN_PERSONA, HUMAN_CONFIG):
-        if not (run / source.name).exists():
-            shutil.copy2(source, run / source.name)
+    for source, name in ((persona_file or HUMAN_PERSONA, HUMAN_PERSONA.name), (config_file or HUMAN_CONFIG, HUMAN_CONFIG.name)):
+        target = run / name
+        if target.exists() and (persona_file if name == HUMAN_PERSONA.name else config_file):
+            raise ValueError("Explicit human inputs cannot replace an existing run's frozen evidence.")
+        if not target.exists():
+            shutil.copy2(source, target)
     frozen = run / "frozen_numeric_config.json"
     if not frozen.exists():
         freeze_numeric_config(run / HUMAN_CONFIG.name, frozen)
