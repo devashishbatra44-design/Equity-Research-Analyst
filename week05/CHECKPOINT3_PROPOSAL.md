@@ -11,7 +11,7 @@ Submission due date: November 30, 2026, under the instructor announcement posted
 
 ## Client
 
-Client: an investment-research user who needs a source-verified U.S. equity desk with one reproducible command, a visible filing trail, a client-defined view, and a refusal when a financial number fails verification.
+Client: an investor seeking absolute return who needs a source-verified view on whether the security is worth more or less than its price, with one reproducible command, a visible filing trail, and a refusal when a financial number fails verification.
 
 ## Desk diagram
 
@@ -42,7 +42,7 @@ Devashish Batra is the confirmed human owner. The frozen method is in `week04/OW
 ## Member roles
 
 - Devashish Batra: joined-desk coordinator, verifier integration, owned-factor method, and live-record runner.
-- Kuan-Jie Liao (Jason): confirmed the seeker and filing-provenance reviewer role in [GitHub issue #7](https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/7#issuecomment-7261990990) on November 29, 2026, at 3:19:44 PM Eastern.
+- Kuan-Jie Liao (Jason): seeker and filing-provenance reviewer; role confirmed in [GitHub issue #7](https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/7#issuecomment-7261990990) on November 29, 2026, at 3:19:44 PM Eastern. His proposed review is in PR #12; a clean replacement contribution is still required before integration.
 - Shivani Rathi: confirmed the worksheet and numeric-control reviewer role in [GitHub issue #6](https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/6#issuecomment-7262730345) on November 29, 2026, at 4:15:25 PM Eastern. Her repository work is in pull requests [#10](https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/10) and [#11](https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/11).
 - Jeenay Vipul Dedhia: confirmed the replay and reproducibility reviewer role in [GitHub issue #5](https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5) on November 26, 2026, at 8:29:20 PM Eastern.
 
@@ -61,23 +61,26 @@ Permanent live-run folder: [week05/runs/live at the rewritten-record commit](htt
 - Week 4: WFCF 8-K accession `0001493152-26-051832`; EDGAR Accepted November 13, 2026, at 5:14:42 PM Eastern; rewritten report commit `16b99e624e6ab0ca431716d825550f35bfac3b31` at November 14, 2026, 3:01:03 PM Eastern; within 24 hours.
 - Week 5: SUNE 8-K accession `0001213900-26-122794`; EDGAR Accepted November 20, 2026, at 5:26:25 PM Eastern; rewritten report commit `92e0adc31145b54f1705f4501e2039ce5a5e3efd` at November 21, 2026, 4:28:07 PM Eastern; within 24 hours.
 
+The [commit-date audit](LIVE_COMMIT_TIMESTAMP_AUDIT.md) confirms that both rewrites preserved their original author and committer timestamps. WFCF's remaining margin was 2 hours, 13 minutes, 39 seconds. SUNE's was 58 minutes, 18 seconds. This checks commit timing; it does not validate report accuracy, source choice, or independent push-time evidence.
+
 ## Proof of the joined desk
 
-Correction recorded after submission on November 30, 2026: the independent audit did not reproduce the saved joined runs. The verifier counts below refer to historical alternate verifier artifacts; they do not establish that the canonical run passes. Canonical NVDA verification contains 2 Wrong and 1 Unsupported mark, and both partner worksheets contain zero numeric claims. Fresh complete runs and a repeated independent review remain required. See [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md). This repository update does not change the immutable submitted commit or the uploaded Markdown file.
+The historical joined runs do not establish successful acceptance. Jeenay's independent clean-clone audit did not reproduce them. The earlier success claims based on alternate verifier files are withdrawn. This corrected page uses each run's canonical `verifier_output.json`:
 
-The saved FDXF run is `week05/runs/desk_FDXF_20261124_130000/`.
+| Historical run | Correct | Not in filings | Wrong | Unsupported | Worksheet numeric claims | Acceptance |
+|---|---:|---:|---:|---:|---:|---|
+| [FDXF](runs/desk_FDXF_20261124_130000/verifier_output.json) | 46 | 1 | 0 | 8 | 143 | Refused; failing verifier evidence and missing required files |
+| [NVDA](runs/desk_NVDA_20261129_154402/verifier_output.json) | 66 | 0 | 2 | 1 | 0 | Refused; failing verifier evidence and incomplete worksheet |
+| [AMAT](runs/desk_AMAT_20261129_151825/verifier_output.json) | 88 | 0 | 0 | 0 | 0 | Refused; an all-Correct team verifier does not complete an empty worksheet |
 
-Its team-report verifier, `verifier_output_team_report.json`, reports 52 checked claims: 51 `Correct`, 1 `Not in filings`, and 0 `Wrong`, `Unsupported`, or missing.
+These are counts of saved machine marks, not a new human financial audit. Each worksheet count comes from that run's `worksheet.json`. FDXF's displayed report header conflicts with its canonical verifier. AMAT also has an unresolved valuation-period concern. The historical files remain unchanged so the defects stay inspectable.
 
-The partner-test reports are:
+The [partner comparison](THREE_COLUMN_MEASUREMENT_NVDA.md) is historical and unaccepted. Rebuild it from complete replacement NVDA/AMAT runs, with FDXF as the additional spinoff regression, then repeat independent network-off replay and filing checks. Passing code tests do not establish those company results. See [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md) and [Jeenay's review follow-up](REVIEW_RESPONSE_2026-12-01.md).
 
-- NVIDIA: `week05/runs/desk_NVDA_20261129_154402/report.md`. Its team-report verifier, `verifier_output_team_report.json`, reports 69 checked claims, all `Correct`.
-- Applied Materials: `week05/runs/desk_AMAT_20261129_151825/report.md`. Its team-report verifier, `verifier_output_team_report.json`, reports 88 checked claims, all `Correct`.
-
-The partner-test three-column measurement is in `week05/THREE_COLUMN_MEASUREMENT_NVDA.md`. No measured NVIDIA row changed because no prepared, human-frozen NVIDIA investor worksheet was supplied. The joined run changed the workflow controls and packaging, not the measured answer.
+This correction changes the current repository page. It does not change the immutable submitted commit, uploaded Markdown file, or Brightspace submission timestamp.
 
 This is a learning exercise, not financial advice.
 
-AI assistance: OpenAI Codex, CrewAI, and Purdue GenAI Studio were used to build, test, and organize the desk and this proposal. I verified the sources myself; the judgments are mine.
+AI assistance: OpenAI Codex, CrewAI, Purdue GenAI Studio, and Claude (Anthropic). Claude was used for the independent replay reviews cited here. I verified the sources myself; the judgments are mine.
 
 Any remaining errors are my own.

@@ -1,0 +1,37 @@
+{
+  "checked_on": "2026-12-01",
+  "method": "Original GitHub commit metadata compared with rewritten local git show author and committer timestamps, normalized to UTC",
+  "scope": "Commit timestamps only; not a new push receipt, report-content audit, or student ready check",
+  "records": [
+    {
+      "ticker": "WFCF",
+      "accession": "0001493152-26-051832",
+      "accepted_at": "2026-11-13T17:14:42-05:00",
+      "original_commit": "0cce0fe26fbf217a7f56dd5c74c85cc8f7ea31cb",
+      "rewritten_commit": "16b99e624e6ab0ca431716d825550f35bfac3b31",
+      "original_author_utc": "2026-11-14T20:01:03Z",
+      "original_committer_utc": "2026-11-14T20:01:03Z",
+      "rewritten_author_utc": "2026-11-14T20:01:03Z",
+      "rewritten_committer_utc": "2026-11-14T20:01:03Z",
+      "author_preserved": true,
+      "committer_preserved": true,
+      "elapsed_seconds": 78381,
+      "margin_seconds": 8019
+    },
+    {
+      "ticker": "SUNE",
+      "accession": "0001213900-26-122794",
+      "accepted_at": "2026-11-20T17:26:25-05:00",
+      "original_commit": "f2d0bf4990adacd17c09ba8bdecc26add3e70854",
+      "rewritten_commit": "92e0adc31145b54f1705f4501e2039ce5a5e3efd",
+      "original_author_utc": "2026-11-21T21:15:12Z",
+      "original_committer_utc": "2026-11-21T21:28:07Z",
+      "rewritten_author_utc": "2026-11-21T21:15:12Z",
+      "rewritten_committer_utc": "2026-11-21T21:28:07Z",
+      "author_preserved": true,
+      "committer_preserved": true,
+      "elapsed_seconds": 82902,
+      "margin_seconds": 3498
+    }
+  ]
+}

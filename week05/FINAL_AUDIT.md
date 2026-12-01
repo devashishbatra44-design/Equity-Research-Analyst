@@ -43,6 +43,14 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 
 No file should claim a final `10/10` grade. The repository can prove its controls and disclose its limits; only the instructor assigns the grade. The withdrawn November 21 audit remains available in Git history.
 
+## December 1 proposal review correction
+
+Jeenay identified contradictory alternate-verifier success claims that remained below the proposal's withdrawal note. Those claims are removed from the current page. It now reports canonical FDXF/NVDA/AMAT marks and unaccepted run status, names an investor seeking absolute return, and credits Claude's independent review work. See [the review response](REVIEW_RESPONSE_2026-12-01.md).
+
+The [commit timestamp audit](LIVE_COMMIT_TIMESTAMP_AUDIT.md) confirms that the WFCF and SUNE rewrites preserved both author and committer timestamps. SUNE's margin remains 58 minutes, 18 seconds. This does not certify financial accuracy or create push-receipt evidence.
+
+Newly explicit pending items are AMAT's valuation-period basis, written four-person team confirmation, the actual Checkpoint 3 submission receipt, and GitHub cleanup of the still-reachable old Capital IQ quotation. [Checkpoint 4 work](CHECKPOINT4_BACKLOG.md) is queued after Week 5. Its December 3 deadline and the Week 7 live-record clock remain calendar constraints. No submitted snapshot or Brightspace upload was changed.
+
 ## November 30 replay remediation verification
 
 - Final full suite with the macOS kernel network sandbox: **236 passed in 101.11 seconds** under CrewAI 1.9.3. Command: `sandbox-exec -p '(version 1)(allow default)(deny network*)' .venv/bin/python -m pytest -q -p no:cacheprovider`.

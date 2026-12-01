@@ -48,6 +48,14 @@ The ASD-STE100 rewrites of the Lab 02 and Lab 03 build requests are in [Prompt L
 
 ## Run the desk
 
+For the joined Week 5 desk, first create your local `.env` from `.env.example`. Set `API_KEY` or `GENAI_API_KEY`, `GENAI_BASE_URL`, `GENAI_MODEL`, and `SEC_USER_AGENT`. Keep the key private. Then run from the repository root after completing setup above:
+
+```bash
+python -m equity_research_crewai.one_desk TICKER
+```
+
+Replace `TICKER` with the U.S. company you choose. The command runs the fixed team, full worksheet and output checks, then prints the new run folder and final report path. A refusal retains the folder and names the failed part; it is not a completed report. For a new issuer, supply suitable human-approved files with `--persona-file PATH --worksheet-config PATH`. The default worksheet prose refers to FDXF and is not issuer-specific approval for another company. See the [current acceptance limits](week05/ACCEPTANCE_CHECKLIST.md). The LSEG requirements below also apply.
+
 Run the seven SEC data steps without model calls:
 
 ```bash
@@ -134,6 +142,6 @@ Secrets and local environment files must stay out of version control. Do not upl
 
 This is a learning exercise, not financial advice.
 
-AI assistance: OpenAI Codex, CrewAI, and Purdue GenAI Studio. I verified the sources myself; the judgments are mine.
+AI assistance: OpenAI Codex, CrewAI, Purdue GenAI Studio, and Claude (Anthropic) for the independent reviews cited in the repository. I verified the sources myself; the judgments are mine.
 
 Any remaining errors are my own.

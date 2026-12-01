@@ -17,6 +17,8 @@ Checkpoint 3 submission was reported complete by Devashish. The submitted file a
 - [x] Implement the private eight-release WRDS/CRSP base-rate calculator. Actual licensed input, human event selection and the hand check remain pending.
 - [x] Save and validate the spinoff registration submission once per fresh run. Preserve exact cash-flow amounts in arithmetic instead of rounding inputs before computation. Unverified transaction facts remain explicit unknowns; normalized spinoff values are not computed from unchecked standalone costs.
 - [x] Withdraw unsupported historical replay-success claims.
+- [x] Remove the remaining contradictory alternate-verifier success claims from the proposal; use canonical counts and refused acceptance. Correct the client and credit Claude's independent review work. See `REVIEW_RESPONSE_2026-12-01.md`.
+- [x] Verify original versus rewritten live-commit author/committer timestamps. Both are preserved; see `LIVE_COMMIT_TIMESTAMP_AUDIT.md`.
 - [x] Record Shivani's updated review and Jeenay's completed negative audit accurately.
 - [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.
 - [x] Name canonical `verified_report.md`, `verifier_output.json` and final `report.md` consistently in the current join instructions.
@@ -66,12 +68,17 @@ Jeenay confirmed the earlier control fixes on macOS/CrewAI 1.15.45. Shivani revi
 
 ## Other unresolved records
 
+- [ ] Resolve AMAT's valuation-period basis in new evidence: preserve annual 10-K core claims, distinguish newer full-year release EPS, and state which denominator the valuation uses. Do not treat the old division as an arithmetic failure or label it TTM without reconciliation.
+- [ ] Obtain the instructor's written four-person team confirmation and peer-evaluation/presentation clarification. The official roster is supporting evidence, not the missing written exception.
+- [ ] Check the actual Checkpoint 3 Brightspace receipt and submission timestamp against the saved extension. No Checkpoint 3 receipt was located in the local submission-receipts folder.
 - [ ] Git history: coordinate removal/replacement of the old fork branch, then request GitHub's eligibility review for retained PR refs/cache cleanup. Preparing a draft does not complete cleanup.
 - [ ] Costco prework: obtain the licensed WRDS/CRSP results for the eight prior releases, calculate the median absolute reaction, and have Devashish recompute one row by hand. Keep raw licensed inputs outside Git.
 - [ ] Confirm human worksheet configuration scope for every fresh issuer. The current prose refers to FDXF and its fiscal period. Copying it into AMAT/NVDA does not establish suitable company-specific approval.
 - [ ] Historical market-data deviation: retain the disclosed Nasdaq provenance. Any replacement LSEG calculation needs its real new date and source. It cannot establish a retroactive timely LSEG run.
 - [ ] Historical SUNE configuration timing: retain the post-run disclosure. A new approved configuration applies only to a new run.
 - [ ] Step 10 remains undefined and pending. Do not claim completion until its original scope is identified.
+
+Checkpoint 4 work is recorded separately in [the later-work backlog](CHECKPOINT4_BACKLOG.md). Week 5 remains the current priority. The Week 7 live filing/24-hour clock does not pause while reviews are pending.
 
 This is a learning exercise, not financial advice.
 
