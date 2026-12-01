@@ -2,7 +2,7 @@
 
 Status: input specification only. No licensed dataset has been received or processed by this request. Candidate peers and numerical multiples remain undecided.
 
-First identify which authorized source is available: an existing private LSEG export, LSEG Workspace on this or another machine, or no access currently. A path to an existing local file is sufficient for inspection. Do not send passwords, API keys or account credentials.
+Devashish has reported access to both LSEG and Capital IQ; see [the access record](LICENSED_ACCESS_RECORD.md). Next identify the interface/machine or provide an actual private export. A path to an existing local file is sufficient for inspection. Do not send passwords, API keys or account credentials.
 
 ## Benchmark inputs
 
@@ -28,8 +28,16 @@ The worksheet currently requests daily official closes and volumes from 45 calen
 
 For that separate use, the existing reader accepts instrument, pricing date, official close, currency and trading volume. Volume is measured in shares. Record the actual source and adjustment conventions. Missing close/volume data leaves the affected price, liquidity, view and conviction results unavailable; a snapshot does not establish a complete daily series.
 
+## Optional Capital IQ cross-check
+
+Capital IQ can support peer discovery and cross-checks. If exporting its annual financial fields, retain the company identifier, exact fiscal period, currency, scale and metric definitions for net income, depreciation/amortization and capital expenditures. Reconcile these with the SEC filing before using them. A standardized or adjusted vendor figure is not automatically the same as the filed amount. A vendor free-cash-flow metric is not automatically the course's owner-cash-flow formula.
+
+Keep Capital IQ data labeled separately from LSEG data. It does not replace the required LSEG close/volume source. The public repository must not receive raw licensed exports or price lists from either provider.
+
 ## Handling and next action
 
 Keep any raw export outside `/Users/devashish/Desktop/The Boss DB`. Do not add it, any close list, or credentials to Git. Do not paste the values into GitHub comments or logs. Only authorized, appropriately disclosed derived results may enter repository evidence after review.
+
+A private intake folder is prepared at `/Users/devashish/Downloads/Equity_Research_Private_Inputs`. Save permitted exports there, retaining provider labels and original column headings. Then provide the local file path. No actual export has been received by this request.
 
 If an export already exists locally, provide its path. Otherwise, identify the machine or teammate with authorized LSEG access. If none is available, record that limitation and discuss human valuation assumptions with their actual rationale. Do not manufacture a peer-derived benchmark or substitute a public price website.

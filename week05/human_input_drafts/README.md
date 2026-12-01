@@ -6,7 +6,7 @@ The existing approved configuration explains an LTL peer range for FDXF. Its May
 
 Review [NVDA](NVDA_WORKSHEET_CONFIG_DRAFT.md) and [AMAT](AMAT_WORKSHEET_CONFIG_DRAFT.md). The unresolved inputs include the low and mid owner-cash-flow multiples, their human rationale and remaining decision rules. These drafts contain no machine-readable freeze block. The freezer must reject them until an approved configuration is prepared.
 
-The [multiple-basis review](MULTIPLE_BASIS_REVIEW.md) records the empty historical peer files, prospective business comparisons, source filings and data needed for a benchmark. No numerical multiple or peer set is approved by that review. Authorized LSEG comparison inputs or Devashish's own justified assumptions are still needed.
+The [multiple-basis review](MULTIPLE_BASIS_REVIEW.md) records the empty historical peer files, prospective business comparisons, source filings and data needed for a benchmark. No numerical multiple or peer set is approved by that review. Devashish has [reported access to LSEG and Capital IQ](LICENSED_ACCESS_RECORD.md). A working connection or private export is still needed. Use LSEG for the required market inputs and label any supplemental Capital IQ cross-check separately.
 
 Approved client settings, December 1, 2026; see [the explicit approval record](CLIENT_PROFILE_APPROVAL.md):
 
