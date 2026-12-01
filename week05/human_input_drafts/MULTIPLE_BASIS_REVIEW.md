@@ -1,0 +1,42 @@
+# NVDA and AMAT owner-cash-flow multiple review
+
+Status: research preparation only. No peer list, selection statistic or numerical valuation multiple is approved or frozen by this file. The client, persona scope and annual-period policies have separate approvals.
+
+## Inputs still needed
+
+| Issuer | Low multiple | Mid multiple | Human rationale |
+|---|---|---|---|
+| NVDA | Not chosen | Not chosen | Pending |
+| AMAT | Not chosen | Not chosen | Pending |
+
+The canonical historical `peers.json` files in `week05/runs/desk_NVDA_20261129_154402` and `week05/runs/desk_AMAT_20261129_151825` each contain zero peer rows. Their presence does not establish a benchmark. The FDXF configuration's LTL multiple rationale does not establish semiconductor-company assumptions. AMAT's release P/E comparison is a different measure from an owner-cash-flow multiple.
+
+## Starting candidates for human review
+
+These are prospective business comparisons, not a selected or complete valuation peer set. Competition supports a reason to investigate a company; it does not prove identical economics or a fair-value multiple. The caveats below are analytical judgments for review.
+
+| Subject | Candidate | Filed basis for investigating it | Comparison limitation |
+|---|---|---|---|
+| NVDA | AMD | AMD's annual competition discussion identifies NVIDIA in its data-center markets. [AMD 10-K, accession 0000002488-26-000018, Business—Competition](https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm) | Review its product mix, profitability and cash-flow adjustments before comparing consolidated multiples |
+| NVDA | Broadcom (AVGO) | Broadcom reports semiconductor activities as well as infrastructure software. [Broadcom 10-K, accession 0001730168-25-000121, Business](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm) | Its software operations make consolidated earning power different; do not call it a pure GPU comparison |
+| AMAT | Lam Research (LRCX) | Lam names Applied Materials as a competitor in deposition and etch. [Lam 10-K, accession 0000707549-26-000037, Business—Competition](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm) | Check equipment mix, cyclicality and the actual annual periods |
+| AMAT | KLA (KLAC) | KLA describes process-control activities and names Applied Materials in its competition discussion. [KLA 10-K, accession 0000319201-26-000027, Business—Competition](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm) | Process control differs from broader equipment exposure; review margins, reinvestment and service mix |
+
+The linked filings were checked December 1, 2026 for these business descriptions. This is not certification that each is the latest annual filing or that its financial inputs are already extracted. Any benchmark calculation must check the available filings at its own stated cutoff. No external news story or public price website supplies a valuation input here.
+
+## Proposed evidence process
+
+1. Decide the peer set and eligibility rules before viewing the resulting valuation distribution. Keep missing or nonpositive owner-cash-flow cases visible with their reason; do not quietly remove unfavorable comparisons.
+2. Use each company's audited annual net income, depreciation/amortization and capital expenditures under the approved formula. Record units, period, accession, filing section and saved source reference. Do not substitute operating cash flow or EBITDA and call it the same measure.
+3. Obtain authorized LSEG market inputs for a stated common valuation date. Reconcile equity value, share class, share count, currency and corporate actions before comparing multiples. Keep raw licensed inputs outside Git and logs.
+4. Compute the equity-market-value / annual-owner-cash-flow multiple in code. Record differences in fiscal calendars and business mix. Do not use P/E or EV/EBITDA as an unlabeled substitute.
+5. Present the valid observations and limitations to Devashish. He chooses and explains the low/mid assumptions and any selection rule. No median, quartile or discount is selected automatically by this proposal. Do not change a rule to obtain a preferred report result.
+6. Record the actual human choice before the fresh runs. Final approval must include the four numeric values, their rationale and the remaining configuration rules. Only then prepare the numeric freeze blocks.
+
+## Data availability and alternative input
+
+The local configuration check on December 1 found no configured `LSEG_CLOSES_EXPORT` and no installed `lseg-data` SDK. No export path, credential or market value was printed. This does not prove that Devashish or a teammate lacks licensed access elsewhere. It does mean this check did not obtain a usable LSEG comparison dataset.
+
+If Devashish already has justified course assumptions, he can provide the four multiples and their rationale instead of deriving new ones from this proposed comparison. Record them as human assumptions, with their actual basis; do not describe them as peer-derived unless supporting observations exist. A general confirmation of this review does not choose any numeric value.
+
+AI assistance: OpenAI Codex prepared the evidence review. Candidate eligibility, valuation judgment and the four multiples remain human decisions.
