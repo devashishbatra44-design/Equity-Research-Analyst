@@ -2,6 +2,8 @@
 
 Status: recorded, not completed. Devashish requested that Week 5 work be completed first. This backlog does not stand in for `manual.md`, `audits.md`, a ready check, or a submission.
 
+Draft update: Jeenay added root `manual.md` and `audits.md` on [his separate branch at `75b5eea`](https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/75b5eea495eeab99107dcae9f41c825828c97018). The supplied attachments match it. They are existing drafts, not completed human audits or merged submission artifacts. See [the initial review](CHECKPOINT4_DOCS_REVIEW_2026-12-01.md).
+
 The official [schedule](https://cinderzhang.github.io/FIN67110-Fall2026/schedule.html) places Checkpoint 4 in Session 12, **Thursday, December 3, 2026, 11:59 PM Eastern**. This is Week 7. Week 6 was November 23–29. The Week 6 and Week 7 landing pages were placeholders when checked; the grading, project and schedule pages contain the requirements below.
 
 ## Required first-draft work
@@ -9,7 +11,7 @@ The official [schedule](https://cinderzhang.github.io/FIN67110-Fall2026/schedule
 1. **Product manual.** Create `manual.md` for an investor seeking absolute return. Cover the question/client, design diagram and joins, live-record table, audit counts, client comparison with hit rate and base rate, decision log and three-column join comparison, and member-written roles. Source every result and disclose unknowns. Do not reuse the withdrawn proposal success claims.
 2. **Audits.** Create `audits.md`. Its first line must record an actual ready check: command, date, eligible runner and help needed. If not performed, label it pending. Include two genuine hand-audit tables for the team's WFCF and SUNE live reports, with error and missing counts at each table's top, filing citations, and the reason for choosing those two reports. Machine verifier counts are not human audit counts.
 3. **Ready check.** A teammate who did not write the README, or another team, must use a fresh clone on their own machine, their own configured key, the root README alone and a company they choose. The run must produce a report. Record any help honestly. Do not assume Devashish or this coding session qualifies as an independent reader. CI and saved replay do not establish this check.
-4. **Client paragraph and decision log.** Name the absolute-return decision. Use actual incidents, how they were found, their corrections and what the team would not delegate again. Include the replay and verifier-header failures. Jeenay reports a suggestions draft with six incidents; its location has not yet been supplied or verified.
+4. **Client paragraph and decision log.** Name the absolute-return decision. Use actual incidents, how they were found, their corrections and what the team would not delegate again. Include the replay and verifier-header failures. Jeenay's located draft contains six seeded incidents and unresolved team commitments; initial review is complete, final human decisions are pending.
 5. **Member roles.** Each member writes their own contribution paragraph in their own words. Preserve genuine authorship. Do not generate another member's attestation or commit it under their identity.
 6. **Run instructions and exact code version.** Put the joined command directly in the root README. Ensure the submitted commit contains that code and its dependencies. PR #13 remains a draft; use an explicit immutable commit permalink if the accepted first draft is not yet on `main`. A permalink does not cure a failed run or missing requirements.
 7. **Submission package.** After the required first-draft parts exist, prepare the team upload with a permalink to that exact repository state. Devashish handles Brightspace. Later branch changes do not update an uploaded file or immutable link.
@@ -26,7 +28,7 @@ The official [schedule](https://cinderzhang.github.io/FIN67110-Fall2026/schedule
 - Obtain written confirmation of the four-person roster and applicable peer-evaluation/presentation rules.
 - Check the actual Checkpoint 3 Brightspace receipt. The saved extension says November 30 without a time of day; the original public schedule still shows November 19.
 - Finish old-fork and GitHub-retained-history cleanup. Do not copy licensed content into the manual, audits or issues.
-- Obtain Jeenay's suggestions file before treating its manual or six-incident decision log as an existing repository artifact.
+- Review and complete Jeenay's located draft files through his own draft PR. Preserve authorship and distinguish proposed audit counts from human-approved results.
 
 The final project has separate rules and a **December 11, 2026, 11:59 PM Eastern** deadline. A ready check alone does not establish Standard **85** if required project parts are still missing. Top is **95** under the published ranking; Checkpoint 4 separately uses the complete/incomplete checkpoint rule. Do not report a grade as awarded or guaranteed.
 

@@ -66,8 +66,8 @@ Week 6 was November 23–29, 2026. Its live window is closed. Check for an exist
 
 | ID | Remaining work | Owner | Status / dependency |
 |---|---|---|---|
-| W6-01 | Complete the ready check: a teammate who did not write the README, or another team, runs a fresh clone from the root README alone, on their own machine/key and a company they choose. Record the actual report and any help. | Eligible independent reader; confirm runner | Deferred after Week 5; CI, this author's own session and saved replay do not establish it |
-| W6-02 | Locate Jeenay's suggestions file and inspect the reported manual/decision-log drafts. | Jeenay supplies location; Devashish reviews | Waiting for a path or GitHub link; contents not yet verified |
+| W6-01 | Complete the ready check: a teammate who did not write the README, or another team, runs a fresh clone from the root README alone, on their own machine/key and a company they choose. Record the actual report and any help. | Jeenay has volunteered and states he did not write the README | Waiting for actual run evidence; ready-check commit is `5d032c7b6db3b276bf1e89d0dfe0aeb9a3312d3a`. CI and saved replay do not establish it |
+| W6-02 | Locate and review Jeenay's manual/decision-log and audit drafts. | Jeenay authored; Codex reviewed for Devashish | Done for availability/initial review: branch `jeenay/checkpoint4-docs` at `75b5eea`; Downloads attachments match. See the draft review. Human completion and integration remain pending |
 | W6-03 | Check whether an existing Week 6 report meets the filing-week and 24-hour commit/push rules. Record the result honestly. | Devashish / team | Pending historical check; do not backdate or invent a report |
 
 ## Week 7 — Checkpoint 4 and live record
@@ -76,10 +76,10 @@ Detailed scope: [Checkpoint 4 backlog](week05/CHECKPOINT4_BACKLOG.md). The first
 
 | ID | Remaining work | Owner | Status / dependency |
 |---|---|---|---|
-| W7-01 | Create `manual.md`: absolute-return client, design/joins, live record, audit counts, client comparison with hit rate/base rate, decision log/join comparison and member-written roles. Claim only supported results. | Team; Devashish coordinates | Deferred after Week 5; no completed manual confirmed |
-| W7-02 | Create `audits.md` with the actual ready-check line first and two genuine WFCF/SUNE hand-audit tables. Put error and missing counts at each table's top and cite filing evidence. | Human auditors / team | Deferred; needs W6-01 and actual hand checks, not copied machine counts |
+| W7-01 | Complete `manual.md`: absolute-return client, design/joins, live record, audit counts, client comparison with hit rate/base rate, decision log/join comparison and member-written roles. Claim only supported results. | Jeenay drafted; team supplies remaining decisions | Draft exists on `jeenay/checkpoint4-docs`; revisions and human approval pending. Not merged |
+| W7-02 | Complete `audits.md` with the actual ready-check line first and two genuine WFCF/SUNE hand-audit tables. Put error and missing counts at each table's top and cite filing evidence. | Jeenay prefilled; human auditors complete marks | Draft exists; proposed counts are not accepted. Finish all-number rows, debt/structural decisions, human marks and W6-01. Not merged |
 | W7-03 | Write each member's role/contribution paragraph in their own words and preserve genuine authorship. | Each member individually | Pending; another member or agent must not supply an attestation for them |
-| W7-04 | Finish the client paragraph and evidence-based decision log, including what failed, how it was found, and what not to delegate again. | Team | Deferred; inspect the suggestions draft if supplied and check every incident |
+| W7-04 | Finish the client paragraph and evidence-based decision log, including what failed, how it was found, and what not to delegate again. | Team | Six seeded incidents located in Jeenay's draft. Proposed client/commitment wording is prepared; human decisions remain pending. Purge status is known: not submitted |
 | W7-05 | Capture a qualifying Week 7 filing and complete, commit and push its report within 24 hours. Preserve acceptance and publication evidence. | Devashish / Jason; confirm runner | Time-sensitive: November 30–December 6; do not wait past the window for reviews |
 | W7-06 | Verify the exact first-draft repository state and prepare the immutable Checkpoint 4 permalink/package. Submit the team upload. | Devashish | Waiting for required first-draft parts; Devashish handles Brightspace |
 
@@ -110,6 +110,7 @@ The joined command is now in the root README. That does not establish the ready 
 - **Done:** synthetic screen/UI controls and the spinoff registration/private base-rate calculation paths. Real runs, checked transaction facts and licensed inputs remain separate.
 - **Done:** human-drawn diagram saved and embedded. Comparison against final actual files is W5-11.
 - **Done:** contradictory proposal proof claims removed, client wording corrected, Claude review work credited and both rewritten live-commit timestamp pairs verified. [Review response](week05/REVIEW_RESPONSE_2026-12-01.md).
+- **Done for initial review:** Jeenay's two Checkpoint 4 drafts located and byte-matched to his branch. Root placement and clean ancestry checked. [Draft review](week05/CHECKPOINT4_DOCS_REVIEW_2026-12-01.md). No human financial marks or merge completed.
 - **Reported submitted:** Checkpoint 3. Receipt verification is W5-14; no automated resubmission was performed.
 
 This is an AI-assisted coordination record. It does not replace human roles, financial hand audits, a ready check, or evidence of a submission. Update it in future work sessions; no background monitoring or reminders are implied.
