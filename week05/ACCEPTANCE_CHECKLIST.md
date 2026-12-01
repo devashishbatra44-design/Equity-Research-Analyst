@@ -15,6 +15,8 @@ Checkpoint 3 submission was reported complete by Devashish. The submitted file a
 - [x] Add Windows/Linux CI pinned to CrewAI 1.15.45, including dependency checks, offline Python tests and the numeric hook. A workflow definition is not a passing CI result.
 - [x] Allow explicit human persona/configuration files on fresh runs; copy and freeze them before the team. Reject replacement of saved evidence.
 - [x] Implement the private eight-release WRDS/CRSP base-rate calculator. Actual licensed input, human event selection and the hand check remain pending.
+- [x] Save and validate the spinoff registration submission once per fresh run. Preserve exact cash-flow amounts in arithmetic instead of rounding inputs before computation. Unverified transaction facts remain explicit unknowns; normalized spinoff values are not computed from unchecked standalone costs.
+- [ ] Review the spinoff transaction facts against the saved registration submission and implement any additional checked extraction needed by the frozen rules. The generic parser does not certify those facts.
 - [x] Withdraw unsupported historical replay-success claims.
 - [x] Record Shivani's updated review and Jeenay's completed negative audit accurately.
 - [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.

@@ -38,6 +38,8 @@ def audit(run: Path) -> dict:
     if not missing:
         try:
             document = json.loads((run / "worksheet.json").read_text(encoding="utf-8"))
+            if json.loads((run / "screen.json").read_text(encoding="utf-8")).get("applicable") and not (run / "form-10.txt").is_file():
+                errors.append("Applicable spinoff lacks its saved registration submission: form-10.txt")
             claims = len(document.get("numeric_claims", []))
             if not claims:
                 errors.append("Worksheet has no checked numeric claims")

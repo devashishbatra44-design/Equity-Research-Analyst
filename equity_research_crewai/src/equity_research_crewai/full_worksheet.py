@@ -9,6 +9,7 @@ from datetime import date, timedelta
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 
 from dotenv import load_dotenv
 
@@ -36,6 +37,10 @@ def _load(path: Path) -> dict[str, Any]:
 def _decimal_text(value: Decimal, places: int = 0) -> str:
     quantum = Decimal("1").scaleb(-places)
     return format(value.quantize(quantum, rounding=ROUND_HALF_UP), f".{places}f")
+
+
+def _exact_text(value: Decimal) -> str:
+    return format(value.normalize(), "f")
 
 
 def _json_value_line(path: Path, value: int | float) -> int:
@@ -154,6 +159,35 @@ def _write_ownership_audit(
     return payload
 
 
+def _save_spinoff_filing(run: Path, status: dict[str, Any]) -> None:
+    """Retain the complete registration submission, including its exhibits."""
+    if not status.get("applicable"):
+        return
+    accession = str(status.get("form10_accession") or "")
+    url = str(status.get("form10_url") or "")
+    parsed = urlparse(url)
+    if not re.fullmatch(r"\d{10}-\d{2}-\d{6}", accession) or parsed.scheme != "https" or parsed.hostname != "www.sec.gov" or not parsed.path.endswith(".txt") or accession.replace("-", "") not in parsed.path.replace("-", ""):
+        raise ValueError("Spinoff registry requires the exact SEC complete-submission URL and accession.")
+    path = run / "form-10.txt"
+    if path.exists():
+        text = path.read_text(encoding="utf-8")
+    else:
+        client = SecClient(_sec_user_agent_from_env_file(REPOSITORY_ROOT / ".env"))
+        text = client.get_text(url)
+    form_match = re.search(r"<TYPE>(10-12[BG](?:/A)?)\s", text)
+    if accession not in text or not form_match:
+        raise ValueError("Saved spinoff submission does not match its accession and registration form.")
+    if not path.exists():
+        path.write_text(text, encoding="utf-8")
+    manifest = _load(run / "manifest.json")
+    manifest.setdefault("filings", {})["form10"] = {
+        "form": form_match.group(1), "accession_number": accession, "source_url": url,
+        "local_filename": path.name,
+        "scope": "complete registration submission; transaction facts require checked filing lines",
+    }
+    (run / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+
+
 def _filing_claim(
     *, claim_id: str, token: str, value: str, unit: str, period: str, current: dict[str, Any],
     source_file: str, source_line: int, source_token: str, source_multiplier: str | None = None,
@@ -191,6 +225,7 @@ def build_full_worksheet(
 
     through_date = through_date or date.today()
     copy_human_inputs(run)
+    _save_spinoff_filing(run, spin_status)
     manifest = _load(run / "manifest.json")
     facts = _load(run / "facts.json")
     config = _load(run / "frozen_numeric_config.json")
@@ -216,6 +251,10 @@ def build_full_worksheet(
     mid_multiple = Decimal(str(config["mid_multiple"]))
     low_value = owner_millions * low_multiple / shares_millions if owner_millions > 0 else None
     mid_value = owner_millions * mid_multiple / shares_millions if owner_millions > 0 else None
+    if spin_status.get("applicable"):
+        # The current generic parser cannot prove recurring standalone costs.
+        # Preserve historical cash flow; do not present a normalized spin value.
+        low_value = mid_value = None
 
     market_available = market.get("status") == "available"
     price = Decimal(str(market["latest_close"])) if market_available else None
@@ -241,7 +280,7 @@ def build_full_worksheet(
 
     calculations = {
         "ticker": ticker,
-        "owner_cash_flow_usd_millions": _decimal_text(owner_millions),
+        "owner_cash_flow_usd_millions": _exact_text(owner_millions),
         "diluted_weighted_average_shares_millions": _decimal_text(shares_millions, 6),
         "low_value_usd_per_share": _decimal_text(low_value, 2) if low_value is not None else "not computed",
         "mid_value_usd_per_share": _decimal_text(mid_value, 2) if mid_value is not None else "not computed",
@@ -276,35 +315,41 @@ def build_full_worksheet(
     url = str(net["source_url"])
     add(f"# {ticker} full investor worksheet")
     add("")
+    if spin_status.get("applicable"):
+        add(f"Spinoff registration source: accession {spin_status['form10_accession']}; {spin_status['form10_url']}; complete submission saved locally.")
+        for label in ("Parent", "Distribution ratio", "Record date", "Distribution date", "Debt and cash destination", "Liabilities", "Restrictions", "Recurring standalone costs", "One-time separation costs"):
+            add(f"{label}: not known from checked filing lines in this worksheet. Review the saved registration submission and registry.json.")
+    else:
+        add("Spinoff parent, distribution, financing, liabilities and restrictions: not applicable.")
     add(
         "Owner cash flow: "
-        f"{_decimal_text(net_millions)} + {_decimal_text(depreciation_millions)} - "
-        f"{_decimal_text(capex_millions)} = {_decimal_text(owner_millions)} USD millions. "
+        f"{_exact_text(net_millions)} + {_exact_text(depreciation_millions)} - "
+        f"{_exact_text(capex_millions)} = {_exact_text(owner_millions)} USD millions. "
         f"Period: {period}. Source: 10-K accession {accession}, annual financial statements, {url}.",
         _filing_claim(
-            claim_id="NET_INCOME", token=_decimal_text(net_millions), value=_decimal_text(net_millions),
+            claim_id="NET_INCOME", token=_exact_text(net_millions), value=_exact_text(net_millions),
             unit="USD millions", period=period, current=net, source_file="facts.json",
             source_line=_json_value_line(run / "facts.json", net["value"]), source_token=str(net["value"]),
             source_multiplier="0.000001",
         ),
         _filing_claim(
-            claim_id="DEPRECIATION", token=_decimal_text(depreciation_millions),
-            value=_decimal_text(depreciation_millions), unit="USD millions", period=period,
+            claim_id="DEPRECIATION", token=_exact_text(depreciation_millions),
+            value=_exact_text(depreciation_millions), unit="USD millions", period=period,
             current=net, source_file="10-k.txt", source_line=depreciation_line,
-            source_token=_decimal_text(depreciation_millions),
+            source_token=str(_first_number(depreciation_source)), source_multiplier="1",
         ),
         _filing_claim(
-            claim_id="CAPEX", token=_decimal_text(capex_millions), value=_decimal_text(capex_millions),
+            claim_id="CAPEX", token=_exact_text(capex_millions), value=_exact_text(capex_millions),
             unit="USD millions", period=period, current=capex, source_file="facts.json",
             source_line=_json_value_line(run / "facts.json", capex["value"]), source_token=str(capex["value"]),
             source_multiplier="0.000001",
         ),
         {
-            "id": "OWNER_CASH_FLOW", "token": _decimal_text(owner_millions), "kind": "arithmetic",
-            "value": _decimal_text(owner_millions), "unit": "USD millions", "period": period,
+            "id": "OWNER_CASH_FLOW", "token": _exact_text(owner_millions), "kind": "arithmetic",
+            "value": _exact_text(owner_millions), "unit": "USD millions", "period": period,
             "source": "net income plus depreciation and amortization minus capital expenditures",
             "operation": "a_plus_b_minus_c",
-            "inputs": [_decimal_text(net_millions), _decimal_text(depreciation_millions), _decimal_text(capex_millions)],
+            "inputs": [_exact_text(net_millions), _exact_text(depreciation_millions), _exact_text(capex_millions)],
         },
     )
     add(
@@ -318,7 +363,8 @@ def build_full_worksheet(
         ),
     )
     if low_value is None or mid_value is None:
-        add("Low value: not computed. Mid value: not computed because owner cash flow is not positive.")
+        reason = "recurring standalone costs are not verified" if spin_status.get("applicable") else "owner cash flow is not positive"
+        add(f"Low value: not computed. Mid value: not computed because {reason}.")
     else:
         add(
             f"Low value: {_decimal_text(low_value, 2)} USD/share using multiple {_decimal_text(low_multiple, 2)}. "
@@ -340,7 +386,7 @@ def build_full_worksheet(
                 "value": _decimal_text(low_value, 2), "unit": "USD/share", "period": period,
                 "source": "owner cash flow multiplied by frozen low multiple divided by diluted shares",
                 "operation": "multiply_divide",
-                "inputs": [_decimal_text(owner_millions), str(low_multiple), _decimal_text(shares_millions, 6)],
+                "inputs": [_exact_text(owner_millions), str(low_multiple), _decimal_text(shares_millions, 6)],
                 "round_places": 2,
             },
             {
@@ -348,7 +394,7 @@ def build_full_worksheet(
                 "value": _decimal_text(mid_value, 2), "unit": "USD/share", "period": period,
                 "source": "owner cash flow multiplied by frozen mid multiple divided by diluted shares",
                 "operation": "multiply_divide",
-                "inputs": [_decimal_text(owner_millions), str(mid_multiple), _decimal_text(shares_millions, 6)],
+                "inputs": [_exact_text(owner_millions), str(mid_multiple), _decimal_text(shares_millions, 6)],
                 "round_places": 2,
             },
         )
@@ -392,6 +438,8 @@ def build_full_worksheet(
     add(f"View: {view}.")
     add(f"Conviction: {conviction}.")
     missing = []
+    if spin_status.get("applicable"):
+        missing.append("checked spinoff transaction facts and recurring standalone costs")
     if not ownership.get("complete"):
         missing.append("complete Form 4 purchase audit")
     if price is None:

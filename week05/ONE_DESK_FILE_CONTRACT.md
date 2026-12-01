@@ -39,3 +39,5 @@ The fresh command writes one joined run folder. The table covers the required, n
 | `one_desk_manifest.json` | Joined-desk coordinator after success | Replay and audit review |
 
 `facts.csv` and `peers.csv` duplicate the JSON data and are removed from the joined folder. `verifier_input_team_report.json` and `verifier_output_team_report.json` are old duplicate names and are removed. `team_report.md` is not a second verified report. `verified_report.md` is canonical.
+
+Spinoff-only file: `form-10.txt`. The worksheet's SEC registration-filing step writes it. The worksheet reads it to verify the registration form and accession; the manifest and final filing inventory cite it. It contains the complete SEC submission, including its information-statement exhibits. No extra registration file is written for a non-registry ticker. Copying it does not establish checked transaction amounts. The generic worksheet records those unverified facts as `not known` and refuses to compute a normalized spinoff value while recurring standalone costs remain unverified.
