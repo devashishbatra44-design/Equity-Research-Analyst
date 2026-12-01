@@ -2,19 +2,20 @@
 
 Audit date: December 1, 2026.
 
-Status: **NOT COMPLETE.** The independent clean-clone replay failed. Local coordinator fixes are in progress. Historical claims below are superseded where they conflict with [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md). This is not a course-grade prediction.
+Status: **NOT COMPLETE.** The historical independent clean-clone replay failed. Current controls pass Windows/Linux CI on CrewAI 1.15.45. Fresh company evidence and independent acceptance remain pending. Historical claims below are superseded where they conflict with [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md). This is not a course-grade prediction.
 
 This audit supersedes the November 21 pre-push audit retained in Git history. Later review found report-provenance, verifier, licensing, replay, and portability defects. The earlier perfect-score claim is withdrawn.
 
 ## Current deterministic results
 
-- Latest full suite after the one-folder coordinator and acceptance-auditor changes: **267 tests passed in 88.23 seconds** with the macOS kernel network sandbox and startup Python socket guard under installed CrewAI 1.9.3/Python 3.12.10. The saved worksheet hook returned exit code 0. Windows/Linux CI on CrewAI 1.15.45 and independent company-run acceptance remain pending. See `COORDINATOR_ACCEPTANCE_2026-12-01.md`.
+- Final code at `9eebe6155217f5b3a5a5c6d178075c51a95510ab`: **286 tests passed** on each CI platform under CrewAI **1.15.45**, with clean dependency checks and a passing saved worksheet hook. Windows: **47.61 seconds**. Linux: **45.17 seconds**. [Native CI evidence](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46603342984).
+- Local final suite: **286 passed in 85.31 seconds**, installed CrewAI **1.9.3**, Python **3.12.10**, macOS Intel. The kernel sandbox blocked external network access; Python guarded sockets and DNS. Local IPC was allowed only for the test harness's standard-library socket pair. The numeric hook returned exit code 0. See `COORDINATOR_ACCEPTANCE_2026-12-01.md`.
 - Screen/UI integration baseline: 250 tests passed in 105.58 seconds with network access blocked under installed CrewAI 1.9.3. Final screen/UI/source-reuse checks: 16 passed in 8.89 seconds. See `SCREEN_AND_UI_AUDIT.md`. Fresh company acceptance remains pending.
 - Independent CrewAI 1.15.45 evidence: Jeenay reported 236 passing offline tests at `daf477a` on macOS. Shivani reviewed through `a114706` on Windows and identified the CRLF defect corrected here. Neither result is native acceptance of this corrected commit.
 
 - Full suite under the currently installed CrewAI 1.9.3 environment before the rewrite: 194 tests passed in 81.90 seconds.
 - Full suite from rewritten commit `ff901c0`: 194 tests passed in 82.37 seconds.
-- The project now pins CrewAI 1.15.45. Installation and fresh-run validation remain delegated to Jason because the Intel Mac requires a LanceDB source build.
+- The project pins CrewAI 1.15.45. Native Windows/Linux dependency installation and control tests pass. Fresh company-run validation remains assigned to Jason; this Intel Mac's environment remains at 1.9.3.
 - `./week04/run_numeric_hook.sh`: exit code 0 with no output.
 - The hook is executable (`100755`) and uses portable POSIX `sh`.
 - WFCF provenance: `PASS WITH CORRECTION`; the raw model reconstruction and correction hashes are preserved.
@@ -34,9 +35,9 @@ This audit supersedes the November 21 pre-push audit retained in Git history. La
 ## Open human-controlled actions
 
 1. **Shivani — Review updated; acceptance pending:** PR #10 is merged. PR #11 now contains review commit `85da1fc`, including her Windows/CrewAI 1.15.45 checks through `a114706` and two CRLF replay failures. Retest the Windows correction, then review valid replacement company evidence before final approval.
-2. **Jason — Pending:** PR #12 retains pre-rewrite ancestry and has changes requested. Recreate the contribution on a clean branch. Supply CrewAI 1.15.45 validation, actual full-suite results, fresh AMAT/FDXF runs and complete replacement NVDA evidence, file lists and offline replay results. The current local baseline is 267 tests under 1.9.3; Jason must report his own result.
+2. **Jason — Pending:** PR #12 retains pre-rewrite ancestry and has changes requested. Recreate the contribution on a clean branch. Supply actual environment/results, fresh AMAT/FDXF runs and complete replacement NVDA evidence, file lists and offline replay results. The current CI baseline is 286 tests under 1.15.45; Jason must report his own result.
 3. **GitHub Support and fork cleanup — Pending:** GitHub's internal refs for pull requests #8, #9, #10, #11, and #12 retain old history. Submit a Support request with the repository name, the five affected pull requests, and first changed commit `6cc639ac0dba5468c6c819aa39201d1bf1a2675d`. Jason must also replace or remove the old fork branch used by pull request #12.
-4. The rewritten remediation and submission-link repairs are committed and pushed to `jason-crewai-run-20261130`. The branch is not merged into `main`. Jason's fresh-run evidence and replacement pull request still require review.
+4. The rewritten remediation and submission-link repairs are committed and pushed to `jason-crewai-run-20261130`. [Integration PR #13](https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/13) is a draft. The merge-tree check against rewritten `main` reports no conflicts. Fresh-run evidence and final review still gate a merge.
 5. Devashish reported that he submitted the Checkpoint 3 Markdown page. The immutable submitted version remains unchanged. Fresh-run and review work is still pending.
 6. **Jeenay — Independent audit and control review performed; acceptance pending:** His follow-up confirmed the `daf477a` controls and 236 offline tests on CrewAI 1.15.45. Repeat independent replay after valid replacement NVDA/AMAT runs are published; include FDXF as a regression check when available.
 

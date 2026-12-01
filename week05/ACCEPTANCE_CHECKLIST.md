@@ -8,7 +8,7 @@ Checkpoint 3 submission was reported complete by Devashish. The submitted file a
 
 - [x] Correct the replay coordinator and preserve frozen run inputs; code commit `daf477a`.
 - [x] Correct the Windows CRLF report-writer defect and protect saved snapshots from Git newline conversion; simulated Windows tests pass. Native Windows retest remains pending in `WINDOWS_REPLAY_FIX_2026-12-01.md`.
-- [x] Test the controls offline: 267 tests passed in 88.23 seconds under installed CrewAI 1.9.3/Python 3.12.10 with the macOS kernel network sandbox and startup Python socket guard. The numeric hook passes.
+- [x] Test the final controls: 286 passed on Windows and Linux under CrewAI 1.15.45; dependency checks and numeric hook pass. Local macOS result: 286 passed in 85.31 seconds under 1.9.3, with external network access blocked and internal IPC allowed. [CI evidence at `9eebe61`](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46603342984).
 - [x] Run the fresh team directly in the coordinator's one folder; retain actual team timing and command-start timestamp. Refuse overwrite and retain named failure evidence.
 - [x] Add `worksheet.json` to new saved-output hashes; reject changes during replay. Do not manufacture missing hashes for historical runs.
 - [x] Add a read-only acceptance inventory with each file's writer and reader; reject missing files, duplicate outputs, unmapped extras, empty worksheets and failed Manager/verifier evidence.
@@ -16,7 +16,6 @@ Checkpoint 3 submission was reported complete by Devashish. The submitted file a
 - [x] Allow explicit human persona/configuration files on fresh runs; copy and freeze them before the team. Reject replacement of saved evidence.
 - [x] Implement the private eight-release WRDS/CRSP base-rate calculator. Actual licensed input, human event selection and the hand check remain pending.
 - [x] Save and validate the spinoff registration submission once per fresh run. Preserve exact cash-flow amounts in arithmetic instead of rounding inputs before computation. Unverified transaction facts remain explicit unknowns; normalized spinoff values are not computed from unchecked standalone costs.
-- [ ] Review the spinoff transaction facts against the saved registration submission and implement any additional checked extraction needed by the frozen rules. The generic parser does not certify those facts.
 - [x] Withdraw unsupported historical replay-success claims.
 - [x] Record Shivani's updated review and Jeenay's completed negative audit accurately.
 - [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.
@@ -24,7 +23,7 @@ Checkpoint 3 submission was reported complete by Devashish. The submitted file a
 - [x] Prepare the GitHub Support request draft in Devashish's Downloads. Eligibility and submission remain unresolved.
 - [x] Implement and test the CLI `screen` route. Selection preserves the saved rank order and records the top ticker and input hash. Fresh real-model screen-run acceptance remains pending.
 - [x] Verify with Streamlit AppTest that the page invokes the joined command in all three modes, displays its final report, and clears a stale success on failure. Real-model acceptance remains pending. See `SCREEN_AND_UI_AUDIT.md`.
-- [ ] Review the proposed merge against rewritten `main` and resolve conflicts without importing old history.
+- [x] Check the proposed merge against rewritten `main`: no merge-tree conflicts. [PR #13](https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/13) is a draft. This is not final acceptance or a merge.
 
 ## Fresh-run acceptance
 
@@ -45,6 +44,8 @@ Record the exact commit, OS, Python and installed CrewAI version with every resu
 
 Use `ONE_DESK_FILE_CONTRACT.md` for required files. Compare the full relative file lists, including nested evidence files. Explain every extra file. Do not assume matching top-level file counts prove the contract.
 
+- [ ] Review the actual spinoff transaction facts against the saved registration submission and implement any additional checked extraction needed by the frozen rules. The generic parser does not certify those facts. Until reviewed, it records unknowns and leaves normalized spin values uncomputed.
+
 The historical NVDA/AMAT runs have incomplete worksheets. NVDA, FDXF and SUNE also have failing canonical verifier evidence. A stronger refusal is a control fix; it does not turn those old records into valid completed runs. Preserve their provenance. See `REPLAY_REMEDIATION_2026-11-30.md`.
 
 ## Independent reviews and integration
@@ -52,7 +53,7 @@ The historical NVDA/AMAT runs have incomplete worksheets. NVDA, FDXF and SUNE al
 Jeenay confirmed the earlier control fixes on macOS/CrewAI 1.15.45. Shivani reviewed through `a114706` on Windows/CrewAI 1.15.45 and found the CRLF defect now corrected locally. These reviews count as contributions. They do not substitute for valid replacement company runs.
 
 - [ ] Shivani repeats the two failing replay tests and the new newline regressions on native Windows at the correction commit.
-- [ ] Obtain passing Windows/Linux CrewAI 1.15.45 CI results for the current integration commit.
+- [x] Obtain passing Windows/Linux CrewAI 1.15.45 CI results for code commit `9eebe61`: 286 tests on each system, clean dependency checks and passing numeric hook. This does not replace Shivani's independent review.
 
 - [ ] Jason supplies his clean contribution and replacement PR; PR #12's old history must not merge.
 - [ ] Shivani updates PR #11 against the replacement evidence and records filing spot-checks, actual numeric coverage and seeded-error refusal results.

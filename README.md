@@ -34,7 +34,7 @@ python tools/run_offline_tests.py
 python -m pip check
 ```
 
-Both dependency files require CrewAI 1.15.45. Report the installed version with every validation result. The Intel Mac's existing environment remains at 1.9.3; its passing tests do not prove 1.15.45 compatibility. See the [Week 5 corrective audit](week05/REPLAY_REMEDIATION_2026-11-30.md) for current acceptance limits.
+Both dependency files require CrewAI 1.15.45. Report the installed version with every validation result. Windows and Linux each passed 286 tests on 1.15.45 at `9eebe61`, with clean dependencies and passing numeric hooks. [CI evidence](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46603342984). The Intel Mac's existing environment remains at 1.9.3. Fresh company evidence and independent acceptance remain required. See the [Week 5 acceptance checklist](week05/ACCEPTANCE_CHECKLIST.md).
 
 Run the Week 1 environment check with:
 

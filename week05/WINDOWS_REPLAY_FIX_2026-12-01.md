@@ -2,6 +2,8 @@
 
 Date: December 1, 2026.
 
+Later automated retest: Windows and Linux each pass 286 tests on CrewAI 1.15.45 at `9eebe61`. Dependency checks and numeric hooks also pass. [CI evidence](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46603342984). The historical local results below remain scoped to their earlier code. Shivani's independent review update and replacement company evidence are still required.
+
 Shivani reported two failing replay tests on Windows with CrewAI 1.15.45 at `a114706`. Her finding is recorded in [PR #11](https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/11#issuecomment-7296069822).
 
 ## Cause and correction
