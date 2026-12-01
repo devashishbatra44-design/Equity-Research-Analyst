@@ -1,23 +1,45 @@
-Ready check: `⟦exact command⟧` — run ⟦YYYY-MM-DD HH:MM ET⟧ by ⟦name; a member who did not write the README⟧ from a fresh clone of ⟦commit sha⟧ on ⟦ticker they chose⟧; needed help: ⟦no / yes — what help⟧; result: ⟦report produced at path / refused with: "error text"⟧.
+**Ready check: NOT YET RUN.** Reference commit: `0628c0cb6681e7952c1ff593b200520c53e634e4` on
+`jason-crewai-run-20261130` (supersedes the earlier `5d032c7`). Conditions: a fresh clone on the runner's own
+machine, the runner's own API key, the **root README alone** as the instructions, and a ticker the runner
+chooses. The runner must be a member who did not write the README. CI results do not establish this check. A
+failed run is useful evidence but does not pass the check. Do not use prepared or corrected files, and do not
+put keys, licensed exports or close lists in Git.
+
+Ready check: `⟦exact command, as printed in the root README at 0628c0c⟧`, run ⟦YYYY-MM-DD HH:MM, time zone⟧ by
+⟦name⟧ from a fresh clone of `0628c0c` on ⟦ticker they chose⟧; versions: ⟦python / crewai⟧; needed help:
+⟦no, or yes with what help⟧; result: ⟦report produced at full run path / refused with: "sanitized error text"⟧.
+
+If an earlier attempt was made against `5d032c7`, keep that attempt's actual commit, result and help record as
+it stands and record any retest against `0628c0c` as a separate, newer entry.
 
 # Audits of our own live reports
 
-> **DRAFT for team review.** Prepared by Jeenay Dedhia on a local branch; not committed or pushed.
+> **DRAFT for team review.** Prepared by Jeenay Dedhia on branch `jeenay/checkpoint4-docs` (`75b5eea`).
+> **Committed and pushed for review; not merged into `jason-crewai-run-20261130` or `main`, and not submitted.**
 > The "Report said", "Filing says" and "Proposed mark" columns were pre-filled with AI help (Claude) from the
 > saved filings at each report's in-window commit and recomputed by hand. **They do not count until a human
 > opens each cited line and fills the "Your mark" column.** The counts at the top of each table follow the
-> human marks, not the proposed ones.
+> human marks, not the proposed ones. **The financial human audit is pending** until every "Your mark" cell and
+> every remaining Financial Analyst number is complete.
+>
+> Marks recorded so far, initialled JVD: WFCF claim 7, SUNE claim 7, and the two SUNE off-by-one citation rows.
+> Each was decided by the auditor on the filing figures quoted in the row and the matching auditor note, after
+> the definitional question behind it was settled. Every other "Your mark" cell is still empty and no count is
+> final.
 
 Method: the course report-audit checklist. Filings = those named on the report's first line, as saved in the
 run folder at the in-window commit. Marks: Correct, Wrong (filing number written beside), Unsupported, Missing,
 Not in filings. Errors = Wrong + Unsupported.
 
-## Table 1 — WFCF, Week 4, in-window report
+## Table 1: WFCF, Week 4, in-window report
 
 Report: [`week04/runs/live/WFCF_20261114_144628/report.md` at `16b99e6`](https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/16b99e624e6ab0ca431716d825550f35bfac3b31/week04/runs/live/WFCF_20261114_144628/report.md).
 Filings read: 10-K 0001493152-26-008155 (FY ended Dec 31, 2025); 10-Q 0001493152-26-051355; 8-K 0001493152-26-051832 (Exhibit 99.1, Q3 2026).
 
-**Errors: ⟦n⟧ (proposed 0). Missing: ⟦n⟧ (proposed 2).** Auditor: ⟦name⟧. Date: ⟦date⟧.
+**Errors: ⟦n⟧; proposed 0. Missing: ⟦n⟧; proposed 2.** Both counts are proposed, not final, and cover
+claim-level marks only. Auditor: ⟦name⟧. Date: ⟦date⟧. Status: pending. The claim 7 lease question is now
+resolved and marked. Still open: the rest of the "Your mark" column and the remaining Financial Analyst
+numbers.
 
 | # | Claim | Report said | Filing says | Proposed mark | Your mark | Where |
 |---|---|---|---|---|---|---|
@@ -27,30 +49,42 @@ Filings read: 10-K 0001493152-26-008155 (FY ended Dec 31, 2025); 10-Q 0001493152
 | 4 | Net income attributable | $1.536 million | $1,536 thousand | Correct | ⟦⟧ | 10-k.txt:1943 |
 | 5 | Diluted EPS, GAAP, FY2025 | $0.30 | $0.30 | Correct | ⟦⟧ | 10-k.txt:1946 |
 | 6 | Return on average equity | 15.9684% | 1,536 ÷ avg(9,305; 9,933) = 15.9684% | Correct | ⟦⟧ | Computed; 10-k.txt:1910 |
-| 7 | Debt to equity | "not stated … inputs were unavailable" | Balance sheet shows no long-term debt (only lease obligations); the claim is computable | Missing | ⟦⟧ | 10-k.txt:1890-1910 |
+| 7 | Debt to equity | "not stated ... inputs were unavailable" | Finance lease obligations are in scope. Current portion 12 plus non-current 13 = 25 thousand, over total equity of 9,305 thousand, gives 0.0027x. The balance sheet supports a figure, so the report omitted a computable number. | Missing | **Missing (JVD)** | 10-k.txt:1890-1910 |
 | 8 | Free cash flow | $1.452 million | 1,607 − 155 = $1,452 thousand | Correct | ⟦⟧ | 10-k.txt:1977, 1980 |
 | 9 | Quarter revenue, Q3 2026 | $7.326 million | $7,326 thousand | Correct | ⟦⟧ | exhibit-99-1.txt:158 |
 | 10 | Quarter growth vs Q3 2025 | 4.4334% | 7,326 ÷ 7,015 − 1 = 4.4334% | Correct | ⟦⟧ | Computed; exhibit-99-1.txt:158 |
 | 11 | Quarter diluted EPS, GAAP | not stated | $0.17 | Missing | ⟦⟧ | exhibit-99-1.txt:179 |
-| — | Q3 operating income (Overview, Future Developments) | $966,000 vs $575,000 | $966 vs $575 thousand | Correct | ⟦⟧ | exhibit-99-1.txt:166 |
-| — | Q3 gross margin | 42.1% vs 38.3% | 42.1% vs 38.3% stated; 3,086 ÷ 7,326 = 42.12%, 2,686 ÷ 7,015 = 38.29% | Correct | ⟦⟧ | exhibit-99-1.txt:59, 164 |
-| — | FY2025 gross margin | 38.8% vs 41.9% | 38.8% vs 41.9% stated | Correct | ⟦⟧ | 10-k.txt:1431 |
-| — | ⟦every other Financial Analyst number⟧ | | | | | |
-| — | P/E; peers | not scored (no price, no peers supplied) | — | Not in filings | ⟦⟧ | manifest.json; peers.json |
+|  | Q3 operating income (Overview, Future Developments) | $966,000 vs $575,000 | $966 vs $575 thousand | Correct | ⟦⟧ | exhibit-99-1.txt:166 |
+|  | Q3 gross margin | 42.1% vs 38.3% | 42.1% vs 38.3% stated; 3,086 ÷ 7,326 = 42.12%, 2,686 ÷ 7,015 = 38.29% | Correct | ⟦⟧ | exhibit-99-1.txt:59, 164 |
+|  | FY2025 gross margin | 38.8% vs 41.9% | 38.8% vs 41.9% stated | Correct | ⟦⟧ | 10-k.txt:1431 |
+|  | ⟦every other Financial Analyst number⟧ | | | | | |
+|  | P/E; peers | not scored (no price, no peers supplied) | not applicable | Not in filings | ⟦⟧ | manifest.json; peers.json |
 | Template | Five parts present | Overview; Market Positioning and Growth Outlook; Valuation Insights; Future Developments and Strategic Recommendations; Investment Recommendation | All five present | Correct | ⟦⟧ | report.md |
 | Recommendation | Names a number; thesis uses correct numbers | Hold; deciding number FY2026 operating income above $2,207,000 | $2,207 thousand FY2024 income from operations | Correct, if the human marks above hold | ⟦⟧ | 10-k.txt:1933 |
 
 Auditor notes:
 - Claim 3: an earlier reviewer questioned "966 / 575". Those are the **quarter** figures (exhibit-99-1.txt:166); the annual claim is $1,206 thousand at 10-k.txt:1933, so there is no conflict.
-- Claim 7: decide between Missing (the filing states no debt, so D/E is 0.00x, or about 0.003x if finance-lease obligations of 12 + 13 are counted) and Not in filings. The proposed mark is Missing because the balance sheet supports a number.
+- Claim 7 (**resolved by the auditor; mark recorded**): the earlier reading that "the filing states no debt"
+  was wrong to assert. The filing shows no caption labelled long-term debt, and that is silence, not a stated
+  zero. The auditor resolved the scope question: finance lease obligations are in scope under the course
+  definition "long-term debt including its current portion", operating lease obligations are not. On that
+  definition the FY2025 figure is 25 thousand (current portion 12 at 10-k.txt:1893 plus non-current 13 at
+  10-k.txt:1896) over total equity of 9,305 thousand (10-k.txt:1910), which is 0.0027x. Because the balance
+  sheet supports a figure the report should have stated, the mark is Missing rather than Not in filings.
+  For the record, had operating leases been included the figure would be 943 over 9,305, or 0.1013x; that
+  wider definition was considered and rejected. No zero-debt conclusion is recorded anywhere.
 
-## Table 2 — SUNE, Week 5, in-window report
+## Table 2: SUNE, Week 5, in-window report
 
 Report: [`week05/runs/live/SUNE_20261121_022515/live_report.md` at `92e0adc`](https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/92e0adc31145b54f1705f4501e2039ce5a5e3efd/week05/runs/live/SUNE_20261121_022515/live_report.md).
 Filings read: 10-K 0000022701-26-000003 (FY ended Dec 31, 2025); 10-Q 0000022701-26-000010; 8-K 0001213900-26-122794 (Exhibit 99.1, Q3 2026).
 Audit the in-window version above, not the Nov 29 corrected `report.md`.
 
-**Errors: ⟦n⟧ (proposed 0). Missing: ⟦n⟧ (proposed 3).** Auditor: ⟦name⟧. Date: ⟦date⟧.
+**Errors: ⟦n⟧; proposed 0. Missing: ⟦n⟧; proposed 3.** Both counts are proposed, not final, and cover
+claim-level marks only. They exclude the two structural failures recorded below the table. Auditor: ⟦name⟧.
+Date: ⟦date⟧. Status: pending. The claim 7 debt-definition question and the two off-by-one citation rows are
+now resolved and marked. Still open: the rest of the "Your mark" column and the remaining Financial Analyst
+numbers.
 
 | # | Claim | Report said | Filing says | Proposed mark | Your mark | Where |
 |---|---|---|---|---|---|---|
@@ -60,26 +94,53 @@ Audit the in-window version above, not the Nov 29 corrected `report.md`.
 | 4 | Net income attributable | $-10.893 million | $(10,892,833) | Correct | ⟦⟧ | 10-k.txt:2845 |
 | 5 | Diluted EPS, GAAP, FY2025 | $-4.38 | $(4.38) | Correct | ⟦⟧ | 10-k.txt:2847 |
 | 6 | Return on average equity | -66.2331% | −10,892,833 ÷ avg(24,345,006; 8,547,416) = −66.2331% | Correct | ⟦⟧ | Computed; 10-k.txt:2806 |
-| 7 | Debt to equity | "not stated … inputs were unavailable" | Loans payable shown on the balance sheet; debt note total $6,643,856 ÷ 24,345,006 = 0.2729x | Missing | ⟦⟧ | 10-k.txt:2785-2791, 3789 |
+| 7 | Debt to equity | "not stated ... inputs were unavailable" | Loans payable are on the balance sheet, so debt is present and the claim is computable. Numerator: the debt-note maturity total of $6,643,856 over total stockholders' equity of $24,345,006 = 0.2729x. | Missing | **Missing (JVD)** | 10-k.txt:2785-2791, 3789 |
 | 8 | Free cash flow | $906,384 | 954,978 − 48,594 = $906,384 | Correct | ⟦⟧ | 10-k.txt:2936, 2938 |
 | 9 | Quarter revenue, Q3 2026 | $11.20 million | $11.20 million | Correct | ⟦⟧ | exhibit-99-1.txt:112 |
 | 10 | Quarter growth vs Q3 2025 | not stated (both revenues given, no growth figure) | −41% (11.20 vs 18.99) | Missing | ⟦⟧ | exhibit-99-1.txt:112 |
 | 11 | Quarter diluted EPS, GAAP | not stated (net loss given, no per-share figure) | $(1.81) per basic and diluted share | Missing | ⟦⟧ | exhibit-99-1.txt:115 |
-| — | Q3 net loss | $11.82 million, cited to exhibit-99-1.txt:114 | $11.82 million, at line 115 | Correct (citation line off by one) | ⟦⟧ | exhibit-99-1.txt:115 |
-| — | Q3 impairment charges | $9.82 million, cited to exhibit-99-1.txt:115 | $9.82 million, at line 114 | Correct (citation line off by one) | ⟦⟧ | exhibit-99-1.txt:114 |
-| — | Operating cash flow; capex (Valuation Insights) | $954,978; $48,594 | same | Correct | ⟦⟧ | 10-k.txt:2936, 2938 |
-| — | ⟦every other Financial Analyst number⟧ | | | | | |
-| Template | Five parts present | Fourth heading reads "Future Developments and Strategic Risks", not "… Strategic Recommendations" | Required heading missing | ⟦decide⟧ | ⟦⟧ | live_report.md:34 |
-| Recommendation | Buy, Hold or Sell names a number | "does not issue a Buy, Hold, or Sell recommendation" | No recommendation | Fails | ⟦⟧ | live_report.md:42 |
+|  | Q3 net loss | $11.82 million, cited to exhibit-99-1.txt:114 | $11.82 million, at line 115 | Correct; citation line off by one | **Correct (JVD)** | exhibit-99-1.txt:115 |
+|  | Q3 impairment charges | $9.82 million, cited to exhibit-99-1.txt:115 | $9.82 million, at line 114 | Correct; citation line off by one | **Correct (JVD)** | exhibit-99-1.txt:114 |
+|  | Operating cash flow; capex (Valuation Insights) | $954,978; $48,594 | same | Correct | ⟦⟧ | 10-k.txt:2936, 2938 |
+|  | ⟦every other Financial Analyst number⟧ | | | | | |
+| Template | Five parts present | Fourth heading reads "Future Developments and Strategic Risks" | The required heading is "Future Developments and Strategic Recommendations". **Required heading missing.** | Structural failure S1 | ⟦⟧ | live_report.md:34 |
+| Recommendation | Buy, Hold or Sell names a number | "does not issue a Buy, Hold, or Sell recommendation" | **No Buy/Hold/Sell recommendation was issued**, so no deciding number is named. | Structural failure S2 | ⟦⟧ | live_report.md:42 |
+
+### Structural findings for SUNE (reported separately from the counts)
+
+| ID | Structural requirement | What the in-window report shows | Where |
+|---|---|---|---|
+| S1 | Fourth required heading "Future Developments and Strategic Recommendations" | Heading reads "Future Developments and Strategic Risks", so the required heading is absent | `live_report.md:34` |
+| S2 | A Buy, Hold or Sell recommendation naming a deciding number | Report states it "does not issue a Buy, Hold, or Sell recommendation" | `live_report.md:42` |
+
+**How these enter the final audit result.** The final SUNE audit result is reported as three separate
+quantities, never collapsed into one: errors (Wrong + Unsupported), missing claims, and named structural
+failures S1 and S2. A proposed "Missing: 3" describes claim-level gaps only; it does **not** mean the report is
+otherwise complete. Any summary of this audit that states a missing count must also state S1 and S2, or it
+misrepresents the report.
 
 Auditor notes:
-- Claim 7: the debt-note total (10-k.txt:3789) and the four loans-payable lines on the balance sheet (which include related interest) differ slightly; confirm which matches the course definition "long-term debt including its current portion" before marking.
-- Recommendation row: the raw Investment Advisor output said Sell, but the in-window report was human-edited to issue none (`REPORT_CORRECTION.md`). Audit what was published in the window.
+- Claim 7 (**resolved by the auditor; mark recorded**): the two candidate numerators differ. The debt-note
+  maturity schedule totals $6,643,856 (10-k.txt:3789). The four balance-sheet loans-payable lines, which
+  include related interest, total $6,599,620 (366,824 + 1,763,424 current, 1,011,508 + 3,457,864 long term,
+  10-k.txt:2785-2791). The auditor selected the debt-note total as the match for "long-term debt including its
+  current portion", giving 6,643,856 over 24,345,006 = 0.2729x. The balance-sheet reading would give 0.2711x.
+  Both figures are recorded so the choice of definition is visible. The debt note carries a caveat that its
+  table excludes a post-year-end payoff (10-k.txt:3790).
+- Recommendation row: the raw Investment Advisor output said Sell, but the in-window report was human-edited to
+  issue none (`REPORT_CORRECTION.md`). Audit what was published in the window, and record S2 against the
+  published text.
+- Off-by-one citations (**resolved by the auditor; marks recorded**): the Q3 net loss and Q3 impairment rows
+  carry the right values and cite each other's line. The auditor marked both Correct, on the grounds that the
+  value is supported by the filing and the slip is in the line reference, not the number. SUNE errors therefore
+  stay at a proposed 0 rather than 2. The citation slip is disclosed here rather than hidden in the count.
 
 ---
 
 This is a learning exercise, not financial advice.
 
-AI assistance: Claude (Anthropic) pre-filled the report and filing columns from the saved filings. I verified the sources myself; the judgments are mine.
+AI assistance: Claude (Anthropic) pre-filled the report and filing columns from the saved filings. Tools used
+across this project and disclosed here: OpenAI Codex, CrewAI, Purdue GenAI Studio, and Claude (Anthropic).
+⟦Each member confirms any further tool they used.⟧ I verified the sources myself; the judgments are mine.
 
 Any remaining errors are my own.
