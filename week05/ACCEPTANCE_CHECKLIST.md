@@ -21,6 +21,7 @@ Checkpoint 3 submission was reported complete by Devashish. The submitted file a
 - [x] Withdraw unsupported historical replay-success claims.
 - [x] Remove the remaining contradictory alternate-verifier success claims from the proposal; use canonical counts and refused acceptance. Correct the client and credit Claude's independent review work. See `REVIEW_RESPONSE_2026-12-01.md`.
 - [x] Verify original versus rewritten live-commit author/committer timestamps. Both are preserved; see `LIVE_COMMIT_TIMESTAMP_AUDIT.md`.
+- [x] Implement explicit selected P/E and separate 10-K comparison, with conservative full-year GAAP release extraction and corrected source displays. Local full suite: 299 passed. New-code CI and fresh financial acceptance remain pending; see `VALUATION_BASIS_FIX_2026-12-01.md`.
 - [x] Record Shivani's updated review and Jeenay's completed negative audit accurately.
 - [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.
 - [x] Name canonical `verified_report.md`, `verifier_output.json` and final `report.md` consistently in the current join instructions.
@@ -70,7 +71,7 @@ Jeenay confirmed the earlier control fixes on macOS/CrewAI 1.15.45. Shivani revi
 
 ## Other unresolved records
 
-- [ ] Resolve AMAT's valuation-period basis in new evidence: preserve annual 10-K core claims, distinguish newer full-year release EPS, and state which denominator the valuation uses. Do not treat the old division as an arithmetic failure or label it TTM without reconciliation.
+- [ ] Accept AMAT's new valuation-period basis in fresh evidence and independent review. The code now preserves annual 10-K core claims and selects a supported newer full-year release denominator separately. Do not treat the old division as an arithmetic failure or label either multiple TTM without reconciliation.
 - [ ] Obtain the instructor's written four-person team confirmation and peer-evaluation/presentation clarification. The official roster is supporting evidence, not the missing written exception.
 - [ ] Check the actual Checkpoint 3 Brightspace receipt and submission timestamp against the saved extension. No Checkpoint 3 receipt was located in the local submission-receipts folder.
 - [ ] Git history: coordinate removal/replacement of the old fork branch, then request GitHub's eligibility review for retained PR refs/cache cleanup. Preparing a draft does not complete cleanup.

@@ -44,7 +44,7 @@ Detailed acceptance criteria: [Week 5 checklist](week05/ACCEPTANCE_CHECKLIST.md)
 | ID | Remaining work | Owner | Status / dependency |
 |---|---|---|---|
 | W5-01 | Supply suitable human-approved NVDA/AMAT persona, worksheet rules and fiscal periods before each new run. | Devashish | Waiting for human input; the default prose describes FDXF |
-| W5-02 | Resolve AMAT's valuation-period basis in new evidence while preserving separate annual 10-K core claims. State the EPS denominator and any limitation. | Devashish / code work / Shivani review | Pending; do not edit historical model output or silently mix periods |
+| W5-02 | Resolve AMAT's valuation-period basis in new evidence while preserving separate annual 10-K core claims. State the EPS denominator and any limitation. | Devashish / code work / Shivani review | Implementation tested locally: selected release basis plus separate 10-K comparison; 299 full-suite tests pass. Waiting for native new-code CI, fresh company evidence and independent financial review. See valuation-basis audit |
 | W5-03 | Review FDXF's actual transaction facts and recurring standalone costs. Add checked extraction if the frozen rules require it. | Devashish / code work / Shivani review | Waiting for checked filing facts; unknown required inputs remain uncomputed |
 | W5-04 | Recreate Jason's review in his own clean commit and replacement PR. Keep PR #12's pre-rewrite ancestry out of integration. | Jason | Waiting for his contribution |
 | W5-05 | Produce complete replacement NVDA and AMAT partner runs and an FDXF spinoff regression through the fresh one command on CrewAI 1.15.45. | Jason | Waiting for W5-01 to W5-03 as applicable; retain each real outcome |

@@ -862,7 +862,8 @@ def _context(run_folder: Path, state: TeamState) -> dict[str, Any]:
         "source": state.price_source or saved_price_source or "not supplied",
         "arithmetic": context["calculations"].get("price_to_earnings", {}).get("arithmetic"),
         "result": context["calculations"].get("price_to_earnings", {}).get("result"),
-        "basis": "latest fiscal-year diluted EPS; not TTM P/E",
+        "basis": context["calculations"].get("price_to_earnings", {}).get("valuation_basis", "saved stated fiscal-period basis; not TTM P/E"),
+        "eps_period": context["calculations"].get("price_to_earnings", {}).get("fiscal_periods", {}),
     }
     faskills_path = run_folder / "faskills_metrics.json"
     context["faskills_metrics"] = (
@@ -955,6 +956,9 @@ def _financial_handoff(context: dict[str, Any]) -> str:
     return desk_app.json_handoff(
         (
             "Analyze the sourced annual statements and calculations, quarter, valuation, and peers. Never calculate in the model. "
+            "Keep the eight annual core claims on their supplied 10-K basis. The selected P/E may use a newer full-year "
+            "GAAP release EPS; name its period and sources, distinguish the separate 10-K multiple, and never call either TTM. "
+            "A missing or ambiguous newer denominator leaves selected P/E unavailable; do not silently use the older multiple. "
             "When FAskills methodology lenses are supplied, apply every assigned lens independently and label each concise finding. "
             "Apply the separate course operating rules in the hand-off."
         ),

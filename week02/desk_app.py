@@ -609,18 +609,19 @@ def quantitative_source_notes(context: dict[str, Any]) -> str:
         )
     lines.extend(["", "**Price and peer source details**", ""])
     pe = context["price_provenance"]
-    eps = context["annual_facts"]["diluted_eps"]["current"]
-    if pe.get("result") is None or pe.get("share_price") is None:
+    selected_pe = context["calculations"].get("price_to_earnings", {})
+    if selected_pe.get("result") is None or pe.get("share_price") is None:
         lines.append(
-            "- FY-EPS P/E: not computed because no share price was supplied. "
+            f"- Stated-period P/E: not computed; {selected_pe.get('unavailable_reason', 'required input unavailable')}. "
             f"Price date: {pe['date']}; price source: {pe['source']}."
         )
     else:
         lines.append(
-            f"- FY-EPS P/E `(calculations.json:price_to_earnings)`: "
-            f"{float(pe['result']):.4f}x = {float(pe['share_price']):.2f} / {float(eps['value']):.2f}. "
-            f"Price date: {pe['date']}; price source: {pe['source']}. EPS period end: {eps['period_end']}; "
-            f"EPS tag: `{eps['xbrl_tag']}`; {eps['filing_form']} accession {eps['accession_number']}. Not TTM P/E."
+            f"- Stated-period P/E `(calculations.json:price_to_earnings)`: "
+            f"{float(selected_pe['result']):.4f}x; arithmetic: {selected_pe.get('arithmetic')}. "
+            f"Price date: {pe['date']}; price source: {pe['source']}. "
+            f"EPS period: {selected_pe.get('fiscal_periods')}; basis: {selected_pe.get('valuation_basis', 'saved stated basis')}; "
+            f"EPS sources: {json.dumps(selected_pe.get('sources', {}), sort_keys=True)}. Not TTM P/E."
         )
     for peer in context["peers"].get("peers", []):
         if peer.get("status") != "success":
@@ -817,9 +818,14 @@ def render_audit_worksheet(report: str, context: dict[str, Any], run_folder: Pat
 
     other_rows = []
     pe = context["price_provenance"]
-    eps = facts["diluted_eps"]["current"]
+    selected_pe = calculations.get("price_to_earnings", {})
+    pe_display = (
+        f"{float(selected_pe['result']):.4f}x; arithmetic {selected_pe.get('arithmetic')}"
+        if selected_pe.get("result") is not None
+        else f"not computed: {selected_pe.get('unavailable_reason', 'required input unavailable')}"
+    )
     other_rows.append(
-        f"| FY-EPS P/E | {float(pe['result']):.4f}x = {float(pe['share_price']):.2f} / {float(eps['value']):.2f}; close {pe['date']}; EPS period {eps['period_end']}, tag {eps['xbrl_tag']}, accession {eps['accession_number']} | **TO MARK BY HAND** | {pe['source']} |"
+        f"| Stated-period P/E | {pe_display}; close {pe['date']}; EPS period {selected_pe.get('fiscal_periods')}; {selected_pe.get('valuation_basis', 'saved stated basis')} | **TO MARK BY HAND** | {pe['source']}; {json.dumps(selected_pe.get('sources', {}), sort_keys=True)} |"
     )
     for peer in context["peers"].get("peers", []):
         if peer.get("status") != "success":
@@ -928,7 +934,7 @@ def main(argv: list[str] | None = None) -> int:
         "source": args.price_source,
         "arithmetic": context["calculations"].get("price_to_earnings", {}).get("arithmetic"),
         "result": context["calculations"].get("price_to_earnings", {}).get("result"),
-        "basis": "latest fiscal-year diluted EPS; not TTM P/E",
+        "basis": context["calculations"].get("price_to_earnings", {}).get("valuation_basis", "saved stated basis; not TTM P/E"),
     }
 
     _, _, model = load_model_config()
