@@ -57,6 +57,8 @@ python -m equity_research_crewai.one_desk TICKER
 
 Replace `TICKER` with the U.S. company you choose. The command runs the fixed team, full worksheet and output checks, then prints the new run folder and final report path. A refusal retains the folder and names the failed part; it is not a completed report. For a new issuer, supply suitable human-approved files with `--persona-file PATH --worksheet-config PATH`. The default worksheet prose refers to FDXF and is not issuer-specific approval for another company. See the [current acceptance limits](week05/ACCEPTANCE_CHECKLIST.md). The LSEG requirements below also apply.
 
+The [NVDA/AMAT input review drafts](week05/human_input_drafts/README.md) record the remaining human decisions. They are unapproved and intentionally cannot be frozen by the command.
+
 Run the seven SEC data steps without model calls:
 
 ```bash
@@ -73,9 +75,9 @@ Use a closing price, date, and source that you verified before either command. T
 
 Week 4 and Week 5 market inputs require LSEG data. Provide a licensed CSV to the closes reader with `--export PATH` or set `LSEG_CLOSES_EXPORT` to a file outside this repository. An active LSEG Workspace session with the optional `lseg-data` package is also valid. If neither source is present, record the market data as `not available`. Do not substitute a public market-data source. Never commit an LSEG export or any list of closes.
 
-`report.md` is immutable desk output reconstructed from `role_outputs.json`. Human additions belong in `student_notes.md`. This separation lets a reader compare the desk’s output with the manual audit.
+In the legacy Week 2 run, `report.md` is desk output reconstructed from `role_outputs.json`. In the joined command, `verified_report.md` is the canonical verified team output. The joined `report.md` assembles the filing inventory, saved screen, verified team report and worksheet. The output hook checks that final report too. Preserve each saved output. Put human additions in `student_notes.md`.
 
-Check report provenance with:
+Check legacy Week 2 report provenance with:
 
 ```bash
 python week02/report_provenance.py week02/runs/RUN_FOLDER

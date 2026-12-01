@@ -54,6 +54,12 @@ def build_handoff(run: Path) -> dict[str, object]:
         "C2": f"The frozen low value is {calculations['low_value_usd_per_share']} USD per share.",
         "C3": f"The frozen mid value is {calculations['mid_value_usd_per_share']} USD per share.",
     }
+    if calculations.get("spinoff_facts"):
+        fields = ("label", "status", "value_text", "unit", "period", "source_file", "source_line", "source_url", "accession_number", "filing_form", "reason")
+        facts["F5"] = {
+            "spinoff_filing_evidence": [{key: fact[key] for key in fields if key in fact} for fact in calculations["spinoff_facts"]],
+            "normalization_limit": "Historical transition expenses do not establish a recurring annual standalone cost. Do not annualize or estimate it.",
+        }
     return {
         "human_persona": persona,
         "facts": facts,

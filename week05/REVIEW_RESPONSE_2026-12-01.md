@@ -27,7 +27,7 @@ The reporting release also gives GAAP diluted EPS of **12.62 USD/share** for the
 
 Using the same saved share-price input with the fiscal-2026 release denominator gives **30.19x**, or **30.2x** to one decimal place. That is a different period basis, not a correction to the division using the fiscal-2025 denominator. Neither result should be called TTM without the required period reconciliation. The old valuation conclusion requires review because it discusses the newer release while relying on an older annual denominator.
 
-Pending Week 5 change: make the valuation basis explicit in the new run, preserve the separate annual 10-K core claims, and use a checked release-basis comparison or an explicit limitation when newer full-year earnings are available. Do not silently substitute periods or edit historical model output. This review did not certify whether a newer 10-K was available at the old run time.
+Implementation update: `c4545cb` makes the selected valuation basis explicit, preserves the separate annual 10-K core claims, and uses a checked release-basis comparison or an explicit limitation when newer full-year earnings are available. Its native Windows/Linux CrewAI 1.15.45 suites each passed 299 tests. See [the valuation audit](VALUATION_BASIS_FIX_2026-12-01.md). Fresh company evidence and independent financial acceptance remain pending. No historical model output was edited. This review did not certify whether a newer 10-K was available at the old run time.
 
 ## Next work
 

@@ -10,7 +10,7 @@ New successful manifests hash `report.md`, `verified_report.md`, `worksheet.md`,
 
 `audit_desk_run` is a read-only acceptance inventory. It checks required files, duplicate names, unmapped files, numeric claims, Manager/verifier marks, deterministic report assembly, success records and output hashes. Its output maps every file to its writer and reader. A passing inventory still needs human filing checks, diagram comparison, configuration approval and independent replay.
 
-Final local verification: **286 passed in 85.31 seconds**, Python **3.12.10**, installed CrewAI **1.9.3**, macOS Intel. The kernel sandbox denied external network access. Its loopback allowance supports the standard-library socket-pair test; the Python guard permits that connection only inside the socket-pair factory and refuses ordinary loopback connections, external connections and DNS:
+Coordinator baseline local verification: **286 passed in 85.31 seconds**, Python **3.12.10**, installed CrewAI **1.9.3**, macOS Intel. Later AMAT/FDXF changes have separate results in `FINAL_AUDIT.md`. The kernel sandbox denied external network access. Its loopback allowance supports the standard-library socket-pair test; the Python guard permits that connection only inside the socket-pair factory and refuses ordinary loopback connections, external connections and DNS:
 
 ```sh
 sandbox-exec -p '(version 1)(allow default)(deny network*)(allow network* (remote ip "localhost:*"))(allow network* (local ip "localhost:*"))' .venv/bin/python tools/run_offline_tests.py
@@ -25,7 +25,7 @@ The first bounded model preflight timed out after approximately 24.9 seconds wit
 
 Additional human gate: the default worksheet prose specifies FDXF and its fiscal period. It must be approved for the intended issuer and period before a new run. Copying a file does not establish that approval. No human rates or judgments were changed here.
 
-The CLI now accepts `--persona-file` and `--worksheet-config` for fresh runs only. New spinoff worksheets save and validate the complete SEC registration submission once, cite it in the manifest, and retain unchecked transaction facts as `not known`. The generic parser cannot certify recurring standalone costs, so it does not compute a normalized spin value from them. Historical cash-flow arithmetic preserves exact source amounts instead of rounding its inputs. Real filing units, period alignment and transaction facts still require review.
+The CLI now accepts `--persona-file` and `--worksheet-config` for fresh runs only. New spinoff worksheets save and validate the complete SEC registration submission once and cite it in the manifest. Bounded transaction extraction now retains cited facts in `worksheet_calculations.json`; ambiguous or missing inputs remain `not known`. See `FDXF_FILING_REVIEW_2026-12-01.md`. It does not certify a recurring annual cost or compute a normalized spin value from unchecked costs. Historical cash-flow arithmetic preserves exact source amounts instead of rounding its inputs. Real filing units, period alignment and transaction facts still require independent review.
 
 The private WRDS/CRSP calculator computes eight prior release reactions and their median from a supplied licensed extract. It refuses repository-local paths, proxy prices, split-factor changes and invalid event coverage. It leaves the human hand check pending. No licensed company result is claimed.
 

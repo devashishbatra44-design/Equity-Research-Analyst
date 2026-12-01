@@ -19,6 +19,7 @@ from .investor_worksheet import spin_sections_for_ticker
 from .sec_ownership_audit import audit_issuer
 from .sec_spinoff_discovery import SecClient, _sec_user_agent_from_env_file
 from .worksheet_persona_call import run_persona
+from .spinoff_filing_facts import extract_spinoff_facts
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[3]
@@ -191,6 +192,7 @@ def _save_spinoff_filing(run: Path, status: dict[str, Any]) -> None:
 def _filing_claim(
     *, claim_id: str, token: str, value: str, unit: str, period: str, current: dict[str, Any],
     source_file: str, source_line: int, source_token: str, source_multiplier: str | None = None,
+    section: str = "annual financial statements",
 ) -> dict[str, Any]:
     claim: dict[str, Any] = {
         "id": claim_id,
@@ -203,7 +205,7 @@ def _filing_claim(
         "tag": current.get("xbrl_tag") or "filing table",
         "filing": current["filing_form"],
         "accession": current["accession_number"],
-        "section": "annual financial statements",
+        "section": section,
         "saved_line": source_line,
         "source_file": source_file,
         "source_line": source_line,
@@ -231,6 +233,7 @@ def build_full_worksheet(
     config = _load(run / "frozen_numeric_config.json")
     market = _write_market_summary(run, ticker, through_date)
     ownership = _write_ownership_audit(run, manifest, spin_status, through_date)
+    spin_facts = extract_spinoff_facts(run, spin_status)
 
     concepts = facts["concepts"]
     net = concepts["net_income"]["current"]
@@ -280,6 +283,7 @@ def build_full_worksheet(
 
     calculations = {
         "ticker": ticker,
+        "spinoff_facts": spin_facts,
         "owner_cash_flow_usd_millions": _exact_text(owner_millions),
         "diluted_weighted_average_shares_millions": _decimal_text(shares_millions, 6),
         "low_value_usd_per_share": _decimal_text(low_value, 2) if low_value is not None else "not computed",
@@ -317,8 +321,24 @@ def build_full_worksheet(
     add("")
     if spin_status.get("applicable"):
         add(f"Spinoff registration source: accession {spin_status['form10_accession']}; {spin_status['form10_url']}; complete submission saved locally.")
-        for label in ("Parent", "Distribution ratio", "Record date", "Distribution date", "Debt and cash destination", "Liabilities", "Restrictions", "Recurring standalone costs", "One-time separation costs"):
-            add(f"{label}: not known from checked filing lines in this worksheet. Review the saved registration submission and registry.json.")
+        for fact in spin_facts:
+            if fact["status"] != "found":
+                add(f"{fact['label']}: not known. {fact['reason']}")
+                continue
+            value_text = fact["value_text"]
+            line_claims = []
+            if fact["unit"] != "date":
+                for index, token in enumerate(re.findall(r"(?<![A-Za-z])\d[\d,]*(?:\.\d+)?(?![A-Za-z])", value_text)):
+                    line_claims.append(_filing_claim(
+                        claim_id=f"SPIN_{fact['label'].replace(' ', '_').upper()}_{index}",
+                        token=token, value=token.replace(",", ""), unit=fact["unit"], period=fact["period"],
+                        current=fact, source_file=fact["source_file"], source_line=fact["source_line"],
+                        source_token=token, section=fact["section"],
+                    ))
+            line_claims.append({"id": f"SPIN_SOURCE_LINE_{len(lines)}", "kind": "line_number", "token": str(fact["source_line"])})
+            unit_text = "" if fact["unit"] in {"text", "date"} else " " + fact["unit"]
+            add(f"{fact['label']}: {value_text}{unit_text}. {fact['period']}. Source: {fact['filing_form']} accession {fact['accession_number']}; {fact['source_file']}:{fact['source_line']}; {fact['source_url']}.", *line_claims)
+        add("One-time separation-cost classification: not known; no unsupported addback or annualization is made.")
     else:
         add("Spinoff parent, distribution, financing, liabilities and restrictions: not applicable.")
     add(
@@ -439,7 +459,8 @@ def build_full_worksheet(
     add(f"Conviction: {conviction}.")
     missing = []
     if spin_status.get("applicable"):
-        missing.append("checked spinoff transaction facts and recurring standalone costs")
+        missing.extend(fact["label"] for fact in spin_facts if fact["status"] != "found")
+        missing.append("verified one-time separation-cost classification")
     if not ownership.get("complete"):
         missing.append("complete Form 4 purchase audit")
     if price is None:

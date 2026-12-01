@@ -25,6 +25,6 @@ The share-price input remains in the original saved manifest and is not reproduc
 
 Local environment: Python 3.12.10, installed CrewAI 1.9.3, macOS Intel. Full suite: **299 passed in 159.08 seconds** with external network access blocked and the standard-library local socket-pair allowance. Thirteen targeted valuation tests cover column selection, non-GAAP exclusion, ambiguity, missing provenance, zero/negative EPS, missing price, quarter-only releases, same-period filings, future completed-year refusal, source notes and Step 6 refresh.
 
-Native Windows/Linux CrewAI 1.15.45 CI must validate the new code commit separately. Its earlier 286-test result does not validate these new changes.
+Native Windows/Linux CrewAI 1.15.45 CI passed at `c4545cbe026c815c8fca29e8d1231065e6cc208b`: 299 tests on each platform, clean dependency checks and passing saved numeric hooks. Linux: 34.40 seconds. Windows: 40.76 seconds. [CI result](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46667920897). This validates deterministic controls, not fresh company evidence or independent financial acceptance.
 
 The release parser intentionally supports explicit FY tables. Other layouts remain unavailable when the new annual period is known but EPS cannot be verified. It does not claim universal table extraction or a reconciled TTM measure. Fresh NVDA/AMAT/FDXF evidence, human-approved inputs and independent filing/replay checks remain required.

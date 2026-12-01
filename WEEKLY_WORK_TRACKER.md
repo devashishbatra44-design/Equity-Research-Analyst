@@ -31,7 +31,7 @@ No new standalone task was established for these weeks in this review. This is n
 | ID | Remaining work | Owner | Status / dependency |
 |---|---|---|---|
 | W4-01 | Preserve WFCF's original output, later correction and market-data limitations. Carry its genuine hand audit into the final audit file. | Devashish / human auditor | Historical; audit assembly is W7-02 |
-| W4-02 | Check spinoff transaction facts and any required recurring-cost extraction against the saved registration submission. | Devashish / Shivani | Waiting for checked filing evidence; carried into W5-03 |
+| W4-02 | Check spinoff transaction facts and any required recurring-cost extraction against the saved registration submission. | Devashish / Shivani | Bounded saved-filing extraction and registration cross-check prepared; independent financial review remains W5-03 |
 | W4-03 | Finish the independent seeker/provenance contribution without restoring old history. | Jason | Waiting for a clean replacement PR; W5-04 |
 | W4-04 | Complete retained-history cleanup and obtain written roster clarification. | Devashish / Jason / instructor or GitHub as applicable | Shared items A-01 to A-03 below |
 
@@ -43,9 +43,9 @@ Detailed acceptance criteria: [Week 5 checklist](week05/ACCEPTANCE_CHECKLIST.md)
 
 | ID | Remaining work | Owner | Status / dependency |
 |---|---|---|---|
-| W5-01 | Supply suitable human-approved NVDA/AMAT persona, worksheet rules and fiscal periods before each new run. | Devashish | Waiting for human input; the default prose describes FDXF |
-| W5-02 | Resolve AMAT's valuation-period basis in new evidence while preserving separate annual 10-K core claims. State the EPS denominator and any limitation. | Devashish / code work / Shivani review | Implementation tested locally: selected release basis plus separate 10-K comparison; 299 full-suite tests pass. Waiting for native new-code CI, fresh company evidence and independent financial review. See valuation-basis audit |
-| W5-03 | Review FDXF's actual transaction facts and recurring standalone costs. Add checked extraction if the frozen rules require it. | Devashish / code work / Shivani review | Waiting for checked filing facts; unknown required inputs remain uncomputed |
+| W5-01 | Supply suitable human-approved NVDA/AMAT persona, worksheet rules and fiscal periods before each new run. | Devashish | Review drafts prepared in `week05/human_input_drafts/`; both deliberately refuse freezing. Human multiples/rationale and scope approval remain pending |
+| W5-02 | Resolve AMAT's valuation-period basis in new evidence while preserving separate annual 10-K core claims. State the EPS denominator and any limitation. | Devashish / code work / Shivani review | Code `c4545cb` passed 299 tests on both native CI platforms under CrewAI 1.15.45. Fresh company evidence and independent financial review remain pending; see valuation-basis audit |
+| W5-03 | Review FDXF's actual transaction facts and recurring standalone costs. Add checked extraction if the frozen rules require it. | Devashish / code work / Shivani review | Bounded extraction implemented. Saved-SEC-only stubbed check: 19 facts, 36 registered entries, hook pass and seeded line-8 refusal. Local full suite: 308 passed. Native new-code CI, independent source review and fresh run remain pending; annual recurring cost remains unknown. See `week05/FDXF_FILING_REVIEW_2026-12-01.md` |
 | W5-04 | Recreate Jason's review in his own clean commit and replacement PR. Keep PR #12's pre-rewrite ancestry out of integration. | Jason | Waiting for his contribution |
 | W5-05 | Produce complete replacement NVDA and AMAT partner runs and an FDXF spinoff regression through the fresh one command on CrewAI 1.15.45. | Jason | Waiting for W5-01 to W5-03 as applicable; retain each real outcome |
 | W5-06 | Supply full relative file lists and writer/reader inventories; check nonempty worksheet claims, frozen human inputs, ownership/persona evidence, canonical verifier/Manager outcomes, filing-first reports and model-input boundaries. | Jason; Devashish reviews | Waiting for W5-05; use the file contract and acceptance auditor |
@@ -106,6 +106,7 @@ The joined command is now in the root README. That does not establish the ready 
 ## Completed work retained for reference
 
 - **Done:** 286 control tests passed on Windows and Linux with CrewAI 1.15.45, with clean dependency checks and passing numeric hooks at code commit `9eebe61`. [CI evidence](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46603342984). This Mac remains at 1.9.3; it also passed 286 tests.
+- **Done:** AMAT valuation-basis controls at `c4545cb` passed 299 tests on each native CrewAI 1.15.45 platform, clean dependency checks and saved numeric hooks. [CI evidence](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46667920897). Later FDXF controls passed 308 local tests under 1.9.3; native validation is recorded separately when available.
 - **Done:** one-folder fresh execution, actual part timing, preserved frozen replay inputs, structured worksheet hashes, Manager/verifier refusals, file inventory and explicit fresh human input selection. Company-run acceptance remains separate.
 - **Done:** synthetic screen/UI controls and the spinoff registration/private base-rate calculation paths. Real runs, checked transaction facts and licensed inputs remain separate.
 - **Done:** human-drawn diagram saved and embedded. Comparison against final actual files is W5-11.

@@ -43,7 +43,7 @@ def test_full_worksheet_has_checked_values_without_market_data(tmp_path, monkeyp
     assert "Form 4 purchases: not known" in text
     if spinoff:
         assert "recurring standalone costs are not verified" in text
-        assert "Distribution ratio: not known from checked filing lines" in text
+        assert "Distribution ratio: not known." in text
     (tmp_path / "ownership_audit.json").write_text('{"complete": false}')
     handoff = build_handoff(tmp_path)
     assert set(handoff["code_results"]) == {"C1", "C2", "C3"}

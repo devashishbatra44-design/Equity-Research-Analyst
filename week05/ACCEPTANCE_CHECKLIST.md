@@ -21,7 +21,9 @@ Checkpoint 3 submission was reported complete by Devashish. The submitted file a
 - [x] Withdraw unsupported historical replay-success claims.
 - [x] Remove the remaining contradictory alternate-verifier success claims from the proposal; use canonical counts and refused acceptance. Correct the client and credit Claude's independent review work. See `REVIEW_RESPONSE_2026-12-01.md`.
 - [x] Verify original versus rewritten live-commit author/committer timestamps. Both are preserved; see `LIVE_COMMIT_TIMESTAMP_AUDIT.md`.
-- [x] Implement explicit selected P/E and separate 10-K comparison, with conservative full-year GAAP release extraction and corrected source displays. Local full suite: 299 passed. New-code CI and fresh financial acceptance remain pending; see `VALUATION_BASIS_FIX_2026-12-01.md`.
+- [x] Implement explicit selected P/E and separate 10-K comparison, with conservative full-year GAAP release extraction and corrected source displays. Native Windows/Linux CrewAI 1.15.45: 299 tests passed at `c4545cb`. Fresh financial acceptance remains pending; see `VALUATION_BASIS_FIX_2026-12-01.md`.
+- [x] Add bounded spinoff filing extraction without adding a run-folder file. Saved FDXF source check: 19 facts, 36 registered entries, hook pass and seeded line-8 refusal. Keep reported separation costs separate from recurring-cost normalization. Local full suite: 308 passed in 149.68 seconds under CrewAI 1.9.3. Native new-code CI and independent financial acceptance remain pending; see `FDXF_FILING_REVIEW_2026-12-01.md`.
+- [x] Prepare separate NVDA/AMAT input review drafts. Confirm that the freezer refuses both unapproved drafts. Actual human assumptions and approval remain pending; see `human_input_drafts/README.md`.
 - [x] Record Shivani's updated review and Jeenay's completed negative audit accurately.
 - [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.
 - [x] Name canonical `verified_report.md`, `verifier_output.json` and final `report.md` consistently in the current join instructions.
@@ -49,7 +51,7 @@ Record the exact commit, OS, Python and installed CrewAI version with every resu
 
 Use `ONE_DESK_FILE_CONTRACT.md` for required files. Compare the full relative file lists, including nested evidence files. Explain every extra file. Do not assume matching top-level file counts prove the contract.
 
-- [ ] Review the actual spinoff transaction facts against the saved registration submission and implement any additional checked extraction needed by the frozen rules. The generic parser does not certify those facts. Until reviewed, it records unknowns and leaves normalized spin values uncomputed.
+- [ ] Complete independent review of the bounded spinoff extraction and registration cross-check in `FDXF_FILING_REVIEW_2026-12-01.md`. The local check does not certify a fresh run or human financial acceptance. Required recurring annual standalone costs remain unknown and normalized spin values remain uncomputed.
 
 The historical NVDA/AMAT runs have incomplete worksheets. NVDA, FDXF and SUNE also have failing canonical verifier evidence. A stronger refusal is a control fix; it does not turn those old records into valid completed runs. Preserve their provenance. See `REPLAY_REMEDIATION_2026-11-30.md`.
 

@@ -5,7 +5,7 @@ The fresh command writes one joined run folder. The table covers the required, n
 | File | Writer | Reader |
 |---|---|---|
 | `10-k.txt` | SEC filing step | Team roles, verifier, worksheet builder |
-| `10-q.txt` | SEC filing step | Team roles and verifier |
+| `10-q.txt` | SEC filing step | Team roles, verifier and spinoff fact extraction |
 | `8-k.txt` | SEC filing step | Team roles and verifier |
 | `exhibit-99-1.txt` | SEC filing step | Team roles and verifier |
 | `filings.json` | SEC filing step | Team context and verifier |
@@ -29,7 +29,7 @@ The fresh command writes one joined run folder. The table covers the required, n
 | `frozen_numeric_config.json` | Deterministic configuration freezer | Worksheet builder and numeric hook |
 | `ownership_audit.json` | SEC ownership-audit step | Worksheet builder, persona handoff, final filing inventory |
 | `market_summary.json` | LSEG reader or explicit unavailable-result writer | Worksheet builder and numeric hook |
-| `worksheet_calculations.json` | Deterministic worksheet builder | Persona handoff and audit review |
+| `worksheet_calculations.json` | Deterministic worksheet builder, including cited spinoff facts when applicable | Persona handoff and audit review |
 | `model_input.md` | Persona-call wrapper | Persona model and audit review |
 | `persona_output.md` | One bounded persona call | Worksheet reference and output hook |
 | `worksheet.json` | Deterministic worksheet builder | Numeric hook |
@@ -40,4 +40,4 @@ The fresh command writes one joined run folder. The table covers the required, n
 
 `facts.csv` and `peers.csv` duplicate the JSON data and are removed from the joined folder. `verifier_input_team_report.json` and `verifier_output_team_report.json` are old duplicate names and are removed. `team_report.md` is not a second verified report. `verified_report.md` is canonical.
 
-Spinoff-only file: `form-10.txt`. The worksheet's SEC registration-filing step writes it. The worksheet reads it to verify the registration form and accession; the manifest and final filing inventory cite it. It contains the complete SEC submission, including its information-statement exhibits. No extra registration file is written for a non-registry ticker. Copying it does not establish checked transaction amounts. The generic worksheet records those unverified facts as `not known` and refuses to compute a normalized spinoff value while recurring standalone costs remain unverified.
+Spinoff-only file: `form-10.txt`. The worksheet's SEC registration-filing step writes it. The worksheet reads it to verify the registration form and accession; the manifest and final filing inventory cite it. It contains the complete SEC submission, including its information-statement exhibits. No extra registration file is written for a non-registry ticker. Copying it does not establish checked transaction amounts. Bounded extraction reads the run's manifest and saved annual/quarterly filings, then stores cited facts in `worksheet_calculations.json`. Unknown or ambiguous facts remain `not known`. Reported separation expense is not automatically a one-time addback. The worksheet refuses to compute a normalized spinoff value while required recurring standalone costs remain unverified. See `FDXF_FILING_REVIEW_2026-12-01.md` for the saved-source check and its limits.
