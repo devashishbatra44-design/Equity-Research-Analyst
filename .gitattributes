@@ -1,0 +1,6 @@
+# Run snapshots contain hash-checked evidence. Keep their original bytes on
+# checkout and commit, including on Windows with core.autocrlf enabled.
+week02/runs/** -text
+week03/runs/** -text
+week04/runs/** -text
+week05/runs/** -text

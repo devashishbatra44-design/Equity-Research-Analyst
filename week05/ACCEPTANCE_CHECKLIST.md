@@ -1,13 +1,14 @@
 # Week 5 acceptance checklist
 
-Updated: November 30, 2026. This is a checklist, not a completion certificate.
+Updated: December 1, 2026. This is a checklist, not a completion certificate.
 
 Checkpoint 3 submission was reported complete by Devashish. The submitted file and immutable commit do not update when this branch changes.
 
 ## Work we can complete independently
 
 - [x] Correct the replay coordinator and preserve frozen run inputs; code commit `daf477a`.
-- [x] Test the controls offline: the latest full suite passes 250 tests under installed CrewAI 1.9.3, with 16 final screen/UI/source-reuse checks. The numeric hook passes. Earlier replay-fix results remain documented in the corrective audit.
+- [x] Correct the Windows CRLF report-writer defect and protect saved snapshots from Git newline conversion; simulated Windows tests pass. Native Windows retest remains pending in `WINDOWS_REPLAY_FIX_2026-12-01.md`.
+- [x] Test the controls offline: the latest full suite passes 255 tests under installed CrewAI 1.9.3, with 28 targeted replay/full-worksheet/coordinator checks. The numeric hook passes. Earlier screen/UI and replay-fix results remain documented in their audits.
 - [x] Withdraw unsupported historical replay-success claims.
 - [x] Record Shivani's updated review and Jeenay's completed negative audit accurately.
 - [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.
@@ -39,6 +40,10 @@ Use `ONE_DESK_FILE_CONTRACT.md` for required files. Compare the full relative fi
 The historical NVDA/AMAT runs have incomplete worksheets. NVDA, FDXF and SUNE also have failing canonical verifier evidence. A stronger refusal is a control fix; it does not turn those old records into valid completed runs. Preserve their provenance. See `REPLAY_REMEDIATION_2026-11-30.md`.
 
 ## Independent reviews and integration
+
+Jeenay confirmed the earlier control fixes on macOS/CrewAI 1.15.45. Shivani reviewed through `a114706` on Windows/CrewAI 1.15.45 and found the CRLF defect now corrected locally. These reviews count as contributions. They do not substitute for valid replacement company runs.
+
+- [ ] Shivani repeats the two failing replay tests and the new newline regressions on native Windows at the correction commit.
 
 - [ ] Jason supplies his clean contribution and replacement PR; PR #12's old history must not merge.
 - [ ] Shivani updates PR #11 against the replacement evidence and records filing spot-checks, actual numeric coverage and seeded-error refusal results.

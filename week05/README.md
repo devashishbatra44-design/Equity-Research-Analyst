@@ -51,6 +51,7 @@ See [the file contract](ONE_DESK_FILE_CONTRACT.md) for each kept file's writer a
 - [Requirement trace](REQUIREMENTS.md)
 - [Remaining acceptance checklist](ACCEPTANCE_CHECKLIST.md)
 - [Screen route and page verification](SCREEN_AND_UI_AUDIT.md)
+- [Windows replay correction and retest status](WINDOWS_REPLAY_FIX_2026-12-01.md)
 - [Full link audit](LINK_AUDIT.md)
 - [Join and reading note](JOIN_AND_READINGS.md)
 - [FDXF three-column measurement](THREE_COLUMN_MEASUREMENT.md)

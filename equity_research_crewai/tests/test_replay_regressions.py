@@ -1,7 +1,10 @@
 """Regressions from the independent November 30 clean-clone audit."""
 
 import json
+import hashlib
 import socket
+import shutil
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -87,3 +90,66 @@ def test_persona_digest_detects_changes_without_the_original_machine(tmp_path):
     write_json(first.run_folder / "one_desk_manifest.json", manifest)
     (first.run_folder / "persona_output.md").write_text("Changed persona result\n")
     assert any("SHA-256" in error for error in verify_saved_outputs(first.run_folder).errors)
+
+
+def test_windows_text_writes_do_not_change_report_or_component_bytes(tmp_path, monkeypatch):
+    original = Path.write_text
+
+    def windows_write_text(path, data, encoding=None, errors=None, newline=None):
+        if newline is None:
+            data = data.replace("\r\n", "\n").replace("\n", "\r\n")
+        return original(path, data, encoding=encoding, errors=errors, newline="")
+
+    monkeypatch.setattr(Path, "write_text", windows_write_text)
+    source = prepared_run(tmp_path)
+    reg = registry(tmp_path)
+    first = run_prepared_desk(ticker="TEST", source_run=source, output_root=tmp_path / "first", registry_path=reg)
+    second = run_prepared_desk(ticker="TEST", source_run=first.run_folder, output_root=tmp_path / "second", replay=True)
+    assert b"\r\n" not in first.report_path.read_bytes()
+    assert second.report_path.read_bytes() == first.report_path.read_bytes()
+    assert (second.run_folder / "verified_report.md").read_bytes() == (first.run_folder / "verified_report.md").read_bytes()
+
+
+def test_legacy_crlf_report_replays_with_its_original_bytes(tmp_path):
+    source = prepared_run(tmp_path)
+    first = run_prepared_desk(ticker="TEST", source_run=source, output_root=tmp_path / "first", registry_path=registry(tmp_path))
+    legacy = first.report_path.read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+    first.report_path.write_bytes(legacy)
+    manifest_path = first.run_folder / "one_desk_manifest.json"
+    manifest = json.loads(manifest_path.read_text())
+    manifest["output_sha256"]["report.md"] = hashlib.sha256(legacy).hexdigest()
+    write_json(manifest_path, manifest)
+    replay = run_prepared_desk(ticker="TEST", source_run=first.run_folder, output_root=tmp_path / "replay", replay=True)
+    assert replay.report_path.read_bytes() == legacy
+    assert first.report_path.read_bytes() == legacy
+
+
+def test_crlf_line_endings_do_not_hide_changed_amounts(tmp_path):
+    source = prepared_run(tmp_path)
+    first = run_prepared_desk(ticker="TEST", source_run=source, output_root=tmp_path / "first", registry_path=registry(tmp_path))
+    changed = first.report_path.read_bytes().replace(b"Code-checked claims: 11.", b"Code-checked claims: 12.").replace(b"\n", b"\r\n")
+    first.report_path.write_bytes(changed)
+    with pytest.raises(RuntimeError, match="saved report.md line"):
+        run_prepared_desk(ticker="TEST", source_run=first.run_folder, output_root=tmp_path / "replay", replay=True)
+
+
+def test_changed_newline_bytes_require_matching_saved_hash(tmp_path):
+    source = prepared_run(tmp_path)
+    first = run_prepared_desk(ticker="TEST", source_run=source, output_root=tmp_path / "first", registry_path=registry(tmp_path))
+    first.report_path.write_bytes(first.report_path.read_bytes().replace(b"\n", b"\r\n"))
+    with pytest.raises(RuntimeError, match="saved SHA-256"):
+        run_prepared_desk(ticker="TEST", source_run=first.run_folder, output_root=tmp_path / "replay", replay=True)
+
+
+def test_git_autocrlf_preserves_run_snapshot_bytes(tmp_path):
+    git = shutil.which("git")
+    if not git:
+        pytest.skip("Git is required to test checkout attributes")
+    attributes = Path(__file__).resolve().parents[2] / ".gitattributes"
+    (tmp_path / ".gitattributes").write_bytes(attributes.read_bytes())
+    subprocess.run([git, "init", "-q", str(tmp_path)], check=True, capture_output=True)
+    for week in ("week02", "week03", "week04", "week05"):
+        for data in (b"Saved evidence\n", b"Saved evidence\r\n"):
+            raw = subprocess.run([git, "hash-object", "--stdin"], cwd=tmp_path, input=data, check=True, capture_output=True).stdout
+            filtered = subprocess.run([git, "-c", "core.autocrlf=true", "hash-object", "--path", f"{week}/runs/example/report.md", "--stdin"], cwd=tmp_path, input=data, check=True, capture_output=True).stdout
+            assert filtered == raw

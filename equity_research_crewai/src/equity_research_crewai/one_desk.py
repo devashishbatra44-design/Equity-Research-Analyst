@@ -575,7 +575,8 @@ def run_prepared_desk(
         def prepare_team() -> None:
             team_report = source_report_path.read_text(encoding="utf-8", errors="replace")
             team_report_holder["text"] = team_report
-            (run / "verified_report.md").write_text(team_report, encoding="utf-8")
+            # Keep the verified artifact and its checksum identical across hosts.
+            (run / "verified_report.md").write_bytes(source_report_path.read_bytes())
 
         _run_part("team", prepare_team, timings)
         team_report = team_report_holder["text"]
@@ -635,6 +636,7 @@ def run_prepared_desk(
         def write_report() -> Path:
             path = run / "report.md"
             expected = _build_report_text(run, clean_ticker, team_report)
+            report_bytes = expected.encode("utf-8")
             if replay and (source_run / "one_desk_manifest.json").exists():
                 saved = source_run / "report.md"
                 consistency = compare_text(saved, expected, "saved report.md")
@@ -642,11 +644,20 @@ def run_prepared_desk(
                     hook_checks["report.md"] = "refused"
                     write_hook_record(list(consistency.errors))
                     raise RuntimeError("Saved report is inconsistent with its saved parts: " + "; ".join(consistency.errors))
-                if saved.read_bytes() != expected.encode("utf-8"):
+                saved_bytes = saved.read_bytes()
+                # Validate content with LF while retaining the original bytes of
+                # valid legacy Windows reports. New runs always write UTF-8/LF.
+                if saved_bytes.replace(b"\r\n", b"\n") != report_bytes:
                     hook_checks["report.md"] = "refused"
                     write_hook_record(["saved report.md: bytes differ from deterministic assembly"])
                     raise RuntimeError("Saved report is inconsistent with its saved parts: report bytes differ")
-            path.write_text(expected, encoding="utf-8")
+                digest = saved_manifest.get("output_sha256", {}).get("report.md")
+                if digest and hashlib.sha256(saved_bytes).hexdigest() != digest:
+                    hook_checks["report.md"] = "refused"
+                    write_hook_record(["saved report.md: output differs from its saved SHA-256"])
+                    raise RuntimeError("Saved report is inconsistent with its saved SHA-256")
+                report_bytes = saved_bytes
+            path.write_bytes(report_bytes)
             report_result = compare_text(path, expected, "report.md")
             hook_checks["report.md"] = "pass" if report_result.ok else "refused"
             write_hook_record(list(report_result.errors))

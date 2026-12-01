@@ -1,12 +1,12 @@
 # Team contribution status
 
-Checked: November 30, 2026.
+Checked: December 1, 2026.
 
 | Member | Confirmed role | Repository evidence | Current status |
 |---|---|---|---|
 | Devashish Batra | Joined-desk coordinator, verifier integration, factor method, live-record runner | Local implementation and existing repository commits | Present |
-| Jeenay Vipul Dedhia | Replay and reproducibility reviewer | Merged pull requests #8 and #9; independent clean-clone audit in issue #5 on November 30 | Review performed and reported failures; acceptance retest awaits valid replacement runs |
-| Shivani Rathi | Worksheet and numeric-control reviewer | Pull request #10 merged; updated PR #11 at commit `6379839`; role confirmation in issue #6 | Review performed and found zero-claim worksheets and missing files; PR #11 remains open pending corrected-run evidence and approval |
+| Jeenay Vipul Dedhia | Replay and reproducibility reviewer | Merged PRs #8 and #9; independent audit and follow-up in issue #5 | Confirmed replay controls and 236 offline tests at `daf477a` on CrewAI 1.15.45/macOS; company-run acceptance awaits valid replacements |
+| Shivani Rathi | Worksheet and numeric-control reviewer | PR #10 merged; PR #11 updated at `85da1fc`; role confirmation in issue #6 | Reviewed through `a114706` on CrewAI 1.15.45/Windows; found two CRLF replay-test failures; native retest of the correction and fresh company evidence remain pending |
 | Kuan-Jie Liao (Jason) | Seeker and filing-provenance reviewer | Role confirmation in issue #7; review file proposed in pull request #12 | Contribution file present in an unsafe old-history PR; recreate it from rewritten `main`, then supply the CrewAI 1.15.45 run evidence |
 
 The course requires each member to be named beside work that exists in the repository. A confirmation comment is not a substitute for Jason's own contribution. The team must not fabricate or author that contribution for him.
