@@ -181,8 +181,8 @@ run folder.
 Sources: `week04/HIT_RATE.md:5`, `week05/HIT_RATE.md:5`.
 
 **Deviation disclosure on the Reaction column.** Both reaction figures are derived from the Nasdaq official
-historical endpoint, not from LSEG. `week05/STEP9_HIT_RATE_AUDIT.md` names the Nasdaq URL and the two closes
-used for SUNE (1.71 USD on Nov 20, 2026; 1.76 USD on Nov 23, 2026; 1.76 ÷ 1.71 − 1 = 2.9240%). `README.md:65`
+historical endpoint, not from LSEG. The endpoint URL, the two closes behind the SUNE figure and the arithmetic
+are recorded in `week05/STEP9_HIT_RATE_AUDIT.md` and are not restated here. `README.md:65`
 requires LSEG for Week 4 and Week 5 market inputs and says not to substitute a public market-data source.
 These reactions are therefore recorded as a **deviation from the LSEG requirement**, not as LSEG results. They
 are not relabelled, and they must not be presented as satisfying the market-data rule.
@@ -236,7 +236,28 @@ AI-written. Jason and Shivani owe this in addition to their current Week 5 work.
 ⟦written and committed by Shivani⟧
 
 ### Jeenay Vipul Dedhia
-⟦written and committed by Jeenay⟧
+
+⟦DRAFT assembled from the repository record for Jeenay to confirm or rewrite in her own voice. Not submitted
+as written.⟧
+
+My role was verification. The main thing I contributed was an independent replay: I took a fresh clone of
+commit `3cdb02d`, ran it on CrewAI 1.15.45 with the network off, and found that the committed desk runs did not
+reproduce. The NVDA report header printed no Wrong and no Unsupported claims while the canonical verifier had
+marked 2 Wrong and 1 Unsupported. FDXF printed none against a canonical 8. SUNE carried 20 non-passing marks
+underneath a passing summary. The cause was that the assembly step had embedded a second verifier pass instead
+of the canonical one. I filed the evidence as issue #5, and the team withdrew the Checkpoint 3 "all Correct"
+counts (`week05/REPLAY_REMEDIATION_2026-11-30.md`).
+
+I kept that role on the numbers rather than the code. I wrote this manual and `audits.md`, audited both
+in-window live reports against the filings saved in their own run folders, and recomputed by hand the SUNE
+24-hour margin of 58 minutes 18 seconds along with the growth rates, margins, return on average equity and
+free cash flow in the audit tables. I also settled the two debt-to-equity definition questions and recorded
+those four marks.
+
+What I did not finish. The ready check is still outstanding, and it has to be run from a fresh clone on the
+runner's own machine and key, so it is not mine to close alone. Most of the "Your mark" column in `audits.md`
+is still empty, and so are the remaining Financial Analyst numbers in both reports. The repeat independent
+replay on the corrected commit is assigned to me and is not done.
 
 ---
 
