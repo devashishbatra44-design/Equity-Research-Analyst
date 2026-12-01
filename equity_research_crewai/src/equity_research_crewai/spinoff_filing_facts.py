@@ -122,8 +122,8 @@ def extract_spinoff_facts(run: Path, status: dict) -> list[dict]:
     for label, pattern in (
         ("Recurring standalone costs", r"(?P<value>(?:we\s+)?(?:will continue to incur|expect to incur)\s+(?:incremental|recurring) costs)"),
         ("Liabilities requiring review", r"(?P<value>we agreed to assume and indemnify[^.\n]+liabilities)"),
-        ("Restrictions requiring review", r"(?P<value>The Credit Facilities contain certain negative covenants[^\n]{1,2000})"),
-        ("Tax-related restrictions requiring review", r"(?P<value>We have agreed in the Tax Matters Agreement[^\n]{1,2400})"),
+        ("Restrictions requiring review", r"(?P<value>The Credit Facilities contain certain negative covenants[^\n]+)"),
+        ("Tax-related restrictions requiring review", r"(?P<value>We have agreed in the Tax Matters Agreement[^\n]+)"),
     ):
         find(label, pattern)
     facts.append({

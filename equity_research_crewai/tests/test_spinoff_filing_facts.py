@@ -27,6 +27,8 @@ We incurred separation and other costs of $105 million in the third quarter and 
 We agreed to assume and indemnify Parent for certain liabilities.
 The terms may restrict our ability to issue stock without consent.
 """
+    # Keep a late exception in a long covenant paragraph; never truncate it.
+    text += "The Credit Facilities contain certain negative covenants " + "qualified terms; " * 150 + "subject to stated exceptions.\n"
     (run / "10-q.txt").write_text(text)
     return {"applicable": True, "parent": "Parent Corporation", "record_date": "2030-05-15", "distribution_date": "2030-06-01"}
 
@@ -44,6 +46,7 @@ def test_source_lines_units_and_historical_scope_are_saved(tmp_path):
     assert (tmp_path / expense["source_file"]).read_text().splitlines()[expense["source_line"] - 1] == "30"
     assert facts["Verified recurring annual standalone cost"]["status"] == "not known"
     assert facts["Reported transition-period separation and other costs"]["value_text"] == "four-month reported expense: 127"
+    assert facts["Restrictions requiring review"]["value_text"].endswith("subject to stated exceptions.")
 
 
 def test_conflicting_amounts_are_not_arbitrarily_selected(tmp_path):
