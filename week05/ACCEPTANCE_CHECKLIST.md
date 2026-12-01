@@ -22,7 +22,7 @@ Checkpoint 3 submission was reported complete by Devashish. The submitted file a
 - [x] Remove the remaining contradictory alternate-verifier success claims from the proposal; use canonical counts and refused acceptance. Correct the client and credit Claude's independent review work. See `REVIEW_RESPONSE_2026-12-01.md`.
 - [x] Verify original versus rewritten live-commit author/committer timestamps. Both are preserved; see `LIVE_COMMIT_TIMESTAMP_AUDIT.md`.
 - [x] Implement explicit selected P/E and separate 10-K comparison, with conservative full-year GAAP release extraction and corrected source displays. Native Windows/Linux CrewAI 1.15.45: 299 tests passed at `c4545cb`. Fresh financial acceptance remains pending; see `VALUATION_BASIS_FIX_2026-12-01.md`.
-- [x] Add bounded spinoff filing extraction without adding a run-folder file. Saved FDXF source check: 19 facts, 36 registered entries, hook pass and seeded line-8 refusal. Keep reported separation costs separate from recurring-cost normalization. Local full suite: 308 passed in 149.68 seconds under CrewAI 1.9.3. Native new-code CI and independent financial acceptance remain pending; see `FDXF_FILING_REVIEW_2026-12-01.md`.
+- [x] Add bounded spinoff filing extraction without adding a run-folder file. Saved FDXF source check: 19 facts, 36 registered entries, hook pass and seeded line-8 refusal. Keep reported separation costs separate from recurring-cost normalization. Final code `0628c0c`: 308 tests passed on Windows and Linux under CrewAI 1.15.45, clean dependencies and numeric hooks. [CI evidence](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46684852881). Independent financial acceptance and fresh runs remain pending; see `FDXF_FILING_REVIEW_2026-12-01.md`.
 - [x] Prepare separate NVDA/AMAT input review drafts. Confirm that the freezer refuses both unapproved drafts. Actual human assumptions and approval remain pending; see `human_input_drafts/README.md`.
 - [x] Record Shivani's updated review and Jeenay's completed negative audit accurately.
 - [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.
@@ -87,6 +87,4 @@ Checkpoint 4 work is recorded separately in [the later-work backlog](CHECKPOINT4
 
 This is a learning exercise, not financial advice.
 
-AI assistance: OpenAI Codex. I verified the sources myself; the judgments are mine.
-
-Any remaining errors are my own.
+AI assistance: OpenAI Codex. New source checks in this checklist are AI-assisted. Required human filing review and personal judgments remain pending where stated. Original report disclosures are preserved with those reports.

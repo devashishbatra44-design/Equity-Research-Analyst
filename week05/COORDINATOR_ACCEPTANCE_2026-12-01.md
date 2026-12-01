@@ -2,6 +2,8 @@
 
 Status: local and native Windows/Linux controls pass. Fresh company reports remain unaccepted.
 
+Latest code `0628c0cb6681e7952c1ff593b200520c53e634e4`, including AMAT valuation-period handling and bounded FDXF extraction, passes **308 tests** on each native Windows/Linux CrewAI **1.15.45** platform, clean dependency checks and saved numeric hooks. [CI result](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46684852881). The earlier coordinator-only results below are retained as historical validation, not the latest count.
+
 The fresh command now creates one joined run folder before it starts the fixed team. `one_desk.py` passes that folder and the command-start timestamp through the CrewAI Flow to `week02/desk_steps.py`. The data step refuses to overwrite existing evidence. The coordinator freezes the human input copies before the team starts. Its team timing includes the actual team callback rather than a later copy operation.
 
 Failures retain their folder. `one_desk_failure.json` names the failed part and distinguishes attempted parts from completed parts. A failed Strategy Manager result also blocks completion, even when a separate verifier artifact appears to pass.
