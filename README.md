@@ -8,6 +8,7 @@ SEC filings remain authoritative for every audited claim.
 
 ## Course work
 
+- Main list of pending work by week, owner and dependency: [weekly work tracker](WEEKLY_WORK_TRACKER.md).
 - Week 1 setup and learning notes: [week01/README.md](week01/README.md)
 - Week 2 desk, readings, run status, and audit notes: [week02/README.md](week02/README.md)
 - Week 3 fixed graph, Verifier proofs, personas, and run status: [week03/README.md](week03/README.md)

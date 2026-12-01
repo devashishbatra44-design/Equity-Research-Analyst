@@ -2,6 +2,8 @@
 
 Updated: December 1, 2026. This is a checklist, not a completion certificate.
 
+The [weekly work tracker](../WEEKLY_WORK_TRACKER.md) is the main cross-week index. This file retains the detailed Week 5 acceptance criteria.
+
 Checkpoint 3 submission was reported complete by Devashish. The submitted file and immutable commit do not update when this branch changes.
 
 ## Work we can complete independently
