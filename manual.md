@@ -131,14 +131,17 @@ not a guaranteed top ranking. ⟦Update after Week 7, once the evidence exists.�
 
 | Report | Errors (Wrong + Unsupported) | Missing | Auditor | Table |
 |---|---|---|---|---|
-| WFCF, Week 4, in-window (`16b99e6`) | ⟦n; proposed 0⟧ | ⟦n; proposed 2⟧ | ⟦name⟧ | `audits.md` table 1 |
-| SUNE, Week 5, in-window (`92e0adc`) | ⟦n; proposed 0⟧ | ⟦n; proposed 3⟧ | ⟦name⟧ | `audits.md` table 2 |
+| WFCF, Week 4, in-window (`16b99e6`) | 0 | 2 | Jeenay Vipul Dedhia | `audits.md` table 1 |
+| SUNE, Week 5, in-window (`92e0adc`) | 0 | 3 | Jeenay Vipul Dedhia | `audits.md` table 2 |
 
-All counts in the table above are proposed, not final. They come from a pre-filled audit, and a human must open
-every cited line and complete the "Your mark" column in `audits.md` before any count is final. The financial
-human audit therefore stays pending.
+The counts above now follow human marks, not proposed ones. All 29 rows across the two tables in `audits.md`
+carry a mark initialled JVD, recorded by Jeenay Vipul Dedhia on 2026-12-01 with each cited filing line checked
+against the claim it supports. The counts are final for the claims those tables enumerate. One item keeps them
+from being final for the reports as a whole: neither table yet lists every Financial Analyst number, which
+`audits.md` records as an open row.
 
-Four marks are now recorded. The two debt-definition questions are settled: for WFCF, finance lease obligations
+The marks break down as 25 Correct, 5 Missing, 1 Not in filings, and the two SUNE structural failures S1 and
+S2 reported separately. The two debt-definition questions are settled: for WFCF, finance lease obligations
 are in scope and operating lease obligations are not, giving 25 over 9,305 thousand, or 0.0027x, so claim 7 is
 Missing; for SUNE, the debt-note maturity total of $6,643,856 over equity of $24,345,006 gives 0.2729x, so
 claim 7 is Missing. The absence of a long-term-debt caption was not treated as evidence of zero debt in either
@@ -151,8 +154,8 @@ structural requirements that are not arithmetic and are not included in the "Mis
 
 | Structural finding | What the report shows | Where |
 |---|---|---|
-| Required fourth heading absent | Heading reads "Future Developments and Strategic Risks" instead of the required "Future Developments and Strategic Recommendations" | `live_report.md:34` |
-| No Buy/Hold/Sell recommendation | The report states it "does not issue a Buy, Hold, or Sell recommendation" | `live_report.md:42` |
+| Required fourth heading absent | Heading reads "Future Developments and Strategic Risks" instead of the required "Future Developments and Strategic Recommendations" | `live_report.md:39` |
+| No Buy/Hold/Sell recommendation | The report states it "does not issue a Buy, Hold, or Sell recommendation" | `live_report.md:47` |
 
 Both are recorded in `audits.md` table 2 and carried into the final audit result as named structural failures
 alongside the error and missing counts. A reader must not read SUNE's proposed "Missing: 3" as a complete
