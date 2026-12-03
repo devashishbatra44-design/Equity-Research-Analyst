@@ -1,0 +1,289 @@
+{
+  "code_marks": [
+    {
+      "claim": "1. Total revenue, latest fiscal year",
+      "report_said": "Annual total revenue was $215.938 billion (facts.json:total_revenue).",
+      "filing_says": "$215.938 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:Revenues; period 2026-01-25; accession 0001045810-26-000021"
+    },
+    {
+      "claim": "2. Revenue growth versus prior year",
+      "report_said": "Annual revenue growth was 65.4735% (calculations.json:revenue_growth).",
+      "filing_says": "65.4735%",
+      "mark": "Correct",
+      "evidence": "(215938000000 - 130497000000) / 130497000000"
+    },
+    {
+      "claim": "3. Operating income and operating margin",
+      "report_said": "Annual operating income was $130.387 billion (facts.json:operating_income). Annual operating margin was 60.3817% (calculations.json:operating_margin).",
+      "filing_says": "$130.387 billion; 60.3817%",
+      "mark": "Correct",
+      "evidence": "us-gaap:OperatingIncomeLoss; 130387000000 / 215938000000"
+    },
+    {
+      "claim": "4. Net income attributable to the company",
+      "report_said": "Annual net income attributable to the company was $120.067 billion (facts.json:net_income).",
+      "filing_says": "$120.067 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:NetIncomeLoss; period 2026-01-25"
+    },
+    {
+      "claim": "5. Diluted earnings per share, GAAP",
+      "report_said": "Annual GAAP diluted EPS was $4.90 (facts.json:diluted_eps).",
+      "filing_says": "$4.90",
+      "mark": "Correct",
+      "evidence": "us-gaap:EarningsPerShareDiluted; period 2026-01-25; 10-k.txt:2140: Diluted | $ | 4.90 | $ | 2.94 | $ | 1.19"
+    },
+    {
+      "claim": "6. Return on average equity",
+      "report_said": "Return on average equity was 101.4851% (calculations.json:return_on_average_equity).",
+      "filing_says": "101.4851%",
+      "mark": "Correct",
+      "evidence": "120067000000 / ((157293000000 + 79327000000) / 2)"
+    },
+    {
+      "claim": "7. Debt to equity, including current debt",
+      "report_said": "Debt to equity was 0.0538x (calculations.json:debt_to_equity).",
+      "filing_says": "0.0538",
+      "mark": "Correct",
+      "evidence": "(7469000000 + 999000000) / 157293000000"
+    },
+    {
+      "claim": "8. Free cash flow",
+      "report_said": "Free cash flow was $96.676 billion (calculations.json:free_cash_flow).",
+      "filing_says": "$96.676 billion",
+      "mark": "Correct",
+      "evidence": "102718000000 - 6042000000"
+    },
+    {
+      "claim": "9. Latest-quarter revenue",
+      "report_said": "Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145).",
+      "filing_says": "$115.844 billion",
+      "mark": "Correct",
+      "evidence": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811"
+    },
+    {
+      "claim": "10. Quarter revenue growth versus the same quarter last year",
+      "report_said": "Quarter revenue growth was 103.2137% (calculations.json:quarter_revenue_growth).",
+      "filing_says": "103.2137%",
+      "mark": "Correct",
+      "evidence": "(1.15844e+11 - 5.7006e+10) / 5.7006e+10"
+    },
+    {
+      "claim": "11. Quarter diluted EPS, GAAP",
+      "report_said": "Quarter GAAP diluted EPS was $2.70 (exhibit-99-1.txt:14).",
+      "filing_says": "$2.70",
+      "mark": "Correct",
+      "evidence": "NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively. GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively."
+    },
+    {
+      "claim": "Insight 1",
+      "report_said": "Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145). The strong top‑line growth underscores robust demand, but maintaining this trajectory will be critical to justify the elevated valuation multiple.",
+      "filing_says": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 103.2137%",
+      "mark": "Correct",
+      "evidence": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 103.2137%"
+    },
+    {
+      "claim": "Insight 2",
+      "report_said": "The filing states: \"Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list.\" (10-k.txt:1219) This dominance underpins its data‑center revenue, which grew 68% year‑over‑year (10-k.txt:1824), reinforcing the moat and enabling continued pricing power.",
+      "filing_says": "Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list. | Data Center revenue for fiscal year 2026 was up 68% from a year ago. The strong year-on-year growth was driven by the major platform shifts – accelerated computing and AI.",
+      "mark": "Correct",
+      "evidence": "Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list. | Data Center revenue for fiscal year 2026 was up 68% from a year ago. The strong year-on-year growth was driven by the major platform shifts – accelerated computing and AI."
+    },
+    {
+      "claim": "Insight 3",
+      "report_said": "Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145). This scale of top‑line growth underscores the company’s ability to capture AI‑driven demand, but maintaining such momentum is essential to justify the elevated valuation multiple.",
+      "filing_says": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 103.2137%",
+      "mark": "Correct",
+      "evidence": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 103.2137%"
+    },
+    {
+      "claim": "Other number L8.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L9.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L9.2",
+      "report_said": "68%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1824-1824: Data Center revenue for fiscal year 2026 was up 68% from a year ago. The strong year-on-year growth was driven by the major platform shifts – accelerated computing and AI."
+    },
+    {
+      "claim": "Other number L10.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L11.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L12.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L12.2",
+      "report_said": "78%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1219-1219: Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list."
+    },
+    {
+      "claim": "Other number L12.3",
+      "report_said": "9",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1219-1219: Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list."
+    },
+    {
+      "claim": "Other number L12.4",
+      "report_said": "10",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1219-1219: Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list."
+    },
+    {
+      "claim": "Other number L13.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L14.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L19.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L20.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L21.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L23.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L24.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L25.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L26.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L26.2",
+      "report_said": "31.726530612244897",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | facts.json:diluted_eps:current: 4.9; tag us-gaap:EarningsPerShareDiluted; period 2026-01-25; accession 0001045810-26-000021 | manifest.json:price: 155.46"
+    },
+    {
+      "claim": "Other number L26.3",
+      "report_said": "$155.46",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | facts.json:diluted_eps:current: 4.9; tag us-gaap:EarningsPerShareDiluted; period 2026-01-25; accession 0001045810-26-000021 | manifest.json:price: 155.46"
+    },
+    {
+      "claim": "Other number L26.4",
+      "report_said": "$4.9",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | facts.json:diluted_eps:current: 4.9; tag us-gaap:EarningsPerShareDiluted; period 2026-01-25; accession 0001045810-26-000021 | manifest.json:price: 155.46"
+    },
+    {
+      "claim": "Other number L27.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L30.1",
+      "report_said": "1.032137",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | exhibit-99-1.txt:145-145: Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | calculations.json:quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 1.03214; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {}"
+    },
+    {
+      "claim": "Other number L30.2",
+      "report_said": "103 %",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | exhibit-99-1.txt:145-145: Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | calculations.json:quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 1.03214; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {}"
+    },
+    {
+      "claim": "Other number L30.3",
+      "report_said": "$115.844 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | exhibit-99-1.txt:145-145: Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | calculations.json:quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 1.03214; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {}"
+    },
+    {
+      "claim": "Other number L30.4",
+      "report_said": "$57.0 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | exhibit-99-1.txt:145-145: Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | calculations.json:quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 1.03214; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {}"
+    }
+  ],
+  "semantic_review": {
+    "assessments": []
+  },
+  "semantic_raw": "{\n  \"assessments\": []\n}",
+  "semantic_error": ""
+}

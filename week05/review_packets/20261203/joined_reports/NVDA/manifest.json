@@ -1,0 +1,190 @@
+{
+  "program_version": "1.0.0",
+  "run_status": "success",
+  "steps": {
+    "1": {
+      "name": "Resolve the ticker",
+      "status": "success"
+    },
+    "2": {
+      "name": "Select the filings",
+      "status": "success"
+    },
+    "3": {
+      "name": "Download and convert the documents",
+      "status": "success"
+    },
+    "4": {
+      "name": "Retrieve annual XBRL company facts",
+      "status": "success"
+    },
+    "5": {
+      "name": "Calculate financial measures",
+      "status": "success",
+      "unavailable_calculations": [
+        "price_to_earnings",
+        "price_to_earnings_10k"
+      ]
+    },
+    "6": {
+      "name": "Extract quarterly revenue and diluted EPS",
+      "status": "success",
+      "extraction_statuses": {
+        "total_revenue": "found",
+        "diluted_eps": "found",
+        "annual_diluted_eps": "not_found"
+      }
+    },
+    "7": {
+      "name": "Process the peers",
+      "status": "success",
+      "peer_failures": 0
+    }
+  },
+  "local_run_time": "2026-12-02T17:07:28.321686-05:00",
+  "utc_run_time": "2026-12-02T22:07:28.321686+00:00",
+  "time_zone": "UTC-05:00",
+  "arguments": {
+    "ticker": "NVDA",
+    "peers": "AMD,AVGO",
+    "price": 155.46,
+    "price_date": "2026-11-17",
+    "price_source": "LSEG Workspace export",
+    "step": null
+  },
+  "main_ticker": "NVDA",
+  "peer_tickers": [
+    "AMD",
+    "AVGO"
+  ],
+  "company": {
+    "ticker": "NVDA",
+    "legal_name": "NVIDIA CORP",
+    "cik": 1045810,
+    "cik_10_digit": "0001045810"
+  },
+  "source_urls": {
+    "company_tickers": "https://www.sec.gov/files/company_tickers.json",
+    "submissions": "https://data.sec.gov/submissions/CIK0001045810.json",
+    "company_facts": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
+  },
+  "filings": {
+    "10-k": {
+      "form": "10-K",
+      "filing_date": "2026-02-25",
+      "reporting_period": "2026-01-25",
+      "accession_number": "0001045810-26-000021",
+      "accepted_timestamp": "2026-02-25 16:42:19",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+    },
+    "10-q": {
+      "form": "10-Q",
+      "filing_date": "2026-08-26",
+      "reporting_period": "2026-07-26",
+      "accession_number": "0001045810-26-000075",
+      "accepted_timestamp": "2026-08-26 16:36:00",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+    },
+    "8-k": {
+      "form": "8-K",
+      "filing_date": "2026-11-17",
+      "reporting_period": "2026-11-17",
+      "accession_number": "0001045810-26-000088",
+      "accepted_timestamp": "2026-11-17 16:20:51",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/0001045810-26-000088-index.html"
+    }
+  },
+  "selected_xbrl_tags": {
+    "total_revenue": "us-gaap:Revenues",
+    "operating_income": "us-gaap:OperatingIncomeLoss",
+    "net_income": "us-gaap:NetIncomeLoss",
+    "diluted_eps": "us-gaap:EarningsPerShareDiluted",
+    "stockholders_equity": "us-gaap:StockholdersEquity",
+    "long_term_debt": "us-gaap:LongTermDebtNoncurrent",
+    "current_long_term_debt": "us-gaap:DebtCurrent",
+    "cash_from_operations": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+    "property_equipment_additions": "us-gaap:PaymentsToAcquireProductiveAssets"
+  },
+  "output_filenames": [
+    "10-k.txt",
+    "10-q.txt",
+    "8-k.txt",
+    "calculations.json",
+    "exhibit-99-1.txt",
+    "facts.json",
+    "filings.json",
+    "manifest.json",
+    "node_order.json",
+    "node_records.json",
+    "peers.json",
+    "verified_report.md",
+    "verifier_input.json",
+    "verifier_output.json"
+  ],
+  "retrieval_errors": [],
+  "validation_errors": [],
+  "unavailable_values": [
+    "price_to_earnings",
+    "price_to_earnings_10k"
+  ],
+  "documents": {
+    "10-k": {
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "local_filename": "10-k.txt",
+      "accession_number": "0001045810-26-000021",
+      "retrieval_status": "success"
+    },
+    "10-q": {
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "local_filename": "10-q.txt",
+      "accession_number": "0001045810-26-000075",
+      "retrieval_status": "success"
+    },
+    "8-k": {
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+      "local_filename": "8-k.txt",
+      "accession_number": "0001045810-26-000088",
+      "retrieval_status": "success"
+    },
+    "exhibit-99-1": {
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+      "local_filename": "exhibit-99-1.txt",
+      "accession_number": "0001045810-26-000088",
+      "document_type": "EX-99.1",
+      "description": "EX-99.1",
+      "retrieval_status": "success"
+    }
+  },
+  "tag_selection_reasons": {
+    "total_revenue": "Selected the candidate with current-and-prior annual coverage whose latest valid 10-K fiscal-year end is newest (2026-01-25); when candidate years tied, selected the larger total-revenue value, with tag priority as the final tie-breaker.",
+    "operating_income": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+    "net_income": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+    "diluted_eps": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+    "stockholders_equity": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+    "long_term_debt": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+    "current_long_term_debt": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+    "cash_from_operations": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+    "property_equipment_additions": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage."
+  },
+  "live_price": {
+    "edgar_accepted_time_eastern": "2026-11-17T16:20:51-05:00",
+    "price": 155.46,
+    "price_date": "2026-11-17",
+    "price_source": "LSEG Workspace export"
+  },
+  "week03_agent_team": {
+    "framework": "CrewAI Flow",
+    "node_order": [
+      "Steps",
+      "Research Analyst",
+      "Financial Analyst",
+      "Investment Advisor",
+      "Strategy Manager",
+      "Financial Analyst retry",
+      "Investment Advisor refresh",
+      "Verifier"
+    ],
+    "verifier_required": true,
+    "verified_report": "verified_report.md"
+  }
+}

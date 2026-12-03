@@ -1,0 +1,2166 @@
+{
+  "source": "SEC submissions and primary Form 4/4-A transaction tables",
+  "cik": "0001045810",
+  "start_date": "2025-12-02",
+  "through_date": "2026-12-02",
+  "form4_filings_found": 79,
+  "reviewed_filings": [
+    {
+      "form": "4",
+      "filing_date": "2026-11-23",
+      "accession": "0001696841-26-000016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/wk-form4_1795470863.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-11-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-11-06",
+      "accession": "0001197647-26-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000013/wk-form4_1793999520.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-11-04",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4/A",
+      "filing_date": "2026-10-13",
+      "accession": "0002152188-26-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000007/wk-form4a_1791925767.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-09-09",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-10-09",
+      "accession": "0001197647-26-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000011/wk-form4_1791579847.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-10-07",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-23",
+      "accession": "0001696841-26-000014",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000014/wk-form4_1790196985.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-09-21",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-09-21",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-09-21",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-22",
+      "accession": "0001199039-26-000016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000016/wk-form4_1790110579.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-09-18",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-18",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-18",
+      "accession": "0001243821-26-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000007/wk-form4_1789766132.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-09-16",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-18",
+      "accession": "0001283854-26-000010",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000010/wk-form4_1789766082.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-09-16",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-18",
+      "accession": "0001696841-26-000012",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000012/wk-form4_1789766007.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-09-16",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-18",
+      "accession": "0001588670-26-000014",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000014/wk-form4_1789765959.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-09-16",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-09-17",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-09-17",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-09-17",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-18",
+      "accession": "0001197649-26-000012",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000012/wk-form4_1789765856.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-09-16",
+          "transaction_code": "F",
+          "is_director": true,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-09-17",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-11",
+      "accession": "0002152188-26-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000005/wk-form4_1789160684.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-09-09",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-08",
+      "accession": "0001199039-26-000014",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000014/wk-form4_1788901755.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-09-03",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-03",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-03",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-04",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-04",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-04",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-04",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-04",
+      "accession": "0001197647-26-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000009/wk-form4_1788555631.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-09-02",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-02",
+      "accession": "0001199039-26-000012",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000012/wk-form4_1788387031.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-08-31",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-08-31",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-01",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-02",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-02",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-02",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-09-02",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-09-02",
+      "accession": "0001696841-26-000010",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000010/wk-form4_1788386836.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-08-31",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-08-31",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-08-31",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-08-24",
+      "accession": "0001347842-26-000015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000134784226000015/wk-form4_1787607122.xml",
+      "transactions": []
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-08-12",
+      "accession": "0001310264-26-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000131026426000008/wk-form4_1786569187.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-08-10",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-08-10",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-08-07",
+      "accession": "0001197647-26-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000007/wk-form4_1786135642.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-08-05",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-07-06",
+      "accession": "0001197647-26-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000005/wk-form4_1783371701.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-07-01",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-29",
+      "accession": "0001199039-26-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000009/wk-form4_1782767219.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-25",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-29",
+      "accession": "0001725292-26-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000172529226000004/wk-form4_1782767179.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-25",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-29",
+      "accession": "0001197652-26-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119765226000007/wk-form4_1782767137.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-25",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-29",
+      "accession": "0001768670-26-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000176867026000004/wk-form4_1782767093.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-25",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-29",
+      "accession": "0001284116-26-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128411626000004/wk-form4_1782767057.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-25",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-29",
+      "accession": "0001197650-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119765026000002/wk-form4_1782767025.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-25",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-29",
+      "accession": "0001219888-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000002/wk-form4_1782766973.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-25",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-29",
+      "accession": "0001818224-26-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000006/wk-form4_1782766926.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-25",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-29",
+      "accession": "0001197647-26-000003",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000003/wk-form4_1782766872.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-25",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-23",
+      "accession": "0001199039-26-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000007/wk-form4_1782247316.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-18",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-06-18",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-23",
+      "accession": "0001696841-26-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000008/wk-form4_1782209038.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-17",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-23",
+      "accession": "0001283854-26-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000008/wk-form4_1782208976.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-17",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-23",
+      "accession": "0001588670-26-000012",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000012/wk-form4_1782208938.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-17",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-23",
+      "accession": "0001347842-26-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000134784226000013/wk-form4_1782208887.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-17",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-23",
+      "accession": "0001197649-26-000010",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000010/wk-form4_1782208834.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-17",
+          "transaction_code": "F",
+          "is_director": true,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-18",
+      "accession": "0001197649-26-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000008/wk-form4_1781816696.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-16",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-10",
+      "accession": "0001243821-26-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000005/wk-form4_1781125804.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-08",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-06-08",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-05",
+      "accession": "0001768670-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000176867026000002/wk-form4_1780693972.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-03",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-06-04",
+      "accession": "0001199039-26-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000005/wk-form4_1780616062.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-06-02",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-06-04",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-06-04",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-06-04",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-05-29",
+      "accession": "0001818224-26-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000004/wk-form4_1780087807.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-05-27",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-24",
+      "accession": "0001199039-26-000003",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000003/wk-form4_1774386816.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-20",
+      "accession": "0001725292-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000172529226000002/wk-form4_1774052040.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-19",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-03-19",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2026-03-19",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-20",
+      "accession": "0001526111-26-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000152611126000005/wk-form4_1774051982.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-20",
+      "accession": "0001696841-26-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000006/wk-form4_1774051862.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-20",
+      "accession": "0001283854-26-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000006/wk-form4_1774051812.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-20",
+      "accession": "0001347842-26-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000134784226000011/wk-form4_1774051696.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-20",
+      "accession": "0001588670-26-000010",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000010/wk-form4_1774051632.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-20",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-20",
+      "accession": "0001197649-26-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000005/wk-form4_1774051558.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "F",
+          "is_director": true,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-18",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-19",
+      "accession": "0001197652-26-000003",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119765226000003/wk-form4_1773955615.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-17",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-17",
+      "accession": "0001818224-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000002/wk-form4_1773781935.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-13",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-11",
+      "accession": "0001696841-26-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000004/wk-form4_1773267350.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-09",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-11",
+      "accession": "0001283854-26-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000004/wk-form4_1773267265.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-09",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-11",
+      "accession": "0001588670-26-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000008/wk-form4_1773267159.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-09",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-11",
+      "accession": "0001347842-26-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000134784226000009/wk-form4_1773267054.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-09",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-10",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-10",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-04",
+      "accession": "0001347842-26-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000134784226000007/wk-form4_1772663608.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-02",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-02",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-04",
+      "accession": "0001283854-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000002/wk-form4_1772663559.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-02",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-02",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-04",
+      "accession": "0001588670-26-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000006/wk-form4_1772663512.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-02",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-02",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-04",
+      "accession": "0001696841-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000002/wk-form4_1772663465.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-02",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-02",
+          "transaction_code": "A",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-03-04",
+      "accession": "0001197649-26-000003",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000003/wk-form4_1772663406.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-03-02",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-03-02",
+          "transaction_code": "A",
+          "is_director": true,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-02-06",
+      "accession": "0001588670-26-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000004/wk-form4_1770415598.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-02-04",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-01-23",
+      "accession": "0001636665-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000163666526000002/wk-form4_1769205983.xml",
+      "transactions": []
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-01-23",
+      "accession": "0001347842-26-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000134784226000004/wk-form4_1769205892.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-01-21",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-01-15",
+      "accession": "0001588670-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000002/wk-form4_1768514622.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-13",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-01-09",
+      "accession": "0001347842-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000134784226000002/wk-form4_1767996327.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-01-07",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-07",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-07",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2026-01-06",
+      "accession": "0001526111-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000152611126000002/wk-form4_1767737078.xml",
+      "transactions": [
+        {
+          "transaction_date": "2026-01-02",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-02",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-02",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-02",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2026-01-02",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-22",
+      "accession": "0001199039-25-000015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903925000015/wk-form4_1766450107.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-18",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": false
+        },
+        {
+          "transaction_date": "2025-12-19",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-22",
+      "accession": "0001526111-25-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000152611125000011/wk-form4_1766449930.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-19",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-19",
+      "accession": "0001588670-25-000017",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000017/wk-form4_1766182060.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-17",
+          "transaction_code": "G",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-19",
+      "accession": "0001197649-25-000061",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764925000061/wk-form4_1766181832.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-17",
+          "transaction_code": "G",
+          "is_director": true,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-18",
+          "transaction_code": "J",
+          "is_director": true,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-18",
+          "transaction_code": "J",
+          "is_director": true,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-18",
+          "transaction_code": "J",
+          "is_director": true,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-18",
+          "transaction_code": "J",
+          "is_director": true,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-18",
+          "transaction_code": "J",
+          "is_director": true,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-17",
+      "accession": "0001197650-25-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119765025000009/wk-form4_1766008616.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-15",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-12",
+      "accession": "0001347842-25-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000134784225000007/wk-form4_1765592130.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-10",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-12",
+      "accession": "0001283854-25-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385425000011/wk-form4_1765591964.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-10",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-10",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-10",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-10",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-10",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-11",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-11",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-11",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-11",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-11",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-12",
+      "accession": "0001526111-25-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000152611125000008/wk-form4_1765591749.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-10",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-12",
+      "accession": "0001696841-25-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684125000006/wk-form4_1765591624.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-10",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-12",
+      "accession": "0001588670-25-000015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000015/wk-form4_1765591487.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-10",
+          "transaction_code": "F",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-12",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-12",
+      "accession": "0001197649-25-000058",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764925000058/wk-form4_1765591315.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-10",
+          "transaction_code": "F",
+          "is_director": true,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-10",
+      "accession": "0001283854-25-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385425000009/wk-form4_1765410571.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-09",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-09",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        },
+        {
+          "transaction_date": "2025-12-09",
+          "transaction_code": "S",
+          "is_director": false,
+          "is_officer": true
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-09",
+      "accession": "0001199039-25-000012",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903925000012/wk-form4_1765316225.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-05",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    },
+    {
+      "form": "4",
+      "filing_date": "2025-12-04",
+      "accession": "0001197652-25-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119765225000009/wk-form4_1764884607.xml",
+      "transactions": [
+        {
+          "transaction_date": "2025-12-02",
+          "transaction_code": "S",
+          "is_director": true,
+          "is_officer": false
+        }
+      ]
+    }
+  ],
+  "officer_or_director_code_p_purchases": [],
+  "errors": [],
+  "complete": true
+}

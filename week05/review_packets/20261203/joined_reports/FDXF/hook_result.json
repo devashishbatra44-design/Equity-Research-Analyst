@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "checks": {
+    "screen.md": "pass",
+    "persona_output.md": "pass",
+    "verified_report.md": "pass",
+    "worksheet.json": "pass",
+    "report.md": "pass"
+  },
+  "errors": []
+}

@@ -1,0 +1,759 @@
+{
+  "definition": "Operating income divided by each peer's company-wide revenue line for its own latest fiscal year; preserve the filing's exact line label.",
+  "peers": [
+    {
+      "ticker": "AMD",
+      "status": "success",
+      "company": {
+        "ticker": "AMD",
+        "legal_name": "ADVANCED MICRO DEVICES INC",
+        "cik": 2488,
+        "cik_10_digit": "0000002488"
+      },
+      "latest_10k": {
+        "accession_number": "0000002488-26-000018",
+        "filing_date": "2026-02-04",
+        "report_date": "2025-12-27",
+        "index_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+      },
+      "facts": {
+        "company": {
+          "ticker": "AMD",
+          "legal_name": "ADVANCED MICRO DEVICES INC",
+          "cik": 2488,
+          "cik_10_digit": "0000002488"
+        },
+        "company_facts_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+        "reference_fiscal_year": {
+          "fiscal_year": 2025,
+          "period_start": "2024-12-29",
+          "period_end": "2025-12-27",
+          "selected_revenue_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+        },
+        "prior_fiscal_year": {
+          "fiscal_year": 2024,
+          "period_start": "2023-12-31",
+          "period_end": "2024-12-28"
+        },
+        "concepts": {
+          "total_revenue": {
+            "concept": "total_revenue",
+            "label": "Total revenue",
+            "status": "available",
+            "selected_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+            "selection_reason": "Selected the candidate with current-and-prior annual coverage whose latest valid 10-K fiscal-year end is newest (2025-12-27); when candidate years tied, selected the larger total-revenue value, with tag priority as the final tie-breaker.",
+            "current": {
+              "value": 34639000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": "2024-12-29",
+              "period_end": "2025-12-27",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2025",
+              "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "prior": {
+              "value": 25785000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": "2023-12-31",
+              "period_end": "2024-12-28",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2024",
+              "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "rejected_candidate_tags": {
+              "Revenues": "no valid annual 10-K observations with a compatible unit",
+              "RevenueFromContractWithCustomerIncludingAssessedTax": "tag absent from us-gaap company facts",
+              "SalesRevenueNet": "not selected; latest valid annual end 2017-12-30; current-and-prior coverage=True",
+              "SalesRevenueGoodsNet": "not selected; latest valid annual end 2017-12-30; current-and-prior coverage=True"
+            }
+          },
+          "operating_income": {
+            "concept": "operating_income",
+            "label": "Operating income",
+            "status": "available",
+            "selected_tag": "us-gaap:OperatingIncomeLoss",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 3694000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": "2024-12-29",
+              "period_end": "2025-12-27",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2025",
+              "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "prior": {
+              "value": 1900000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": "2023-12-31",
+              "period_end": "2024-12-28",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2024",
+              "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "rejected_candidate_tags": {}
+          },
+          "net_income": {
+            "concept": "net_income",
+            "label": "Net income",
+            "status": "available",
+            "selected_tag": "us-gaap:NetIncomeLoss",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 4335000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": "2024-12-29",
+              "period_end": "2025-12-27",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2025",
+              "xbrl_tag": "us-gaap:NetIncomeLoss",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "prior": {
+              "value": 1641000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": "2023-12-31",
+              "period_end": "2024-12-28",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2024",
+              "xbrl_tag": "us-gaap:NetIncomeLoss",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "rejected_candidate_tags": {}
+          },
+          "diluted_eps": {
+            "concept": "diluted_eps",
+            "label": "Diluted earnings per share",
+            "status": "available",
+            "selected_tag": "us-gaap:EarningsPerShareDiluted",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 2.65,
+              "unit": "USD/share",
+              "source_unit_key": "USD/shares",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": "2024-12-29",
+              "period_end": "2025-12-27",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2025",
+              "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "prior": {
+              "value": 1,
+              "unit": "USD/share",
+              "source_unit_key": "USD/shares",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": "2023-12-31",
+              "period_end": "2024-12-28",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2024",
+              "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "rejected_candidate_tags": {}
+          },
+          "stockholders_equity": {
+            "concept": "stockholders_equity",
+            "label": "Stockholders' equity",
+            "status": "available",
+            "selected_tag": "us-gaap:StockholdersEquity",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 62999000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": null,
+              "period_end": "2025-12-27",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": null,
+              "xbrl_tag": "us-gaap:StockholdersEquity",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "prior": {
+              "value": 57568000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": null,
+              "period_end": "2024-12-28",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2024Q4I",
+              "xbrl_tag": "us-gaap:StockholdersEquity",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "rejected_candidate_tags": {}
+          },
+          "long_term_debt": {
+            "concept": "long_term_debt",
+            "label": "Long-term debt",
+            "status": "available",
+            "selected_tag": "us-gaap:LongTermDebtNoncurrent",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 2348000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": null,
+              "period_end": "2025-12-27",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": null,
+              "xbrl_tag": "us-gaap:LongTermDebtNoncurrent",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "prior": {
+              "value": 1721000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": null,
+              "period_end": "2024-12-28",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2024Q4I",
+              "xbrl_tag": "us-gaap:LongTermDebtNoncurrent",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "rejected_candidate_tags": {
+              "LongTermDebtAndFinanceLeaseObligationsNoncurrent": "tag absent from us-gaap company facts",
+              "LongTermDebt": "no observation aligned to reference period ending 2025-12-27"
+            }
+          },
+          "current_long_term_debt": {
+            "concept": "current_long_term_debt",
+            "label": "Current portion of long-term debt",
+            "status": "available",
+            "selected_tag": "us-gaap:ShortTermBorrowings",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 874000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": null,
+              "period_end": "2025-12-27",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2025Q4I",
+              "xbrl_tag": "us-gaap:ShortTermBorrowings",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "prior": {
+              "value": 0,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": null,
+              "period_end": "2024-12-28",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2024Q4I",
+              "xbrl_tag": "us-gaap:ShortTermBorrowings",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "rejected_candidate_tags": {
+              "DebtCurrent": "no observation aligned to reference period ending 2025-12-27",
+              "LongTermDebtAndFinanceLeaseObligationsCurrent": "tag absent from us-gaap company facts",
+              "CurrentPortionOfLongTermDebt": "tag absent from us-gaap company facts",
+              "LongTermDebtCurrent": "not selected; a higher-priority aligned candidate had equivalent or better period coverage"
+            }
+          },
+          "cash_from_operations": {
+            "concept": "cash_from_operations",
+            "label": "Net cash provided by operating activities",
+            "status": "available",
+            "selected_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 7709000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": "2024-12-29",
+              "period_end": "2025-12-27",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2025",
+              "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "prior": {
+              "value": 3041000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": "2023-12-31",
+              "period_end": "2024-12-28",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2024",
+              "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "rejected_candidate_tags": {}
+          },
+          "property_equipment_additions": {
+            "concept": "property_equipment_additions",
+            "label": "Additions to property and equipment",
+            "status": "available",
+            "selected_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 974000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": "2024-12-29",
+              "period_end": "2025-12-27",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2025",
+              "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "prior": {
+              "value": 636000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": "2023-12-31",
+              "period_end": "2024-12-28",
+              "filing_form": "10-K",
+              "filing_date": "2026-02-04",
+              "accession_number": "0000002488-26-000018",
+              "frame": "CY2024",
+              "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+            },
+            "rejected_candidate_tags": {
+              "PaymentsForAdditionsToPropertyPlantAndEquipment": "tag absent from us-gaap company facts",
+              "PaymentsToAcquireProductiveAssets": "tag absent from us-gaap company facts"
+            }
+          }
+        }
+      },
+      "operating_margin": {
+        "measure": "Operating margin",
+        "formula": "Current-year operating income / Current-year total revenue",
+        "inputs": {
+          "operating_income": 3694000000,
+          "total_revenue": 34639000000
+        },
+        "fiscal_periods": {
+          "period_end": "2025-12-27"
+        },
+        "unit": "ratio",
+        "arithmetic": "3694000000 / 34639000000",
+        "result": 0.10664280146655504,
+        "validation_status": "available",
+        "unavailable_reason": null,
+        "note": "Denominator is total revenue, not net sales."
+      },
+      "revenue_line_label": "Net revenue",
+      "revenue_statement_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+    },
+    {
+      "ticker": "AVGO",
+      "status": "success",
+      "company": {
+        "ticker": "AVGO",
+        "legal_name": "Broadcom Inc.",
+        "cik": 1730168,
+        "cik_10_digit": "0001730168"
+      },
+      "latest_10k": {
+        "accession_number": "0001730168-25-000121",
+        "filing_date": "2025-12-18",
+        "report_date": "2025-11-02",
+        "index_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+      },
+      "facts": {
+        "company": {
+          "ticker": "AVGO",
+          "legal_name": "Broadcom Inc.",
+          "cik": 1730168,
+          "cik_10_digit": "0001730168"
+        },
+        "company_facts_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
+        "reference_fiscal_year": {
+          "fiscal_year": 2025,
+          "period_start": "2024-11-04",
+          "period_end": "2025-11-02",
+          "selected_revenue_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+        },
+        "prior_fiscal_year": {
+          "fiscal_year": 2024,
+          "period_start": "2023-10-30",
+          "period_end": "2024-11-03"
+        },
+        "concepts": {
+          "total_revenue": {
+            "concept": "total_revenue",
+            "label": "Total revenue",
+            "status": "available",
+            "selected_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+            "selection_reason": "Selected the candidate with current-and-prior annual coverage whose latest valid 10-K fiscal-year end is newest (2025-11-02); when candidate years tied, selected the larger total-revenue value, with tag priority as the final tie-breaker.",
+            "current": {
+              "value": 63887000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": "2024-11-04",
+              "period_end": "2025-11-02",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": "CY2025",
+              "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "prior": {
+              "value": 51574000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": "2023-10-30",
+              "period_end": "2024-11-03",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": "CY2024",
+              "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "rejected_candidate_tags": {
+              "RevenueFromContractWithCustomerIncludingAssessedTax": "tag absent from us-gaap company facts",
+              "SalesRevenueNet": "no valid annual 10-K observations with a compatible unit",
+              "SalesRevenueGoodsNet": "tag absent from us-gaap company facts",
+              "Revenues": "not selected; latest valid annual end 2018-11-04; current-and-prior coverage=True"
+            }
+          },
+          "operating_income": {
+            "concept": "operating_income",
+            "label": "Operating income",
+            "status": "available",
+            "selected_tag": "us-gaap:OperatingIncomeLoss",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 25484000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": "2024-11-04",
+              "period_end": "2025-11-02",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": "CY2025",
+              "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "prior": {
+              "value": 13463000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": "2023-10-30",
+              "period_end": "2024-11-03",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": "CY2024",
+              "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "rejected_candidate_tags": {}
+          },
+          "net_income": {
+            "concept": "net_income",
+            "label": "Net income",
+            "status": "unavailable",
+            "reason": "No candidate tag aligns to the reference fiscal year ending 2025-11-02.",
+            "selected_tag": null,
+            "selection_reason": null,
+            "current": null,
+            "prior": null,
+            "rejected_candidate_tags": {
+              "NetIncomeLoss": "no observation aligned to reference period ending 2025-11-02"
+            }
+          },
+          "diluted_eps": {
+            "concept": "diluted_eps",
+            "label": "Diluted earnings per share",
+            "status": "available",
+            "selected_tag": "us-gaap:EarningsPerShareDiluted",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 4.77,
+              "unit": "USD/share",
+              "source_unit_key": "USD/shares",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": "2024-11-04",
+              "period_end": "2025-11-02",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": "CY2025",
+              "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "prior": {
+              "value": 1.23,
+              "unit": "USD/share",
+              "source_unit_key": "USD/shares",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": "2023-10-30",
+              "period_end": "2024-11-03",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": "CY2024",
+              "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "rejected_candidate_tags": {}
+          },
+          "stockholders_equity": {
+            "concept": "stockholders_equity",
+            "label": "Stockholders' equity",
+            "status": "unavailable",
+            "reason": "No candidate tag aligns to the reference fiscal year ending 2025-11-02.",
+            "selected_tag": null,
+            "selection_reason": null,
+            "current": null,
+            "prior": null,
+            "rejected_candidate_tags": {
+              "StockholdersEquity": "no observation aligned to reference period ending 2025-11-02"
+            }
+          },
+          "long_term_debt": {
+            "concept": "long_term_debt",
+            "label": "Long-term debt",
+            "status": "unavailable",
+            "reason": "No candidate tag aligns to the reference fiscal year ending 2025-11-02.",
+            "selected_tag": null,
+            "selection_reason": null,
+            "current": null,
+            "prior": null,
+            "rejected_candidate_tags": {
+              "LongTermDebtNoncurrent": "no observation aligned to reference period ending 2025-11-02",
+              "LongTermDebtAndFinanceLeaseObligationsNoncurrent": "tag absent from us-gaap company facts",
+              "LongTermDebt": "no observation aligned to reference period ending 2025-11-02"
+            }
+          },
+          "current_long_term_debt": {
+            "concept": "current_long_term_debt",
+            "label": "Current portion of long-term debt",
+            "status": "available",
+            "selected_tag": "us-gaap:LongTermDebtCurrent",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 3152000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": null,
+              "period_end": "2025-11-02",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": null,
+              "xbrl_tag": "us-gaap:LongTermDebtCurrent",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "prior": {
+              "value": 1245000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": null,
+              "period_end": "2024-11-03",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": "CY2024Q3I",
+              "xbrl_tag": "us-gaap:LongTermDebtCurrent",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "rejected_candidate_tags": {
+              "DebtCurrent": "no valid annual 10-K observations with a compatible unit",
+              "ShortTermBorrowings": "tag absent from us-gaap company facts",
+              "LongTermDebtAndFinanceLeaseObligationsCurrent": "tag absent from us-gaap company facts",
+              "CurrentPortionOfLongTermDebt": "tag absent from us-gaap company facts"
+            }
+          },
+          "cash_from_operations": {
+            "concept": "cash_from_operations",
+            "label": "Net cash provided by operating activities",
+            "status": "available",
+            "selected_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 27537000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": "2024-11-04",
+              "period_end": "2025-11-02",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": "CY2025",
+              "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "prior": {
+              "value": 19962000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": "2023-10-30",
+              "period_end": "2024-11-03",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": "CY2024",
+              "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "rejected_candidate_tags": {}
+          },
+          "property_equipment_additions": {
+            "concept": "property_equipment_additions",
+            "label": "Additions to property and equipment",
+            "status": "available",
+            "selected_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+            "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+            "current": {
+              "value": 623000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2025,
+              "fiscal_period": "FY",
+              "period_start": "2024-11-04",
+              "period_end": "2025-11-02",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": "CY2025",
+              "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "prior": {
+              "value": 548000000,
+              "unit": "USD",
+              "source_unit_key": "USD",
+              "fiscal_year": 2024,
+              "fiscal_period": "FY",
+              "period_start": "2023-10-30",
+              "period_end": "2024-11-03",
+              "filing_form": "10-K",
+              "filing_date": "2025-12-18",
+              "accession_number": "0001730168-25-000121",
+              "frame": "CY2024",
+              "xbrl_tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.html"
+            },
+            "rejected_candidate_tags": {
+              "PaymentsForAdditionsToPropertyPlantAndEquipment": "tag absent from us-gaap company facts",
+              "PaymentsToAcquireProductiveAssets": "tag absent from us-gaap company facts"
+            }
+          }
+        }
+      },
+      "operating_margin": {
+        "measure": "Operating margin",
+        "formula": "Current-year operating income / Current-year total revenue",
+        "inputs": {
+          "operating_income": 25484000000,
+          "total_revenue": 63887000000
+        },
+        "fiscal_periods": {
+          "period_end": "2025-11-02"
+        },
+        "unit": "ratio",
+        "arithmetic": "25484000000 / 63887000000",
+        "result": 0.3988917933225852,
+        "validation_status": "available",
+        "unavailable_reason": null,
+        "note": "Denominator is total revenue, not net sales."
+      },
+      "revenue_line_label": "Total net revenue",
+      "revenue_statement_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "source_run": "/private/tmp/fresh_desk_20261202/runs/desk_NVDA_20261202_170721",
+  "checked_at_utc": "2026-12-03T00:59:29.821790+00:00",
+  "acceptance_inventory_ready": true,
+  "numeric_claim_count": 11,
+  "acceptance_errors": [],
+  "scope": "AI-assisted checks; not an independent human attestation",
+  "clean_numeric_hook": {
+    "exit_code": 0,
+    "stdout_empty": true,
+    "stderr_empty": true
+  },
+  "changed_report_refused_by_line": true,
+  "one_unit_arithmetic_seed": {
+    "claim_id": "OWNER_CASH_FLOW",
+    "worksheet_line": 4,
+    "refused": true,
+    "arithmetic_refusal": true
+  },
+  "offline_replay": {
+    "exit_code": 0,
+    "startup_network_guard_confirmed": true,
+    "identical_report_bytes": true,
+    "folder": "/private/tmp/fresh_desk_20261202/audits/desk_NVDA_20261202_170721/replay/desk_NVDA_offline"
+  },
+  "persona_handoff_matches_saved_evidence": true,
+  "persona_handoff_excludes_market_reader_fields": true,
+  "ownership_audit_complete": true,
+  "market_status": "available",
+  "market_period": {
+    "start": "2026-10-19",
+    "end": "2026-12-01",
+    "observation_count": 31
+  },
+  "filings": {
+    "10-k": {
+      "form": "10-K",
+      "accession_number": "0001045810-26-000021",
+      "filing_date": "2026-02-25"
+    },
+    "10-q": {
+      "form": "10-Q",
+      "accession_number": "0001045810-26-000075",
+      "filing_date": "2026-08-26"
+    },
+    "8-k": {
+      "form": "8-K",
+      "accession_number": "0001045810-26-000088",
+      "filing_date": "2026-11-17"
+    }
+  },
+  "saved_filing_preflight_comparison": {
+    "OWNER_CASH_FLOW": true,
+    "DILUTED_SHARES": true,
+    "LOW_VALUE": true,
+    "MID_VALUE": true
+  },
+  "human_input_hashes_match_approved": {
+    "HUMAN_INVESTOR_PERSONA.md": true,
+    "HUMAN_WORKSHEET_CONFIG.md": true,
+    "frozen_numeric_config.json": true
+  },
+  "source_folder_all_hashes_unchanged": true,
+  "source_file_sha256": {
+    "role_outputs.json": "78b181491c1dc5bb4069657e80c606372379a9a6f9ea0e648216014be2e37f2b",
+    "one_desk_manifest.json": "55e41257e61080608b032a882f2095d70b60d8e23ae4dd86227a74cafcd85b88",
+    "registry.json": "25a02061d21f6e26e76183e529ee6ef8299f5e9c410fc4182112d1256df2fb65",
+    "worksheet.json": "a1c8fc9647e5b34725a5da4c985fc784894642e86474dc5f48a2775c57e08c77",
+    "screen.json": "f08d8e46cf334c362f1d4ec884b8a636058adf6595b1d6c9efab95149f9b3ab2",
+    "ownership_audit.json": "3e59f5c91b197ddfedf54eafe284ada2849709f543a34b954cd3f174ec7ac73d",
+    "10-q.txt": "f64799a8c3b76b0a5054a6b447527ad02c1f9a0fb30d3469f100fff68c289cb0",
+    "HUMAN_INVESTOR_PERSONA.md": "cb346cd90fc543fef9a7f246e0c494ab11ef45192a3a61096be9c3694c68cd14",
+    "hook_result.json": "8e0295a5713ea564d3ce7031fdfb69b07be3c017d0a46c1414d53ba89ef2537c",
+    "worksheet.md": "e4cd7a558146b8ea24960696e71bd8a220469f37b0c1f28ef7353590760b16c5",
+    "market_summary.json": "531335d2b37bc9b9ea93a161e50674523bbaa1e260a85c7a4824ab04c5e55ae0",
+    "report.md": "ae92ec4f251abaf3a4d50935fcd03c2d1e3499000ee743724c6d64295558cc7f",
+    "persona_output.md": "074daa1bc5e599b6ef1594e0c95b9f52d0e27f1c41e0bfd07e8622244edc17dc",
+    "verifier_output.json": "223248d9f12f55734b594ea13d286b8e1e4d009d036a6037c2c90fd809416ba7",
+    "exhibit-99-1.txt": "0bf734e9c49104aa0d814f7a49b26aae33a4194eb7e196155104a1303e8b1ea5",
+    "pick.json": "4dca1a7e8159834da8086fb2ffbb47cc0126517f149702863d625456a32a72dd",
+    "frozen_numeric_config.json": "0b74bbae1a230c1b2fd0357a129af5b59e16415263de584108931e7dfbaffa57",
+    "verifier_input.json": "9b83b7aced0d6925fc307cebc58235f54b459d2b709004be7c2bee18ddc4db27",
+    "calculations.json": "f65b57143f7c04fde05673355f3e4f6ee1b55edc40fe3cdb9a323266e4b8e83d",
+    "node_records.json": "e1d27d4e27e2e7ba1b18885ece29521deeb255b44a73c3f096ec8bbd687035bc",
+    "model_input.md": "0ce140923d9d05c2a207ef098400986ef8ac3d93dcd480b7da842282bcc0209c",
+    "screen.md": "ac7e3364e22765b956ff05372406d832fb1418e218f76f4139dc410b9aa95090",
+    "manifest.json": "1060c8f66535bdd7b2b4fab02dbb65081c696d1fa7d8adf665e5af078caa9165",
+    "filings.json": "53c94cf8fb42aee2478a4826e754234d7cba4b289a62b508dff410013615d926",
+    "HUMAN_WORKSHEET_CONFIG.md": "77d9a076c5af786a1f1e141b3d65e1a44d3b976c3eba1710039efecf62dd4c07",
+    "node_order.json": "56c77861d9c10b952a9d31e8ea65a1aea51dd836e96d74abe880ccb2dcca8b6e",
+    "facts.json": "f172fcf2c426599da19334a666a4b7cfb3439127c48758fb29d892566d07efb7",
+    "10-k.txt": "3781a9920ffaf3668ca802cf9c6e096b3b365404a55017beec85d2f11aa9615d",
+    "manager_review.json": "49d29af26ff67b99b7ce0a22780fb9b0f290248266ecbafe23bf196822876d81",
+    "8-k.txt": "0ed708cdca77a3061e3cd674f5f5e0551a0225f4e4af49fbefa8fdc0e3852b6f",
+    "verified_report.md": "13f58c675f0cb9eb1e73a9096ffb680b26981674cc19e95fa6ab365b177e0081",
+    "peers.json": "5a91e9f72dde55bf1f7f0c4646c8a28395d6419b5331cdf6df11595c6bb90117",
+    "worksheet_calculations.json": "bf50b6900e0d70faf1247160242ae513b566061374a4f7da6b9df8b8f7a3ac2c"
+  }
+}

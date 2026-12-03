@@ -1,0 +1,12 @@
+{
+  "status": "not available",
+  "source": "LSEG",
+  "instrument": "FDXF",
+  "period": {
+    "start": "2026-10-18",
+    "end": "2026-12-02"
+  },
+  "latest_close": "not computed",
+  "median_daily_dollar_volume": "not computed",
+  "message": "No official daily close was available for FDXF from 2026-10-18 through 2026-12-02."
+}
