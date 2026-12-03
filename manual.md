@@ -24,7 +24,12 @@ the price) with the one number that decides it, and a refusal instead of a repor
 verification. The desk does not forecast the price, does not tell the client what to buy, and is never scored
 on returns.
 
-⟦Why this client: Jeenay writes this in her own words. No reason has been invented here.⟧
+We chose this client because an absolute-return investor asks the one question a filing can actually answer:
+is this security worth more or less than its price. There is no benchmark to beat and no portfolio to fit the
+answer into, so we never need data the filing does not contain. This client is also better served by a refusal
+than by a guess, which is exactly what the desk does when a number fails verification. And because the client
+is never scored on returns, the project cannot drift into price forecasting, which we have no licensed data to
+validate and no honest way to test.
 
 ## 2. How the desk works
 
@@ -240,9 +245,6 @@ AI-written. Jason and Shivani owe this in addition to their current Week 5 work.
 
 ### Jeenay Vipul Dedhia
 
-⟦DRAFT assembled from the repository record for Jeenay to confirm or rewrite in her own voice. Not submitted
-as written.⟧
-
 My role was verification. The main thing I contributed was an independent replay: I took a fresh clone of
 commit `3cdb02d`, ran it on CrewAI 1.15.45 with the network off, and found that the committed desk runs did not
 reproduce. The NVDA report header printed no Wrong and no Unsupported claims while the canonical verifier had
@@ -254,13 +256,17 @@ counts (`week05/REPLAY_REMEDIATION_2026-11-30.md`).
 I kept that role on the numbers rather than the code. I wrote this manual and `audits.md`, audited both
 in-window live reports against the filings saved in their own run folders, and recomputed by hand the SUNE
 24-hour margin of 58 minutes 18 seconds along with the growth rates, margins, return on average equity and
-free cash flow in the audit tables. I also settled the two debt-to-equity definition questions and recorded
-those four marks.
+free cash flow in the audit tables. I settled the two debt-to-equity definition questions, and I recorded a
+human mark on all 33 claim rows across the two tables after checking each cited filing line against the claim
+it supports. Both reports came out with zero errors: WFCF with 2 missing claims, SUNE with 3 missing claims
+and two structural failures. I also found that the two SUNE structural findings had been citing blank lines,
+34 and 42 instead of 39 and 47, and corrected them.
 
-What I did not finish. The ready check is still outstanding, and it has to be run from a fresh clone on the
-runner's own machine and key, so it is not mine to close alone. Most of the "Your mark" column in `audits.md`
-is still empty, and so are the remaining Financial Analyst numbers in both reports. The repeat independent
-replay on the corrected commit is assigned to me and is not done.
+What I did not finish. The ready check is still outstanding. It has to be run from a fresh clone on the
+runner's own machine and key, so it is not mine to close alone. Neither audit table yet enumerates every
+Financial Analyst number in its report, so my counts are final for the claims the tables list and not for the
+reports as a whole. The repeat independent replay on the corrected commit is assigned to me and is blocked
+until the team supplies valid replacement company folders.
 
 ---
 
