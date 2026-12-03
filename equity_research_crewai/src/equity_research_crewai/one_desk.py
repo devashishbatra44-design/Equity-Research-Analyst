@@ -52,6 +52,26 @@ def latest_seeker_report() -> Path:
     return max(reports, key=saved_time)
 
 
+def fresh_human_inputs(ticker: str, persona: Path | None, config: Path | None) -> tuple[Path, Path]:
+    """Resolve an approved issuer scope before any fresh filing or model call."""
+    if (persona is None) != (config is None):
+        raise ValueError("Supply both --persona-file and --worksheet-config; do not mix issuer inputs with a default.")
+    if persona is None:
+        if ticker in {"NVDA", "AMAT"}:
+            folder = REPOSITORY_ROOT / "week05/approved_inputs" / ticker
+        elif ticker == "FDXF":
+            folder = REPOSITORY_ROOT / "week04"
+        else:
+            raise ValueError("This fresh issuer needs suitable human-approved --persona-file and --worksheet-config files. Do not reuse the FDXF defaults.")
+        persona = folder / "HUMAN_INVESTOR_PERSONA.md"
+        config = folder / "HUMAN_WORKSHEET_CONFIG.md"
+    assert config is not None
+    for path in (persona, config):
+        if not path.is_file():
+            raise ValueError(f"Approved human input file is missing: {path}")
+    return persona, config
+
+
 def select_screen(report: Path, registry_path: Path, fallback: str = "") -> tuple[str, dict[str, Any]]:
     """Select the first ranked name as saved; never rescore or ask a model."""
     text = report.read_text(encoding="utf-8")
@@ -801,6 +821,11 @@ def main() -> None:
         raise SystemExit("Enter a valid ticker or screen.")
     if source is not None and _ticker_from_run(source) != ticker:
         raise SystemExit("Selected ticker does not match the saved run; do not combine filings from different issuers.")
+    if source is None:
+        try:
+            args.persona_file, args.worksheet_config = fresh_human_inputs(ticker, args.persona_file, args.worksheet_config)
+        except ValueError as exc:
+            raise SystemExit(str(exc)) from exc
     peers = [item.strip().upper() for item in args.peers.split(",") if item.strip()]
     result = run_prepared_desk(
         ticker=ticker,

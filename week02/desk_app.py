@@ -441,6 +441,15 @@ def call_model(
 
 
 def extract_markdown_section(output: str, heading: str) -> str | None:
+    # Accept an exact required heading rendered as a bold or plain standalone label.
+    # This changes formatting only; an absent or renamed section still fails.
+    labels = "|".join(re.escape(label) for label in HEADINGS)
+    output = re.sub(
+        rf"^[ \t]*(?:\*\*({labels}):?\*\*:?[ \t]*|({labels}):?[ \t]*)$",
+        lambda match: "# " + (match.group(1) or match.group(2)),
+        output,
+        flags=re.MULTILINE | re.IGNORECASE,
+    )
     match = re.search(
         rf"^(#{{1,6}})\s+{re.escape(heading)}\s*#*\s*$",
         output,

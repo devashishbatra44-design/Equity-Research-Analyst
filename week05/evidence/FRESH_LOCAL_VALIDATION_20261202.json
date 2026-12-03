@@ -1,0 +1,438 @@
+{
+  "scope": "Completed local workflow and automated validation; independent human review is not certified",
+  "runtime": {
+    "crewai": "1.9.3",
+    "python": "3.12.10",
+    "platform": "Darwin x86_64"
+  },
+  "price_cutoff": "2026-12-01",
+  "price_cutoff_human_approval": "Finish with December 1 cutoff",
+  "offline_tests": {
+    "passed": 332,
+    "failed": 0,
+    "seconds": 83.99
+  },
+  "issuer_validations": {
+    "NVDA": {
+      "source_run": "/private/tmp/fresh_desk_20261202/runs/desk_NVDA_20261202_170721",
+      "checked_at_utc": "2026-12-03T00:59:29.821790+00:00",
+      "acceptance_inventory_ready": true,
+      "numeric_claim_count": 11,
+      "acceptance_errors": [],
+      "scope": "AI-assisted checks; not an independent human attestation",
+      "clean_numeric_hook": {
+        "exit_code": 0,
+        "stdout_empty": true,
+        "stderr_empty": true
+      },
+      "changed_report_refused_by_line": true,
+      "one_unit_arithmetic_seed": {
+        "claim_id": "OWNER_CASH_FLOW",
+        "worksheet_line": 4,
+        "refused": true,
+        "arithmetic_refusal": true
+      },
+      "offline_replay": {
+        "exit_code": 0,
+        "startup_network_guard_confirmed": true,
+        "identical_report_bytes": true,
+        "folder": "/private/tmp/fresh_desk_20261202/audits/desk_NVDA_20261202_170721/replay/desk_NVDA_offline"
+      },
+      "persona_handoff_matches_saved_evidence": true,
+      "persona_handoff_excludes_market_reader_fields": true,
+      "ownership_audit_complete": true,
+      "market_status": "available",
+      "market_period": {
+        "start": "2026-10-19",
+        "end": "2026-12-01",
+        "observation_count": 31
+      },
+      "filings": {
+        "10-k": {
+          "form": "10-K",
+          "accession_number": "0001045810-26-000021",
+          "filing_date": "2026-02-25"
+        },
+        "10-q": {
+          "form": "10-Q",
+          "accession_number": "0001045810-26-000075",
+          "filing_date": "2026-08-26"
+        },
+        "8-k": {
+          "form": "8-K",
+          "accession_number": "0001045810-26-000088",
+          "filing_date": "2026-11-17"
+        }
+      },
+      "saved_filing_preflight_comparison": {
+        "OWNER_CASH_FLOW": true,
+        "DILUTED_SHARES": true,
+        "LOW_VALUE": true,
+        "MID_VALUE": true
+      },
+      "human_input_hashes_match_approved": {
+        "HUMAN_INVESTOR_PERSONA.md": true,
+        "HUMAN_WORKSHEET_CONFIG.md": true,
+        "frozen_numeric_config.json": true
+      },
+      "source_folder_all_hashes_unchanged": true,
+      "source_file_sha256": {
+        "role_outputs.json": "78b181491c1dc5bb4069657e80c606372379a9a6f9ea0e648216014be2e37f2b",
+        "one_desk_manifest.json": "55e41257e61080608b032a882f2095d70b60d8e23ae4dd86227a74cafcd85b88",
+        "registry.json": "25a02061d21f6e26e76183e529ee6ef8299f5e9c410fc4182112d1256df2fb65",
+        "worksheet.json": "a1c8fc9647e5b34725a5da4c985fc784894642e86474dc5f48a2775c57e08c77",
+        "screen.json": "f08d8e46cf334c362f1d4ec884b8a636058adf6595b1d6c9efab95149f9b3ab2",
+        "ownership_audit.json": "3e59f5c91b197ddfedf54eafe284ada2849709f543a34b954cd3f174ec7ac73d",
+        "10-q.txt": "f64799a8c3b76b0a5054a6b447527ad02c1f9a0fb30d3469f100fff68c289cb0",
+        "HUMAN_INVESTOR_PERSONA.md": "cb346cd90fc543fef9a7f246e0c494ab11ef45192a3a61096be9c3694c68cd14",
+        "hook_result.json": "8e0295a5713ea564d3ce7031fdfb69b07be3c017d0a46c1414d53ba89ef2537c",
+        "worksheet.md": "e4cd7a558146b8ea24960696e71bd8a220469f37b0c1f28ef7353590760b16c5",
+        "market_summary.json": "531335d2b37bc9b9ea93a161e50674523bbaa1e260a85c7a4824ab04c5e55ae0",
+        "report.md": "ae92ec4f251abaf3a4d50935fcd03c2d1e3499000ee743724c6d64295558cc7f",
+        "persona_output.md": "074daa1bc5e599b6ef1594e0c95b9f52d0e27f1c41e0bfd07e8622244edc17dc",
+        "verifier_output.json": "223248d9f12f55734b594ea13d286b8e1e4d009d036a6037c2c90fd809416ba7",
+        "exhibit-99-1.txt": "0bf734e9c49104aa0d814f7a49b26aae33a4194eb7e196155104a1303e8b1ea5",
+        "pick.json": "4dca1a7e8159834da8086fb2ffbb47cc0126517f149702863d625456a32a72dd",
+        "frozen_numeric_config.json": "0b74bbae1a230c1b2fd0357a129af5b59e16415263de584108931e7dfbaffa57",
+        "verifier_input.json": "9b83b7aced0d6925fc307cebc58235f54b459d2b709004be7c2bee18ddc4db27",
+        "calculations.json": "f65b57143f7c04fde05673355f3e4f6ee1b55edc40fe3cdb9a323266e4b8e83d",
+        "node_records.json": "e1d27d4e27e2e7ba1b18885ece29521deeb255b44a73c3f096ec8bbd687035bc",
+        "model_input.md": "0ce140923d9d05c2a207ef098400986ef8ac3d93dcd480b7da842282bcc0209c",
+        "screen.md": "ac7e3364e22765b956ff05372406d832fb1418e218f76f4139dc410b9aa95090",
+        "manifest.json": "1060c8f66535bdd7b2b4fab02dbb65081c696d1fa7d8adf665e5af078caa9165",
+        "filings.json": "53c94cf8fb42aee2478a4826e754234d7cba4b289a62b508dff410013615d926",
+        "HUMAN_WORKSHEET_CONFIG.md": "77d9a076c5af786a1f1e141b3d65e1a44d3b976c3eba1710039efecf62dd4c07",
+        "node_order.json": "56c77861d9c10b952a9d31e8ea65a1aea51dd836e96d74abe880ccb2dcca8b6e",
+        "facts.json": "f172fcf2c426599da19334a666a4b7cfb3439127c48758fb29d892566d07efb7",
+        "10-k.txt": "3781a9920ffaf3668ca802cf9c6e096b3b365404a55017beec85d2f11aa9615d",
+        "manager_review.json": "49d29af26ff67b99b7ce0a22780fb9b0f290248266ecbafe23bf196822876d81",
+        "8-k.txt": "0ed708cdca77a3061e3cd674f5f5e0551a0225f4e4af49fbefa8fdc0e3852b6f",
+        "verified_report.md": "13f58c675f0cb9eb1e73a9096ffb680b26981674cc19e95fa6ab365b177e0081",
+        "peers.json": "5a91e9f72dde55bf1f7f0c4646c8a28395d6419b5331cdf6df11595c6bb90117",
+        "worksheet_calculations.json": "bf50b6900e0d70faf1247160242ae513b566061374a4f7da6b9df8b8f7a3ac2c"
+      }
+    },
+    "AMAT": {
+      "source_run": "/private/tmp/fresh_desk_20261202/runs/desk_AMAT_20261202_161457",
+      "checked_at_utc": "2026-12-02T21:19:32.730466+00:00",
+      "acceptance_inventory_ready": true,
+      "numeric_claim_count": 11,
+      "acceptance_errors": [],
+      "scope": "AI-assisted checks; not an independent human attestation",
+      "clean_numeric_hook": {
+        "exit_code": 0,
+        "stdout_empty": true,
+        "stderr_empty": true
+      },
+      "changed_report_refused_by_line": true,
+      "one_unit_arithmetic_seed": {
+        "claim_id": "OWNER_CASH_FLOW",
+        "worksheet_line": 4,
+        "refused": true,
+        "arithmetic_refusal": true
+      },
+      "offline_replay": {
+        "exit_code": 0,
+        "startup_network_guard_confirmed": true,
+        "identical_report_bytes": true,
+        "folder": "/private/tmp/fresh_desk_20261202/audits/desk_AMAT_20261202_161457/replay/desk_AMAT_offline"
+      },
+      "persona_handoff_matches_saved_evidence": true,
+      "persona_handoff_excludes_market_reader_fields": true,
+      "ownership_audit_complete": true,
+      "market_status": "available",
+      "market_period": {
+        "start": "2026-10-19",
+        "end": "2026-12-01",
+        "observation_count": 31
+      },
+      "filings": {
+        "10-k": {
+          "form": "10-K",
+          "accession_number": "0001628280-25-056742",
+          "filing_date": "2025-12-12"
+        },
+        "10-q": {
+          "form": "10-Q",
+          "accession_number": "0001628280-26-058235",
+          "filing_date": "2026-08-20"
+        },
+        "8-k": {
+          "form": "8-K",
+          "accession_number": "0001628280-26-073360",
+          "filing_date": "2026-11-12"
+        }
+      },
+      "saved_filing_preflight_comparison": {
+        "OWNER_CASH_FLOW": true,
+        "DILUTED_SHARES": true,
+        "LOW_VALUE": true,
+        "MID_VALUE": true
+      },
+      "human_input_hashes_match_approved": {
+        "HUMAN_INVESTOR_PERSONA.md": true,
+        "HUMAN_WORKSHEET_CONFIG.md": true,
+        "frozen_numeric_config.json": true
+      },
+      "source_folder_all_hashes_unchanged": true,
+      "source_file_sha256": {
+        "role_outputs.json": "531f2e07e484e950e0da6d8e180a2b69f2a5106c9f8b99a4f6bc80607a862643",
+        "one_desk_manifest.json": "b8233102d35f780308ba226cfe89710c4febee95eaf7a81714d5d7ba93041f47",
+        "registry.json": "25a02061d21f6e26e76183e529ee6ef8299f5e9c410fc4182112d1256df2fb65",
+        "worksheet.json": "f6ad477cac6a94658c6ac43a4a31ad98c7796ee179fc59fcadafb29b74ff0157",
+        "screen.json": "f08d8e46cf334c362f1d4ec884b8a636058adf6595b1d6c9efab95149f9b3ab2",
+        "ownership_audit.json": "6e1ffdc2edaf6906a4f6670ba3ad24ac8ebd27efb6cabe282a80f8dcedf2a02b",
+        "10-q.txt": "c510d27aa9b079dd81c481f983dbbe9279fde2cd15e357e7db9b09a8372f6e01",
+        "HUMAN_INVESTOR_PERSONA.md": "8f680d9edd0980b69ace4cea2c353383055990c2a98a737a83b1728e8c835b9c",
+        "hook_result.json": "8e0295a5713ea564d3ce7031fdfb69b07be3c017d0a46c1414d53ba89ef2537c",
+        "worksheet.md": "f4302714da279da008ba3d71eae1acd986ad19d0ffd7280023e2a465d241c2f9",
+        "market_summary.json": "809d90beea810e94bd52ea8b99c95b41c525737f1ace0e0006b3e20a988f12dd",
+        "report.md": "b4b65c08c01dcc9e27ce31bb424ebe8a0eeb136577127e13dfcda90ba3a23cdd",
+        "persona_output.md": "481c383b29600229a75c404be27d029c6a695034680e987e1b564a1080a15395",
+        "verifier_output.json": "0aab2611261cb04c7920fc35db2f3d7480bf88ab317cbbcb31daa1731148e828",
+        "exhibit-99-1.txt": "950aea58e1504c44ba549b7f923dd095d97f8f0f1be7c30e78d0130f715047a9",
+        "pick.json": "0c75dcac99689bb81fe14f99e5e0f7321e23c0763c13bad843c03ae41f62c684",
+        "frozen_numeric_config.json": "af2e9e7b526d82cf0f88deae0e395270111175798671f03aff5f4eaca4e3a5ad",
+        "verifier_input.json": "6ec97d954673137d6510039a318efef9f14d899d5415bc950ab6a0251e837e03",
+        "calculations.json": "63355b9786b043922bfe9cba930db25222c23f924255bf4183a1536b51629d3d",
+        "node_records.json": "4c8c5efddd7bc5e9f5acf47ebd5485811cac623ac7c6e681bb010f3b484b2249",
+        "model_input.md": "2c6d481203aa803fadfa3ccc57dfd2b3ae1eb0d0225da5c439566c45cca01e4d",
+        "screen.md": "57c80798b4d7f5e38cc5e789b002f6f7396e35f958dc2a1a1137f44a9e73e8c2",
+        "manifest.json": "ccbe6f853dd28d7e316522561e7f8e159b26040369cc0a755074c1be183dc771",
+        "filings.json": "3f1f44298a6acc0c053008be3f14e7489274ab58958fd58ee9d40097481ca9e5",
+        "HUMAN_WORKSHEET_CONFIG.md": "a83a99357d13d364158d68f4ac19e85f91a6e71427017a5b47f5230056082190",
+        "node_order.json": "13a757c7dc29b142991a2faa5273344cf0ffe8d7c186eb740b2d54320c23c4b2",
+        "facts.json": "a23eaf137a80eeb4d31a769d19e70997677c15a09329f52ef723a167d5956677",
+        "10-k.txt": "ef5466a95362157e61dade4c7114148f8681d0256af5540d7c2a119e08ca9d78",
+        "manager_review.json": "cf678df68e839ae0373f721111090e40934d180331a98367eceb23b211d9d649",
+        "8-k.txt": "61dfffc0e1d69c14ce90f6eb9b9d014da281e4baae9a8d8d4ea4700859b14fc1",
+        "verified_report.md": "f983a0a1dfc14ed676866308b6c3c25ffeb15d1108ad2cf9dc711fbe58b01792",
+        "peers.json": "151db39b4c8c05f835c7456c73c2d2b0846ec44bdb4a43cf39fe864a881c985c",
+        "worksheet_calculations.json": "0fe77b72076a7f7ed8d7a511f27a1bbd64f836cd1977c1c77e7417567b20902e"
+      }
+    },
+    "FDXF": {
+      "source_run": "/private/tmp/fresh_desk_20261202/runs/desk_FDXF_20261202_162303",
+      "checked_at_utc": "2026-12-02T21:30:15.630903+00:00",
+      "acceptance_inventory_ready": true,
+      "numeric_claim_count": 36,
+      "acceptance_errors": [],
+      "scope": "AI-assisted checks; not an independent human attestation",
+      "clean_numeric_hook": {
+        "exit_code": 0,
+        "stdout_empty": true,
+        "stderr_empty": true
+      },
+      "changed_report_refused_by_line": true,
+      "one_unit_arithmetic_seed": {
+        "claim_id": "OWNER_CASH_FLOW",
+        "worksheet_line": 25,
+        "refused": true,
+        "arithmetic_refusal": true
+      },
+      "offline_replay": {
+        "exit_code": 0,
+        "startup_network_guard_confirmed": true,
+        "identical_report_bytes": true,
+        "folder": "/private/tmp/fresh_desk_20261202/audits/desk_FDXF_20261202_162303/replay/desk_FDXF_offline"
+      },
+      "persona_handoff_matches_saved_evidence": true,
+      "persona_handoff_excludes_market_reader_fields": true,
+      "ownership_audit_complete": true,
+      "market_status": "not available",
+      "market_period": {
+        "start": "2026-10-18",
+        "end": "2026-12-02"
+      },
+      "filings": {
+        "10-k": {
+          "form": "10-K",
+          "accession_number": "0001628280-26-053359",
+          "filing_date": "2026-08-05"
+        },
+        "10-q": {
+          "form": "10-Q",
+          "accession_number": "0001628280-26-068246",
+          "filing_date": "2026-10-29"
+        },
+        "8-k": {
+          "form": "8-K",
+          "accession_number": "0001628280-26-068228",
+          "filing_date": "2026-10-29"
+        },
+        "form10": {
+          "form": "10-12B/A",
+          "accession_number": "0001104659-26-041977"
+        }
+      },
+      "source_folder_all_hashes_unchanged": true,
+      "source_file_sha256": {
+        "role_outputs.json": "c78495f978628aefe125641560d209adaa08245ef009ed4aee80cb3e313fcc30",
+        "form-10.txt": "74ae2cac87b0d69493ffada621ac5db6f1e274c020818ce4daad3caca2b6384f",
+        "one_desk_manifest.json": "f8e5ea7d5d77e90a97a2fb6e9896fd0d0d5a8d1a0f483644d81f79055d252e78",
+        "registry.json": "25a02061d21f6e26e76183e529ee6ef8299f5e9c410fc4182112d1256df2fb65",
+        "worksheet.json": "2fc45f212f4253ed55135d25c20f17fb20abe4fe97183fb2559f18c49520c149",
+        "screen.json": "5e1f3ce41bb9d15764a46139287ccb88a317b69c1a4212b61af85a8ac17a4d4d",
+        "ownership_audit.json": "da1b1182a2e1dc6724fcbf18c074da1d65faaad2f62040c0698c310cf5e7a948",
+        "10-q.txt": "3177ac66520b7253f2240c4cbad288f6c1d74c84b59cd1ef5d1d7dd4e778f042",
+        "HUMAN_INVESTOR_PERSONA.md": "88a2d12fe99dd231720ca8a3f42fe23c7b6f00dfb234c2a5e82e5163a5e08087",
+        "hook_result.json": "8e0295a5713ea564d3ce7031fdfb69b07be3c017d0a46c1414d53ba89ef2537c",
+        "worksheet.md": "4011abe3f9ddbf16587524ed6d93f979994ccd06ac86ebbed0e2602b63b838d8",
+        "market_summary.json": "c46b83bb0d412dc8d57f533b22db8d5d6969f577be94324b2c785ff076dac6a9",
+        "report.md": "f849005d7c462d85afc6b52c84aab6b0992187007497cb781bff4ba0daa7dd30",
+        "persona_output.md": "8f79b68c096668c0d0e5e11ab8ffafdc5f4be98dfb9c2cf6d1f9e459a45e2d8d",
+        "verifier_output.json": "769fa661a511be07acfaf48e9af365c44b56cb2b4a18b583dde0d7c5a6a11fba",
+        "exhibit-99-1.txt": "214a6486afbce7381013e94d45f8b909786650dc032e535898996969700dcbed",
+        "pick.json": "2ebb6c8bce05d7fdcd3fafbe03a2e332181d613dc352e4f1f66d47b1e212bd6e",
+        "frozen_numeric_config.json": "25e4a0442033094fee03b37fd95273da708ad1a4f8a22af6d04abcc432633a97",
+        "verifier_input.json": "9a242f92831f78bfb32072f9803b32cba75b35766a0ad673fe39b3b63eec8a79",
+        "calculations.json": "dcc90c56aa45e2af7c27e40f68aaa74908c0abc65692c384cf6d42f68646bba7",
+        "node_records.json": "6c6e3347865dbc50d8dfd6f87f9a96c13a818cd7cf668e495be3bef15aa1ce26",
+        "model_input.md": "da15066d5b2617420bbde065d34dfb4d89e180bfc9e280802b530f186f49e657",
+        "screen.md": "70b0bc9a20703fb1b9a767dc07a9cb07ea44d432006ca4f81f6c52ab01fc9218",
+        "manifest.json": "2f67ae3fe6f9ce93cc90a226a8e6244a802bd999c778f3104ea2d36b74f5ff52",
+        "filings.json": "7e13780be3face1fe1b698a43f51b477e6bb66de3cedc533a514b740008d5b70",
+        "HUMAN_WORKSHEET_CONFIG.md": "10b687f24914ace9d9395dff07b8be82f7461fe4ec86b564a6882ff523abc933",
+        "node_order.json": "17eb57674e876eeb4244874de2f3e70d25259e5017d148daf10bac246ced575a",
+        "facts.json": "44131d79bfd547982f70402c534d89f2a44186d5d57660f90e7093b143d17afb",
+        "10-k.txt": "ed3cb6a88ec960579107e72e74c7f7a4eb2d450c32a44db3edfdf7df4c7201ec",
+        "manager_review.json": "d8ebc589976a192c28670a0d72cb20f9f631d6a48ffc93c63eeafabdcfccf1f3",
+        "8-k.txt": "f13183e834fdaca23669fdf6ff44a2d7d47803f1d1b5ca9e23386efdd3dfb661",
+        "verified_report.md": "bd13f5174e2d5fb6bc7fadef2edeaf2edfa9fad0b978575d2cc1aba0ab3ecf52",
+        "peers.json": "2e68de7e0739d30c3cc23b9edff470305d7ecf21e2211877159b3e673a8ddec2",
+        "worksheet_calculations.json": "87fde7cf48f72d26062f70cdea2df5d254905020536aa6f6c610b65975add4f8"
+      }
+    }
+  },
+  "current_native_windows_linux_validation_performed": false,
+  "native_windows_linux_pin_retained": "1.15.45",
+  "all_original_approval_and_input_hashes_verified": 13,
+  "publication_performed": false,
+  "independent_human_financial_review_complete": false,
+  "preferred_runs": {
+    "NVDA": "desk_NVDA_20261202_170721",
+    "AMAT": "desk_AMAT_20261202_161457",
+    "FDXF": "desk_FDXF_20261202_162303"
+  },
+  "preferred_model": "gpt-oss:120b",
+  "model_override_process_only": true,
+  "global_model_configuration_changed": false,
+  "earlier_passing_nvda_preserved_at": "earlier_passing_runs/NVDA_initial",
+  "finalized_at_utc": "2026-12-03T01:04:54.031926+00:00",
+  "current_native_windows_linux_validation_status": "waived_by_user_not_performed",
+  "scope_change_record": "week05/evidence/local_completion_20261202/USER_SCOPE_CHANGE.json",
+  "final_offline_tests_record": "validation/final_offline_tests.json",
+  "real_model_screen_ui": {
+    "status": "passed",
+    "source_run": "/private/tmp/fresh_desk_20261202/runs/desk_FDXF_20261202_211811",
+    "screen_source_date": "2026-11-19",
+    "screen_is_current_census": false,
+    "selected_ticker": "FDXF",
+    "fresh_sec_and_model_execution": true,
+    "subprocess_mocked": false,
+    "model_mocked": false,
+    "model": "gpt-oss:120b",
+    "display_normalization": "Streamlit clean_text",
+    "refresh_preserved_report": true,
+    "audit": {
+      "source_run": "/private/tmp/fresh_desk_20261202/runs/desk_FDXF_20261202_211811",
+      "checked_at_utc": "2026-12-03T02:22:21.789541+00:00",
+      "acceptance_inventory_ready": true,
+      "numeric_claim_count": 36,
+      "acceptance_errors": [],
+      "scope": "AI-assisted checks; not an independent human attestation",
+      "clean_numeric_hook": {
+        "exit_code": 0,
+        "stdout_empty": true,
+        "stderr_empty": true
+      },
+      "changed_report_refused_by_line": true,
+      "one_unit_arithmetic_seed": {
+        "claim_id": "OWNER_CASH_FLOW",
+        "worksheet_line": 25,
+        "refused": true,
+        "arithmetic_refusal": true
+      },
+      "offline_replay": {
+        "exit_code": 0,
+        "startup_network_guard_confirmed": true,
+        "identical_report_bytes": true,
+        "folder": "/private/tmp/fresh_desk_20261202/audits/desk_FDXF_20261202_211811/replay/desk_FDXF_offline"
+      },
+      "persona_handoff_matches_saved_evidence": true,
+      "persona_handoff_excludes_market_reader_fields": true,
+      "ownership_audit_complete": true,
+      "market_status": "not available",
+      "market_period": {
+        "start": "2026-10-18",
+        "end": "2026-12-02"
+      },
+      "filings": {
+        "10-k": {
+          "form": "10-K",
+          "accession_number": "0001628280-26-053359",
+          "filing_date": "2026-08-05"
+        },
+        "10-q": {
+          "form": "10-Q",
+          "accession_number": "0001628280-26-068246",
+          "filing_date": "2026-10-29"
+        },
+        "8-k": {
+          "form": "8-K",
+          "accession_number": "0001628280-26-068228",
+          "filing_date": "2026-10-29"
+        },
+        "form10": {
+          "form": "10-12B/A",
+          "accession_number": "0001104659-26-041977"
+        }
+      },
+      "source_folder_all_hashes_unchanged": true,
+      "source_file_sha256": {
+        "role_outputs.json": "d265b035b358f0af0cea0ea9e46d9b7c34309da4a689c005cc9bf9d09b334515",
+        "form-10.txt": "74ae2cac87b0d69493ffada621ac5db6f1e274c020818ce4daad3caca2b6384f",
+        "one_desk_manifest.json": "15c97ab1a6c82366d10f8bccda0e0f3ed7f94009175c1ec8ff6ba3335f235717",
+        "registry.json": "25a02061d21f6e26e76183e529ee6ef8299f5e9c410fc4182112d1256df2fb65",
+        "worksheet.json": "2fc45f212f4253ed55135d25c20f17fb20abe4fe97183fb2559f18c49520c149",
+        "screen.json": "5e1f3ce41bb9d15764a46139287ccb88a317b69c1a4212b61af85a8ac17a4d4d",
+        "ownership_audit.json": "da1b1182a2e1dc6724fcbf18c074da1d65faaad2f62040c0698c310cf5e7a948",
+        "10-q.txt": "3177ac66520b7253f2240c4cbad288f6c1d74c84b59cd1ef5d1d7dd4e778f042",
+        "HUMAN_INVESTOR_PERSONA.md": "88a2d12fe99dd231720ca8a3f42fe23c7b6f00dfb234c2a5e82e5163a5e08087",
+        "hook_result.json": "8e0295a5713ea564d3ce7031fdfb69b07be3c017d0a46c1414d53ba89ef2537c",
+        "worksheet.md": "4011abe3f9ddbf16587524ed6d93f979994ccd06ac86ebbed0e2602b63b838d8",
+        "market_summary.json": "01716b01b8dc3eb3b3fd0d30f73c400986d7f2be2c6bda16e27886532c762078",
+        "report.md": "bf5276a0277b3889c9f4f2647309110dc4b0cfba7afdc0d7fe7804d6e0256d71",
+        "persona_output.md": "8a21397bfe7b2d26c28413d4cd978f31179f757db24de985070a94ae8d03e004",
+        "verifier_output.json": "db8661699d58907298d2d3a607b2060c1fbc98407e57bcc110f51cffc44900a0",
+        "exhibit-99-1.txt": "214a6486afbce7381013e94d45f8b909786650dc032e535898996969700dcbed",
+        "pick.json": "bbf1616af67b3db6bdab4f6c070f68c064b55a6763d424d3d2ad7e84204915e5",
+        "frozen_numeric_config.json": "25e4a0442033094fee03b37fd95273da708ad1a4f8a22af6d04abcc432633a97",
+        "verifier_input.json": "4b289bfc21a02f2736cec5c8ff0c125469c75765ecfc9fd7b1ae059ffafcbd97",
+        "calculations.json": "dcc90c56aa45e2af7c27e40f68aaa74908c0abc65692c384cf6d42f68646bba7",
+        "node_records.json": "7ef10791cc846e28970fd48605eb71b508e1e7e24c216527f18f01c0083c2500",
+        "model_input.md": "da15066d5b2617420bbde065d34dfb4d89e180bfc9e280802b530f186f49e657",
+        "screen.md": "70b0bc9a20703fb1b9a767dc07a9cb07ea44d432006ca4f81f6c52ab01fc9218",
+        "manifest.json": "d2406db084315b3c3570677cab7e5cec7d6f6da018a9bd0757732bb55cce76e2",
+        "filings.json": "7e13780be3face1fe1b698a43f51b477e6bb66de3cedc533a514b740008d5b70",
+        "HUMAN_WORKSHEET_CONFIG.md": "10b687f24914ace9d9395dff07b8be82f7461fe4ec86b564a6882ff523abc933",
+        "node_order.json": "56c77861d9c10b952a9d31e8ea65a1aea51dd836e96d74abe880ccb2dcca8b6e",
+        "facts.json": "44131d79bfd547982f70402c534d89f2a44186d5d57660f90e7093b143d17afb",
+        "10-k.txt": "ed3cb6a88ec960579107e72e74c7f7a4eb2d450c32a44db3edfdf7df4c7201ec",
+        "manager_review.json": "d8ebc589976a192c28670a0d72cb20f9f631d6a48ffc93c63eeafabdcfccf1f3",
+        "8-k.txt": "f13183e834fdaca23669fdf6ff44a2d7d47803f1d1b5ca9e23386efdd3dfb661",
+        "verified_report.md": "b099f9603bc949356d29ab16e502a78e4298ea73d48827fbaa86a59caecf766c",
+        "peers.json": "2e68de7e0739d30c3cc23b9edff470305d7ecf21e2211877159b3e673a8ddec2",
+        "worksheet_calculations.json": "87fde7cf48f72d26062f70cdea2df5d254905020536aa6f6c610b65975add4f8"
+      }
+    }
+  },
+  "final_code_acceptance_audit": "validation/FINAL_CURRENT_CODE_AUDIT.json",
+  "preferred_report_launch_source_note": "Preferred report receipts retain their actual launch-source hashes. Final source adds UI inputs, score/Insight prompt format and test-discovery corrections. Current code re-audits all three preferred packets without changing them.",
+  "local_comparisons": {
+    "NVDA_rows": 13,
+    "AMAT_rows": 13,
+    "changed_rows": 0,
+    "causal_improvement_claimed": false
+  }
+}

@@ -54,6 +54,45 @@ def test_page_screen_mode_runs_the_same_joined_command(tmp_path, monkeypatch):
     assert calls[0][3] == "screen"
 
 
+def test_explicit_saved_screen_inputs_reach_the_joined_command(tmp_path, monkeypatch):
+    calls = fake_backend(tmp_path, monkeypatch)
+    page = app()
+    page.radio[0].set_value("Latest saved screen").run()
+    page.text_input(key="joined_seeker_report").set_value("saved/report.md")
+    page.text_input(key="joined_registry").set_value("saved/registry.json")
+    page.button[0].click().run()
+    assert not page.exception
+    assert calls[0][3:] == ["screen", "--seeker-report", "saved/report.md", "--registry", "saved/registry.json"]
+
+
+def test_screen_paths_do_not_replace_ticker_or_replay_inputs():
+    command = ui.joined_command("Offline replay", saved_run="saved/run", seeker_report="ignored.md", registry="ignored.json")
+    assert command[3:] == ["--replay", "saved/run"]
+    command = ui.joined_command("Ticker", ticker="FDXF", seeker_report="ignored.md", registry="ignored.json")
+    assert command[3:] == ["FDXF"]
+
+
+def test_page_passes_both_explicit_approved_input_files(tmp_path, monkeypatch):
+    calls=fake_backend(tmp_path, monkeypatch)
+    page=app()
+    page.text_input(key='joined_ticker').set_value('OTHER')
+    page.text_input(key='joined_persona_file').set_value('approved/persona.md')
+    page.text_input(key='joined_worksheet_config').set_value('approved/config.md')
+    page.button[0].click().run()
+    assert not page.exception
+    assert calls[0][3:]==['OTHER','--persona-file','approved/persona.md','--worksheet-config','approved/config.md']
+
+
+def test_page_refuses_a_partial_input_pair_without_starting_process(tmp_path, monkeypatch):
+    calls=fake_backend(tmp_path, monkeypatch)
+    page=app()
+    page.text_input(key='joined_ticker').set_value('OTHER')
+    page.text_input(key='joined_persona_file').set_value('approved/persona.md')
+    page.button[0].click().run()
+    assert page.error
+    assert calls==[]
+
+
 def test_page_replay_mode_and_failure_never_show_success_report(tmp_path, monkeypatch):
     calls = fake_backend(tmp_path, monkeypatch, fail=True)
     page = app()

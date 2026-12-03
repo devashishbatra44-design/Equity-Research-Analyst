@@ -1,0 +1,119 @@
+{
+  "ticker": "AMAT",
+  "scope": "AI-assisted saved-output comparison; not an independent human financial attestation",
+  "source_hashes": {
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/AMAT/report.md": "b4b65c08c01dcc9e27ce31bb424ebe8a0eeb136577127e13dfcda90ba3a23cdd",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/AMAT/verified_report.md": "f983a0a1dfc14ed676866308b6c3c25ffeb15d1108ad2cf9dc711fbe58b01792",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/AMAT/role_outputs.json": "531f2e07e484e950e0da6d8e180a2b69f2a5106c9f8b99a4f6bc80607a862643",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/AMAT/verifier_output.json": "0aab2611261cb04c7920fc35db2f3d7480bf88ab317cbbcb31daa1731148e828",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/AMAT/facts.json": "a23eaf137a80eeb4d31a769d19e70997677c15a09329f52ef723a167d5956677",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/AMAT/worksheet_calculations.json": "0fe77b72076a7f7ed8d7a511f27a1bbd64f836cd1977c1c77e7417567b20902e",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/standalone_worksheets/AMAT/worksheet_calculations.json": "0fe77b72076a7f7ed8d7a511f27a1bbd64f836cd1977c1c77e7417567b20902e"
+  },
+  "rows": [
+    {
+      "item": "1. Total revenue, latest fiscal year",
+      "parts_alone": "Annual total revenue was $28.368 billion (facts.json:total_revenue).",
+      "joined_desk": "Annual total revenue was $28.368 billion (facts.json:total_revenue).",
+      "benchmark": "$28.368 billion; Annual period ending 2025-10-26; accession 0001628280-25-056742; us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2025-10-26; accession 0001628280-25-056742",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "2. Revenue growth versus prior year",
+      "parts_alone": "Annual revenue growth was 4.3862% (calculations.json:revenue_growth).",
+      "joined_desk": "Annual revenue growth was 4.3862% (calculations.json:revenue_growth).",
+      "benchmark": "4.3862%; Annual period ending 2025-10-26; accession 0001628280-25-056742; (28368000000 - 27176000000) / 27176000000",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "3. Operating income and operating margin",
+      "parts_alone": "Annual operating income was $8.289 billion (facts.json:operating_income). Annual operating margin was 29.2195% (calculations.json:operating_margin).",
+      "joined_desk": "Annual operating income was $8.289 billion (facts.json:operating_income). Annual operating margin was 29.2195% (calculations.json:operating_margin).",
+      "benchmark": "$8.289 billion; 29.2195%; Annual period ending 2025-10-26; accession 0001628280-25-056742; us-gaap:OperatingIncomeLoss; 8289000000 / 28368000000",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "4. Net income attributable to the company",
+      "parts_alone": "Annual net income attributable to the company was $6.998 billion (facts.json:net_income).",
+      "joined_desk": "Annual net income attributable to the company was $6.998 billion (facts.json:net_income).",
+      "benchmark": "$6.998 billion; Annual period ending 2025-10-26; accession 0001628280-25-056742; us-gaap:NetIncomeLoss; period 2025-10-26",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "5. Diluted earnings per share, GAAP",
+      "parts_alone": "Annual GAAP diluted EPS was $8.66 (facts.json:diluted_eps).",
+      "joined_desk": "Annual GAAP diluted EPS was $8.66 (facts.json:diluted_eps).",
+      "benchmark": "$8.66; Annual period ending 2025-10-26; accession 0001628280-25-056742; us-gaap:EarningsPerShareDiluted; period 2025-10-26; 10-k.txt:2442: Diluted | $ | 8.66 | $ | 8.61 | $ | 8.11",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "6. Return on average equity",
+      "parts_alone": "Return on average equity was 35.5084% (calculations.json:return_on_average_equity).",
+      "joined_desk": "Return on average equity was 35.5084% (calculations.json:return_on_average_equity).",
+      "benchmark": "35.5084%; Annual period ending 2025-10-26; accession 0001628280-25-056742; 6998000000 / ((20415000000 + 19001000000) / 2)",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "7. Debt to equity, including current debt",
+      "parts_alone": "Debt to equity was 0.3211x (calculations.json:debt_to_equity).",
+      "joined_desk": "Debt to equity was 0.3211x (calculations.json:debt_to_equity).",
+      "benchmark": "0.3211; Annual period ending 2025-10-26; accession 0001628280-25-056742; (6455000000 + 100000000) / 20415000000",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "8. Free cash flow",
+      "parts_alone": "Free cash flow was $5.698 billion (calculations.json:free_cash_flow).",
+      "joined_desk": "Free cash flow was $5.698 billion (calculations.json:free_cash_flow).",
+      "benchmark": "$5.698 billion; Annual period ending 2025-10-26; accession 0001628280-25-056742; 7958000000 - 2260000000",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "9. Latest-quarter revenue",
+      "parts_alone": "Quarter total revenue was $10.409 billion (exhibit-99-1.txt:148).",
+      "joined_desk": "Quarter total revenue was $10.409 billion (exhibit-99-1.txt:148).",
+      "benchmark": "$10.409 billion; Latest quarter in the saved earnings release; see the cited release columns; accession 0001628280-26-073360; Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "10. Quarter revenue growth versus the same quarter last year",
+      "parts_alone": "Quarter revenue growth was 53.0735% (calculations.json:quarter_revenue_growth).",
+      "joined_desk": "Quarter revenue growth was 53.0735% (calculations.json:quarter_revenue_growth).",
+      "benchmark": "53.0735%; Latest quarter in the saved earnings release; see the cited release columns; accession 0001628280-26-073360; (1.0409e+10 - 6.8e+09) / 6.8e+09",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "11. Quarter diluted EPS, GAAP",
+      "parts_alone": "Quarter GAAP diluted EPS was $3.40 (exhibit-99-1.txt:166).",
+      "joined_desk": "Quarter GAAP diluted EPS was $3.40 (exhibit-99-1.txt:166).",
+      "benchmark": "$3.40; Latest quarter in the saved earnings release; see the cited release columns; accession 0001628280-26-073360; exhibit-99-1.txt:166: Diluted | $ | 3.40 | $ | 2.38 | $ | 12.62 | $ | 8.66",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "12. The view",
+      "parts_alone": "Worksheet price view: fails at least one frozen valuation or client-liquidity rule; conviction: low",
+      "joined_desk": "Worksheet price view: fails at least one frozen valuation or client-liquidity rule; conviction: low",
+      "benchmark": "Code judgment under the frozen valuation and liquidity rules; worksheet_calculations.json and HUMAN_WORKSHEET_CONFIG.md. This is separate from the team Buy/Hold/Sell recommendation.",
+      "changed": false
+    },
+    {
+      "item": "13. The deciding number",
+      "parts_alone": "Low-case value: 176.25 USD/share; low value minus close: fails USD/share",
+      "joined_desk": "Low-case value: 176.25 USD/share; low value minus close: fails USD/share",
+      "benchmark": "LOW_VALUE claim: {\"id\": \"LOW_VALUE\", \"token\": \"176.25\", \"kind\": \"arithmetic\", \"value\": \"176.25\", \"unit\": \"USD/share\", \"period\": \"2025-10-26\", \"source\": \"owner cash flow multiplied by frozen low multiple divided by diluted shares\", \"operation\": \"multiply_divide\", \"inputs\": [\"5173\", \"27.53\", \"808.000000\"], \"round_places\": 2, \"worksheet_line\": 6}; official close source and date: market_summary.json, LSEG, 2026-12-01.",
+      "changed": false
+    }
+  ],
+  "changed_rows": 0,
+  "measurement_limit": "The team portion was saved inside the actual joined execution. The separate worksheet was built in a different actual call. This is a saved-output comparison, not a randomized or causal experiment."
+}

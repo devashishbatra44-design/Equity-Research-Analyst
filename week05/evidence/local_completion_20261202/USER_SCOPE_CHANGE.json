@@ -1,0 +1,12 @@
+{
+  "recorded_at_utc": "2026-12-03T01:55:22.205299+00:00",
+  "decision": "Skip new Windows/Linux validation of the current patch",
+  "authority": "Devashish explicitly requested: so skip that and now let complete all the remaining steps and get done with this 100%",
+  "current_native_validation_status": "waived_by_user_not_performed",
+  "local_runtime": "CrewAI 1.9.3 / Python 3.12.10 / Darwin x86_64",
+  "cross_platform_success_inferred": false,
+  "other_platform_dependency_pin_retained": "1.15.45",
+  "existing_ci_workflow_removed": false,
+  "human_financial_audits_ready_check_and_member_authorship_waived": false,
+  "publication_authorized_by_this_record": false
+}

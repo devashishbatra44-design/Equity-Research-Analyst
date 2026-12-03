@@ -446,7 +446,10 @@ def _fact(facts: dict[str, Any], name: str) -> dict[str, Any]:
 
 
 def _calculation(calculations: dict[str, Any], name: str) -> dict[str, Any]:
-    return calculations.get("calculations", {}).get(name, {})
+    saved = calculations.get("calculations", {})
+    if name not in saved and name.endswith("_") and name.rstrip("_") in saved:
+        name = name.rstrip("_")
+    return saved.get(name, {})
 
 
 def _find_filing_line(path: Path, label_pattern: str, value: float) -> tuple[int | None, str]:
@@ -675,7 +678,7 @@ def verify_core_claims(run_folder: Path, report: str) -> list[VerificationMark]:
         (
             _mark_values(
                 "7. Debt to equity, including current debt",
-                _ratios(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\bdebt\s+to\s+equity\s+(?:was|of)\s+([\d,.]+)"),
+                _ratios(core_analysis, r"(?mi)^(?!\s*Insight:)(?![^\n]*\brelationship\s+between\b)[^\n]*?\bdebt\s+to\s+equity\s+(?:was|of)\s+([-+]?[\d,.]+)"),
                 [float(debt_to_equity.get("result"))],
                 f"{float(debt_to_equity.get('result')):.4f}",
                 str(debt_to_equity.get("arithmetic")),
@@ -823,7 +826,7 @@ def verify_insight_claims(run_folder: Path, report: str) -> list[VerificationMar
         calculation_numbers: list[float] = []
         calculation_evidence: list[str] = []
         for calculation_name in calculation_citations:
-            calculation = calculations.get("calculations", {}).get(calculation_name, {})
+            calculation = _calculation(calculations, calculation_name)
             if calculation.get("validation_status") != "available":
                 missing_citation = True
                 continue
@@ -1137,7 +1140,7 @@ def _source_numbers_for_line(run_folder: Path, line: str) -> tuple[list[float], 
         evidence.append(f"{filename.lower()}:{start}-{end}: " + " | ".join(excerpt))
     calculations = load_json(run_folder / "calculations.json") if (run_folder / "calculations.json").exists() else {}
     for calculation_name in CALCULATION_CITATION_RE.findall(line):
-        calculation = calculations.get("calculations", {}).get(calculation_name, {})
+        calculation = _calculation(calculations, calculation_name)
         if calculation.get("validation_status") != "available" or calculation.get("result") is None:
             invalid = True
             evidence.append(f"Calculation {calculation_name} is unavailable.")

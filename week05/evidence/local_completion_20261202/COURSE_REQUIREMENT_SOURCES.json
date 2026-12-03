@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "url": "https://cinderzhang.github.io/FIN67110-Fall2026/project.html",
+      "retrieved_on_local_date": "2026-12-02",
+      "sha256": "d93e445ca56a877602e6c92d9c07453869920dc39f1a0b385ea5883b5d9ddbc6"
+    },
+    {
+      "url": "https://cinderzhang.github.io/FIN67110-Fall2026/grading.html",
+      "retrieved_on_local_date": "2026-12-02",
+      "sha256": "bad288711ab5bbe28e2e8332deb42a2828673eb809dac231a9f8c6291b3a887e"
+    },
+    {
+      "url": "https://cinderzhang.github.io/FIN67110-Fall2026/reference/audit-checklist.html",
+      "retrieved_on_local_date": "2026-12-02",
+      "sha256": "284e39755ffdb66ddbd2f18a8ac5daefa356ab34fad2d76efb7e3389525c8663"
+    }
+  ]
+}

@@ -56,6 +56,7 @@ def test_incomplete_report_is_refused(tmp_path):
 
 
 def test_screen_cli_routes_selected_ticker_and_saves_pick(tmp_path, monkeypatch):
+    from equity_research_crewai.full_worksheet import HUMAN_CONFIG, HUMAN_PERSONA
     report, reg = saved_screen(tmp_path)
     source = prepared_run(tmp_path)
     calls = []
@@ -67,7 +68,7 @@ def test_screen_cli_routes_selected_ticker_and_saves_pick(tmp_path, monkeypatch)
     monkeypatch.setattr(one_desk, "REPOSITORY_ROOT", tmp_path)
     monkeypatch.setattr(one_desk, "_fresh_agent_run", fresh)
     monkeypatch.setattr(one_desk, "build_full_worksheet", lambda run, *args: run / "worksheet.md")
-    monkeypatch.setattr(sys, "argv", ["one_desk", "screen", "--seeker-report", str(report), "--output-root", str(tmp_path / "runs"), "--stamp", "screen_test", "--peers", "AAA,BBB"])
+    monkeypatch.setattr(sys, "argv", ["one_desk", "screen", "--seeker-report", str(report), "--output-root", str(tmp_path / "runs"), "--stamp", "screen_test", "--peers", "AAA,BBB", "--persona-file", str(HUMAN_PERSONA), "--worksheet-config", str(HUMAN_CONFIG)])
     one_desk.main()
     assert calls == [("TEST", ["AAA", "BBB"])]
     run = tmp_path / "runs/desk_TEST_screen_test"

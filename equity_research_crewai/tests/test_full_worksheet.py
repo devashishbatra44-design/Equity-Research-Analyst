@@ -128,3 +128,26 @@ def test_persona_numeric_response_stops_before_saving_an_output(tmp_path, monkey
         worksheet_persona_call.run_persona(tmp_path)
     assert (tmp_path / "model_input.md").exists()
     assert not (tmp_path / "persona_output.md").exists()
+    refused = json.loads((tmp_path / "persona_refusal.json").read_text())
+    assert refused["status"] == "refused"
+    assert "$123" in refused["unaccepted_output"]
+
+
+@pytest.mark.parametrize("known", [True, False])
+def test_persona_accepts_only_supplied_accession_identifiers(tmp_path, monkeypatch, known):
+    supplied = "0000000001-26-000001"
+    cited = supplied if known else "0000000001-26-000002"
+    monkeypatch.setattr(worksheet_persona_call, "build_handoff", lambda run: {"facts": {"F1": supplied}, "code_results": {}})
+    response = (
+        "# Why the security may be cheap\nSee accession " + cited.replace("-", "‑") + " in the saved 10‑Q.\n"
+        "# Why the security may not be cheap\nThe source remains uncertain.\n"
+        "# What would change my view\nA new filing could resolve that uncertainty."
+    )
+    monkeypatch.setattr(worksheet_persona_call, "run_role", lambda *a, **k: response)
+    if known:
+        worksheet_persona_call.run_persona(tmp_path)
+        assert (tmp_path / "persona_output.md").read_text().strip() == response
+    else:
+        with pytest.raises(RuntimeError, match="repeated or calculated a number"):
+            worksheet_persona_call.run_persona(tmp_path)
+        assert not (tmp_path / "persona_output.md").exists()

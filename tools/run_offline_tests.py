@@ -18,7 +18,7 @@ def main() -> int:
     if check.returncode == 0 or "Offline test process attempted a network call" not in check.stderr:
         print("Offline startup guard self-test failed", file=sys.stderr)
         return 2
-    args = sys.argv[1:] or ["-q", "-p", "no:cacheprovider"]
+    args = sys.argv[1:] or ["-q", "-p", "no:cacheprovider", "tests", "week01", "week02", "equity_research_crewai/tests"]
     return subprocess.run([sys.executable, "-m", "pytest", *args], cwd=root, env=env).returncode
 
 

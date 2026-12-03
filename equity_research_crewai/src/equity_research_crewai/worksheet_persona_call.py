@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+from decimal import Decimal
 from pathlib import Path
 
 from .main import run_role
@@ -12,7 +13,8 @@ from .main import run_role
 
 INSTRUCTION = """You are a bounded investor-persona analyst.
 Use only the human persona, cited facts, and code-built results supplied in the JSON hand-off.
-Do not calculate a number. Do not repeat a number. Refer to evidence only by its fact or calculation ID.
+Do not calculate a number. Do not repeat a financial amount, rate, score or threshold. Refer to evidence by its fact or calculation ID.
+An exact supplied SEC accession or filing-form name may appear as a citation; it is a source identifier, not a financial quantity.
 Do not decide liquidity, conviction, a recommendation, or a final release view.
 Return exactly three headings: Why the security may be cheap; Why the security may not be cheap; What would change my view.
 Under each heading, write one short paragraph. Preserve the human next-filing condition without adding a threshold.
@@ -49,13 +51,15 @@ def build_handoff(run: Path) -> dict[str, object]:
             f"Audit complete: {bool(ownership.get('complete'))}."
         ),
     }
+    owner = Decimal(str(calculations["owner_cash_flow_usd_millions"]))
+    sign = "positive" if owner > 0 else "negative" if owner < 0 else "zero"
     code_results = {
-        "C1": f"Course-formula owner cash flow is {calculations['owner_cash_flow_usd_millions']} USD millions.",
-        "C2": f"The frozen low value is {calculations['low_value_usd_per_share']} USD per share.",
-        "C3": f"The frozen mid value is {calculations['mid_value_usd_per_share']} USD per share.",
+        "C1": f"Historical course-formula owner cash flow is {sign}. The exact amount, units and source inputs remain in worksheet_calculations.json:owner_cash_flow_usd_millions. Refer only to this evidence ID.",
+        "C2": "The frozen low value is " + ("not computed" if calculations["low_value_usd_per_share"] == "not computed" else "computed") + ". Its exact saved result remains in worksheet_calculations.json:low_value_usd_per_share. Refer only to this evidence ID.",
+        "C3": "The frozen mid value is " + ("not computed" if calculations["mid_value_usd_per_share"] == "not computed" else "computed") + ". Its exact saved result remains in worksheet_calculations.json:mid_value_usd_per_share. Refer only to this evidence ID.",
     }
     if calculations.get("spinoff_facts"):
-        fields = ("label", "status", "value_text", "unit", "period", "source_file", "source_line", "source_url", "accession_number", "filing_form", "reason")
+        fields = ("label", "status", "unit", "source_file", "source_url", "accession_number", "filing_form", "reason")
         facts["F5"] = {
             "spinoff_filing_evidence": [{key: fact[key] for key in fields if key in fact} for fact in calculations["spinoff_facts"]],
             "normalization_limit": "Historical transition expenses do not establish a recurring annual standalone cost. Do not annualize or estimate it.",
@@ -94,8 +98,16 @@ def run_persona(run: Path) -> Path:
         model="",
         temperature=0.1,
     )
+
+    def refuse(reason: str) -> None:
+        (run / "persona_refusal.json").write_text(
+            json.dumps({"status": "refused", "reason": reason, "unaccepted_output": output}, indent=2) + "\n",
+            encoding="utf-8",
+        )
+        raise RuntimeError(reason)
+
     if not output.strip():
-        raise RuntimeError("The Investor Persona returned no output.")
+        refuse("The Investor Persona returned no output.")
     headings = re.findall(r"(?m)^#{1,6}\s+(.+?)\s*$", output)
     expected = [
         "Why the security may be cheap",
@@ -103,10 +115,15 @@ def run_persona(run: Path) -> Path:
         "What would change my view",
     ]
     if headings != expected:
-        raise RuntimeError("The Investor Persona must return the three required headings in order.")
-    bounded = re.sub(r"\b[FC]\d+\b|\bForm\s+4(?:/A)?\b|\b(?:10-[KQ]|8-K)\b", "", output, flags=re.I)
+        refuse("The Investor Persona must return the three required headings in order.")
+    separators = str.maketrans({character: "-" for character in "‐‑‒–—―"})
+    bounded = output.translate(separators)
+    supplied_accessions = set(re.findall(r"\b\d{10}-\d{2}-\d{6}\b", json.dumps(handoff.get("facts", {})).translate(separators)))
+    for accession in supplied_accessions:
+        bounded = bounded.replace(accession, "")
+    bounded = re.sub(r"\b[FC]\d+\b|\bForm\s+4(?:/A)?\b|\b(?:10-[KQ]|8-K)\b", "", bounded, flags=re.I)
     if re.search(r"(?<!\w)[+-]?\d", bounded):
-        raise RuntimeError("The Investor Persona repeated or calculated a number; use supplied evidence IDs only.")
+        refuse("The Investor Persona repeated or calculated a number; use supplied evidence IDs only.")
     path = run / "persona_output.md"
     path.write_text(output.strip() + "\n", encoding="utf-8")
     return path

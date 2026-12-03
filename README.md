@@ -35,7 +35,7 @@ python tools/run_offline_tests.py
 python -m pip check
 ```
 
-Both dependency files require CrewAI 1.15.45. Report the installed version with every validation result. Windows and Linux each passed 286 tests on 1.15.45 at `9eebe61`, with clean dependencies and passing numeric hooks. [CI evidence](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46603342984). The Intel Mac's existing environment remains at 1.9.3. Fresh company evidence and independent acceptance remain required. See the [Week 5 acceptance checklist](week05/ACCEPTANCE_CHECKLIST.md).
+Devashish approved separate runtime versions on December 2, 2026. Both dependency files select CrewAI 1.9.3 on Intel macOS and 1.15.45 on other platforms, including Windows/Linux and Apple Silicon. The existing Intel Mac environment remains at 1.9.3. Windows/Linux CI retains its explicit 1.15.45 assertion. Record the installed version with every validation result. A 1.9.3 result does not establish a 1.15.45 result. Windows and Linux each passed 286 tests on 1.15.45 at `9eebe61`, with clean dependencies and passing numeric hooks. [CI evidence](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46603342984). Fresh company evidence and independent acceptance remain required. See the [Week 5 acceptance checklist](week05/ACCEPTANCE_CHECKLIST.md).
 
 Run the Week 1 environment check with:
 
@@ -57,7 +57,9 @@ python -m equity_research_crewai.one_desk TICKER
 
 Replace `TICKER` with the U.S. company you choose. The command runs the fixed team, full worksheet and output checks, then prints the new run folder and final report path. A refusal retains the folder and names the failed part; it is not a completed report. For a new issuer, supply suitable human-approved files with `--persona-file PATH --worksheet-config PATH`. The default worksheet prose refers to FDXF and is not issuer-specific approval for another company. See the [current acceptance limits](week05/ACCEPTANCE_CHECKLIST.md). The LSEG requirements below also apply.
 
-The [NVDA/AMAT input review drafts](week05/human_input_drafts/README.md) record the remaining human decisions. They are unapproved and intentionally cannot be frozen by the command.
+The [NVDA/AMAT approved inputs](week05/approved_inputs/README.md) contain the separately frozen issuer configurations and amended personas. Their values and rules are approved. Use their explicit `--persona-file` and `--worksheet-config` paths for each new issuer run. The historical review drafts remain retained. Both daily LSEG exports are validated through December 1; recheck freshness at execution. Local fresh runs can use the approved 1.9.3 environment. Record their actual runtime and outcomes separately from Windows/Linux 1.15.45 evidence. The input freeze and offline preflights do not establish completed company runs.
+
+The December 2 local NVDA, AMAT and FDXF joined workflows are now complete on CrewAI 1.9.3. The [local review packet](outputs/FIN67110_Fresh_Desk_2026-12-02/REVIEW_INDEX.json) links the preferred reports, source patch, inventories and validation records. NVDA and AMAT use Devashish's approved December 1 pricing cutoff. FDXF retains unavailable results where required prices or recurring annual costs are unknown. The final source passed 332 offline tests in 83.99 seconds. All three saved replays produced identical report bytes; planted report and arithmetic errors were refused. Independent human financial review remains pending. Devashish waived new current-source Windows/Linux 1.15.45 validation; those results are untested. Nothing was published or merged.
 
 Run the seven SEC data steps without model calls:
 
@@ -148,3 +150,7 @@ This is a learning exercise, not financial advice.
 AI assistance: OpenAI Codex, CrewAI, Purdue GenAI Studio, and Claude (Anthropic) for the independent reviews cited in the repository. I verified the sources myself; the judgments are mine.
 
 Any remaining errors are my own.
+
+The local [product manual](manual.md) and [human audit review copy](audits.md) now include the replacement comparisons and complete number-review schedules. Member-written roles, the independent README-only ready check and signed human financial-audit marks remain open. See [scope and completion records](week05/evidence/local_completion_20261202/).
+
+Fresh CLI and UI runs select the separate frozen NVDA, AMAT or FDXF inputs automatically. For another issuer, supply both suitable human-approved persona and worksheet files. The command refuses missing or partial inputs before fetching filings or calling a model. The UI provides both input fields. These controls prevent silent reuse of FDXF assumptions for another company.

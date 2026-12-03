@@ -1,0 +1,45 @@
+{
+  "status": "approved issuer inputs frozen; no fresh run or market-data acceptance claimed",
+  "approver": "Devashish Batra",
+  "human_reply": "Approve values and rules",
+  "recorded_at_utc": "2026-12-02T03:16:04+00:00",
+  "human_frozen_date_eastern": "2026-12-01",
+  "assistance": "OpenAI Codex proposed the rule/rationale and materialized explicitly approved settings. This is not a claim of unaided human authorship.",
+  "original_files_sha256": {
+    "week04/HUMAN_INVESTOR_PERSONA.md": "88a2d12fe99dd231720ca8a3f42fe23c7b6f00dfb234c2a5e82e5163a5e08087",
+    "week04/HUMAN_WORKSHEET_CONFIG.md": "10b687f24914ace9d9395dff07b8be82f7461fe4ec86b564a6882ff523abc933"
+  },
+  "scope_amendment_sha256": "4e102db020364a984389b0b36e0f866cada09cc841e711cf3a7c2848c86a0bb8",
+  "source_annual_inputs_sha256": "6c23f37346f4c902ab35c09318d37447dbccc6b2ffe8fd49e93fb4659dfa0961",
+  "approval_records": {
+    "week05/human_input_drafts/CLIENT_PROFILE_APPROVAL.md": "f9f58c330c053c886ecbbc4962345b4b0b626c2905548fff34a06ca49d9771f7",
+    "week05/human_input_drafts/PERSONA_SCOPE_REVIEW.md": "4e102db020364a984389b0b36e0f866cada09cc841e711cf3a7c2848c86a0bb8",
+    "week05/human_input_drafts/ANNUAL_PERIOD_REVIEW.md": "9db5305edfd72acaafd29d96095619095309ab7e43068bf757396b6a7a7111ea",
+    "week05/human_input_drafts/PEER_AND_BASIS_APPROVAL.md": "bf7faa1de5e95c939febd732325ac23d8a9d1d42089359dbadb6969974e96393",
+    "week05/human_input_drafts/VALUES_AND_RULES_APPROVAL.md": "1d299f38915005f50808264f68df6d6ebb90952dabbe9cb528410958f08655a0"
+  },
+  "issuers": {
+    "NVDA": {
+      "ticker": "NVDA",
+      "status": "approved input freeze; no fresh-run acceptance claim",
+      "files_sha256": {
+        "HUMAN_WORKSHEET_CONFIG.md": "77d9a076c5af786a1f1e141b3d65e1a44d3b976c3eba1710039efecf62dd4c07",
+        "HUMAN_INVESTOR_PERSONA.md": "cb346cd90fc543fef9a7f246e0c494ab11ef45192a3a61096be9c3694c68cd14",
+        "frozen_numeric_config.json": "0b74bbae1a230c1b2fd0357a129af5b59e16415263de584108931e7dfbaffa57"
+      },
+      "approval_record": "week05/human_input_drafts/VALUES_AND_RULES_APPROVAL.md",
+      "original_persona_sha256": "88a2d12fe99dd231720ca8a3f42fe23c7b6f00dfb234c2a5e82e5163a5e08087"
+    },
+    "AMAT": {
+      "ticker": "AMAT",
+      "status": "approved input freeze; no fresh-run acceptance claim",
+      "files_sha256": {
+        "HUMAN_WORKSHEET_CONFIG.md": "a83a99357d13d364158d68f4ac19e85f91a6e71427017a5b47f5230056082190",
+        "HUMAN_INVESTOR_PERSONA.md": "8f680d9edd0980b69ace4cea2c353383055990c2a98a737a83b1728e8c835b9c",
+        "frozen_numeric_config.json": "af2e9e7b526d82cf0f88deae0e395270111175798671f03aff5f4eaca4e3a5ad"
+      },
+      "approval_record": "week05/human_input_drafts/VALUES_AND_RULES_APPROVAL.md",
+      "original_persona_sha256": "88a2d12fe99dd231720ca8a3f42fe23c7b6f00dfb234c2a5e82e5163a5e08087"
+    }
+  }
+}

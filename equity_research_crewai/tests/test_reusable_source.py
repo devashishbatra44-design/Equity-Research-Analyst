@@ -40,9 +40,9 @@ def test_persona_handoff_uses_saved_run_and_excludes_market_figures(tmp_path: Pa
     (tmp_path / "worksheet_calculations.json").write_text(
         json.dumps(
             {
-                "owner_cash_flow_usd_millions": "1",
-                "low_value_usd_per_share": "2",
-                "mid_value_usd_per_share": "3",
+                "owner_cash_flow_usd_millions": "12345.67",
+                "low_value_usd_per_share": "543.21",
+                "mid_value_usd_per_share": "654.32",
             }
         ),
         encoding="utf-8",
@@ -60,3 +60,6 @@ def test_persona_handoff_uses_saved_run_and_excludes_market_figures(tmp_path: Pa
     assert "31.75" not in saved_input
     assert "900000" not in saved_input
     assert "volume" not in saved_input.casefold()
+    assert all(value not in saved_input for value in ("12345.67", "543.21", "654.32"))
+    assert "positive" in handoff["code_results"]["C1"]
+    assert "computed" in handoff["code_results"]["C2"]

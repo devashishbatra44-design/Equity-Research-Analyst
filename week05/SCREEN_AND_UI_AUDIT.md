@@ -2,7 +2,7 @@
 
 Checked: November 30, 2026.
 
-Status: screen routing and page wiring implemented and tested. Fresh real-company acceptance remains pending.
+Status: local real-model screen/UI acceptance is complete for the explicit saved FDXF screen. The original synthetic check below keeps its November 30 scope.
 
 ## Saved-screen route
 
@@ -37,3 +37,11 @@ This is a learning exercise, not financial advice.
 AI assistance: OpenAI Codex. I verified the sources myself; the judgments are mine.
 
 Any remaining errors are my own.
+
+## December 2 actual screen and UI execution
+
+The real Streamlit AppTest starts the actual screen CLI subprocess, with no model or subprocess mock. It selects FDXF from `week04/runs/seeker_20261119/report.md`, using the matching row in the full saved registry. The source screen retains its November 19 date and ranking. This check does not claim a current screen census. The run fetches its own SEC evidence and uses the real configured service with a process-only `gpt-oss:120b` override. The frozen FDXF inputs remain unchanged.
+
+The final report passes the current file inventory, Manager/verifier, ownership, quiet numeric hook, identical guarded replay and both planted-copy refusals. The page displays the report after Streamlit's standard dedent and outer-whitespace trim and preserves it on refresh. A separate actual UI replay also passes. Saved report bytes are unchanged. Earlier refused attempts remain in the execution history. The [UI validation record](../outputs/FIN67110_Fresh_Desk_2026-12-02/validation/UI_SCREEN/validation.json) and execution receipt retain the source paths and hashes.
+
+Final local offline suite: 332 passed in 83.99 seconds. Native Windows/Linux validation is waived by Devashish and remains untested for this patch. This AppTest is not an eligible person's independent README-only ready check or an in-room presentation.

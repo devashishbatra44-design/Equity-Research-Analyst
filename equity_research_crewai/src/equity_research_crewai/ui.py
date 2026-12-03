@@ -18,7 +18,7 @@ REPOSITORY_ROOT = PACKAGE_ROOT.parents[2]
 WEEK4_FACTOR_BASELINE = REPOSITORY_ROOT / "week04/OWNED_FACTOR_CHECK_BASELINE.md"
 
 
-def joined_command(mode: str, ticker: str = "", peers: str = "", saved_run: str = "", fallback: str = "") -> list[str]:
+def joined_command(mode: str, ticker: str = "", peers: str = "", saved_run: str = "", fallback: str = "", seeker_report: str = "", registry: str = "", persona_file: str = "", worksheet_config: str = "") -> list[str]:
     command = [sys.executable, "-m", "equity_research_crewai.one_desk"]
     if mode == "Offline replay":
         if not saved_run.strip():
@@ -26,6 +26,10 @@ def joined_command(mode: str, ticker: str = "", peers: str = "", saved_run: str 
         command.extend(["--replay", saved_run.strip()])
     elif mode == "Latest saved screen":
         command.append("screen")
+        if seeker_report.strip():
+            command.extend(["--seeker-report", seeker_report.strip()])
+        if registry.strip():
+            command.extend(["--registry", registry.strip()])
         if fallback.strip():
             command.extend(["--fallback-ticker", fallback.strip().upper()])
     elif mode == "Ticker":
@@ -36,6 +40,11 @@ def joined_command(mode: str, ticker: str = "", peers: str = "", saved_run: str 
         raise ValueError("Choose a joined-desk mode.")
     if peers.strip() and mode != "Offline replay":
         command.extend(["--peers", peers.strip().upper()])
+    if mode != "Offline replay":
+        if bool(persona_file.strip()) != bool(worksheet_config.strip()):
+            raise ValueError("Supply both approved input files or leave both blank.")
+        if persona_file.strip():
+            command.extend(["--persona-file", persona_file.strip(), "--worksheet-config", worksheet_config.strip()])
     return command
 
 
@@ -85,20 +94,28 @@ def run_joined_command(command: list[str], status, output_box) -> Path:
 def render_joined_desk() -> None:
     st.subheader("Joined desk")
     mode = st.radio("Run mode", ("Ticker", "Latest saved screen", "Offline replay"))
-    ticker = peers = saved_run = fallback = ""
+    ticker = peers = saved_run = fallback = seeker_report = registry = persona_file = worksheet_config = ""
     if mode == "Ticker":
         ticker = st.text_input("Company ticker", key="joined_ticker")
     elif mode == "Offline replay":
         saved_run = st.text_input("Saved run folder", key="joined_saved_run")
     else:
         fallback = st.text_input("Empty-screen fallback ticker (optional)", key="joined_fallback")
+        with st.expander("Choose saved screen inputs (optional)"):
+            seeker_report = st.text_input("Saved seeker report", key="joined_seeker_report")
+            registry = st.text_input("Matching registry", key="joined_registry")
+            st.caption("Leave both blank to use the latest saved screen. An older screen keeps its original date and ranking.")
     if mode != "Offline replay":
         peers = st.text_input("Joined-desk peers (comma-separated)", key="joined_peers")
         st.caption("Market data comes from the configured LSEG reader. Unavailable price-dependent values remain not computed.")
+        with st.expander("Approved persona and worksheet inputs (optional)"):
+            persona_file = st.text_input("Approved persona file", key="joined_persona_file")
+            worksheet_config = st.text_input("Approved worksheet configuration", key="joined_worksheet_config")
+            st.caption("NVDA, AMAT and FDXF use their own frozen files by default. Supply both suitable human-approved files for another issuer.")
     if st.button("Run joined desk", type="primary"):
         st.session_state.pop("joined_final_report", None)
         try:
-            command = joined_command(mode, ticker, peers, saved_run, fallback)
+            command = joined_command(mode, ticker, peers, saved_run, fallback, seeker_report, registry, persona_file, worksheet_config)
         except ValueError as exc:
             st.error(str(exc))
         else:

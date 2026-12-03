@@ -1,0 +1,119 @@
+{
+  "ticker": "NVDA",
+  "scope": "AI-assisted saved-output comparison; not an independent human financial attestation",
+  "source_hashes": {
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/NVDA/report.md": "ae92ec4f251abaf3a4d50935fcd03c2d1e3499000ee743724c6d64295558cc7f",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/NVDA/verified_report.md": "13f58c675f0cb9eb1e73a9096ffb680b26981674cc19e95fa6ab365b177e0081",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/NVDA/role_outputs.json": "78b181491c1dc5bb4069657e80c606372379a9a6f9ea0e648216014be2e37f2b",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/NVDA/verifier_output.json": "223248d9f12f55734b594ea13d286b8e1e4d009d036a6037c2c90fd809416ba7",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/NVDA/facts.json": "f172fcf2c426599da19334a666a4b7cfb3439127c48758fb29d892566d07efb7",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/NVDA/worksheet_calculations.json": "bf50b6900e0d70faf1247160242ae513b566061374a4f7da6b9df8b8f7a3ac2c",
+    "outputs/FIN67110_Fresh_Desk_2026-12-02/standalone_worksheets/NVDA/worksheet_calculations.json": "bf50b6900e0d70faf1247160242ae513b566061374a4f7da6b9df8b8f7a3ac2c"
+  },
+  "rows": [
+    {
+      "item": "1. Total revenue, latest fiscal year",
+      "parts_alone": "Annual total revenue was $215.938 billion (facts.json:total_revenue).",
+      "joined_desk": "Annual total revenue was $215.938 billion (facts.json:total_revenue).",
+      "benchmark": "$215.938 billion; Annual period ending 2026-01-25; accession 0001045810-26-000021; us-gaap:Revenues; period 2026-01-25; accession 0001045810-26-000021",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "2. Revenue growth versus prior year",
+      "parts_alone": "Annual revenue growth was 65.4735% (calculations.json:revenue_growth).",
+      "joined_desk": "Annual revenue growth was 65.4735% (calculations.json:revenue_growth).",
+      "benchmark": "65.4735%; Annual period ending 2026-01-25; accession 0001045810-26-000021; (215938000000 - 130497000000) / 130497000000",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "3. Operating income and operating margin",
+      "parts_alone": "Annual operating income was $130.387 billion (facts.json:operating_income). Annual operating margin was 60.3817% (calculations.json:operating_margin).",
+      "joined_desk": "Annual operating income was $130.387 billion (facts.json:operating_income). Annual operating margin was 60.3817% (calculations.json:operating_margin).",
+      "benchmark": "$130.387 billion; 60.3817%; Annual period ending 2026-01-25; accession 0001045810-26-000021; us-gaap:OperatingIncomeLoss; 130387000000 / 215938000000",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "4. Net income attributable to the company",
+      "parts_alone": "Annual net income attributable to the company was $120.067 billion (facts.json:net_income).",
+      "joined_desk": "Annual net income attributable to the company was $120.067 billion (facts.json:net_income).",
+      "benchmark": "$120.067 billion; Annual period ending 2026-01-25; accession 0001045810-26-000021; us-gaap:NetIncomeLoss; period 2026-01-25",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "5. Diluted earnings per share, GAAP",
+      "parts_alone": "Annual GAAP diluted EPS was $4.90 (facts.json:diluted_eps).",
+      "joined_desk": "Annual GAAP diluted EPS was $4.90 (facts.json:diluted_eps).",
+      "benchmark": "$4.90; Annual period ending 2026-01-25; accession 0001045810-26-000021; us-gaap:EarningsPerShareDiluted; period 2026-01-25; 10-k.txt:2140: Diluted | $ | 4.90 | $ | 2.94 | $ | 1.19",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "6. Return on average equity",
+      "parts_alone": "Return on average equity was 101.4851% (calculations.json:return_on_average_equity).",
+      "joined_desk": "Return on average equity was 101.4851% (calculations.json:return_on_average_equity).",
+      "benchmark": "101.4851%; Annual period ending 2026-01-25; accession 0001045810-26-000021; 120067000000 / ((157293000000 + 79327000000) / 2)",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "7. Debt to equity, including current debt",
+      "parts_alone": "Debt to equity was 0.0538x (calculations.json:debt_to_equity).",
+      "joined_desk": "Debt to equity was 0.0538x (calculations.json:debt_to_equity).",
+      "benchmark": "0.0538; Annual period ending 2026-01-25; accession 0001045810-26-000021; (7469000000 + 999000000) / 157293000000",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "8. Free cash flow",
+      "parts_alone": "Free cash flow was $96.676 billion (calculations.json:free_cash_flow).",
+      "joined_desk": "Free cash flow was $96.676 billion (calculations.json:free_cash_flow).",
+      "benchmark": "$96.676 billion; Annual period ending 2026-01-25; accession 0001045810-26-000021; 102718000000 - 6042000000",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "9. Latest-quarter revenue",
+      "parts_alone": "Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145).",
+      "joined_desk": "Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145).",
+      "benchmark": "$115.844 billion; Latest quarter in the saved earnings release; see the cited release columns; accession 0001045810-26-000088; Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "10. Quarter revenue growth versus the same quarter last year",
+      "parts_alone": "Quarter revenue growth was 103.2137% (calculations.json:quarter_revenue_growth).",
+      "joined_desk": "Quarter revenue growth was 103.2137% (calculations.json:quarter_revenue_growth).",
+      "benchmark": "103.2137%; Latest quarter in the saved earnings release; see the cited release columns; accession 0001045810-26-000088; (1.15844e+11 - 5.7006e+10) / 5.7006e+10",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "11. Quarter diluted EPS, GAAP",
+      "parts_alone": "Quarter GAAP diluted EPS was $2.70 (exhibit-99-1.txt:14).",
+      "joined_desk": "Quarter GAAP diluted EPS was $2.70 (exhibit-99-1.txt:14).",
+      "benchmark": "$2.70; Latest quarter in the saved earnings release; see the cited release columns; accession 0001045810-26-000088; NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively. GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively.",
+      "changed": false,
+      "automated_mark": "Correct"
+    },
+    {
+      "item": "12. The view",
+      "parts_alone": "Worksheet price view: passes the frozen valuation and client-liquidity rules; conviction: high",
+      "joined_desk": "Worksheet price view: passes the frozen valuation and client-liquidity rules; conviction: high",
+      "benchmark": "Code judgment under the frozen valuation and liquidity rules; worksheet_calculations.json and HUMAN_WORKSHEET_CONFIG.md. This is separate from the team Buy/Hold/Sell recommendation.",
+      "changed": false
+    },
+    {
+      "item": "13. The deciding number",
+      "parts_alone": "Low-case value: 177.73 USD/share; low value minus close: passes USD/share",
+      "joined_desk": "Low-case value: 177.73 USD/share; low value minus close: passes USD/share",
+      "benchmark": "LOW_VALUE claim: {\"id\": \"LOW_VALUE\", \"token\": \"177.73\", \"kind\": \"arithmetic\", \"value\": \"177.73\", \"unit\": \"USD/share\", \"period\": \"2026-01-25\", \"source\": \"owner cash flow multiplied by frozen low multiple divided by diluted shares\", \"operation\": \"multiply_divide\", \"inputs\": [\"116868\", \"37.28\", \"24514.000000\"], \"round_places\": 2, \"worksheet_line\": 6}; official close source and date: market_summary.json, LSEG, 2026-12-01.",
+      "changed": false
+    }
+  ],
+  "changed_rows": 0,
+  "measurement_limit": "The team portion was saved inside the actual joined execution. The separate worksheet was built in a different actual call. This is a saved-output comparison, not a randomized or causal experiment."
+}

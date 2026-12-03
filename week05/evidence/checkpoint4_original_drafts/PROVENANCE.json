@@ -1,0 +1,16 @@
+{
+  "original_author": "Jeenay Dedhia",
+  "files": {
+    "manual.md": {
+      "source_commit": "75b5eea495eeab99107dcae9f41c825828c97018",
+      "sha256": "349afd36f0b956db8b875643c76ed938e07c6dadffcd15ee7fd1dcc1b4cc0f1b",
+      "attachment_byte_match": true
+    },
+    "audits.md": {
+      "source_commit": "75b5eea495eeab99107dcae9f41c825828c97018",
+      "sha256": "14ae0b50658dba853b3c3893b2d283b7dec1eb63eae7166563f4317a1195b1ad",
+      "attachment_byte_match": true
+    }
+  },
+  "later_revisions": "OpenAI Codex for Devashish; no member role or human-audit attestation is supplied by the agent"
+}

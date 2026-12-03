@@ -1,5 +1,6 @@
 beautifulsoup4>=4.12,<5
-crewai==1.15.45
+crewai==1.9.3; sys_platform == "darwin" and platform_machine == "x86_64"
+crewai==1.15.45; sys_platform != "darwin" or platform_machine != "x86_64"
 openai>=1.50,<3
 pytest>=8,<9
 python-dotenv>=1.0,<2

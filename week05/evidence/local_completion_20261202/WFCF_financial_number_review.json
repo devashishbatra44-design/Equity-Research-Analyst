@@ -1,0 +1,554 @@
+{
+  "ticker": "WFCF",
+  "source_commit": "16b99e624e6ab0ca431716d825550f35bfac3b31",
+  "report_path_at_commit": "week04/runs/live/WFCF_20261114_144628/report.md",
+  "file_sha256": {
+    "report.md": "bd980331293bf469618afbadb47c438480b298a9be2bf715beaa5f07fd8718d3",
+    "10-k.txt": "55135df572c1690f6ada3117ac4820fe169fb4e4e130658cce7c15e9fec0c0be",
+    "10-q.txt": "64c1376c65a3895806e86cf5b8bd6c71bff99b098400ef7ad464896b209b5486",
+    "8-k.txt": "8d448c47757fcd541ad9c10018500150cb6b9a918f425aabcf4b40051ae3860b",
+    "exhibit-99-1.txt": "2fad026b8e28ff06065563ed52699e02503e6666b6d49cd8aeb83c3c86d2f6f9",
+    "facts.json": "9c6b8fb3ae100f133a30c639ba603cede63269582140db0efc27bd0991d5762d",
+    "calculations.json": "a0430f9395961d1b5885c434f4ed1559799110bca90d9be0529322f86fa90503",
+    "manifest.json": "f1f7328f9ccc80930b3083376929b036bfea29b78fb764d8d74f536013266d80",
+    "peers.json": "2e68de7e0739d30c3cc23b9edff470305d7ecf21e2211877159b3e673a8ddec2"
+  },
+  "financial_section": "Valuation Insights",
+  "all_non_citation_numeric_tokens_in_section": [
+    {
+      "id": 1,
+      "report_line": 31,
+      "token": "1",
+      "report_sentence": "*   **Revenue-growth quality: 1** Annual revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The code-calculated growth rate is -3.3170% (calculations.json:revenue_growth).",
+      "citations": [
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 2,
+      "report_line": 31,
+      "token": "$25,746,000",
+      "report_sentence": "*   **Revenue-growth quality: 1** Annual revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The code-calculated growth rate is -3.3170% (calculations.json:revenue_growth).",
+      "citations": [
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 3,
+      "report_line": 31,
+      "token": "2024",
+      "report_sentence": "*   **Revenue-growth quality: 1** Annual revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The code-calculated growth rate is -3.3170% (calculations.json:revenue_growth).",
+      "citations": [
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 4,
+      "report_line": 31,
+      "token": "$24,892,000",
+      "report_sentence": "*   **Revenue-growth quality: 1** Annual revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The code-calculated growth rate is -3.3170% (calculations.json:revenue_growth).",
+      "citations": [
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 5,
+      "report_line": 31,
+      "token": "2025",
+      "report_sentence": "*   **Revenue-growth quality: 1** Annual revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The code-calculated growth rate is -3.3170% (calculations.json:revenue_growth).",
+      "citations": [
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 6,
+      "report_line": 31,
+      "token": "-3.3170%",
+      "report_sentence": "*   **Revenue-growth quality: 1** Annual revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The code-calculated growth rate is -3.3170% (calculations.json:revenue_growth).",
+      "citations": [
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 7,
+      "report_line": 32,
+      "token": "1",
+      "report_sentence": "*   **Operating-margin direction: 1** Annual operating income decreased from $2,207,000 in 2024 to $1,206,000 in 2025 (10-k.txt:1387). The code-calculated operating margin for 2025 is 4.8449% (calculations.json:operating_margin).",
+      "citations": [
+        "10-k.txt:1387",
+        "calculations.json:operating_margin"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 8,
+      "report_line": 32,
+      "token": "$2,207,000",
+      "report_sentence": "*   **Operating-margin direction: 1** Annual operating income decreased from $2,207,000 in 2024 to $1,206,000 in 2025 (10-k.txt:1387). The code-calculated operating margin for 2025 is 4.8449% (calculations.json:operating_margin).",
+      "citations": [
+        "10-k.txt:1387",
+        "calculations.json:operating_margin"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 9,
+      "report_line": 32,
+      "token": "2024",
+      "report_sentence": "*   **Operating-margin direction: 1** Annual operating income decreased from $2,207,000 in 2024 to $1,206,000 in 2025 (10-k.txt:1387). The code-calculated operating margin for 2025 is 4.8449% (calculations.json:operating_margin).",
+      "citations": [
+        "10-k.txt:1387",
+        "calculations.json:operating_margin"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 10,
+      "report_line": 32,
+      "token": "$1,206,000",
+      "report_sentence": "*   **Operating-margin direction: 1** Annual operating income decreased from $2,207,000 in 2024 to $1,206,000 in 2025 (10-k.txt:1387). The code-calculated operating margin for 2025 is 4.8449% (calculations.json:operating_margin).",
+      "citations": [
+        "10-k.txt:1387",
+        "calculations.json:operating_margin"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 11,
+      "report_line": 32,
+      "token": "2025",
+      "report_sentence": "*   **Operating-margin direction: 1** Annual operating income decreased from $2,207,000 in 2024 to $1,206,000 in 2025 (10-k.txt:1387). The code-calculated operating margin for 2025 is 4.8449% (calculations.json:operating_margin).",
+      "citations": [
+        "10-k.txt:1387",
+        "calculations.json:operating_margin"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 12,
+      "report_line": 32,
+      "token": "2025",
+      "report_sentence": "*   **Operating-margin direction: 1** Annual operating income decreased from $2,207,000 in 2024 to $1,206,000 in 2025 (10-k.txt:1387). The code-calculated operating margin for 2025 is 4.8449% (calculations.json:operating_margin).",
+      "citations": [
+        "10-k.txt:1387",
+        "calculations.json:operating_margin"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 13,
+      "report_line": 32,
+      "token": "4.8449%",
+      "report_sentence": "*   **Operating-margin direction: 1** Annual operating income decreased from $2,207,000 in 2024 to $1,206,000 in 2025 (10-k.txt:1387). The code-calculated operating margin for 2025 is 4.8449% (calculations.json:operating_margin).",
+      "citations": [
+        "10-k.txt:1387",
+        "calculations.json:operating_margin"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 14,
+      "report_line": 39,
+      "token": "2026",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 15,
+      "report_line": 39,
+      "token": "4%",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 16,
+      "report_line": 39,
+      "token": "$7.3",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 17,
+      "report_line": 39,
+      "token": "$7.0",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 18,
+      "report_line": 39,
+      "token": "10",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 19,
+      "report_line": 39,
+      "token": "$25,746,000",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 20,
+      "report_line": 39,
+      "token": "2024",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 21,
+      "report_line": 39,
+      "token": "$24,892,000",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 22,
+      "report_line": 39,
+      "token": "2025",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 23,
+      "report_line": 39,
+      "token": "2026,",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 24,
+      "report_line": 39,
+      "token": "-3.3170%",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 25,
+      "report_line": 39,
+      "token": "2025",
+      "report_sentence": "The Q3 2026 earnings release states that total revenue was up 4% to $7.3M from $7.0M (exhibit-99-1.txt:13). However, the annual 10-K data shows that total revenue declined from $25,746,000 in 2024 to $24,892,000 in 2025 (facts.json:total_revenue). The quarterly release indicates a return to positive growth in Q3 2026, which contrasts with the negative annual growth rate of -3.3170% reported for fiscal year 2025 (calculations.json:revenue_growth).",
+      "citations": [
+        "exhibit-99-1.txt:13",
+        "facts.json:total_revenue",
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 26,
+      "report_line": 43,
+      "token": "2024",
+      "report_sentence": "A measurable improvement in full-year operating income to exceed the 2024 level of $2,207,000 (10-k.txt:1387) would be required to confirm that the recent quarterly margin expansion is sustainable and not a one-time anomaly.",
+      "citations": [
+        "10-k.txt:1387"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 27,
+      "report_line": 43,
+      "token": "$2,207,000",
+      "report_sentence": "A measurable improvement in full-year operating income to exceed the 2024 level of $2,207,000 (10-k.txt:1387) would be required to confirm that the recent quarterly margin expansion is sustainable and not a one-time anomaly.",
+      "citations": [
+        "10-k.txt:1387"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 28,
+      "report_line": 47,
+      "token": "$24.892 million",
+      "report_sentence": "Annual total revenue was $24.892 million (facts.json:total_revenue).",
+      "citations": [
+        "facts.json:total_revenue"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 29,
+      "report_line": 48,
+      "token": "-3.3170%",
+      "report_sentence": "Annual revenue growth was -3.3170% (calculations.json:revenue_growth).",
+      "citations": [
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 30,
+      "report_line": 49,
+      "token": "$1.206 million",
+      "report_sentence": "Annual operating income was $1.206 million (facts.json:operating_income).",
+      "citations": [
+        "facts.json:operating_income"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 31,
+      "report_line": 50,
+      "token": "4.8449%",
+      "report_sentence": "Annual operating margin was 4.8449% (calculations.json:operating_margin).",
+      "citations": [
+        "calculations.json:operating_margin"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 32,
+      "report_line": 51,
+      "token": "$1.536 million",
+      "report_sentence": "Annual net income attributable to the company was $1.536 million (facts.json:net_income).",
+      "citations": [
+        "facts.json:net_income"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 33,
+      "report_line": 52,
+      "token": "$0.30",
+      "report_sentence": "Annual GAAP diluted EPS was $0.30 (facts.json:diluted_eps).",
+      "citations": [
+        "facts.json:diluted_eps"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 34,
+      "report_line": 53,
+      "token": "15.9684%",
+      "report_sentence": "Return on average equity was 15.9684% (calculations.json:return_on_average_equity).",
+      "citations": [
+        "calculations.json:return_on_average_equity"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 35,
+      "report_line": 55,
+      "token": "$1.452 million",
+      "report_sentence": "Free cash flow was $1.452 million (calculations.json:free_cash_flow).",
+      "citations": [
+        "calculations.json:free_cash_flow"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 36,
+      "report_line": 56,
+      "token": "$7.326 million",
+      "report_sentence": "Quarter total revenue was $7.326 million (exhibit-99-1.txt:158).",
+      "citations": [
+        "exhibit-99-1.txt:158"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 37,
+      "report_line": 57,
+      "token": "4.4334%",
+      "report_sentence": "Quarter revenue growth was 4.4334% (calculations.json:quarter_revenue_growth).",
+      "citations": [
+        "calculations.json:quarter_revenue_growth"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 38,
+      "report_line": 59,
+      "token": "$7.326 million",
+      "report_sentence": "Insight: Latest-quarter total revenue was $7.326 million compared with $7.015 million in the same quarter last year (exhibit-99-1.txt:158), while latest annual total revenue was $24.892 million compared with $25.746 million in the prior year (10-k.txt:1369). The latest quarter therefore improved relative to the latest annual direction.",
+      "citations": [
+        "exhibit-99-1.txt:158",
+        "10-k.txt:1369"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 39,
+      "report_line": 59,
+      "token": "$7.015 million",
+      "report_sentence": "Insight: Latest-quarter total revenue was $7.326 million compared with $7.015 million in the same quarter last year (exhibit-99-1.txt:158), while latest annual total revenue was $24.892 million compared with $25.746 million in the prior year (10-k.txt:1369). The latest quarter therefore improved relative to the latest annual direction.",
+      "citations": [
+        "exhibit-99-1.txt:158",
+        "10-k.txt:1369"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 40,
+      "report_line": 59,
+      "token": "$24.892 million",
+      "report_sentence": "Insight: Latest-quarter total revenue was $7.326 million compared with $7.015 million in the same quarter last year (exhibit-99-1.txt:158), while latest annual total revenue was $24.892 million compared with $25.746 million in the prior year (10-k.txt:1369). The latest quarter therefore improved relative to the latest annual direction.",
+      "citations": [
+        "exhibit-99-1.txt:158",
+        "10-k.txt:1369"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    },
+    {
+      "id": 41,
+      "report_line": 59,
+      "token": "$25.746 million",
+      "report_sentence": "Insight: Latest-quarter total revenue was $7.326 million compared with $7.015 million in the same quarter last year (exhibit-99-1.txt:158), while latest annual total revenue was $24.892 million compared with $25.746 million in the prior year (10-k.txt:1369). The latest quarter therefore improved relative to the latest annual direction.",
+      "citations": [
+        "exhibit-99-1.txt:158",
+        "10-k.txt:1369"
+      ],
+      "human_mark": null,
+      "human_filing_value": null,
+      "human_auditor": null
+    }
+  ],
+  "scope": "Exhaustive AI-generated token schedule; repeated amounts, years and ordinal labels are retained for classification. This is not a human audit.",
+  "human_marked_rows": 0
+}

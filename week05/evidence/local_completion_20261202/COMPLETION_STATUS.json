@@ -1,0 +1,35 @@
+{
+  "completed_at_utc": "2026-12-03T02:26:54.114531+00:00",
+  "local_technical_scope_complete": true,
+  "course_human_requirements_complete": false,
+  "native_windows_linux_validation": "waived_by_user_not_performed",
+  "full_offline_tests": {
+    "passed": 332,
+    "failed": 0,
+    "seconds": 83.99
+  },
+  "partner_comparisons": {
+    "NVDA_rows": 13,
+    "AMAT_rows": 13,
+    "changed_rows": 0
+  },
+  "actual_real_model_screen_ui": "passed",
+  "actual_ui_replay": "passed",
+  "current_code_reaudit_all_preferred_packets": "passed",
+  "original_draft_provenance_preserved": true,
+  "remaining_human_records": [
+    "Signed financial audit marks and debt-definition decisions",
+    "Independent README-only fresh-clone ready check",
+    "Four member-written role paragraphs",
+    "Devashish drawing confirmation and two added filename labels"
+  ],
+  "other_course_records_not_certified": [
+    "Additional qualifying live week",
+    "Licensed empirical base-rate inputs and human hand check",
+    "Brightspace submission and receipt",
+    "Member presentation and individual peer evaluation",
+    "Roster exception and GitHub retained-history cleanup"
+  ],
+  "publication_performed": false,
+  "merged_to_main": false
+}
