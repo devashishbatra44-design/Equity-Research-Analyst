@@ -146,7 +146,7 @@ def test_persona_accepts_only_supplied_accession_identifiers(tmp_path, monkeypat
     monkeypatch.setattr(worksheet_persona_call, "run_role", lambda *a, **k: response)
     if known:
         worksheet_persona_call.run_persona(tmp_path)
-        assert (tmp_path / "persona_output.md").read_text().strip() == response
+        assert (tmp_path / "persona_output.md").read_text(encoding="utf-8").strip() == response
     else:
         with pytest.raises(RuntimeError, match="repeated or calculated a number"):
             worksheet_persona_call.run_persona(tmp_path)
