@@ -28,7 +28,7 @@ Checkpoint 3 submission is verified from Devashish's December 3 Brightspace scre
 - [x] Align the requirements-file and project CrewAI pins at 1.15.45. The local environment is still 1.9.3.
 - [x] Record Devashish's December 2 runtime decision: use 1.9.3 locally on Intel macOS and retain 1.15.45 for Windows/Linux checks. Both dependency files now use matching platform conditions. This supersedes the universal pin above without changing historical test evidence.
 - [x] Name canonical `verified_report.md`, `verifier_output.json` and final `report.md` consistently in the current join instructions.
-- [x] Prepare the GitHub Support request draft in Devashish's Downloads. Eligibility and submission remain unresolved.
+- [x] Record the earlier preparation of a GitHub Support request draft. The named Downloads file was not found on December 4; a current copy would need to be located or recreated before submission. Eligibility, submission and server-side cleanup remain unresolved.
 - [x] Implement and test the CLI `screen` route. Selection preserves the saved rank order and records the top ticker and input hash. Fresh real-model screen-run acceptance remains pending.
 - [x] Verify with Streamlit AppTest that the page invokes the joined command in all three modes, displays its final report, and clears a stale success on failure. Real-model acceptance remains pending. See `SCREEN_AND_UI_AUDIT.md`.
 - [x] Check the proposed merge against rewritten `main`: no merge-tree conflicts. [PR #13](https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/13) is a draft. This is not final acceptance or a merge.
@@ -72,7 +72,7 @@ Jeenay confirmed the earlier control fixes on macOS/CrewAI 1.15.45. Shivani revi
 - [x] Devashish waived new native Windows validation for the current patch. Those tests remain unperformed. Shivani's later replacement-packet financial/control review is returned and coordinator-audited; the packaging fix is published at a93e50c.
 - [x] Obtain passing Windows/Linux CrewAI 1.15.45 CI results for code commit `9eebe61`: 286 tests on each system, clean dependency checks and passing numeric hook. This does not replace Shivani's independent review.
 
-- [ ] Jason supplies his clean contribution and replacement PR; PR #12's old history must not merge.
+- [x] Complete the current provenance review through Devashish/Codex after the user reassigned the task because of Jason's laptop problem. Preserve Jason's historical review byte-identically on clean history. No new Jason attestation is claimed. The five-file contribution is prepared locally; publication remains pending. [Takeover and scope](evidence/local_completion_20261202/COORDINATOR_REVIEW_TAKEOVER_20261204.json).
 - [x] Shivani returned replacement-packet financial/control evidence at 26a0653, with source hashes, filing checks and seeded refusals. The bounded coordinator audit passes; her disclosed assistance and original failed checkout are preserved. PR #11 is not merged.
 - [x] Publish the approved one-line .gitattributes fix at a93e50cb04e82184553513d21ed845f840df0454 and notify Shivani/Jeenay. Local Git conversion test: 100 packet hash mismatches before, zero after. No evidence-file bytes or runtime logic changed. [Publication receipt](evidence/local_completion_20261202/REVIEW_PACKET_NEWLINE_PUBLICATION_RECEIPT_20261204.json).
 - [x] Receive and audit Jeenay's independent NVDA/AMAT/FDXF offline replay at 95e7f9a, returned in authored commit 06e70e8. Reported Linux aarch64 / Python 3.12.16 / CrewAI 1.15.45: 332 tests pass and all three reports are byte-identical. All 100 packet hashes and stated committed file counts match coordinator checks. Preserve failures and assistance. [Audit](evidence/local_completion_20261202/JEENAY_REPLAY_COORDINATOR_AUDIT_20261204.md).
@@ -81,23 +81,26 @@ Jeenay confirmed the earlier control fixes on macOS/CrewAI 1.15.45. Shivani revi
 - [x] Add and verify the screen.json and screen.md file connections in the updated diagram. Devashish explicitly authorized AI improvements and reported the professor permitted them after the human first draft. The original is preserved in a full-resolution PDF with separate vector annotations. [Completion and permission provenance](evidence/local_completion_20261202/DIAGRAM_AI_UPDATE_COMPLETION_20261203.json).
 - [x] Confirm and fix the local Python floor from `>=3.10,<3.14` to `>=3.11,<3.14`; recommend Python 3.12 for setup. Metadata boundary checks pass. Runtime logic and CrewAI pins are unchanged.
 - [x] Publish the approved two-file Python requirement/setup correction at 721a6d8 and request Jeenay's review-only PR. Exact branch tip and sent message are verified. [Publication receipt](evidence/local_completion_20261202/PYTHON_FLOOR_PUBLICATION_RECEIPT_20261204.json).
+- [x] Assemble all available accepted work, including the user-reassigned coordinator provenance review, latest Jeenay note, filename-key diagram, reported LSEG classroom approval and accepted official roster. Check 225 local links and unchanged runtime/test source. No new Jason attestation is claimed.
 - [ ] Review approved contributions and merge the final integration into `main`.
 - [ ] Run final merged-state checks and update audit records with the actual environment and result.
 - [ ] Close only genuinely completed issues and verify permanent links.
 
 ## Other unresolved records
 
+The shared administrative and repository-hygiene items below are separate from the Lab 08/09 implementation and review gates. No separate written team-approval email requirement or course task called the unidentified “Step 10” was established by the checked course rules. Historical source/timing findings remain disclosures; they are not erased by later approvals.
+
 - [x] Receive and audit Shivani's independent financial review of AMAT's valuation-period basis at 95e7f9a; both P/E bases and owner-cash-flow arithmetic are preserved. The fresh local packet now preserves annual 10-K core claims and selects a supported newer full-year release denominator separately. Automated checks pass. Do not treat the old division as an arithmetic failure or label either multiple TTM without reconciliation.
-- [ ] Obtain the instructor's written four-person team confirmation and peer-evaluation/presentation clarification. The official roster is supporting evidence, not the missing written exception.
+- [x] Accept the official four-person Brightspace Team 1 roster as team approval, with Devashish confirming Professor Zhang posted the teams after approval. No separate email is required. No special presentation or peer-evaluation rules are inferred. [Acceptance](evidence/local_completion_20261202/FOUR_PERSON_TEAM_ACCEPTANCE_20261204.json).
 - [x] Verify the Checkpoint 3 Brightspace receipt against the November 30 extension. The user screenshot records the attached proposal submission on that date; no unshown time zone or precise extension deadline is inferred.
 - [ ] Git history: coordinate removal/replacement of the old fork branch, then request GitHub's eligibility review for retained PR refs/cache cleanup. Preparing a draft does not complete cleanup.
 - [x] Record Devashish's explicit eight-event selection and LSEG source choice. The calculation is complete for his approved scope. Keep raw licensed inputs outside Git.
-- [ ] Formal course source condition: course wording names WRDS/CRSP; the user-approved LSEG substitution is disclosed, with no instructor acceptance established. This is separate from the completed user-approved calculation.
+- [x] Record Devashish's report that the instructor approved LSEG in class. Accept and close the source exception on that classroom permission, with LSEG attribution retained. [Approval provenance](evidence/costco_base_rate_20261203/LSEG_CLASSROOM_APPROVAL_20261204.json).
 - [x] Compute the separately labelled LSEG eight-event median (2.3277%) and record Devashish's confirmation of the shown September 26–27 row arithmetic and displayed median. The exact reply is preserved; no other approval is inferred.
 - [x] Confirm human worksheet configuration scope for NVDA and AMAT. Separate issuer configurations and approved persona amendments were frozen before the fresh runs. The original FDXF inputs remain unchanged. All 13 original input and approval hashes still match.
 - [ ] Historical market-data deviation: retain the disclosed Nasdaq provenance. Any replacement LSEG calculation needs its real new date and source. It cannot establish a retroactive timely LSEG run.
 - [ ] Historical SUNE configuration timing: retain the post-run disclosure. A new approved configuration applies only to a new run.
-- [ ] Step 10 remains undefined and pending. Do not claim completion until its original scope is identified.
+- [x] Remove the unidentified “Step 10” from Week 5 acceptance blockers. Preserve U-10 as an unscoped coordination note. This is not a claim that an unknown task was completed and does not close the separate Week 6 ready check.
 
 Checkpoint 4 work is recorded separately in [the later-work backlog](CHECKPOINT4_BACKLOG.md). Week 5 remains the current priority. The Week 7 live filing/24-hour clock does not pause while reviews are pending.
 

@@ -2,7 +2,7 @@
 
 Historical trace checked: November 30, 2026. Current summary updated: December 4, 2026.
 
-Current acceptance status: replacement runs, controls and both independent reviews are complete and coordinator-audited. Jason's clean contribution and final approved integration remain pending. [December 3 current status](CURRENT_STATUS_20261203.md) supersedes the older technical pending labels in the historical trace below. The historical failures remain preserved in [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md).
+Current acceptance status: replacement runs, controls and teammate reviews are complete and coordinator-audited. The user-reassigned coordinator provenance review is also complete. Final publication and approved integration remain pending. [December 3 current status](CURRENT_STATUS_20261203.md) supersedes the older technical pending labels in the historical trace below. The historical failures remain preserved in [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md).
 
 ## Current replacement evidence
 
@@ -16,7 +16,7 @@ The historical tables below retain their November 30 findings. These later resul
 | P03 / P04: replacement NVDA and AMAT runs | Complete on Intel Mac / Python 3.12.10 / CrewAI 1.9.3, with separate Linux / Python 3.12.16 / CrewAI 1.15.45 offline review | `review_packets/20261203/README.md` |
 | P06: partner measurements | Both thirteen-row comparisons complete; filing review is separately audited | `THREE_COLUMN_MEASUREMENT_NVDA_20261202.md`; `THREE_COLUMN_MEASUREMENT_AMAT_20261202.md` |
 | Diagram file connections | Complete under Devashish's authorized AI improvement scope after his human first draft | `evidence/checkpoint3_desk_diagram_ai_update_20261203.pdf` |
-| Costco base rate | Complete for the user-approved LSEG scope; instructor acceptance of the WRDS/CRSP source deviation is not established | `evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json` |
+| Costco base rate | Complete for the user-approved LSEG scope; instructor classroom permission for LSEG is recorded from Devashish and the source exception is closed | `evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json` |
 
 No new full Windows matrix, live model equivalence, Week 6 ready check or main merge is inferred. See [current status](CURRENT_STATUS_20261203.md).
 
@@ -61,7 +61,7 @@ No new full Windows matrix, live model equivalence, Week 6 ready check or main m
 | Retain hit-rate and Lab 07 runs | Complete | Week 4 and Week 5 records remain saved; `STEP9_HIT_RATE_AUDIT.md` records the completed SUNE reaction |
 | Write one join line after reading skills and subagents | Complete | `JOIN_AND_READINGS.md` |
 | Step 3 pending bundle | Diagram complete; contribution pending | The human-drawn desk diagram is saved; all requested role confirmations are complete; Jason's own repository contribution remains pending. |
-| Step 10 | Pending by user request | Scope is not started; return to this step later without inventing completion evidence |
+| Unidentified Step 10 | Unscoped coordination note, outside established Week 5 requirements | No original task scope was located. Not a Week 5 completion blocker; no unknown work is marked completed |
 | Costco eight-release WRDS/CRSP base rate | Licensed-data input required | `COSTCO_BASE_RATE_INPUT.md`; no licensed result is invented |
 | Select the Week 5 live release and runner | Complete | SUNE; Devashish Batra; pushed within 24 hours |
 

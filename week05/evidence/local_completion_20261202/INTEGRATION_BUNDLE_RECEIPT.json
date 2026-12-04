@@ -1,0 +1,9 @@
+{
+  "candidate_commit": "3d8f979c6f400098c0b1a101ff28ec02b6b40ddc",
+  "bundle": "/Users/devashish/Desktop/The Boss DB/outputs/FIN67110_Week5_Integration_2026-12-04/Week5_Integration_Incremental.bundle",
+  "bundle_sha256": "5a09122f158668bba571bc419a39e22a50066273c7d7a2b673c53509ed7b31b2",
+  "incremental_base_required": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+  "bundle_verify_passed": true,
+  "candidate_published": false,
+  "main_merged": false
+}

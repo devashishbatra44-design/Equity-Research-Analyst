@@ -36,11 +36,16 @@
     "Previously recorded user arithmetic confirmation"
   ],
   "source_difference_treatment": "Disclosed user-approved deviation from the course WRDS/CRSP wording",
-  "instructor_source_substitution_approval": "not provided",
+  "instructor_source_substitution_approval": "Approved in class, as reported by Devashish on December 4, 2026",
   "WRDS_CRSP_data_retrieved": false,
   "formal_course_source_condition_certified": false,
   "price_level_scaling_cause_resolved": false,
   "Nasdaq_and_LSEG_price_levels_declared_equivalent": false,
   "no_new_export_required_for_user_approved_LSEG_scope": true,
-  "publication_or_instructor_contact_authorized_by_this_record": false
+  "publication_or_instructor_contact_authorized_by_this_record": false,
+  "instructor_classroom_approval_record": "week05/evidence/costco_base_rate_20261203/LSEG_CLASSROOM_APPROVAL_20261204.json",
+  "source_exception_open": false,
+  "source_exception_status": "accepted_and_closed_on_reported_classroom_permission",
+  "separate_written_instructor_confirmation_provided": false,
+  "strict_WRDS_condition_flags_scope": "False strict-WRDS/independent-formal-certification flags do not reopen the accepted LSEG classroom exception; no WRDS data or independent written certification is claimed."
 }

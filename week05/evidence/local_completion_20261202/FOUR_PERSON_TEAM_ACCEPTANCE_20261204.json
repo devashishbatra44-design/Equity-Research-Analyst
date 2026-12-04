@@ -1,0 +1,25 @@
+{
+  "status": "complete_official_Brightspace_roster_accepted_as_team_approval",
+  "recorded_at_utc": "2026-12-04T14:44:21.277676+00:00",
+  "reported_by": "Devashish Batra",
+  "user_statement_verbatim": "I don't think this is required at all to send, the teams have been posted to brightspace only by him and after his approval so isn't the brightspace itself is enopugh",
+  "official_roster_evidence": "week04/FOUR_PERSON_TEAM_EVIDENCE.md",
+  "roster_image": "week04/evidence/brightspace_team1_roster_2026-11-22.png",
+  "roster_image_sha256": "7442e8a1edf91eccc03a77897960c12acd5833723992a2e33cbfdbe8ffc07c6a",
+  "members": [
+    "Devashish Batra",
+    "Jeenay Dedhia",
+    "Kuan-Jie Liao",
+    "Shivani Rathi"
+  ],
+  "acceptance_basis": "Official Brightspace Team 1 roster, plus Devashish confirms Professor Zhang posted the teams after approving them",
+  "separate_instructor_confirmation_email_required": false,
+  "instructor_contact_performed": false,
+  "new_approval_request_needed": false,
+  "team_size_item_open": false,
+  "counts_as_Week5_blocker": false,
+  "special_presentation_or_peer_evaluation_rules_inferred": false,
+  "published_rules_apply_unless_instructor_announces_changes": true,
+  "publication_performed": false,
+  "frozen_integration_commit_rewritten": false
+}

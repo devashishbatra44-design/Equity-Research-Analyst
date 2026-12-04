@@ -23,9 +23,8 @@
   ],
   "other_course_records_not_certified": [
     "Additional qualifying live week",
-    "Formal instructor acceptance of the user-approved LSEG substitution for the Costco WRDS/CRSP requirement",
     "Member presentation and individual peer evaluation",
-    "Roster exception and GitHub retained-history cleanup"
+    "GitHub retained-history cleanup remains open as a separate repository-hygiene item"
   ],
   "publication_performed": true,
   "merged_to_main": false,
@@ -84,7 +83,7 @@
     "approval_record": "week05/evidence/local_completion_20261202/SUNE_RECOMMENDATION_APPROVAL_20261203.json"
   },
   "independent_ready_check": {
-    "status": "source_handoff_sent_to_Jeenay_awaiting_reply_and_actual_run_evidence",
+    "status": "setup_only_work_reported_actual_fresh_chosen_company_run_still_pending",
     "request_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7391236889",
     "request_record": "week05/evidence/local_completion_20261202/JEENAY_READY_CHECK_REQUEST_20261203.json",
     "source_access_status": "approved_snapshot_published_on_new_review_branch",
@@ -93,7 +92,9 @@
     "actual_run_evidence_received": false,
     "source_commit": "8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293",
     "source_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/review/local-completion-20261202",
-    "source_handoff_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7391444078"
+    "source_handoff_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7391444078",
+    "setup_only_work_reported_by_Jeenay": true,
+    "latest_status_reconciliation": "week05/evidence/local_completion_20261202/JEENAY_FORWARDED_STATUS_RECONCILIATION_20261204.json"
   },
   "publication_scope": {
     "branch": "review/local-completion-20261202",
@@ -143,12 +144,13 @@
     "final_check_record": "week05/evidence/local_completion_20261202/DIAGRAM_FINAL_HAND_EDIT_CHECK_20261203.json",
     "status": "complete_with_user_authorized_AI_additions",
     "step4_complete": true,
-    "current_diagram": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.pdf",
-    "current_diagram_preview": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.png",
+    "current_diagram": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261204.pdf",
+    "current_diagram_preview": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261204_preview.png",
     "all_required_filenames_present": true,
     "human_hand_edit_required": false,
     "user_reported_instructor_AI_improvements_permission": true,
-    "completion_record": "week05/evidence/local_completion_20261202/DIAGRAM_AI_UPDATE_COMPLETION_20261203.json"
+    "completion_record": "week05/evidence/local_completion_20261202/DIAGRAM_AI_UPDATE_COMPLETION_20261204.json",
+    "Jeenay_additional_filename_findings_resolved": true
   },
   "member_roles": {
     "Shivani": "genuine_paragraph_copied_with_provenance",
@@ -156,7 +158,7 @@
     "Jason": "pending",
     "Jeenay": "pending"
   },
-  "last_evidence_reconciliation_at_utc": "2026-12-04T06:10:20.536327+00:00",
+  "last_evidence_reconciliation_at_utc": "2026-12-04T19:06:50.646410+00:00",
   "corrected_report_review": {
     "status": "correction_specific_review_completed",
     "record": "week05/evidence/local_completion_20261202/WEEK5_FINAL_LOCAL_REVIEW_20261203.json",
@@ -176,13 +178,11 @@
     "latest_Jeenay_handoff_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7402736697"
   },
   "remaining_week5_acceptance": [
-    "Jason own clean replacement contribution",
-    "Integrate accepted contributions, approve final main merge and run merged-state checks"
+    "Approve and publish the clean preserved review/coordinator provenance contribution with the refreshed integration",
+    "Approve final main merge, run merged-state checks and update/close completed records"
   ],
   "remaining_shared_administrative_records": [
-    "Written four-person team clarification",
-    "Old fork/retained-history cleanup outcome",
-    "Original scope of previously deferred Step 10"
+    "Old fork/retained-history cleanup outcome"
   ],
   "review_packet_refresh": {
     "status": "prepared_locally_with_latest_December3_records",
@@ -191,7 +191,7 @@
     "record": "week05/evidence/local_completion_20261202/WEEK5_REFRESH_ARCHIVE_CHECKS_20261203.json"
   },
   "Costco_base_rate": {
-    "status": "complete_for_user_approved_LSEG_scope_course_source_deviation_disclosed",
+    "status": "complete_with_reported_instructor_classroom_permission_for_LSEG",
     "public_schedule": "week05/evidence/costco_base_rate_20261203/README.md",
     "release_count": 8,
     "reference_filing_excluded": "0000909832-26-000084",
@@ -242,7 +242,7 @@
       "Nasdaq_price_level_matches": 0,
       "price_level_difference_cause": "unresolved; almost constant scaling across fourteen observations"
     },
-    "instructor_source_substitution_approval": "not provided",
+    "instructor_source_substitution_approval": "Approved in class, as reported by Devashish on December 4, 2026",
     "LSEG_licensed_export_received": true,
     "licensed_prices_retrieved_scope": "Direct WRDS/CRSP query; no such rows retrieved. Separate user-supplied LSEG export is now available.",
     "human_arithmetic_confirmation_record": "week05/evidence/costco_base_rate_20261203/HUMAN_ARITHMETIC_CONFIRMATION_20261203.json",
@@ -250,7 +250,15 @@
     "source_choice": "LSEG Workspace explicitly approved by Devashish",
     "user_approved_scope_complete": true,
     "selection_and_source_approval_record": "week05/evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json",
-    "course_source_deviation": "WRDS/CRSP wording retained; LSEG substituted by user choice; no instructor acceptance established"
+    "course_source_deviation": "Original wording specifies WRDS/CRSP; LSEG substitution approved in class as reported by Devashish; source remains labelled LSEG",
+    "instructor_classroom_approval_record": "week05/evidence/costco_base_rate_20261203/LSEG_CLASSROOM_APPROVAL_20261204.json",
+    "source_exception_open": false,
+    "source_exception_status": "accepted_and_closed_on_reported_classroom_permission",
+    "alternate_CRSP_claims": {
+      "status": "reported_unverified_separate_event_window_not_adopted",
+      "reconciliation_record": "week05/evidence/local_completion_20261202/JEENAY_FORWARDED_STATUS_RECONCILIATION_20261204.json",
+      "approved_LSEG_completion_reopened": false
+    }
   },
   "course_source_deviations": [
     {
@@ -299,7 +307,7 @@
     "publication_receipt": "week05/evidence/local_completion_20261202/REVIEW_PACKET_NEWLINE_PUBLICATION_RECEIPT_20261204.json"
   },
   "Jeenay_independent_replay": {
-    "status": "received_and_coordinator_audited_requirement_satisfied",
+    "status": "complete_and_PR15_returned_coordinator_audited",
     "review_commit": "06e70e8ad989ac93d5b7204720bd92be45fc4fe7",
     "evidence_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
     "review_file": "week05/team_reviews/JEENAY_INDEPENDENT_REPLAY_20261203.md",
@@ -315,7 +323,12 @@
     "raw_execution_logs_supplied": false,
     "fresh_README_only_ready_check_passed": false,
     "PR_created_or_merged_by_coordinator": false,
-    "review_only_PR_request_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7403127104"
+    "review_only_PR_request_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7403127104",
+    "PR_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/15",
+    "PR_head": "b793e138e2df8d107eff2b880018a709c1a3121f",
+    "added_diagram_note_received_and_audited": true,
+    "latest_submission_audit": "week05/evidence/local_completion_20261202/TEAM_SUBMISSION_AUDIT_20261204.json",
+    "forwarded_status_reconciliation": "week05/evidence/local_completion_20261202/JEENAY_FORWARDED_STATUS_RECONCILIATION_20261204.json"
   },
   "Python_floor_fix": {
     "status": "published_and_Jeenay_review_only_PR_requested",
@@ -327,7 +340,7 @@
     "publication_receipt": "week05/evidence/local_completion_20261202/PYTHON_FLOOR_PUBLICATION_RECEIPT_20261204.json"
   },
   "integration_candidate": {
-    "status": "available_work_integrated_locally_and_validated_Jason_contribution_pending",
+    "status": "all_current_Week5_review_work_complete_locally_publication_and_merge_pending",
     "checkout": "/private/tmp/week5_integration_20261204",
     "base_published_commit": "721a6d824a1450f2cd67d13e5f60ec770d277891",
     "main_parent": "4914ffe706f4c25923bd720f2ea1bdeba30da972",
@@ -336,13 +349,73 @@
     "published": false,
     "main_merged": false,
     "Jason_contribution_invented": false,
-    "validation_record": "week05/evidence/integration_preparation_20261204/SUMMARY.json",
+    "validation_record": "week05/evidence/integration_refresh_20261204/SUMMARY.json",
     "offline_tests_passed": 332,
     "guarded_replays_passed": [
       "NVDA",
       "AMAT",
       "FDXF"
     ],
-    "broken_local_links": 0
+    "broken_local_links": 0,
+    "local_candidate_commit": null,
+    "local_review_folder": "/Users/devashish/Desktop/The Boss DB/outputs/FIN67110_Week5_Integration_2026-12-04",
+    "publication_performed": false,
+    "documentation_amendments_after_frozen_3d8f979": "applied_to_current_local_refresh",
+    "local_checkout": "/private/tmp/week5_integration_20261204",
+    "checked_local_links": 225,
+    "wait_for_Jason_laptop_required": false
+  },
+  "unscoped_coordination_notes": {
+    "U-10": {
+      "status": "not_an_established_Week5_requirement",
+      "description": "Original scope of the previously deferred Step 10 has not been located.",
+      "counts_as_Week5_blocker": false,
+      "task_completed_claimed": false,
+      "distinct_from_Week6_Session10_README_ready_check": true
+    }
+  },
+  "team_size_clarification": {
+    "status": "complete_official_Brightspace_roster_accepted_as_team_approval",
+    "acceptance_record": "week05/evidence/local_completion_20261202/FOUR_PERSON_TEAM_ACCEPTANCE_20261204.json",
+    "official_roster_evidence": "week04/FOUR_PERSON_TEAM_EVIDENCE.md",
+    "separate_written_instructor_email_required": false,
+    "team_size_item_open": false,
+    "counts_as_Week5_blocker": false,
+    "special_rules_inferred": false
+  },
+  "Jason_clean_contribution": {
+    "status": "historical_missing_Jason_PR_superseded_by_user_authorized_coordinator_takeover",
+    "official_repository_checked": "devashishbatra44-design/Equity-Research-Analyst",
+    "fork_checked": "jasonliao89/Equity-Research-Analyst",
+    "fork_last_push_reported_by_GitHub": "2026-11-30T07:14:18Z",
+    "official_Jason_named_branch": "jason-crewai-run-20261130",
+    "official_Jason_named_branch_head": "b78d8022daf18c8e23444b6b8904adee56af655f",
+    "existing_old_PR": 12,
+    "old_PR_head": "8d5ead25d1690ff120d5d459a0b705f3de89e1b4",
+    "clean_replacement_PR_found": false,
+    "new_Week5_provenance_review_found": false,
+    "new_Issue7_reply_found": false,
+    "limitations": "Checked official repository PRs/branches, Issue #7 replies and the known fork; unpublished local work or another unprovided repository is not visible",
+    "last_checked_at_utc": "2026-12-04T18:34:17.025030+00:00",
+    "latest_check_record": "week05/evidence/local_completion_20261202/JASON_SUBMISSION_RECHECK_20261204.json",
+    "current_requirement_superseded_by_user_reassignment": true,
+    "replacement_record": "week05/evidence/local_completion_20261202/COORDINATOR_REVIEW_TAKEOVER_20261204.json",
+    "replacement_status": "completed_locally_by_coordinator_not_claimed_as_new_Jason_work"
+  },
+  "coordinator_provenance_takeover": {
+    "recorded_at_utc": "2026-12-04T19:06:50.646410+00:00",
+    "status": "review_task_reassigned_and_completed_locally_by_coordinator_with_AI_assistance",
+    "reason_as_reported_by_user": "Jason is having laptop problems",
+    "user_request_verbatim": "Or may be if just we can only do it completely",
+    "previous_owner": "Kuan-Jie Liao (Jason)",
+    "current_owner": "Devashish Batra with OpenAI Codex assistance",
+    "new_review": "week05/team_reviews/COORDINATOR_WEEK5_FILING_PROVENANCE_REVIEW_20261204.md",
+    "historical_review_preserved": "week04/team_reviews/JASON_SEEKER_REVIEW.md",
+    "new_Jason_attestation_or_role_paragraph_claimed": false,
+    "wait_for_Jason_laptop_required_for_this_review_task": false,
+    "clean_contribution_commit": "5d7ab77c2e6284caa70fcf5fc4fdf9dcabe35eb3",
+    "publication_performed": false,
+    "Jason_old_fork_cleanup_and_later_personal_obligations_complete": false,
+    "record": "week05/evidence/local_completion_20261202/COORDINATOR_REVIEW_TAKEOVER_20261204.json"
   }
 }

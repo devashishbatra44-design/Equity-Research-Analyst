@@ -255,7 +255,7 @@
   "private_result_path": "/private/tmp/fin67110_costco_lseg_20261203_1908_checked/costco_lseg_private_result.json",
   "private_hand_check_path": "/private/tmp/fin67110_costco_lseg_20261203_1908_checked/HUMAN_HAND_CHECK.txt",
   "WRDS_CRSP_course_requirement_satisfied": false,
-  "instructor_source_substitution_approval": "not provided",
+  "instructor_source_substitution_approval": "Approved in class, as reported by Devashish on December 4, 2026",
   "original_WRDS_calculator_modified": false,
   "raw_close_list_in_repository": false,
   "raw_workbook_copied_to_repository": false,
@@ -266,5 +266,10 @@
   "user_source_choice_approval": "LSEG Workspace instead of WRDS/CRSP explicitly approved by Devashish",
   "selection_and_source_approval_record": "week05/evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json",
   "user_approved_scope_complete": true,
-  "course_source_deviation": "WRDS/CRSP named in course instructions; LSEG selected by Devashish; instructor acceptance not established"
+  "course_source_deviation": "LSEG instead of the written WRDS/CRSP source; instructor permission reported from class by Devashish",
+  "instructor_classroom_approval_record": "week05/evidence/costco_base_rate_20261203/LSEG_CLASSROOM_APPROVAL_20261204.json",
+  "source_exception_open": false,
+  "source_exception_status": "accepted_and_closed_on_reported_classroom_permission",
+  "separate_written_instructor_confirmation_provided": false,
+  "strict_WRDS_condition_flags_scope": "False strict-WRDS/independent-formal-certification flags do not reopen the accepted LSEG classroom exception; no WRDS data or independent written certification is claimed."
 }

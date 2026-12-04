@@ -1,4 +1,6 @@
-# Week 5 integration review — December 4, 2026
+# Historical Week 5 integration review — candidate 3d8f979
+
+This review records the earlier candidate. The current [refreshed integration review](INTEGRATION_REVIEW_REFRESH_20261204.md) includes later accepted work.
 
 The available accepted work is assembled and tested locally. Jason's clean replacement contribution remains pending. This candidate is not published or merged into main.
 

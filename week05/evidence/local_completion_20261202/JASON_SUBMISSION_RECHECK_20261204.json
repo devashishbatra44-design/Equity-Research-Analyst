@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "checked_at_utc": "2026-12-04T18:34:17.025030+00:00",
+      "status": "no_clean_replacement_submission_found",
+      "checked": [
+        "official repository PRs and Jason-named branches",
+        "Issue #7 latest replies",
+        "jasonliao89/Equity-Research-Analyst fork branches and push metadata"
+      ],
+      "old_PR12_head": "8d5ead25d1690ff120d5d459a0b705f3de89e1b4",
+      "fork_last_push": "2026-11-30T07:14:18Z",
+      "new_clean_PR_found": false,
+      "new_Jason_reply_found": false,
+      "limitation": "Unpublished local work or another unprovided repository is not visible",
+      "messages_sent": false
+    }
+  ]
+}

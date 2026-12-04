@@ -1,0 +1,47 @@
+{
+  "recorded_at_utc": "2026-12-04T14:37:37.970797+00:00",
+  "LSEG_source_exception_closed": true,
+  "LSEG_record": "week05/evidence/costco_base_rate_20261203/LSEG_CLASSROOM_APPROVAL_20261204.json",
+  "team_size": {
+    "status": "complete_official_Brightspace_roster_accepted_as_team_approval",
+    "acceptance_record": "week05/evidence/local_completion_20261202/FOUR_PERSON_TEAM_ACCEPTANCE_20261204.json",
+    "official_roster_evidence": "week04/FOUR_PERSON_TEAM_EVIDENCE.md",
+    "separate_written_instructor_email_required": false,
+    "team_size_item_open": false,
+    "counts_as_Week5_blocker": false,
+    "special_rules_inferred": false
+  },
+  "Step10": {
+    "status": "not_an_established_Week5_requirement",
+    "description": "Original scope of the previously deferred Step 10 has not been located.",
+    "counts_as_Week5_blocker": false,
+    "task_completed_claimed": false,
+    "distinct_from_Week6_Session10_README_ready_check": true
+  },
+  "GitHub_cleanup": {
+    "current_named_branch_cleanup_previously_verified": true,
+    "old_fork_and_retained_history_cleanup_verified_complete": false,
+    "last_licensed_quote_reachability_verification": "2026-12-01; no quoted value printed or copied",
+    "prior_recorded_Downloads_support_draft_found_on_20261204": false,
+    "GitHub_policy_checked": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository",
+    "Support_eligibility_or_purge_guaranteed": false,
+    "counts_as_published_Week5_lab_requirement": false,
+    "remains_open_as_repository_hygiene_issue": true
+  },
+  "frozen_integration_commit_3d8f979_rewritten": false,
+  "current_document_amendment_to_apply_at_next_integration_refresh": true,
+  "publication_or_instructor_message_or_GitHub_cleanup_action_performed": false,
+  "official_course_sources_checked": [
+    {
+      "url": "https://cinderzhang.github.io/FIN67110-Fall2026/project.html#teams",
+      "retrieved": "2026-12-04",
+      "sha256": "d93e445ca56a877602e6c92d9c07453869920dc39f1a0b385ea5883b5d9ddbc6"
+    },
+    {
+      "url": "https://cinderzhang.github.io/FIN67110-Fall2026/grading.html",
+      "retrieved": "2026-12-04",
+      "sha256": "bad288711ab5bbe28e2e8332deb42a2828673eb809dac231a9f8c6291b3a887e"
+    }
+  ],
+  "last_updated_at_utc": "2026-12-04T14:44:21.277676+00:00"
+}

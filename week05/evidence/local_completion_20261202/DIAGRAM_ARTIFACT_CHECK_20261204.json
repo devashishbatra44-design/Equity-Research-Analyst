@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-04T14:50:01.633524+00:00",
+  "original": "week05/evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg",
+  "original_sha256": "f4c67bbd212604885cd6ebc04a3ed3db2f1c101f558fbec55a5dda760178a02b",
+  "preferred_PDF": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261204.pdf",
+  "PDF_sha256": "064e32ef5d6e9086c26a675556751a8b5989454e371d7fc643eb5dcf14dc9e39",
+  "preview": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261204_preview.png",
+  "preview_sha256": "a33c1c56b02cc1407de103ca5f45becfeeba0c78a1b2b5ac13d5d41da4c01225",
+  "PDF_page_count": 1,
+  "PDF_original_JPEG_embedded_byte_identically": true,
+  "canonical_filename_key_present": [
+    "screen.json",
+    "screen.md",
+    "HUMAN_INVESTOR_PERSONA.md",
+    "filings.json",
+    "calculations.json",
+    "node_records.json",
+    "HUMAN_WORKSHEET_CONFIG.md"
+  ],
+  "visual_inspection": "passed",
+  "new_processing_steps_added": false,
+  "new_human_attestation_claimed": false
+}

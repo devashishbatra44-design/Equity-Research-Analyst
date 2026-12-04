@@ -25,5 +25,8 @@
   "user_approved_scope_complete": true,
   "selection_and_source_approval_record": "week05/evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json",
   "course_WRDS_source_deviation_disclosed": true,
-  "instructor_approval_claimed": false
+  "instructor_approval_claimed": true,
+  "instructor_approval_basis": "User-reported classroom permission",
+  "instructor_classroom_approval_record": "week05/evidence/costco_base_rate_20261203/LSEG_CLASSROOM_APPROVAL_20261204.json",
+  "source_exception_open": false
 }

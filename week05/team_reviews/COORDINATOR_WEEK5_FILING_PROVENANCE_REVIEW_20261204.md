@@ -34,12 +34,12 @@ The course's public Week 4 page was retrieved separately on December 4 to check 
 
 | Packet | Form | Accession | Reporting period |
 |---|---|---|---|
-| NVDA | 10-K | `0001045810-26-000021` | As recorded in the cited filing metadata and the machine-readable checks |
-| NVDA | 10-Q | `0001045810-26-000075` | As recorded in the cited filing metadata and the machine-readable checks |
-| NVDA | 8-K | `0001045810-26-000088` | As recorded in the cited filing metadata and the machine-readable checks |
-| AMAT | 10-K | `0001628280-25-056742` | As recorded in the cited filing metadata and the machine-readable checks |
-| AMAT | 10-Q | `0001628280-26-058235` | As recorded in the cited filing metadata and the machine-readable checks |
-| AMAT | 8-K | `0001628280-26-073360` | As recorded in the cited filing metadata and the machine-readable checks |
+| NVDA | 10-K | `0001045810-26-000021` | 2026-01-25 |
+| NVDA | 10-Q | `0001045810-26-000075` | 2026-07-26 |
+| NVDA | 8-K | `0001045810-26-000088` | 2026-11-17 event/report date |
+| AMAT | 10-K | `0001628280-25-056742` | 2025-10-26 |
+| AMAT | 10-Q | `0001628280-26-058235` | 2026-07-26 |
+| AMAT | 8-K | `0001628280-26-073360` | 2026-11-12 event/report date |
 | FDXF | 10-K | `0001628280-26-053359` | May 31, 2026 |
 | FDXF | 10-Q | `0001628280-26-068246` | September 30, 2026 |
 | FDXF | 8-K | `0001628280-26-068228` | October 29, 2026 event/report date |

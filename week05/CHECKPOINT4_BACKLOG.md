@@ -25,7 +25,7 @@ The official [schedule](https://cinderzhang.github.io/FIN67110-Fall2026/schedule
 
 ## Administrative checks
 
-- Obtain written confirmation of the four-person roster and applicable peer-evaluation/presentation rules.
+- Four-person team approval: complete from the official Brightspace roster and Devashish's confirmation that Professor Zhang posted the approved teams. No separate email is required. Use published presentation/peer-evaluation rules unless the instructor announces a change.
 - Check the actual Checkpoint 3 Brightspace receipt. The saved extension says November 30 without a time of day; the original public schedule still shows November 19.
 - Finish old-fork and GitHub-retained-history cleanup. Do not copy licensed content into the manual, audits or issues.
 - Review and complete Jeenay's located draft files through his own draft PR. Preserve authorship and distinguish proposed audit counts from human-approved results.

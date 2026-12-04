@@ -126,5 +126,9 @@
     "parsed_project_requirement": ">=3.11,<3.14"
   },
   "review_only_PR_requested_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7403127104",
-  "publication_receipt": "week05/evidence/local_completion_20261202/PYTHON_FLOOR_PUBLICATION_RECEIPT_20261204.json"
+  "publication_receipt": "week05/evidence/local_completion_20261202/PYTHON_FLOOR_PUBLICATION_RECEIPT_20261204.json",
+  "review_only_PR_received": true,
+  "PR_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/15",
+  "current_PR_head": "b793e138e2df8d107eff2b880018a709c1a3121f",
+  "additional_diagram_note_audit": "week05/evidence/local_completion_20261202/TEAM_SUBMISSION_AUDIT_20261204.json"
 }

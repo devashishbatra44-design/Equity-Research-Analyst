@@ -1,6 +1,6 @@
 # Costco eight-release reaction calculation from LSEG
 
-Calculated December 3, 2026. This is a separately labelled LSEG-derived calculation. Devashish confirmed the shown row arithmetic and median on December 3. Devashish has now explicitly approved all eight releases and LSEG as the chosen source. The calculation is complete for that user-approved scope. The course WRDS/CRSP source difference remains disclosed; instructor acceptance is not established. It is not a WRDS/CRSP result.
+Calculated December 3, 2026. This is a separately labelled LSEG-derived calculation. Devashish confirmed the shown row arithmetic and median on December 3. Devashish has now explicitly approved all eight releases and LSEG as the chosen source. The calculation is complete for that user-approved scope. Devashish reports instructor approval of LSEG during the lecture. The source exception is accepted and closed on that reported classroom permission. [Approval record](LSEG_CLASSROOM_APPROVAL_20261204.json). It is not a WRDS/CRSP result.
 
 Median absolute reaction: **2.3277%**, using eight releases strictly before the September 24, 2026 reference release.
 
@@ -27,6 +27,6 @@ The saved Nasdaq response is a separate cross-check, not a replacement input. 0 
 
 Human hand check: open the original workbook and compute `100 * (B578 / B579 - 1)` on Sheet 1 for 2024-09-26–2024-09-27. Report the signed percentage and absolute percentage to four decimal places. Devashish requested the calculation to verify, then replied “Yes that correct”. This confirms his review of the shown arithmetic; his recomputation method was not specified. [Exact human confirmation](HUMAN_ARITHMETIC_CONFIRMATION_20261203.json).
 
-The median is a magnitude statistic. It is not a directional hit rate. Devashish chose LSEG instead of WRDS/CRSP. This is recorded as a user-approved source deviation from the course wording. No instructor approval or WRDS retrieval is claimed. The original strict WRDS calculator, historical reports, and their audit counts remain unchanged. Nothing was published or submitted.
+The median is a magnitude statistic. It is not a directional hit rate. Devashish chose LSEG instead of WRDS/CRSP. This is recorded as a user-approved source deviation from the course wording. Instructor permission is recorded as reported by Devashish from class; no separate written instructor message or WRDS retrieval is claimed. The original strict WRDS calculator, historical reports, and their audit counts remain unchanged. Nothing was published or submitted.
 
-[Exact selection and LSEG source approval](SELECTION_AND_LSEG_APPROVAL_20261203.json). No further WRDS export is requested within Devashish's chosen LSEG scope. Formal course acceptance of that source change is not certified.
+[Exact selection and LSEG source approval](SELECTION_AND_LSEG_APPROVAL_20261203.json). No further WRDS export is requested within Devashish's chosen LSEG scope. The LSEG source exception is closed on the user-reported instructor classroom approval. No separate written confirmation is required for this record.

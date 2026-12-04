@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-04T19:11:21.381026+00:00",
+  "status": "passed",
+  "new_provenance_audit_exit_code": 0,
+  "new_provenance_results_match_first_run": true,
+  "startup_network_guard_verified": true,
+  "packet_hashes_verified": 100,
+  "first_line_accessions_checked": 174,
+  "all_120_packet_files_unchanged": true,
+  "new_and_updated_review_helpers_parse_as_Python": true,
+  "earlier_332_test_suite_record": "/private/tmp/week5_integration_validation_20261204/attempt2/offline_tests.json",
+  "earlier_332_tests_still_apply_to_identical_source_and_tests": true,
+  "source_and_test_files_compared": 86,
+  "new_full_suite_or_native_platform_matrix_run": false,
+  "new_model_calls": 0,
+  "historical_Jason_file_byte_identity_verified": true,
+  "new_Jason_attestation_claimed": false,
+  "new_review_scope": "AI-assisted coordinator saved-record provenance review"
+}
