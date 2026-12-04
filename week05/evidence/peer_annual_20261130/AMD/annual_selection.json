@@ -1,0 +1,108 @@
+{
+  "cutoff": "2026-11-30",
+  "source_url": "https://data.sec.gov/submissions/CIK0000002488.json",
+  "submissions_sha256": "b62ea51e76a9dcc9f627be85e00bd1f17aecff25158ad96de8459887f9b90e89",
+  "selected_accession": "0000002488-26-000018",
+  "recent_annual_rows": [
+    {
+      "form": "10-K/A",
+      "filingDate": "2026-02-04",
+      "reportDate": "2025-12-27",
+      "accessionNumber": "0000002488-26-000021",
+      "acceptanceDateTime": "2026-02-04T20:06:57.000Z",
+      "primaryDocument": "amd-20251227.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-04",
+      "reportDate": "2025-12-27",
+      "accessionNumber": "0000002488-26-000018",
+      "acceptanceDateTime": "2026-02-03T23:14:52.000Z",
+      "primaryDocument": "amd-20251227.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2025-02-05",
+      "reportDate": "2024-12-28",
+      "accessionNumber": "0000002488-25-000012",
+      "acceptanceDateTime": "2025-02-05T21:42:57.000Z",
+      "primaryDocument": "amd-20241228.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2024-01-31",
+      "reportDate": "2023-12-30",
+      "accessionNumber": "0000002488-24-000012",
+      "acceptanceDateTime": "2024-01-31T22:16:39.000Z",
+      "primaryDocument": "amd-20231230.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2023-02-27",
+      "reportDate": "2022-12-31",
+      "accessionNumber": "0000002488-23-000047",
+      "acceptanceDateTime": "2023-02-27T21:20:39.000Z",
+      "primaryDocument": "amd-20221231.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2022-02-03",
+      "reportDate": "2021-12-25",
+      "accessionNumber": "0000002488-22-000016",
+      "acceptanceDateTime": "2022-02-03T22:22:50.000Z",
+      "primaryDocument": "amd-20211225.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2021-01-29",
+      "reportDate": "2020-12-26",
+      "accessionNumber": "0001628280-21-001185",
+      "acceptanceDateTime": "2021-01-29T22:24:00.000Z",
+      "primaryDocument": "amd-20201226.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2020-02-04",
+      "reportDate": "2019-12-28",
+      "accessionNumber": "0000002488-20-000008",
+      "acceptanceDateTime": "2020-02-04T22:21:47.000Z",
+      "primaryDocument": "amdform10-kfy2019.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2019-02-08",
+      "reportDate": "2018-12-29",
+      "accessionNumber": "0000002488-19-000011",
+      "acceptanceDateTime": "2019-02-08T21:44:26.000Z",
+      "primaryDocument": "amd-12292018x10k.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2018-02-27",
+      "reportDate": "2017-12-30",
+      "accessionNumber": "0000002488-18-000042",
+      "acceptanceDateTime": "2018-02-27T21:18:58.000Z",
+      "primaryDocument": "amd-12302017x10k.htm"
+    }
+  ],
+  "later_cutoff_eligible_amendments": [
+    {
+      "form": "10-K/A",
+      "filingDate": "2026-02-04",
+      "reportDate": "2025-12-27",
+      "accessionNumber": "0000002488-26-000021",
+      "acceptanceDateTime": "2026-02-04T20:06:57.000Z",
+      "primaryDocument": "amd-20251227.htm"
+    }
+  ],
+  "amendment_reviews": [
+    {
+      "accession": "0000002488-26-000021",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000021/amd-20251227.htm",
+      "filename": "amendment_0000002488-26-000021.txt",
+      "text_sha256": "7c90ff59238b8f2544cb083f9426b5675c75d9b94601097fb67acbd78fbaa40a",
+      "review": "Explanatory note limits the correction to MD&A ASP/unit-shipment growth. Annual statement inputs remain from the original 10-K.",
+      "saved_lines": "85-86"
+    }
+  ]
+}

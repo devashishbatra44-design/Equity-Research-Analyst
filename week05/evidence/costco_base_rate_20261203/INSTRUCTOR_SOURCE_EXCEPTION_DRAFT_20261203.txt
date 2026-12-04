@@ -1,0 +1,9 @@
+Draft only. Not sent.
+
+Professor Zhang,
+
+The Week 5 Costco base-rate exercise specifies WRDS/CRSP. My direct WRDS PostgreSQL connection timed out. I have a licensed LSEG Workspace export for COST.OQ and have prepared the eight releases before the September 24, 2026 reference release, using each filing's SEC Accepted time. All eight pre/post regular-close pairs are present.
+
+May I use the clearly labelled LSEG-derived calculation for this exercise? I will retain the source/period/units, disclose that it is not CRSP, and complete the required human hand check. The supplemental median absolute close-to-close reaction is 2.3277%. Seven available Nasdaq event returns match to four decimal places. Their price levels have an almost constant scaling difference whose cause is not established; that limitation stays disclosed.
+
+I will keep the WRDS source requirement open unless you approve this substitution.

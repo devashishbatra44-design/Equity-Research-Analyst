@@ -24,8 +24,12 @@
         "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 2,
@@ -36,9 +40,13 @@
         "facts.json:total_revenue; facts.json:net_income",
         "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Same values as C1 and C4; the word loss supplies the negative sign",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E1",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 3,
@@ -50,8 +58,12 @@
         "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 4,
@@ -62,9 +74,13 @@
         "facts.json:total_revenue; facts.json:net_income",
         "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Same values as C1 and C4; the word loss supplies the negative sign",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E1",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 5,
@@ -76,8 +92,12 @@
         "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 6,
@@ -88,9 +108,13 @@
         "facts.json:total_revenue; facts.json:net_income",
         "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Same cash-flow rows used in C8; capex is an outflow magnitude",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E2",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 7,
@@ -101,9 +125,13 @@
         "facts.json:total_revenue; facts.json:net_income",
         "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Same cash-flow rows used in C8; capex is an outflow magnitude",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E2",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 8,
@@ -114,9 +142,13 @@
         "facts.json:total_revenue; facts.json:net_income",
         "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Both displays equal CFO less capex",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E3",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 9,
@@ -126,9 +158,13 @@
       "citations": [
         "facts.json:total_revenue"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "USD71,905,527 rounds to USD71.906m",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_1",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 10,
@@ -138,9 +174,13 @@
       "citations": [
         "calculations.json:revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "(71,905,527 / 56,861,753 \u2212 1) \u00d7 100 = 26.4568%",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_2",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 11,
@@ -150,9 +190,13 @@
       "citations": [
         "facts.json:operating_income"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Operating loss USD1,673,037; \u22121,673,037 / 71,905,527 \u00d7 100 = \u22122.3267%",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_3",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 12,
@@ -162,9 +206,13 @@
       "citations": [
         "calculations.json:operating_margin"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Operating loss USD1,673,037; \u22121,673,037 / 71,905,527 \u00d7 100 = \u22122.3267%",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_3",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 13,
@@ -174,9 +222,13 @@
       "citations": [
         "facts.json:net_income"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Net loss attributable to common shareholders is USD10,892,833",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_4",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 14,
@@ -186,9 +238,13 @@
       "citations": [
         "facts.json:diluted_eps"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Diluted net loss is USD4.38/share",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_5",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 15,
@@ -198,9 +254,13 @@
       "citations": [
         "calculations.json:return_on_average_equity"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "\u221210,892,833 / ((24,345,006 + 8,547,416) / 2) \u00d7 100 = \u221266.2331%",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_6",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 16,
@@ -210,9 +270,13 @@
       "citations": [
         "calculations.json:free_cash_flow"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "CFO USD954,978 \u2212 capex outflow USD48,594 = USD906,384",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_8",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 17,
@@ -223,9 +287,13 @@
         "exhibit-99-1.txt:124",
         "exhibit-99-1.txt:124"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Release states USD2.79m",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E4",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 18,
@@ -236,9 +304,13 @@
         "exhibit-99-1.txt:124",
         "exhibit-99-1.txt:124"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Release states a deficit; it is negative working capital",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E5",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 19,
@@ -250,8 +322,12 @@
         "exhibit-99-1.txt:124"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 20,
@@ -263,8 +339,12 @@
         "exhibit-99-1.txt:124"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 21,
@@ -275,9 +355,13 @@
         "exhibit-99-1.txt:124",
         "exhibit-99-1.txt:124"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Release states cash used; it is negative CFO. This is a nine-month period, not FY2025 or Q3 alone",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E6",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 22,
@@ -289,8 +373,12 @@
         "exhibit-99-1.txt:124"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 23,
@@ -302,8 +390,12 @@
         "exhibit-99-1.txt:124"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 24,
@@ -315,8 +407,12 @@
         "exhibit-99-1.txt:124"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     },
     {
       "id": 25,
@@ -328,10 +424,20 @@
         "exhibit-99-1.txt:124"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
     }
   ],
-  "scope": "Exhaustive AI-generated token schedule; repeated amounts, years and ordinal labels are retained for classification. This is not a human audit.",
-  "human_marked_rows": 0
+  "scope": "All 16 financial-value tokens confirmed Correct. Nine year/day tokens classified. This does not close the E17 narrative inference or the other explicit holds.",
+  "human_marked_rows": 16,
+  "human_classified_nonfinancial_rows": 9,
+  "human_review": {
+    "reviewer": "Devashish Batra",
+    "recorded_at_utc": "2026-12-03T06:14:09.186283+00:00",
+    "receipt": "SUNE_BATCH_CONFIRMATION.json"
+  }
 }

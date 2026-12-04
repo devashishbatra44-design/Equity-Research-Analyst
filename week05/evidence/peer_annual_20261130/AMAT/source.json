@@ -1,0 +1,15 @@
+{
+  "ticker": "AMAT",
+  "cik": 6951,
+  "cutoff": "2026-11-30",
+  "accession": "0001628280-25-056742",
+  "period_end": "2025-10-26",
+  "filing_date": "2025-12-12",
+  "accepted": "2025-12-12T21:01:56.000Z",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+  "submission_source_url": "https://data.sec.gov/submissions/CIK0000006951.json",
+  "retrieved_at_utc": "2026-12-02T01:43:12.357647+00:00",
+  "html_sha256": "946a8bf850e2cc521c387250cd9bccfa67e8231ea80730a36c800af58e356330",
+  "text_sha256": "ef5466a95362157e61dade4c7114148f8681d0256af5540d7c2a119e08ca9d78",
+  "amendments": []
+}

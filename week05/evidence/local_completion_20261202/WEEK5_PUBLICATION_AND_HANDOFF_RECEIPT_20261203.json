@@ -1,0 +1,55 @@
+{
+  "status": "approved_evidence_published_and_both_handoffs_sent_awaiting_reviews",
+  "recorded_at_utc": "2026-12-03T20:53:57.501063+00:00",
+  "user_approval_verbatim": "okay approved",
+  "approval_context": "Publish the prepared 120-file evidence branch and send its links to Shivani and Jeenay for their reviews",
+  "published_branch": "review/week5-evidence-20261203",
+  "published_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
+  "source_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/review/week5-evidence-20261203",
+  "remote_tip_verified": "95e7f9a453c04736879d779b7bcf6be620535fc9",
+  "publication_file_count": 120,
+  "technical_code_changed": false,
+  "first_push_attempt": {
+    "outcome": "failed_HTTP_400",
+    "remote_branch_absent_verified_after_failure": true
+  },
+  "retry": {
+    "outcome": "new_branch_push_succeeded",
+    "command_scoped_HTTP_version": "HTTP/1.1",
+    "command_scoped_postBuffer_bytes": 16777216,
+    "global_git_configuration_changed": false
+  },
+  "messages": [
+    {
+      "recipient": "shivanirathipurdue",
+      "issue": 6,
+      "comment_id": 7391945834,
+      "comment_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/6#issuecomment-7391945834",
+      "sent_at_utc": "2026-12-03T20:52:49Z",
+      "message_body": "@shivanirathipurdue \u2014 the replacement-packet access blocker you reported is now resolved.\n\nDevashish approved publication of the exact replacement evidence. It is now available:\n\n- Branch: `review/week5-evidence-20261203`\n- Exact evidence commit: `95e7f9a453c04736879d779b7bcf6be620535fc9`\n- Packet instructions: https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/95e7f9a453c04736879d779b7bcf6be620535fc9/week05/review_packets/20261203/README.md\n- Packet hash index: https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/95e7f9a453c04736879d779b7bcf6be620535fc9/week05/review_packets/20261203/PACKET_INDEX.json\n- Reports and saved source files: https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/95e7f9a453c04736879d779b7bcf6be620535fc9/week05/review_packets/20261203/joined_reports\n\nThis commit adds only 120 allowlisted evidence files to tested source commit `8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293`. The technical code is unchanged. NVDA and AMAT each have 33 run files and 11 checked worksheet claims; FDXF has 34 files, including form-10.txt, and 36 checked worksheet claims. NVDA/AMAT retain the approved December 1, 2026 pricing cutoff. FDXF retains unavailable price-dependent outputs and unknown recurring standalone costs; normalized spinoff values remain uncomputed.\n\nLocal relocated packet checks passed: all three guarded network-off replays produced identical report bytes and retained every source-file hash. These are AI-assisted checks, not your independent results. Original validation records retain their actual paths/times; relocated inventories identify the package paths.\n\nPlease complete your own independent financial/control review of these exact NVDA/AMAT/FDXF packets and update PR #11 with your findings. Check the first filing line and required core claims against saved filings; AMAT's separate annual/release valuation-period and EPS-denominator basis; FDXF's transaction/registration facts and unknown-cost limits; frozen inputs, ownership/persona/model boundaries; canonical Manager/verifier records; complete file inventories; and both planted-error refusals by claim/line. Do not turn an unavailable input into a computed value.\n\nReturn the exact evidence/source commit, actual commands, OS/architecture/Python/CrewAI, time/time zone, numeric coverage, line-specific filing checks, refusals/failures/retries, any help and your own conclusion. Your earlier Windows findings, actual 308-test/clean-hook retest, source review and genuine contribution paragraph remain credited. Devashish waived the new Windows/Linux validation matrix; this request does not reopen it. Keep PR #11 open until its remaining review is actually complete. Do not merge another member's work.\n\nThis publication excludes the private Brightspace receipt, raw licensed exports and close lists. Keep credentials and licensed raw data out of comments and commits. The later December 3 historical corrections remain separate from these replacement-run packets. We will audit your returned evidence before acceptance and submission.\n\nSent on Devashish's behalf with OpenAI Codex assistance.\n",
+      "message_sha256": "9289c465733f15b7180dd393ce8820df66258cd504a6e0fe901cc2f92a2d092c",
+      "successful_GitHub_POST_received": true,
+      "GET_comment_metadata_verified": true,
+      "independent_result_received": false
+    },
+    {
+      "recipient": "jeenaydedhia",
+      "issue": 5,
+      "comment_id": 7391948486,
+      "comment_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7391948486",
+      "sent_at_utc": "2026-12-03T20:52:56Z",
+      "message_body": "@jeenaydedhia \u2014 the exact replacement packets are now published for your **Week 5 independent clean-clone, network-off replay**.\n\nDevashish approved publication of the exact replacement evidence. It is now available:\n\n- Branch: `review/week5-evidence-20261203`\n- Exact evidence commit: `95e7f9a453c04736879d779b7bcf6be620535fc9`\n- Packet instructions: https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/95e7f9a453c04736879d779b7bcf6be620535fc9/week05/review_packets/20261203/README.md\n- Packet hash index: https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/95e7f9a453c04736879d779b7bcf6be620535fc9/week05/review_packets/20261203/PACKET_INDEX.json\n- Reports and saved source files: https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/95e7f9a453c04736879d779b7bcf6be620535fc9/week05/review_packets/20261203/joined_reports\n\nThis commit adds only 120 allowlisted evidence files to tested source commit `8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293`. The technical code is unchanged. NVDA and AMAT each have 33 run files and 11 checked worksheet claims; FDXF has 34 files, including form-10.txt, and 36 checked worksheet claims. NVDA/AMAT retain the approved December 1, 2026 pricing cutoff. FDXF retains unavailable price-dependent outputs and unknown recurring standalone costs; normalized spinoff values remain uncomputed.\n\nLocal relocated packet checks passed: all three guarded network-off replays produced identical report bytes and retained every source-file hash. These are AI-assisted checks, not your independent results. Original validation records retain their actual paths/times; relocated inventories identify the package paths.\n\nPlease use a fresh clone at this exact evidence commit. Independently replay NVDA, AMAT and the additional FDXF regression without network or model calls. Confirm the socket guard, record exact commands and runtime, compare each final report's bytes/SHA-256, and verify all original packet files are unchanged before/after. Check the complete file inventories and retain every refusal, failed attempt, retry and help request. Return your own confirmation and conclusion here or in your own review commit. Saved local checks must not be presented as your independent run. Your earlier negative audits remain complete and credited.\n\nThis is separate from the **Week 6 fresh README-only ready check** requested earlier. That check retains source commit `8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293`, your own chosen company, machine/key and that snapshot's root README alone. Keep its result/help record separate from this offline replay review; neither supplies the other's evidence. Devashish's Windows/Linux matrix waiver remains in force.\n\nThe publication excludes the private Brightspace receipt, raw licensed exports and close lists. Keep keys, prefixes, .env files and raw licensed observations out of replies/commits. Do not merge another member's work. We will audit the actual returned results before marking either requirement complete or submitting.\n\nSent on Devashish's behalf with OpenAI Codex assistance.\n",
+      "message_sha256": "b08a3c9a7a2a9025c49230199d9428b5898ec95cde1be6ea074eb461d99dafdc",
+      "successful_GitHub_POST_received": true,
+      "GET_comment_metadata_verified": true,
+      "independent_result_received": false
+    }
+  ],
+  "main_or_PR13_head_updated": false,
+  "main_merge_performed": false,
+  "private_full_archive_or_Brightspace_receipt_published": false,
+  "raw_licensed_export_or_close_list_published": false,
+  "independent_reviews_complete": false,
+  "ready_check_passed": false,
+  "Brightspace_submission_performed_this_turn": false
+}

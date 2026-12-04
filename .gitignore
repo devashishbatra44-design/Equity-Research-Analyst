@@ -78,3 +78,4 @@ week02/runs/**/*.txt
 
 # Personal Brightspace submission receipts; retain locally, not in the public repository.
 /submission_receipts/
+/week05/evidence/checkpoint3_brightspace_receipt_20261203.png

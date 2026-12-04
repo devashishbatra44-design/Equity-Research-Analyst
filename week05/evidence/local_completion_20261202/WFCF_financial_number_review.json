@@ -25,8 +25,11 @@
         "calculations.json:revenue_growth"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "ordinal_analytical_score",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 2,
@@ -37,9 +40,12 @@
         "facts.json:total_revenue",
         "calculations.json:revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Annual statement inputs and prior confirmed calculations; see the annual-repetitions confirmation.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed"
     },
     {
       "id": 3,
@@ -51,8 +57,11 @@
         "calculations.json:revenue_growth"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 4,
@@ -63,9 +72,12 @@
         "facts.json:total_revenue",
         "calculations.json:revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Annual statement inputs and prior confirmed calculations; see the annual-repetitions confirmation.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed"
     },
     {
       "id": 5,
@@ -77,8 +89,11 @@
         "calculations.json:revenue_growth"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 6,
@@ -89,9 +104,12 @@
         "facts.json:total_revenue",
         "calculations.json:revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Annual statement inputs and prior confirmed calculations; see the annual-repetitions confirmation.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed"
     },
     {
       "id": 7,
@@ -103,8 +121,11 @@
         "calculations.json:operating_margin"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "ordinal_analytical_score",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 8,
@@ -115,9 +136,12 @@
         "10-k.txt:1387",
         "calculations.json:operating_margin"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Annual statement inputs and prior confirmed calculations; see the annual-repetitions confirmation.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed"
     },
     {
       "id": 9,
@@ -129,8 +153,11 @@
         "calculations.json:operating_margin"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 10,
@@ -141,9 +168,12 @@
         "10-k.txt:1387",
         "calculations.json:operating_margin"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Annual statement inputs and prior confirmed calculations; see the annual-repetitions confirmation.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed"
     },
     {
       "id": 11,
@@ -155,8 +185,11 @@
         "calculations.json:operating_margin"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 12,
@@ -168,8 +201,11 @@
         "calculations.json:operating_margin"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 13,
@@ -180,9 +216,12 @@
         "10-k.txt:1387",
         "calculations.json:operating_margin"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Annual statement inputs and prior confirmed calculations; see the annual-repetitions confirmation.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed"
     },
     {
       "id": 14,
@@ -195,8 +234,11 @@
         "calculations.json:revenue_growth"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "WFCF_financial_rounded_quarter_revenue",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 15,
@@ -208,9 +250,11 @@
         "facts.json:total_revenue",
         "calculations.json:revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Release headline at exhibit-99-1.txt:13; reported rounded quarterly figures confirmed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_rounded_quarter_revenue"
     },
     {
       "id": 16,
@@ -222,9 +266,11 @@
         "facts.json:total_revenue",
         "calculations.json:revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Release headline at exhibit-99-1.txt:13; reported rounded quarterly figures confirmed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_rounded_quarter_revenue"
     },
     {
       "id": 17,
@@ -236,9 +282,11 @@
         "facts.json:total_revenue",
         "calculations.json:revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Release headline at exhibit-99-1.txt:13; reported rounded quarterly figures confirmed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_rounded_quarter_revenue"
     },
     {
       "id": 18,
@@ -251,8 +299,11 @@
         "calculations.json:revenue_growth"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "form_identifier",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 19,
@@ -264,9 +315,12 @@
         "facts.json:total_revenue",
         "calculations.json:revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Annual statement inputs and prior confirmed calculations; see the annual-repetitions confirmation.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed"
     },
     {
       "id": 20,
@@ -279,8 +333,11 @@
         "calculations.json:revenue_growth"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 21,
@@ -292,9 +349,12 @@
         "facts.json:total_revenue",
         "calculations.json:revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Annual statement inputs and prior confirmed calculations; see the annual-repetitions confirmation.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed"
     },
     {
       "id": 22,
@@ -307,8 +367,11 @@
         "calculations.json:revenue_growth"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 23,
@@ -321,8 +384,11 @@
         "calculations.json:revenue_growth"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "WFCF_financial_rounded_quarter_revenue",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 24,
@@ -334,9 +400,12 @@
         "facts.json:total_revenue",
         "calculations.json:revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Annual statement inputs and prior confirmed calculations; see the annual-repetitions confirmation.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed"
     },
     {
       "id": 25,
@@ -349,8 +418,11 @@
         "calculations.json:revenue_growth"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 26,
@@ -361,8 +433,11 @@
         "10-k.txt:1387"
       ],
       "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_filing_value": "Identifier or analytical judgment label; its context is reviewed with the associated claims, not counted as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed_classification"
     },
     {
       "id": 27,
@@ -372,9 +447,12 @@
       "citations": [
         "10-k.txt:1387"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Annual statement inputs and prior confirmed calculations; see the annual-repetitions confirmation.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_annual_repetitions_and_labels",
+      "human_review_status": "confirmed"
     },
     {
       "id": 28,
@@ -384,9 +462,11 @@
       "citations": [
         "facts.json:total_revenue"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "See the confirmed core audit claim and its cited filing inputs; amounts may be unit-converted or computed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_core_1"
     },
     {
       "id": 29,
@@ -396,9 +476,11 @@
       "citations": [
         "calculations.json:revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "See the confirmed core audit claim and its cited filing inputs; amounts may be unit-converted or computed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_core_2"
     },
     {
       "id": 30,
@@ -408,9 +490,11 @@
       "citations": [
         "facts.json:operating_income"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "See the confirmed core audit claim and its cited filing inputs; amounts may be unit-converted or computed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_core_3"
     },
     {
       "id": 31,
@@ -420,9 +504,11 @@
       "citations": [
         "calculations.json:operating_margin"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "See the confirmed core audit claim and its cited filing inputs; amounts may be unit-converted or computed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_core_3"
     },
     {
       "id": 32,
@@ -432,9 +518,11 @@
       "citations": [
         "facts.json:net_income"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "See the confirmed core audit claim and its cited filing inputs; amounts may be unit-converted or computed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_core_4"
     },
     {
       "id": 33,
@@ -444,9 +532,11 @@
       "citations": [
         "facts.json:diluted_eps"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "See the confirmed core audit claim and its cited filing inputs; amounts may be unit-converted or computed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_core_5"
     },
     {
       "id": 34,
@@ -456,9 +546,11 @@
       "citations": [
         "calculations.json:return_on_average_equity"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "See the confirmed core audit claim and its cited filing inputs; amounts may be unit-converted or computed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_core_6"
     },
     {
       "id": 35,
@@ -468,9 +560,11 @@
       "citations": [
         "calculations.json:free_cash_flow"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "See the confirmed core audit claim and its cited filing inputs; amounts may be unit-converted or computed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_core_8"
     },
     {
       "id": 36,
@@ -480,9 +574,11 @@
       "citations": [
         "exhibit-99-1.txt:158"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "See the confirmed core audit claim and its cited filing inputs; amounts may be unit-converted or computed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_core_9"
     },
     {
       "id": 37,
@@ -492,9 +588,11 @@
       "citations": [
         "calculations.json:quarter_revenue_growth"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "See the confirmed core audit claim and its cited filing inputs; amounts may be unit-converted or computed.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_core_10"
     },
     {
       "id": 38,
@@ -505,9 +603,12 @@
         "exhibit-99-1.txt:158",
         "10-k.txt:1369"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Quarter and annual revenue values and periods confirmed against the saved filing rows and disclosed unit conversions.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_insight",
+      "human_review_status": "confirmed"
     },
     {
       "id": 39,
@@ -518,9 +619,12 @@
         "exhibit-99-1.txt:158",
         "10-k.txt:1369"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Quarter and annual revenue values and periods confirmed against the saved filing rows and disclosed unit conversions.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_insight",
+      "human_review_status": "confirmed"
     },
     {
       "id": 40,
@@ -531,9 +635,12 @@
         "exhibit-99-1.txt:158",
         "10-k.txt:1369"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Quarter and annual revenue values and periods confirmed against the saved filing rows and disclosed unit conversions.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_insight",
+      "human_review_status": "confirmed"
     },
     {
       "id": 41,
@@ -544,11 +651,19 @@
         "exhibit-99-1.txt:158",
         "10-k.txt:1369"
       ],
-      "human_mark": null,
-      "human_filing_value": null,
-      "human_auditor": null
+      "human_mark": "Correct",
+      "human_filing_value": "Quarter and annual revenue values and periods confirmed against the saved filing rows and disclosed unit conversions.",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "WFCF_financial_insight",
+      "human_review_status": "confirmed"
     }
   ],
-  "scope": "Exhaustive AI-generated token schedule; repeated amounts, years and ordinal labels are retained for classification. This is not a human audit.",
-  "human_marked_rows": 0
+  "scope": "Complete guided human review of this token inventory, recorded from per-claim and per-section confirmations. Financial amounts and nonfinancial labels are counted separately.",
+  "human_marked_rows": 27,
+  "human_reviewed_rows": 41,
+  "non_financial_tokens_excluded": 14,
+  "pending_token_rows": [],
+  "human_review_complete": true,
+  "completed_at_utc": "2026-12-03T04:21:07.718453+00:00"
 }

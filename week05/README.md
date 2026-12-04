@@ -4,11 +4,11 @@ Instructor update: Checkpoint 3 is due November 30, 2026. The announcement does 
 
 ## Joined desk
 
-Current acceptance status: incomplete. Independent replay found invalid historical runs and zero-claim partner worksheets. See [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md). The code now refuses those incomplete inputs; fresh company runs and independent review remain required.
+Current acceptance status: replacement technical work and both independent reviews are complete and coordinator-audited. Jason's clean contribution and final approved integration remain pending. This local integration candidate is not a main-branch merge. The December 2 NVDA/AMAT/FDXF replacement packets pass local checks on CrewAI 1.9.3, with 332 offline tests passing. Historical invalid runs remain preserved and refused. See [current acceptance](ACCEPTANCE_CHECKLIST.md) and [replacement evidence](evidence/FRESH_LOCAL_VALIDATION_20261202.json). Checkpoint 3 submission is now verified from the user's screenshot.
 
 The join line is: The fixed team saves `verified_report.md`; the worksheet reads that saved run through a pipeline join; the analyst's persona step is a code call; and the hook checks `screen.md`, `persona_output.md`, `verified_report.md`, `worksheet.json`, and the final `report.md` before success.
 
-Run the saved FDXF proof:
+Historical FDXF command below is retained for provenance. Current controls refuse its incomplete historical evidence; it is not the accepted replacement replay:
 
 ```bash
 PYTHONPATH=equity_research_crewai/src .venv/bin/python -m equity_research_crewai.one_desk FDXF \

@@ -1,0 +1,82 @@
+{
+  "status": "new_evidence_recorded_C7_basis_hold_preserved",
+  "recorded_at_utc": "2026-12-03T18:52:33.869155+00:00",
+  "source_file": "/Users/devashish/Downloads/SUNation Energy Inc NasdaqCM SUNE Financials.xls",
+  "source_sha256": "570ed7dbf9b64c07011e6c804bd1771733d69f62dc1124e1d24ecfacb6084277",
+  "source_bytes": 214538,
+  "source_provider_as_labelled": "Capital IQ & Proprietary Data",
+  "restatement_selection": "Latest Filings",
+  "sheet": "Balance Sheet",
+  "period_cell": "F15",
+  "currency_cell": "F16",
+  "units": "USD millions",
+  "period_end": "2025-12-31",
+  "source_cells": {
+    "current_loans": {
+      "cell": "F44",
+      "value": "2.130248",
+      "label": "Curr. Port. of LT Debt"
+    },
+    "current_leases": {
+      "cell": "F45",
+      "value": "0.29224",
+      "label": "Curr. Port. of Leases"
+    },
+    "noncurrent_loans": {
+      "cell": "F51",
+      "value": "4.469372",
+      "label": "Long-Term Debt"
+    },
+    "noncurrent_leases": {
+      "cell": "F52",
+      "value": "3.158478",
+      "label": "Long-Term Leases"
+    },
+    "equity": {
+      "cell": "F67",
+      "value": "24.345006",
+      "label": "Total Equity"
+    },
+    "provider_total_debt": {
+      "cell": "F77",
+      "value": "10.050338",
+      "label": "Total Debt"
+    }
+  },
+  "ratio_cell": {
+    "sheet": "Ratios",
+    "cell": "F49",
+    "value": "0.412829",
+    "period_cell": "F13"
+  },
+  "loan_carrying_total_USD": "6599620",
+  "operating_lease_total_USD": "3450718",
+  "equity_USD": "24345006",
+  "carrying_ratio_excluding_operating_leases": "0.2710872201058401875111470500",
+  "provider_lease_inclusive_ratio_computed": "0.4128295552689533122316749480",
+  "principal_schedule_USD": "6643856",
+  "unreconciled_principal_minus_carrying_USD": "44236",
+  "filing_accession": "0000022701-26-000003",
+  "filing_path": "outputs/FIN67110_Fresh_Desk_2026-12-02/historical_audit_sources/SUNE/10-k.txt",
+  "filing_sha256": "708d35d0cf3495d44f37ed2d539a6072aa64da65a50d0afaefc9c7028cdd653b",
+  "filing_lines": [
+    2785,
+    2786,
+    2790,
+    2791,
+    2792,
+    2776,
+    2806,
+    3789
+  ],
+  "basis_recommendation": "For a carrying-amount basis consistent with excluding operating leases in WFCF, use 0.2711x and explicitly name loans payable and related interest, including current and related-party balances. This proposal is not a new human approval.",
+  "unresolved": [
+    "C7 final numerator basis",
+    "USD44236 carrying-versus-principal reconciliation",
+    "E17 inference",
+    "S3 market-source verification"
+  ],
+  "historical_missing_mark_changed": false,
+  "workbook_modified": false,
+  "raw_workbook_copied_to_repository": false
+}

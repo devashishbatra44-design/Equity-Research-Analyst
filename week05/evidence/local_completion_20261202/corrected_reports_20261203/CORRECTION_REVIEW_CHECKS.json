@@ -1,0 +1,26 @@
+{
+  "checked_at_utc": "2026-12-03T19:45:01.185816+00:00",
+  "scope": "Correction-specific source/hash, stated arithmetic, heading, recommendation, decision-rule and link checks. Not a fresh model run, full numeric-verifier acceptance, independent ready check or full worksheet audit.",
+  "reports": {
+    "SUNE": {
+      "five_required_headings_present": true,
+      "previous_omissions_addressed_in_corrected_copy": true,
+      "recommendation_present": true,
+      "links_valid": true,
+      "report_sha256": "f59fbb156d0e8352117face84a2b7adfb667f703512a1b5aac159651658f06b2"
+    },
+    "WFCF": {
+      "five_required_headings_present": true,
+      "previous_omissions_addressed_in_corrected_copy": true,
+      "recommendation_present": true,
+      "links_valid": true,
+      "report_sha256": "6dbf84ba9ee055b7325b8da82180a66c366ff3cb5e99c80f2f894eff3beebb55"
+    }
+  },
+  "SUNE_qualified_recommendation_approval_applied": true,
+  "all_four_human_conditions_preserved": true,
+  "original_source_hashes_unchanged": true,
+  "historical_audit_counts_unchanged": true,
+  "volume_issue_open": true,
+  "published": false
+}

@@ -1,0 +1,74 @@
+{
+  "cutoff": "2026-11-30",
+  "source_url": "https://data.sec.gov/submissions/CIK0001730168.json",
+  "submissions_sha256": "17b4fb7a1033f880189014b636b0887a4d89c22c637a17f1a6527edf3f2de261",
+  "selected_accession": "0001730168-25-000121",
+  "recent_annual_rows": [
+    {
+      "form": "10-K",
+      "filingDate": "2025-12-18",
+      "reportDate": "2025-11-02",
+      "accessionNumber": "0001730168-25-000121",
+      "acceptanceDateTime": "2025-12-18T21:04:47.000Z",
+      "primaryDocument": "avgo-20251102.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2024-12-20",
+      "reportDate": "2024-11-03",
+      "accessionNumber": "0001730168-24-000139",
+      "acceptanceDateTime": "2024-12-20T22:26:46.000Z",
+      "primaryDocument": "avgo-20241103.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2023-12-14",
+      "reportDate": "2023-10-29",
+      "accessionNumber": "0001730168-23-000096",
+      "acceptanceDateTime": "2023-12-14T21:54:05.000Z",
+      "primaryDocument": "avgo-20231029.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2022-12-16",
+      "reportDate": "2022-10-30",
+      "accessionNumber": "0001730168-22-000118",
+      "acceptanceDateTime": "2022-12-16T21:21:52.000Z",
+      "primaryDocument": "avgo-20221030.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2021-12-17",
+      "reportDate": "2021-10-31",
+      "accessionNumber": "0001730168-21-000153",
+      "acceptanceDateTime": "2021-12-17T21:42:51.000Z",
+      "primaryDocument": "avgo-20211031.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2020-12-18",
+      "reportDate": "2020-11-01",
+      "accessionNumber": "0001730168-20-000226",
+      "acceptanceDateTime": "2020-12-18T22:07:10.000Z",
+      "primaryDocument": "avgo-20201101.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2019-12-20",
+      "reportDate": "2019-11-03",
+      "accessionNumber": "0001730168-19-000144",
+      "acceptanceDateTime": "2019-12-20T21:10:06.000Z",
+      "primaryDocument": "avgo-11032019x10k.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2018-12-21",
+      "reportDate": "2018-11-04",
+      "accessionNumber": "0001730168-18-000084",
+      "acceptanceDateTime": "2018-12-21T22:17:50.000Z",
+      "primaryDocument": "avgo-11042018x10k.htm"
+    }
+  ],
+  "later_cutoff_eligible_amendments": [],
+  "amendment_reviews": []
+}

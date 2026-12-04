@@ -1,5 +1,5 @@
 {
-  "scope": "AI-assisted one-to-one file mapping against the saved drawing; human visual sign-off is not certified",
+  "scope": "Original human draft with later user-authorized AI file connections; current 100-entry comparison",
   "drawing": "week05/evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg",
   "drawing_sha256": "f4c67bbd212604885cd6ebc04a3ed3db2f1c101f558fbec55a5dda760178a02b",
   "file_rows": [
@@ -9,7 +9,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles, verifier, worksheet builder",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -17,7 +18,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles, verifier and spinoff fact extraction",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -25,7 +27,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -33,7 +36,8 @@
       "writer": "Worksheet step copies the frozen human file",
       "reader": "Persona call and numeric hook",
       "diagram_node": "Human inputs and freezer",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -41,7 +45,8 @@
       "writer": "Worksheet step copies the frozen human file",
       "reader": "Configuration freezer and audit review",
       "diagram_node": "Human inputs and freezer",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -49,7 +54,8 @@
       "writer": "Deterministic team calculation step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -57,7 +63,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -65,7 +72,8 @@
       "writer": "SEC XBRL fact step",
       "reader": "Team roles, verifier, worksheet builder, persona handoff",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -73,7 +81,8 @@
       "writer": "SEC filing step",
       "reader": "Team context and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -81,7 +90,8 @@
       "writer": "Deterministic configuration freezer",
       "reader": "Worksheet builder and numeric hook",
       "diagram_node": "Human inputs and freezer",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -89,7 +99,8 @@
       "writer": "Joined-desk hook",
       "reader": "Final audit review",
       "diagram_node": "Hook and final report",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -97,7 +108,8 @@
       "writer": "Strategy Manager and deterministic checks",
       "reader": "Verifier and audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -105,7 +117,8 @@
       "writer": "SEC filing step",
       "reader": "Team context, screen metadata, ownership audit, worksheet builder",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -113,7 +126,8 @@
       "writer": "LSEG reader or explicit unavailable-result writer",
       "reader": "Worksheet builder and numeric hook",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -121,7 +135,8 @@
       "writer": "Persona-call wrapper",
       "reader": "Persona model and audit review",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -129,7 +144,8 @@
       "writer": "CrewAI team flow",
       "reader": "Audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -137,7 +153,8 @@
       "writer": "CrewAI team flow",
       "reader": "Audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -145,7 +162,8 @@
       "writer": "Joined-desk coordinator after success",
       "reader": "Replay and audit review",
       "diagram_node": "Hook and final report",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -153,7 +171,8 @@
       "writer": "SEC ownership-audit step",
       "reader": "Worksheet builder, persona handoff, final filing inventory",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -161,7 +180,8 @@
       "writer": "Peer-data step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -169,7 +189,8 @@
       "writer": "One bounded persona call",
       "reader": "Worksheet reference and output hook",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -177,7 +198,8 @@
       "writer": "Joined-desk pick step; screen mode includes saved report path/hash, selected company and selection method",
       "reader": "Offline replay and audit review",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -185,7 +207,8 @@
       "writer": "Joined-desk screen step copies the frozen registry",
       "reader": "Screen step and worksheet builder",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -193,7 +216,8 @@
       "writer": "Joined final-report assembly",
       "reader": "Output hook and submission review",
       "diagram_node": "Hook and final report",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -201,7 +225,8 @@
       "writer": "CrewAI team flow",
       "reader": "Strategy Manager, report assembly, audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -209,7 +234,8 @@
       "writer": "Joined-desk screen step",
       "reader": "Hook and audit review",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": false
+      "filename_explicit_in_saved_drawing": false,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -217,7 +243,8 @@
       "writer": "Joined-desk screen step",
       "reader": "Hook and final-report assembly",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": false
+      "filename_explicit_in_saved_drawing": false,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -225,7 +252,8 @@
       "writer": "Verifier",
       "reader": "Hook and joined final-report assembly",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -233,7 +261,8 @@
       "writer": "Verifier preparation step",
       "reader": "Verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -241,7 +270,8 @@
       "writer": "Verifier",
       "reader": "Hook and audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -249,7 +279,8 @@
       "writer": "Deterministic worksheet builder",
       "reader": "Numeric hook",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -257,7 +288,8 @@
       "writer": "Deterministic worksheet builder",
       "reader": "Numeric hook and final-report assembly",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "NVDA",
@@ -265,7 +297,8 @@
       "writer": "Deterministic worksheet builder, including cited spinoff facts when applicable",
       "reader": "Persona handoff and audit review",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -273,7 +306,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles, verifier, worksheet builder",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -281,7 +315,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles, verifier and spinoff fact extraction",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -289,7 +324,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -297,7 +333,8 @@
       "writer": "Worksheet step copies the frozen human file",
       "reader": "Persona call and numeric hook",
       "diagram_node": "Human inputs and freezer",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -305,7 +342,8 @@
       "writer": "Worksheet step copies the frozen human file",
       "reader": "Configuration freezer and audit review",
       "diagram_node": "Human inputs and freezer",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -313,7 +351,8 @@
       "writer": "Deterministic team calculation step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -321,7 +360,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -329,7 +369,8 @@
       "writer": "SEC XBRL fact step",
       "reader": "Team roles, verifier, worksheet builder, persona handoff",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -337,7 +378,8 @@
       "writer": "SEC filing step",
       "reader": "Team context and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -345,7 +387,8 @@
       "writer": "Deterministic configuration freezer",
       "reader": "Worksheet builder and numeric hook",
       "diagram_node": "Human inputs and freezer",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -353,7 +396,8 @@
       "writer": "Joined-desk hook",
       "reader": "Final audit review",
       "diagram_node": "Hook and final report",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -361,7 +405,8 @@
       "writer": "Strategy Manager and deterministic checks",
       "reader": "Verifier and audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -369,7 +414,8 @@
       "writer": "SEC filing step",
       "reader": "Team context, screen metadata, ownership audit, worksheet builder",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -377,7 +423,8 @@
       "writer": "LSEG reader or explicit unavailable-result writer",
       "reader": "Worksheet builder and numeric hook",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -385,7 +432,8 @@
       "writer": "Persona-call wrapper",
       "reader": "Persona model and audit review",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -393,7 +441,8 @@
       "writer": "CrewAI team flow",
       "reader": "Audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -401,7 +450,8 @@
       "writer": "CrewAI team flow",
       "reader": "Audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -409,7 +459,8 @@
       "writer": "Joined-desk coordinator after success",
       "reader": "Replay and audit review",
       "diagram_node": "Hook and final report",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -417,7 +468,8 @@
       "writer": "SEC ownership-audit step",
       "reader": "Worksheet builder, persona handoff, final filing inventory",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -425,7 +477,8 @@
       "writer": "Peer-data step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -433,7 +486,8 @@
       "writer": "One bounded persona call",
       "reader": "Worksheet reference and output hook",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -441,7 +495,8 @@
       "writer": "Joined-desk pick step; screen mode includes saved report path/hash, selected company and selection method",
       "reader": "Offline replay and audit review",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -449,7 +504,8 @@
       "writer": "Joined-desk screen step copies the frozen registry",
       "reader": "Screen step and worksheet builder",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -457,7 +513,8 @@
       "writer": "Joined final-report assembly",
       "reader": "Output hook and submission review",
       "diagram_node": "Hook and final report",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -465,7 +522,8 @@
       "writer": "CrewAI team flow",
       "reader": "Strategy Manager, report assembly, audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -473,7 +531,8 @@
       "writer": "Joined-desk screen step",
       "reader": "Hook and audit review",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": false
+      "filename_explicit_in_saved_drawing": false,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -481,7 +540,8 @@
       "writer": "Joined-desk screen step",
       "reader": "Hook and final-report assembly",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": false
+      "filename_explicit_in_saved_drawing": false,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -489,7 +549,8 @@
       "writer": "Verifier",
       "reader": "Hook and joined final-report assembly",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -497,7 +558,8 @@
       "writer": "Verifier preparation step",
       "reader": "Verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -505,7 +567,8 @@
       "writer": "Verifier",
       "reader": "Hook and audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -513,7 +576,8 @@
       "writer": "Deterministic worksheet builder",
       "reader": "Numeric hook",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -521,7 +585,8 @@
       "writer": "Deterministic worksheet builder",
       "reader": "Numeric hook and final-report assembly",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "AMAT",
@@ -529,7 +594,8 @@
       "writer": "Deterministic worksheet builder, including cited spinoff facts when applicable",
       "reader": "Persona handoff and audit review",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -537,7 +603,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles, verifier, worksheet builder",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -545,7 +612,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles, verifier and spinoff fact extraction",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -553,7 +621,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -561,7 +630,8 @@
       "writer": "Worksheet step copies the frozen human file",
       "reader": "Persona call and numeric hook",
       "diagram_node": "Human inputs and freezer",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -569,7 +639,8 @@
       "writer": "Worksheet step copies the frozen human file",
       "reader": "Configuration freezer and audit review",
       "diagram_node": "Human inputs and freezer",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -577,7 +648,8 @@
       "writer": "Deterministic team calculation step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -585,7 +657,8 @@
       "writer": "SEC filing step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -593,7 +666,8 @@
       "writer": "SEC XBRL fact step",
       "reader": "Team roles, verifier, worksheet builder, persona handoff",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -601,7 +675,8 @@
       "writer": "SEC filing step",
       "reader": "Team context and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -609,7 +684,8 @@
       "writer": "SEC spinoff filing step",
       "reader": "Worksheet builder and filing review",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -617,7 +693,8 @@
       "writer": "Deterministic configuration freezer",
       "reader": "Worksheet builder and numeric hook",
       "diagram_node": "Human inputs and freezer",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -625,7 +702,8 @@
       "writer": "Joined-desk hook",
       "reader": "Final audit review",
       "diagram_node": "Hook and final report",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -633,7 +711,8 @@
       "writer": "Strategy Manager and deterministic checks",
       "reader": "Verifier and audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -641,7 +720,8 @@
       "writer": "SEC filing step",
       "reader": "Team context, screen metadata, ownership audit, worksheet builder",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -649,7 +729,8 @@
       "writer": "LSEG reader or explicit unavailable-result writer",
       "reader": "Worksheet builder and numeric hook",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -657,7 +738,8 @@
       "writer": "Persona-call wrapper",
       "reader": "Persona model and audit review",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -665,7 +747,8 @@
       "writer": "CrewAI team flow",
       "reader": "Audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -673,7 +756,8 @@
       "writer": "CrewAI team flow",
       "reader": "Audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -681,7 +765,8 @@
       "writer": "Joined-desk coordinator after success",
       "reader": "Replay and audit review",
       "diagram_node": "Hook and final report",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -689,7 +774,8 @@
       "writer": "SEC ownership-audit step",
       "reader": "Worksheet builder, persona handoff, final filing inventory",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -697,7 +783,8 @@
       "writer": "Peer-data step",
       "reader": "Team roles and verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -705,7 +792,8 @@
       "writer": "One bounded persona call",
       "reader": "Worksheet reference and output hook",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -713,7 +801,8 @@
       "writer": "Joined-desk pick step; screen mode includes saved report path/hash, selected company and selection method",
       "reader": "Offline replay and audit review",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -721,7 +810,8 @@
       "writer": "Joined-desk screen step copies the frozen registry",
       "reader": "Screen step and worksheet builder",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -729,7 +819,8 @@
       "writer": "Joined final-report assembly",
       "reader": "Output hook and submission review",
       "diagram_node": "Hook and final report",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -737,7 +828,8 @@
       "writer": "CrewAI team flow",
       "reader": "Strategy Manager, report assembly, audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -745,7 +837,8 @@
       "writer": "Joined-desk screen step",
       "reader": "Hook and audit review",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": false
+      "filename_explicit_in_saved_drawing": false,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -753,7 +846,8 @@
       "writer": "Joined-desk screen step",
       "reader": "Hook and final-report assembly",
       "diagram_node": "Seeker and pick",
-      "filename_explicit_in_saved_drawing": false
+      "filename_explicit_in_saved_drawing": false,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -761,7 +855,8 @@
       "writer": "Verifier",
       "reader": "Hook and joined final-report assembly",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -769,7 +864,8 @@
       "writer": "Verifier preparation step",
       "reader": "Verifier",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -777,7 +873,8 @@
       "writer": "Verifier",
       "reader": "Hook and audit review",
       "diagram_node": "SEC and team",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -785,7 +882,8 @@
       "writer": "Deterministic worksheet builder",
       "reader": "Numeric hook",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -793,7 +891,8 @@
       "writer": "Deterministic worksheet builder",
       "reader": "Numeric hook and final-report assembly",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     },
     {
       "ticker": "FDXF",
@@ -801,13 +900,20 @@
       "writer": "Deterministic worksheet builder, including cited spinoff facts when applicable",
       "reader": "Persona handoff and audit review",
       "diagram_node": "Worksheet",
-      "filename_explicit_in_saved_drawing": true
+      "filename_explicit_in_saved_drawing": true,
+      "filename_explicit_in_current_diagram": true
     }
   ],
-  "needed_human_drawing_labels": [
-    "screen.json",
-    "screen.md"
-  ],
+  "needed_human_drawing_labels": [],
   "obsolete_draft_label": "team_report.md is drawn as a draft, but is removed from successful final folders. verified_report.md is canonical.",
-  "human_signoff_complete": false
+  "human_signoff_complete": null,
+  "original_drawing": "week05/evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg",
+  "original_drawing_sha256": "f4c67bbd212604885cd6ebc04a3ed3db2f1c101f558fbec55a5dda760178a02b",
+  "current_diagram": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.pdf",
+  "current_diagram_sha256": "da9f69f62e3a527b30d917fab95cf4998fc921a82f0cbca28fbc82b4ed9ac4e5",
+  "current_diagram_preview": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.png",
+  "human_hand_edit_required": false,
+  "diagram_correction_complete": true,
+  "human_signoff_scope": "Human original draft confirmed and AI improvements authorized; no post-edit human visual signoff claimed.",
+  "completion_record": "week05/evidence/local_completion_20261202/DIAGRAM_AI_UPDATE_COMPLETION_20261203.json"
 }

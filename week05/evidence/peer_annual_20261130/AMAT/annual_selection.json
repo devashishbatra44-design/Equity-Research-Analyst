@@ -1,0 +1,114 @@
+{
+  "cutoff": "2026-11-30",
+  "source_url": "https://data.sec.gov/submissions/CIK0000006951.json",
+  "submissions_sha256": "ab02567c07d5d741d59ed80862edfa1ad711afd66a4b77974f7111856f5b09e0",
+  "selected_accession": "0001628280-25-056742",
+  "recent_annual_rows": [
+    {
+      "form": "10-K",
+      "filingDate": "2025-12-12",
+      "reportDate": "2025-10-26",
+      "accessionNumber": "0001628280-25-056742",
+      "acceptanceDateTime": "2025-12-12T21:01:56.000Z",
+      "primaryDocument": "amat-20251026.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2024-12-13",
+      "reportDate": "2024-10-27",
+      "accessionNumber": "0000006951-24-000044",
+      "acceptanceDateTime": "2024-12-13T21:01:17.000Z",
+      "primaryDocument": "amat-20241027.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2023-12-15",
+      "reportDate": "2023-10-29",
+      "accessionNumber": "0000006951-23-000041",
+      "acceptanceDateTime": "2023-12-15T21:01:24.000Z",
+      "primaryDocument": "amat-20231029.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2022-12-16",
+      "reportDate": "2022-10-30",
+      "accessionNumber": "0000006951-22-000043",
+      "acceptanceDateTime": "2022-12-16T21:50:05.000Z",
+      "primaryDocument": "amat-20221030.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2021-12-17",
+      "reportDate": "2021-10-31",
+      "accessionNumber": "0000006951-21-000043",
+      "acceptanceDateTime": "2021-12-17T21:14:51.000Z",
+      "primaryDocument": "amat-20211031.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2020-12-11",
+      "reportDate": "2020-10-25",
+      "accessionNumber": "0000006951-20-000048",
+      "acceptanceDateTime": "2020-12-11T20:52:08.000Z",
+      "primaryDocument": "amat-20201025.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2019-12-13",
+      "reportDate": "2019-10-27",
+      "accessionNumber": "0000006951-19-000046",
+      "acceptanceDateTime": "2019-12-13T21:07:21.000Z",
+      "primaryDocument": "amat-20191027.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2018-12-13",
+      "reportDate": "2018-10-28",
+      "accessionNumber": "0000006951-18-000041",
+      "acceptanceDateTime": "2018-12-13T21:16:55.000Z",
+      "primaryDocument": "amat1028201810-kq42018.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2017-12-15",
+      "reportDate": "2017-10-29",
+      "accessionNumber": "0000006951-17-000038",
+      "acceptanceDateTime": "2017-12-15T21:36:31.000Z",
+      "primaryDocument": "amat1029201710-kq42017.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2016-12-15",
+      "reportDate": "2016-10-30",
+      "accessionNumber": "0000006951-16-000068",
+      "acceptanceDateTime": "2016-12-15T21:46:47.000Z",
+      "primaryDocument": "amat10302016-10k.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2015-12-09",
+      "reportDate": "2015-10-25",
+      "accessionNumber": "0000006951-15-000034",
+      "acceptanceDateTime": "2015-12-09T22:29:47.000Z",
+      "primaryDocument": "amat10252015-10xkdoc.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2014-12-17",
+      "reportDate": "2014-10-26",
+      "accessionNumber": "0000006951-14-000037",
+      "acceptanceDateTime": "2014-12-17T21:38:24.000Z",
+      "primaryDocument": "amat10262014-10kdoc.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2013-12-04",
+      "reportDate": "2013-10-27",
+      "accessionNumber": "0000006951-13-000044",
+      "acceptanceDateTime": "2013-12-04T21:26:13.000Z",
+      "primaryDocument": "amat10272013-10kdoc.htm"
+    }
+  ],
+  "later_cutoff_eligible_amendments": [],
+  "amendment_reviews": []
+}

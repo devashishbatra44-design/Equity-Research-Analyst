@@ -1,0 +1,17 @@
+{
+  "status": "request_sent_awaiting_eligibility_availability_and_source_handoff",
+  "sent_on_behalf_of": "Devashish Batra",
+  "recipient_github_login": "jeenaydedhia",
+  "channel": "Existing GitHub issue 5",
+  "user_authorization_verbatim": "Okay ask Jeenay for it and then we can auidt it and submit it",
+  "comment_id": 7391236889,
+  "comment_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7391236889",
+  "sent_at_utc": "2026-12-03T20:26:41Z",
+  "message_body": "@jeenaydedhia \u2014 Devashish has asked you to perform the independent README-only ready check, then return the evidence so we can audit it before submission.\n\nPlease confirm that you did not write the root README and that you can use your own machine and permitted API key. Choose the company yourself. Use a fresh clone of the exact source snapshot we provide and follow that snapshot's root README alone. This is a fresh desk run, separate from your earlier network-off replay review.\n\nPlease return here or in your own small review commit:\n- Exact commit and README version, date/time/time zone, OS/architecture, Python and installed CrewAI versions.\n- Ticker you chose and the exact command, without credential values.\n- The actual run folder and report, relevant manifest/verifier/output-guard results, and any sanitized refusal, failure or retry.\n- All help received and every missing or unclear README instruction. A refusal is useful evidence, but is not a passed ready check.\n- Your own confirmation of what you ran and observed.\n\nSource handoff dependency: the latest tested technical snapshot is currently local only, commit `8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293` on `review/local-completion-20261202`. Devashish's approval to publish or otherwise transfer that exact snapshot is still pending. Please confirm eligibility/availability now; start the actual latest-snapshot check only after we provide an accessible source reference and confirm the exact version. Do not treat this local hash as already fetchable from GitHub, and do not rerun the old invalid evidence as though it should pass. If you already completed an earlier ready check, please return its actual version and result too; keep any new run separate.\n\nYour earlier negative replay audits and document work remain credited. This request does not reopen the waived Windows/Linux validation matrix. Do not merge or change another member's work. Keep keys, key prefixes, .env files, licensed exports and raw close lists out of comments and commits.\n\nPlease reply with your availability and any access blocker. We will review the actual evidence before marking the ready check complete or submitting.\n\nSent on Devashish's behalf with OpenAI Codex assistance.",
+  "message_sha256": "6f75f0384c01831417883c6cf6a05dabd2b1c784effc5bf6174a6fa7dd2f792a",
+  "source_publication_performed": false,
+  "new_run_result_received": false,
+  "ready_check_passed": false,
+  "submission_performed": false,
+  "verified_against_GitHub": true
+}

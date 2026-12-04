@@ -1,8 +1,24 @@
 # Week 5 requirement trace
 
-Checked: November 30, 2026
+Historical trace checked: November 30, 2026. Current summary updated: December 4, 2026.
 
-Current acceptance status: incomplete. The independent clean-clone audit supersedes earlier successful-run claims. See [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md).
+Current acceptance status: replacement runs, controls and both independent reviews are complete and coordinator-audited. Jason's clean contribution and final approved integration remain pending. [December 3 current status](CURRENT_STATUS_20261203.md) supersedes the older technical pending labels in the historical trace below. The historical failures remain preserved in [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md).
+
+## Current replacement evidence
+
+The historical tables below retain their November 30 findings. These later results supersede their replacement-pending labels without changing any old run.
+
+| Requirement | Current result | Evidence |
+|---|---|---|
+| D10: real saved-screen workflow and UI | Complete locally; the screen is an explicitly dated historical snapshot | `evidence/FRESH_LOCAL_VALIDATION_20261202.json` |
+| D11 / P06A: offline partner replay and FDXF regression | Complete; Jeenay's authored Linux replay review is returned and audited at evidence commit 95e7f9a | `team_reviews/JEENAY_INDEPENDENT_REPLAY_20261203.md` |
+| D14: verified core claims and controls | Complete for the accepted replacement packets; old refusals remain historical | `review_packets/20261203/PACKET_INDEX.json`; Shivani's source review |
+| P03 / P04: replacement NVDA and AMAT runs | Complete on Intel Mac / Python 3.12.10 / CrewAI 1.9.3, with separate Linux / Python 3.12.16 / CrewAI 1.15.45 offline review | `review_packets/20261203/README.md` |
+| P06: partner measurements | Both thirteen-row comparisons complete; filing review is separately audited | `THREE_COLUMN_MEASUREMENT_NVDA_20261202.md`; `THREE_COLUMN_MEASUREMENT_AMAT_20261202.md` |
+| Diagram file connections | Complete under Devashish's authorized AI improvement scope after his human first draft | `evidence/checkpoint3_desk_diagram_ai_update_20261203.pdf` |
+| Costco base rate | Complete for the user-approved LSEG scope; instructor acceptance of the WRDS/CRSP source deviation is not established | `evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json` |
+
+No new full Windows matrix, live model equivalence, Week 6 ready check or main merge is inferred. See [current status](CURRENT_STATUS_20261203.md).
 
 ## Lab 08: one desk
 
@@ -51,7 +67,7 @@ Current acceptance status: incomplete. The independent clean-clone audit superse
 
 ## Checkpoint 3
 
-Devashish reported that he submitted the Checkpoint 3 Markdown page. The immutable submitted version remains unchanged. Repository acceptance work is still incomplete.
+Devashish supplied the Brightspace screenshot on December 3. It verifies submission 24038859 with the proposal attached, on November 30 at 3:33 AM as displayed; the time zone is unshown. Devashish confirms successful on-time submission. The immutable submitted version remains unchanged. Repository acceptance work is still incomplete.
 
 The original schedule stated November 19, 2026, at 11:59 PM Eastern. An instructor announcement posted on November 23, 2026, at 8:57 PM EST extended the due date to November 30, 2026. The announcement does not state an exact submission time.
 

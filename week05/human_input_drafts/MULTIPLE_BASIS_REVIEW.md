@@ -1,21 +1,25 @@
 # NVDA and AMAT owner-cash-flow multiple review
 
-Status: proceeding with peer-comparison preparation. No peer list, selection statistic or numerical valuation multiple is approved or frozen by this file. The client, persona scope and annual-period policies have separate approvals.
+Status: peer groups, calculation basis, four numerical low/mid assumptions, their rationale and the remaining common worksheet rules are now approved. Separate issuer inputs are frozen in [approved inputs](../approved_inputs/README.md). The private comparison retains its field/date qualifications. The client, persona scope and annual-period policies have separate approvals. See [peer/basis approval](PEER_AND_BASIS_APPROVAL.md), [values/rules approval](VALUES_AND_RULES_APPROVAL.md) and [current status](../evidence/peer_annual_20261130/COMPARISON_STATUS.md). No fresh-run acceptance is claimed.
 
-Continuation record: Devashish replied `Okay confirm and next` after the comparison route and data requirements were presented. Recorded December 1, 2026, at 18:48:49 UTC (1:48:49 PM Eastern). This records permission to continue the evidence work, not a choice of any numerical multiple. He subsequently reported access to both LSEG and Capital IQ; see [the access record](LICENSED_ACCESS_RECORD.md). A working connection or actual export remains pending.
+Resumed-session technical work: [the six-company annual schedule](../evidence/peer_annual_20261130/REVIEW.md) supplies checked public inputs and the cash-flow calculations under the subsequently approved scope. It checks the November 30 cutoff and retains AMD's annual amendment. The offline rebuild is byte-identical; changed-source, wrong-period and future-cutoff seeds are refused. Devashish then replied `Approve Peers and basis`. The six-company private comparison was calculated afterward. No statistic or four-multiple selection is adopted by that approval. The original schedule's draft flags remain as the historical pre-approval snapshot; use the separate approval record for the later decision.
 
-## Inputs still needed
+Continuation record: Devashish replied `Okay confirm and next` after the comparison route and data requirements were presented. Recorded December 1, 2026, at 18:48:49 UTC (1:48:49 PM Eastern). This records permission to continue the evidence work, not a choice of any numerical multiple. He subsequently reported access to both LSEG and Capital IQ and supplied a private six-company LSEG export; see [the access record](LICENSED_ACCESS_RECORD.md). Its date is user-confirmed. Final benchmark acceptance remains pending.
+
+## Approved valuation assumptions
 
 | Issuer | Low multiple | Mid multiple | Human rationale |
 |---|---|---|---|
-| NVDA | Not chosen | Not chosen | Pending |
-| AMAT | Not chosen | Not chosen | Pending |
+| NVDA | 37.28x | 49.71x | Human-approved AI proposal: lower-peer mid anchor; additional 25% low-case discount for thin evidence and business/fiscal differences; round down to 0.01x |
+| AMAT | 27.53x | 36.70x | Same approved rule; discount is a judgment, not an empirical risk estimate or guaranteed floor |
+
+Devashish replied exactly `Approve values and rules` after the exact proposal and common rules were presented. The earlier peer/basis approval did not itself select these values; this later decision did. Preserve that sequence. The original private proposal remains a pre-approval snapshot. The separate issuer freeze records contain the actual adopted choices.
 
 The canonical historical `peers.json` files in `week05/runs/desk_NVDA_20261129_154402` and `week05/runs/desk_AMAT_20261129_151825` each contain zero peer rows. Their presence does not establish a benchmark. The FDXF configuration's LTL multiple rationale does not establish semiconductor-company assumptions. AMAT's release P/E comparison is a different measure from an owner-cash-flow multiple.
 
-## Starting candidates for human review
+## Approved comparison candidates and retained limits
 
-These are prospective business comparisons, not a selected or complete valuation peer set. Competition supports a reason to investigate a company; it does not prove identical economics or a fair-value multiple. The caveats below are analytical judgments for review.
+Devashish approved these groups: AMD/AVGO for NVDA and LRCX/KLAC for AMAT. Competition supports the comparison; it does not prove identical economics or a fair-value multiple. The caveats below remain analytical judgments and limits. Two observations per subject do not establish a broad industry valuation distribution.
 
 | Subject | Candidate | Filed basis for investigating it | Comparison limitation |
 |---|---|---|---|
@@ -39,7 +43,7 @@ The linked filings were checked December 1, 2026 for these business descriptions
 
 The local configuration check on December 1 found no configured `LSEG_CLOSES_EXPORT` and no installed `lseg-data` SDK. No export path, credential or market value was printed. This does not prove that Devashish or a teammate lacks licensed access elsewhere. It does mean this check did not obtain a usable LSEG comparison dataset.
 
-Devashish has now reported LSEG and Capital IQ access. Use LSEG as the primary market source and Capital IQ as an explicitly labeled supplemental cross-check. Neither the access statement nor this plan establishes receipt of usable data. SEC filing provenance and metric reconciliation remain required.
+Devashish has now reported LSEG and Capital IQ access. Use LSEG as the primary market source and Capital IQ as an explicitly labeled supplemental cross-check. The later private export passed the recorded research-snapshot checks. Its date confirmation does not remove the provider date-output limitation or establish final benchmark acceptance. The approved-basis comparison uses the selected USD-labeled column without additional scaling and retains the unpreserved field-code/share-type/scale parameters as limits. SEC inputs are traceable to the saved annual schedule. The ratios and proposal remain in the private comparison folder, outside the repository. No raw market values were printed or copied into repository evidence.
 
 The concrete [input request](LSEG_INPUT_REQUEST.md) separates benchmark equity-value inputs from the daily close/volume data used by a fresh desk run. It states the fields and limits without requesting passwords or keys. A copy is saved in Downloads as `LSEG_Benchmark_Input_Request.txt`.
 

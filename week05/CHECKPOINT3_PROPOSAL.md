@@ -84,3 +84,7 @@ This is a learning exercise, not financial advice.
 AI assistance: OpenAI Codex, CrewAI, Purdue GenAI Studio, and Claude (Anthropic). Claude was used for the independent replay reviews cited here. I verified the sources myself; the judgments are mine.
 
 Any remaining errors are my own.
+
+## Later diagram improvement, December 3, 2026
+
+The original submitted human-drawn diagram and its immutable link above remain the historical submission. Devashish subsequently reported that the professor allowed AI improvements after the human first draft and explicitly authorized adding the two missing screen-file connections. [Updated full-resolution diagram](evidence/checkpoint3_desk_diagram_ai_update_20261203.pdf). [Authorization and completion record](evidence/local_completion_20261202/DIAGRAM_AI_UPDATE_COMPLETION_20261203.json). This dated amendment is not a retroactive change to the Brightspace submission or a claim that the original submitted diagram was AI-drawn.

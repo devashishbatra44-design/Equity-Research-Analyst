@@ -1,6 +1,6 @@
 # DJS Signal and Source Capital product manual
 
-Status: local technical review draft. The NVDA, AMAT and FDXF workflows pass local automated acceptance. The human financial audits, independent ready check and member-written roles remain open.
+Status: local technical review draft. The NVDA, AMAT and FDXF workflows pass local automated acceptance. The defined WFCF and SUNE historical human audits are complete. SUNE has 1 Unsupported narrative error, 3 numerical Missing claims and 2 separate structural Missing findings. The volume discrepancy remains open separately. The independent ready check and member-written roles remain open.
 
 Original draft: Jeenay Dedhia, commit `75b5eea495eeab99107dcae9f41c825828c97018`. OpenAI Codex revised this copy for Devashish on December 2, 2026. The [unchanged original and provenance](week05/evidence/checkpoint4_original_drafts/PROVENANCE.json) are preserved. This copy does not claim another member's words or human verification.
 
@@ -14,9 +14,11 @@ The owner-cash-flow formula is after-tax earnings plus depreciation and amortiza
 
 ## 2. Design, commands and controls
 
-![Devashish's saved hand-drawn desk](week05/evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg)
+![Devashish's original desk draft with later AI-assisted screen-file connections](week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.png)
 
-The [file-by-file drawing comparison](week05/DIAGRAM_FILE_COMPARISON_20261202.md) covers all kept files. The drawing needs explicit labels for `screen.json` and `screen.md`. Devashish must make and confirm any hand correction.
+[Full-resolution updated PDF](week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.pdf). [Untouched original hand drawing](week05/evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg).
+
+Devashish supplied and confirmed the human first draft. He subsequently authorized AI improvements and reported that the professor permitted them after that first draft. The two missing screen-file connections are now explicit in an expanded side panel. The preferred PDF embeds the original JPEG byte-identically and adds separate vector text/arrows. The [file comparison](week05/DIAGRAM_FILE_COMPARISON_20261202.md) covers all 100 kept-file entries. [Exact user clarification and completion checks](week05/evidence/local_completion_20261202/DIAGRAM_AI_UPDATE_COMPLETION_20261203.json). No separate written instructor confirmation or post-edit human visual approval is inferred.
 
 Run the desk from the repository root after following [README setup](README.md):
 
@@ -44,7 +46,7 @@ The [file contract](week05/ONE_DESK_FILE_CONTRACT.md) names each writer and read
 
 ### Current local evidence
 
-The preferred [NVDA](outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/NVDA/report.md), [AMAT](outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/AMAT/report.md) and [FDXF](outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/FDXF/report.md) packets ran on CrewAI 1.9.3, Python 3.12.10 and Darwin x86_64. Successful runs used a process-only `gpt-oss:120b` override on the configured service. The global model setting was unchanged.
+The preferred [NVDA](week05/review_packets/20261203/joined_reports/NVDA/report.md), [AMAT](week05/review_packets/20261203/joined_reports/AMAT/report.md) and [FDXF](week05/review_packets/20261203/joined_reports/FDXF/report.md) packets ran on CrewAI 1.9.3, Python 3.12.10 and Darwin x86_64. Successful runs used a process-only `gpt-oss:120b` override on the configured service. The global model setting was unchanged.
 
 NVDA and AMAT each use 31 daily sessions from October 19 through the user-approved December 1, 2026 cutoff. Filing selection and ownership checks retain their actual December 2 dates. These are review runs, not retroactive timely filing predictions. FDXF has no supplied daily series. Required recurring annual standalone costs remain unknown. Its affected price-dependent and normalized spinoff results stay unavailable.
 
@@ -54,9 +56,9 @@ NVDA and AMAT each use 31 daily sessions from October 19 through the user-approv
 | AMAT | 11 | Complete | Identical report bytes | Refused |
 | FDXF | 36 | Complete | Identical report bytes | Refused |
 
-The [final validation record](outputs/FIN67110_Fresh_Desk_2026-12-02/FINAL_VALIDATION.json) contains the actual test result and per-packet evidence. The [source review](outputs/FIN67110_Fresh_Desk_2026-12-02/source_review/SOURCE_STATE.json) records the base and patch hashes. Earlier passing NVDA output and failed attempts are preserved. The [review notes](outputs/FIN67110_Fresh_Desk_2026-12-02/AI_REVIEW_NOTES.json) identify the remaining NVDA perspective-similarity check.
+The [final validation record](week05/evidence/FRESH_LOCAL_VALIDATION_20261202.json) contains the actual test result and per-packet evidence. The [source review](week05/evidence/local_completion_20261202/DECEMBER2_SOURCE_STATE_ARCHIVE.json) records the base and patch hashes. Earlier passing NVDA output and failed attempts are preserved. The [review notes](week05/evidence/local_completion_20261202/DECEMBER2_AI_REVIEW_NOTES_ARCHIVE.json) identify the remaining NVDA perspective-similarity check.
 
-Devashish waived new Windows/Linux validation in this session. Those results are untested for the current patch. Historical 1.15.45 evidence keeps its original source version. The dependency pins remain 1.9.3 on Intel macOS and 1.15.45 elsewhere. The waiver does not establish cross-platform behavior.
+Devashish waived a new platform matrix. Jeenay later supplied Linux aarch64 / Python 3.12.16 / CrewAI 1.15.45 offline review at 95e7f9a: 332 tests passed and all three reports replayed byte for byte. Her authored results and retries are preserved in the [coordinator audit](week05/evidence/local_completion_20261202/JEENAY_REPLAY_COORDINATOR_AUDIT_20261204.md). The pins remain 1.9.3 on Intel macOS and 1.15.45 elsewhere. No live model equivalence or new full Windows matrix is inferred.
 
 Historical joined packets with incomplete worksheets or failing canonical verifier evidence remain historical failures. Their alternate verifier counts do not become accepted results. See [replay remediation](week05/REPLAY_REMEDIATION_2026-11-30.md).
 
@@ -79,14 +81,16 @@ Two live weeks are recorded. A third qualifying week is not established by the D
 
 | Selected live report | Human errors | Human missing | Auditor and date | Review material |
 |---|---|---|---|---|
-| WFCF, in-window report at 16b99e6 | Pending | Pending | Pending | [Audit table](audits.md) and [complete number schedule](week05/evidence/local_completion_20261202/WFCF_financial_number_review.md) |
-| SUNE, in-window report at 92e0adc | Pending | Pending | Pending | [Audit table](audits.md) and [complete number schedule](week05/evidence/local_completion_20261202/SUNE_financial_number_review.md) |
+| WFCF, in-window report at 16b99e6 | 0 | 2 | Devashish Batra; 2026-12-02, Eastern; guided review | [Audit table](audits.md) and [complete number schedule](week05/evidence/local_completion_20261202/WFCF_financial_number_review.md) |
+| SUNE, in-window report at 92e0adc | 1 total: E17 Unsupported; 0 core errors | 3 core; 2 structural findings separate | Devashish Batra; 2026-12-03, Eastern; guided batch review | [Audit table](audits.md) and [complete number schedule](week05/evidence/local_completion_20261202/SUNE_financial_number_review.md) |
 
-These two reports supply the recorded live weeks. Their exact selected reports and saved filings are preserved in the local review bundle. The human auditor must check every core claim and every other Financial Analyst number. The proposed notes are review aids. Machine verifier marks do not fill the human column.
+These two reports supply the recorded live weeks. Their exact selected reports and saved filings are preserved in the local review bundle. The human auditor must check every core claim and every other Financial Analyst number. The historical human decisions and exact replies are recorded in `HUMAN_AUDIT_PROGRESS.json` and the later approval records. Machine verifier marks do not fill the human column. Corrected report copies remain separate from the historical audit.
 
-WFCF debt treatment requires a decision under the course debt definition and its finance-lease facts. SUNE debt requires reconciliation of balance-sheet borrowings, related interest and debt-note amounts. SUNE's published fourth heading and absent Buy/Hold/Sell recommendation are separate structural findings. Final human error and missing totals remain pending.
+The WFCF audit uses the finance-lease-inclusive debt basis confirmed by Devashish. Its annual gross-margin check uses the company's MD&A verification/certification and product-sales definition. WFCF totals are 0 errors and 2 missing claims. Devashish approved SUNE debt/equity of 0.2711x at December 31, 2025 on the loan carrying-amount basis, excluding operating leases. The USD44,236 principal-versus-carrying difference remains unreconciled and disclosed; see the C7 basis approval and its 10-K accession 0000022701-26-000003 source references. SUNE's published fourth heading and absent Buy/Hold/Sell recommendation are separate structural findings. SUNE's 11 core decisions are recorded: 8 Correct, 0 errors and 3 Missing. All 16 Financial Analyst financial-value tokens are Correct; 9 period labels are classified. E17 adds 1 Unsupported narrative finding. Errors across the reviewed core and additional narrative scope total 1; the core error count remains 0. Devashish approved the C7 basis in a later decision. E17 is confirmed Unsupported with replacement approved. S3 is confirmed Correct for the November 20, 2026 USD1.71 close with later LSEG corroboration. The original Nasdaq source attribution is retained. The different volumes remain a separate open issue; historical liquidity and the full worksheet are not independently certified. See the batch confirmation and dated addendum in `week05/evidence/local_completion_20261202/`.
 
 The independent ready check is also pending. An eligible person must use a fresh clone, their own permitted credentials, the root README alone and a ticker they choose. Record the exact version, command, time, result and any help on the first line of `audits.md`. This coding session and the local AppTest run do not supply that person's independent result.
+
+Separately dated [WFCF](week05/evidence/local_completion_20261202/corrected_reports_20261203/WFCF_CORRECTED_DRAFT_20261203.md) and [SUNE](week05/evidence/local_completion_20261202/corrected_reports_20261203/SUNE_CORRECTED_DRAFT_20261203.md) correction drafts now contain the sourced additions and approved correction wording. Devashish approved SUNE's fourth-heading correction. Devashish also approved SUNE's Sell — low conviction, based on client suitability, for the corrected historical course report. The qualified recommendation and all four reconsideration conditions are applied. These local drafts do not replace the historical reports, change their audit counts or supply a new model/verifier pass.
 
 ## 5. Client comparison and base rate
 
@@ -99,7 +103,7 @@ Sources: [WFCF hit-rate row](week04/HIT_RATE.md) and [SUNE hit-rate row](week05/
 
 The combined record has 0 agreements from 1 scored view. The hit rate is 0%. WFCF is excluded because its view is `not computed`. An `after` row is also excluded. One scored view cannot establish skill or distinguish it from chance.
 
-The empirical base rate is not computed. The private eight-release Costco calculator still lacks its licensed inputs and a human hand check. A median absolute reaction and a directional agreement base rate are different statistics. No value from one substitutes for the other. No later return is presented as a forecast made by these review runs.
+A separately labelled **LSEG-derived Costco median absolute reaction is 2.3277%** across the eight earnings releases from September 26, 2024 through May 28, 2026. The September 24, 2026 reference release is excluded. [Event schedule, source cells, arithmetic and limitations](week05/evidence/costco_base_rate_20261203/LSEG_DERIVED_BASE_RATE_20261203.md). The calculation uses the supplied USD Close field. All seven available Nasdaq event returns agree to four decimal places, although all fourteen price levels differ by an almost constant factor whose cause remains unresolved. Devashish confirmed the shown September 26–27 row arithmetic and displayed median on December 3; [the exact reply](week05/evidence/costco_base_rate_20261203/HUMAN_ARITHMETIC_CONFIRMATION_20261203.json) is preserved. Devashish explicitly approved all eight releases and LSEG as the source. The calculation and human confirmations are complete for his chosen scope. [Exact source and event approval](week05/evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json). LSEG is a disclosed user-approved deviation from the course WRDS/CRSP wording; instructor acceptance of that change is not established. This is a median absolute price reaction, not a directional agreement base rate. No later return is presented as a forecast made by these review runs.
 
 ## 6. Decision log and join measurement
 
@@ -126,7 +130,7 @@ Each member must supply their own paragraph about their role, contribution and u
 |---|---|
 | Devashish Batra | Pending member text |
 | Kuan-Jie Liao (Jason) | Pending member text |
-| Shivani Rathi | Pending member text |
+| Shivani Rathi | [Her own paragraph, copied verbatim from PR #11](week05/team_roles/SHIVANI.md); source and hash are preserved in [provenance](week05/evidence/local_completion_20261202/SHIVANI_ROLE_PROVENANCE_20261203.json). |
 | Jeenay Vipul Dedhia | Pending member text |
 
 ## 8. Submission state

@@ -1,0 +1,120 @@
+{
+  "checked_at_utc": "2026-12-03T21:34:47.663446+00:00",
+  "input_path": "/Users/devashish/Downloads/Price History_20261203_1631.xlsx",
+  "input_sha256": "809eb6321ce41761f652e9e922027693a386f7e03f170f4c96240a08a52680aa",
+  "worksheet": "Sheet 1",
+  "company_label": "Costco Wholesale Corp | Price History                                          03-Dec-2026 16:31",
+  "instrument": "COST.OQ",
+  "interval": "Interval: Daily",
+  "history_period": "History Period: 1 Month",
+  "history_header_row": 28,
+  "column_labels": [
+    "Exchange Date",
+    "Close",
+    "Adjusted Close",
+    "Net",
+    "%Chg",
+    "Open",
+    "Low",
+    "High",
+    "Volume",
+    "Turnover - USD",
+    "Flow"
+  ],
+  "observation_count": 22,
+  "earliest_date": "2026-11-03",
+  "latest_date": "2026-12-03",
+  "source_identification": "LSEG Workspace, explicitly confirmed by Devashish",
+  "required_WRDS_fields_absent": [
+    "PERMNO",
+    "PRC",
+    "CFACPR"
+  ],
+  "required_export_start": "2024-09-26",
+  "required_export_end": "2026-05-29",
+  "required_event_pair_coverage": [
+    {
+      "accession": "0000909832-24-000043",
+      "release_date": "2024-09-26",
+      "pre_close_date": "2024-09-26",
+      "post_close_date": "2024-09-27",
+      "pre_date_present": false,
+      "post_date_present": false,
+      "complete_pair": false
+    },
+    {
+      "accession": "0000909832-24-000075",
+      "release_date": "2024-12-12",
+      "pre_close_date": "2024-12-12",
+      "post_close_date": "2024-12-13",
+      "pre_date_present": false,
+      "post_date_present": false,
+      "complete_pair": false
+    },
+    {
+      "accession": "0000909832-25-000012",
+      "release_date": "2025-03-06",
+      "pre_close_date": "2025-03-06",
+      "post_close_date": "2025-03-07",
+      "pre_date_present": false,
+      "post_date_present": false,
+      "complete_pair": false
+    },
+    {
+      "accession": "0000909832-25-000031",
+      "release_date": "2025-05-29",
+      "pre_close_date": "2025-05-29",
+      "post_close_date": "2025-05-30",
+      "pre_date_present": false,
+      "post_date_present": false,
+      "complete_pair": false
+    },
+    {
+      "accession": "0000909832-25-000093",
+      "release_date": "2025-09-25",
+      "pre_close_date": "2025-09-25",
+      "post_close_date": "2025-09-26",
+      "pre_date_present": false,
+      "post_date_present": false,
+      "complete_pair": false
+    },
+    {
+      "accession": "0000909832-25-000164",
+      "release_date": "2025-12-11",
+      "pre_close_date": "2025-12-11",
+      "post_close_date": "2025-12-12",
+      "pre_date_present": false,
+      "post_date_present": false,
+      "complete_pair": false
+    },
+    {
+      "accession": "0000909832-26-000025",
+      "release_date": "2026-03-05",
+      "pre_close_date": "2026-03-05",
+      "post_close_date": "2026-03-06",
+      "pre_date_present": false,
+      "post_date_present": false,
+      "complete_pair": false
+    },
+    {
+      "accession": "0000909832-26-000046",
+      "release_date": "2026-05-28",
+      "pre_close_date": "2026-05-28",
+      "post_close_date": "2026-05-29",
+      "pre_date_present": false,
+      "post_date_present": false,
+      "complete_pair": false
+    }
+  ],
+  "complete_required_pairs": 0,
+  "accepted_for_course_WRDS_base_rate": false,
+  "reactions_or_median_computed": false,
+  "raw_prices_or_volumes_printed_saved_or_committed": false,
+  "source_workbook_copied_to_repository": false,
+  "input_unchanged": true,
+  "next_required_input": "Licensed WRDS/CRSP COST daily extract covering September 26, 2024 through May 29, 2026, with verified security identifier, price and adjustment-factor fields",
+  "user_source_confirmation": {
+    "verbatim": "I am using LSEG workspace",
+    "recorded_at_utc": "2026-12-03T21:59:12.181165+00:00"
+  }
+}

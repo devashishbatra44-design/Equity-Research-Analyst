@@ -1,8 +1,8 @@
 # LSEG data needed for the comparison
 
-Status: input specification only. No licensed dataset has been received or processed by this request. Candidate peers and numerical multiples remain undecided.
+Status: a six-company private export has been received and checked as a research snapshot. Its November 30, 2026 valuation date is user-confirmed; a provider calendar-date output is absent. Final benchmark acceptance, candidate-peer approval and numerical multiples remain unresolved. See [the recovered access record](LICENSED_ACCESS_RECORD.md#recovered-continuation-after-the-export).
 
-Devashish has reported access to both LSEG and Capital IQ and confirmed LSEG browser access on this Mac; see [the access record](LICENSED_ACCESS_RECORD.md). Next provide an actual private browser export. A path to an existing local file is sufficient for inspection. Do not send passwords, API keys or account credentials.
+Devashish has reported access to both LSEG and Capital IQ and confirmed LSEG browser access on this Mac; see [the access record](LICENSED_ACCESS_RECORD.md). The saved export is `GridExport_December_1_2026_18_35_28.xlsx`. No replacement export is requested now. Do not send passwords, API keys or account credentials.
 
 ## Browser route
 
@@ -12,7 +12,15 @@ Devashish has reported access to both LSEG and Capital IQ and confirmed LSEG bro
 4. If the available export permits it, save a static Excel or CSV table with its original headings. Do not rely on live formulas that require a different user's account to refresh. If the menu provides only formula export or the app is unavailable, record the exact available options before assuming another route works.
 5. Save the permitted export under `/Users/devashish/Downloads/Equity_Research_Private_Inputs`, for example `LSEG_Peer_Snapshot.xlsx`, then provide its local path. Do not paste the table or values into chat or GitHub. No valuation multiple will be calculated from the file until definitions, periods, eligibility and the peer set are settled.
 
-These steps describe the documented workflow and our requested fields. They do not certify that a particular button or data entitlement was observed in the user's session. No export has been received yet.
+These steps describe the documented workflow and our requested fields. They do not certify that a particular button or data entitlement was observed in the user's session. The later export and its limitations are recorded in the recovered access record.
+
+## Requested benchmark date and date output
+
+For this comparison, request the common valuation date **November 30, 2026** (`2026-11-30`; `30/11/2026` in a day/month/year picker). This is a fixed comparison cutoff proposed in response to Devashish asking which date to use. It is not a claim that the current displayed values already use that date, and it is not the latest-price requirement for a later fresh live run.
+
+The associated date-output code is `TR.CompanyMarketCap.Date`. LSEG support documents this as the date output for `TR.CompanyMarketCap`: [field-date guidance](https://community.developers.lseg.com/discussion/comment/55362). It also documents historical market-cap selection through the field's `SDate` parameter: [historical screener parameter guidance](https://community.developers.lseg.com/discussion/comment/76226/).
+
+Set the value field and its date output to the same requested date/parameters. Adding a date column alone does not establish that the values use the requested historical cutoff. Check the actual returned date for every observation. `TR.DivDate` is a dividend field and does not provide this valuation date. If the Screener search does not expose the date-output code directly, inspect the market-cap field's available output/parameter options before inventing a replacement field.
 
 ## Benchmark inputs
 
@@ -48,6 +56,6 @@ Keep Capital IQ data labeled separately from LSEG data. It does not replace the 
 
 Keep any raw export outside `/Users/devashish/Desktop/The Boss DB`. Do not add it, any close list, or credentials to Git. Do not paste the values into GitHub comments or logs. Only authorized, appropriately disclosed derived results may enter repository evidence after review.
 
-A private intake folder is prepared at `/Users/devashish/Downloads/Equity_Research_Private_Inputs`. Save permitted exports there, retaining provider labels and original column headings. Then provide the local file path. No actual export has been received by this request.
+A private intake folder is prepared at `/Users/devashish/Downloads/Equity_Research_Private_Inputs`. It now contains the saved export, a private intake check and the public SEC peer-source files. Retain provider labels and original column headings. Keep raw licensed values outside Git and logs.
 
 If an export already exists locally, provide its path. Otherwise, identify the machine or teammate with authorized LSEG access. If none is available, record that limitation and discuss human valuation assumptions with their actual rationale. Do not manufacture a peer-derived benchmark or substitute a public price website.

@@ -1,0 +1,15 @@
+{
+  "ticker": "KLAC",
+  "cik": 319201,
+  "cutoff": "2026-11-30",
+  "accession": "0000319201-26-000027",
+  "period_end": "2026-06-30",
+  "filing_date": "2026-08-06",
+  "accepted": "2026-08-06T20:35:27.000Z",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+  "submission_source_url": "https://data.sec.gov/submissions/CIK0000319201.json",
+  "retrieved_at_utc": "2026-12-02T01:43:19.362383+00:00",
+  "html_sha256": "3932a7f8d72911a7ddc78300da6af1057246672a4208ce3829e392c96d632600",
+  "text_sha256": "48be28763c71a28ec509741f5f663c3c9ee2f2c9d2879cff2158c971d04630d9",
+  "amendments": []
+}

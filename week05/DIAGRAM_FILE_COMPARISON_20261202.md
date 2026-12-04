@@ -1,8 +1,8 @@
 # Saved drawing and actual file comparison
 
-Status: AI-assisted file-by-file comparison complete. Devashish must confirm the drawing and make any hand correction.
+Status: complete for the user-authorized AI improvement scope. Devashish supplied the human first draft and reported the professor allowed AI improvements after it. All 100 file entries are mapped; the two screen-file connections are added.
 
-Every kept file maps to a drawn functional node. The drawing does not explicitly name screen.json or screen.md. Add these two labels by the screen node. The team_report.md draft label does not denote a kept successful-run file. verified_report.md is canonical.
+The updated side panel shows screen.json from Step 2 to Step 6, and screen.md from Step 2 branching to Steps 6 and 7. verified_report.md remains canonical; team_report.md is an obsolete draft label, not a retained successful-run output.
 
 | File | Node | Filename shown | Kept in |
 |---|---|---|---|
@@ -32,8 +32,8 @@ Every kept file maps to a drawn functional node. The drawing does not explicitly
 | registry.json | Seeker and pick | Yes | NVDA, AMAT, FDXF |
 | report.md | Hook and final report | Yes | NVDA, AMAT, FDXF |
 | role_outputs.json | SEC and team | Yes | NVDA, AMAT, FDXF |
-| screen.json | Seeker and pick | Add label | NVDA, AMAT, FDXF |
-| screen.md | Seeker and pick | Add label | NVDA, AMAT, FDXF |
+| screen.json | Seeker and pick | Yes | NVDA, AMAT, FDXF |
+| screen.md | Seeker and pick | Yes | NVDA, AMAT, FDXF |
 | verified_report.md | SEC and team | Yes | NVDA, AMAT, FDXF |
 | verifier_input.json | SEC and team | Yes | NVDA, AMAT, FDXF |
 | verifier_output.json | SEC and team | Yes | NVDA, AMAT, FDXF |
@@ -42,3 +42,5 @@ Every kept file maps to a drawn functional node. The drawing does not explicitly
 | worksheet_calculations.json | Worksheet | Yes | NVDA, AMAT, FDXF |
 
 The drawing itself is unchanged. The [machine-readable mapping](evidence/local_completion_20261202/diagram_file_mapping.json) retains each file’s writer, reader and source drawing hash.
+
+[Current full-resolution PDF](evidence/checkpoint3_desk_diagram_ai_update_20261203.pdf). [AI-assisted preview](evidence/checkpoint3_desk_diagram_ai_update_20261203.png). [Exact authorization and completion](evidence/local_completion_20261202/DIAGRAM_AI_UPDATE_COMPLETION_20261203.json). The PDF embeds the original JPEG byte-identically; the new connections are separate vector text/arrows. No separate written instructor confirmation or post-edit human inspection is claimed.

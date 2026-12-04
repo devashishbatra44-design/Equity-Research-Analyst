@@ -1,0 +1,47 @@
+{
+  "status": "approved_one_line_fix_published_and_reviewers_notified",
+  "recorded_at_utc": "2026-12-04T05:48:35.242981+00:00",
+  "user_approval_verbatim": "yes",
+  "approval_context": "Publish the prepared one-line fix and send the updated branch link to Shivani and Jeenay",
+  "published_branch": "review/week5-packet-newlines-20261203",
+  "published_commit": "a93e50cb04e82184553513d21ed845f840df0454",
+  "remote_tip_verified": "a93e50cb04e82184553513d21ed845f840df0454",
+  "source_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/review/week5-packet-newlines-20261203",
+  "diff_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/commit/a93e50cb04e82184553513d21ed845f840df0454",
+  "changed_files": [
+    ".gitattributes"
+  ],
+  "insertions": 1,
+  "deletions": 0,
+  "messages": [
+    {
+      "recipient": "shivani",
+      "issue": 6,
+      "comment_id": 7402733800,
+      "comment_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/6#issuecomment-7402733800",
+      "sent_at_utc": "2026-12-04T05:46:59Z",
+      "message_body": "@shivanirathipurdue \u2014 your returned review at `26a06538f37cd0cec1c7b781845cbe44dfc1985d` has been received and coordinator-audited. The checks included the 100 packet hashes, reported final-report hashes, canonical marks/Manager/hook records, clean numeric hooks and bounded filing/arithmetic spot-checks. Your first failed Windows checkout, exact-blob passing retest and assistance disclosure remain preserved and credited.\n\nDevashish approved publication of the one-line review-packet checkout fix. It is now available:\n\n- Branch: `review/week5-packet-newlines-20261203`\n- Exact commit: `a93e50cb04e82184553513d21ed845f840df0454`\n- Exact change: https://github.com/devashishbatra44-design/Equity-Research-Analyst/commit/a93e50cb04e82184553513d21ed845f840df0454\n- Packet instructions: https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/a93e50cb04e82184553513d21ed845f840df0454/week05/review_packets/20261203/README.md\n\nThis adds only `week05/review_packets/** -text` to `.gitattributes`, on top of evidence commit `95e7f9a453c04736879d779b7bcf6be620535fc9`. All 100 packet-file bytes and all runtime code are unchanged. A local Git checkout-conversion test with `core.autocrlf=true` reproduced 100 hash mismatches before the rule and zero afterward. That is a local Git test, not a new native Windows result. No new Windows/Linux matrix is requested, and no main merge was performed.\n\nPlease use this new branch for subsequent normal checkouts. Keep your actual `95e7f9a` review/version/results unchanged; any later check must identify its own exact commit and actual outcome. PR #11 remains open for final integration. Thank you for identifying the missing attributes rule.\n\nSent on Devashish's behalf with OpenAI Codex assistance.\n",
+      "body_sha256": "389033bc9dea8ce183a56aa620f0dde6a3aa0f0febf94d6600d69043080c2cc8",
+      "successful_GitHub_POST_received": true,
+      "GET_comment_metadata_and_length_verified": true
+    },
+    {
+      "recipient": "jeenay",
+      "issue": 5,
+      "comment_id": 7402736697,
+      "comment_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7402736697",
+      "sent_at_utc": "2026-12-04T05:47:09Z",
+      "message_body": "@jeenaydedhia \u2014 the review-packet line-ending fix found by Shivani is now published for your Week 5 independent replay.\n\nDevashish approved publication of the one-line review-packet checkout fix. It is now available:\n\n- Branch: `review/week5-packet-newlines-20261203`\n- Exact commit: `a93e50cb04e82184553513d21ed845f840df0454`\n- Exact change: https://github.com/devashishbatra44-design/Equity-Research-Analyst/commit/a93e50cb04e82184553513d21ed845f840df0454\n- Packet instructions: https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/a93e50cb04e82184553513d21ed845f840df0454/week05/review_packets/20261203/README.md\n\nThis adds only `week05/review_packets/** -text` to `.gitattributes`, on top of evidence commit `95e7f9a453c04736879d779b7bcf6be620535fc9`. All 100 packet-file bytes and all runtime code are unchanged. A local Git checkout-conversion test with `core.autocrlf=true` reproduced 100 hash mismatches before the rule and zero afterward. That is a local Git test, not a new native Windows result. No new Windows/Linux matrix is requested, and no main merge was performed.\n\nIf you have not started, use this exact new commit for the clean-clone offline review. The packet instructions and hash index are included. If you already ran `95e7f9a`, retain and return that actual result/version; do not relabel it as the new commit. Record any retest separately, including commands, runtime, source/report hashes, failures and help. This is a checkout-byte fix and does not request another live model run.\n\nYour separate Week 6 fresh README-only ready check keeps its previously stated source reference `8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293`; keep its chosen-company and help/result record separate. Please provide your pending acknowledgement/ETA or exact blocker, or send the actual completed evidence if it already exists.\n\nSent on Devashish's behalf with OpenAI Codex assistance.\n",
+      "body_sha256": "7bb696a4b629229fbec076927929b86d26484bac559480a3e906c2f430b6b36b",
+      "successful_GitHub_POST_received": true,
+      "GET_comment_metadata_and_length_verified": true
+    }
+  ],
+  "all_100_evidence_file_bytes_unchanged": true,
+  "runtime_source_or_CrewAI_version_changed": false,
+  "new_model_run_or_native_platform_matrix_performed": false,
+  "main_or_PR13_head_updated": false,
+  "PR11_merged_or_closed": false,
+  "private_archive_or_new_diagram_or_licensed_exports_published": false,
+  "Jeenay_replay_or_fresh_ready_check_result_inferred": false
+}

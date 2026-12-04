@@ -1,0 +1,73 @@
+{
+  "completed_at_utc": "2026-12-04T06:28:23.348406+00:00",
+  "status": "passed",
+  "offline_DNS_guard_confirmed": true,
+  "packet_audit_exit_code": 0,
+  "results": {
+    "NVDA": {
+      "command": [
+        "/Users/devashish/Desktop/The Boss DB/.venv/bin/python",
+        "-m",
+        "equity_research_crewai.one_desk",
+        "--replay",
+        "/private/tmp/week5_integration_20261204/week05/review_packets/20261203/joined_reports/NVDA",
+        "--output-root",
+        "/private/tmp/week5_integration_validation_20261204/replays/NVDA",
+        "--stamp",
+        "integration"
+      ],
+      "exit_code": 0,
+      "report_sha256": "ae92ec4f251abaf3a4d50935fcd03c2d1e3499000ee743724c6d64295558cc7f",
+      "report_bytes_identical": true,
+      "all_saved_component_hashes_match": true,
+      "new_fetches": 0,
+      "elapsed_seconds": 10.384,
+      "private_log_sha256": "583f9cbf11d2a78df4df9cc9dff4a2282892533eb413afa60c0745aabce9c240"
+    },
+    "AMAT": {
+      "command": [
+        "/Users/devashish/Desktop/The Boss DB/.venv/bin/python",
+        "-m",
+        "equity_research_crewai.one_desk",
+        "--replay",
+        "/private/tmp/week5_integration_20261204/week05/review_packets/20261203/joined_reports/AMAT",
+        "--output-root",
+        "/private/tmp/week5_integration_validation_20261204/replays/AMAT",
+        "--stamp",
+        "integration"
+      ],
+      "exit_code": 0,
+      "report_sha256": "b4b65c08c01dcc9e27ce31bb424ebe8a0eeb136577127e13dfcda90ba3a23cdd",
+      "report_bytes_identical": true,
+      "all_saved_component_hashes_match": true,
+      "new_fetches": 0,
+      "elapsed_seconds": 8.25,
+      "private_log_sha256": "da28966f0bff61e950dc06b0979bf118fcc2b7500c88d44dfc46ab5a8ddf181f"
+    },
+    "FDXF": {
+      "command": [
+        "/Users/devashish/Desktop/The Boss DB/.venv/bin/python",
+        "-m",
+        "equity_research_crewai.one_desk",
+        "--replay",
+        "/private/tmp/week5_integration_20261204/week05/review_packets/20261203/joined_reports/FDXF",
+        "--output-root",
+        "/private/tmp/week5_integration_validation_20261204/replays/FDXF",
+        "--stamp",
+        "integration"
+      ],
+      "exit_code": 0,
+      "report_sha256": "f849005d7c462d85afc6b52c84aab6b0992187007497cb781bff4ba0daa7dd30",
+      "report_bytes_identical": true,
+      "all_saved_component_hashes_match": true,
+      "new_fetches": 0,
+      "elapsed_seconds": 6.319,
+      "private_log_sha256": "eb187b42f9aecafa1cbc89076c9bc575f616addccf074999eddc79b647294849"
+    }
+  },
+  "all_120_packet_file_hashes_unchanged": true,
+  "all_100_original_run_hashes_match_index": true,
+  "main_merged": false,
+  "new_model_calls": 0,
+  "scope": "AI-assisted local integration replay; not a new independent teammate result"
+}

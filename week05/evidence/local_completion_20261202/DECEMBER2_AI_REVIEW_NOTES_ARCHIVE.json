@@ -1,0 +1,20 @@
+{
+  "scope": "AI-assisted text review; does not replace the independent financial review",
+  "NVDA": [
+    "The preferred regenerated report removes the earlier cross-period half-annual-sales inference and numerical margin watch threshold. The earlier passing packet remains preserved for history.",
+    "The Financial Analyst and Advisor Insights still have similar qualitative wording. Independent review should assess whether the perspectives are sufficiently distinct.",
+    "The Advisor watch condition is qualitative model judgment. It does not change the frozen worksheet valuation or liquidity rules."
+  ],
+  "all_reports": [
+    "Prices use the user-approved December 1 cutoff; no December 2 closing price is claimed.",
+    "Filing selection and ownership audits have their actual December 2 execution dates. These are not retroactive timely filing predictions.",
+    "Required independent financial review, human diagram comparison and any publication decision remain separate.",
+    "The first-person verification footer is a course template, not evidence that an independent human review has occurred. Complete that review before using the attestation or submitting the report."
+  ],
+  "preferred_NVDA_source": "desk_NVDA_20261202_170721",
+  "historical_NVDA_source": "desk_NVDA_20261202_154654",
+  "FDXF": [
+    "Quarter core claims use the three months ended September 30, 2026. The release also contains one-month and four-month columns. Keep these periods distinct. Source: 8-K accession 0001628280-26-068228, exhibit-99-1.txt:435-459, USD millions except EPS.",
+    "Required recurring annual standalone costs and the supplied daily price series remain unavailable; affected values stay not computed."
+  ]
+}

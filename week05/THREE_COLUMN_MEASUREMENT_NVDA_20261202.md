@@ -27,4 +27,4 @@ The join adds the saved screen and pick, frozen inputs, checked worksheet, owner
 The team portion was saved inside the actual joined execution. The separate worksheet was built in a different actual call. This is a saved-output comparison, not a randomized or causal experiment.
 
 [Detailed source hashes and row records](evidence/local_completion_20261202/NVDA_comparison.json).
-[Preferred report](../outputs/FIN67110_Fresh_Desk_2026-12-02/joined_reports/NVDA/report.md).
+[Preferred report](review_packets/20261203/joined_reports/NVDA/report.md).

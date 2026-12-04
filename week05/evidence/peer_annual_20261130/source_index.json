@@ -1,0 +1,99 @@
+[
+  {
+    "ticker": "NVDA",
+    "cik": 1045810,
+    "cutoff": "2026-11-30",
+    "accession": "0001045810-26-000021",
+    "period_end": "2026-01-25",
+    "filing_date": "2026-02-25",
+    "accepted": "2026-02-25T21:42:19.000Z",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "submission_source_url": "https://data.sec.gov/submissions/CIK0001045810.json",
+    "retrieved_at_utc": "2026-12-02T01:43:11.174328+00:00",
+    "html_sha256": "48e033cc622c6f3d278cbc704f69ffebf3e26c7ea931c53bb3f371e3a9cb320d",
+    "text_sha256": "3781a9920ffaf3668ca802cf9c6e096b3b365404a55017beec85d2f11aa9615d",
+    "amendments": []
+  },
+  {
+    "ticker": "AMAT",
+    "cik": 6951,
+    "cutoff": "2026-11-30",
+    "accession": "0001628280-25-056742",
+    "period_end": "2025-10-26",
+    "filing_date": "2025-12-12",
+    "accepted": "2025-12-12T21:01:56.000Z",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+    "submission_source_url": "https://data.sec.gov/submissions/CIK0000006951.json",
+    "retrieved_at_utc": "2026-12-02T01:43:12.357647+00:00",
+    "html_sha256": "946a8bf850e2cc521c387250cd9bccfa67e8231ea80730a36c800af58e356330",
+    "text_sha256": "ef5466a95362157e61dade4c7114148f8681d0256af5540d7c2a119e08ca9d78",
+    "amendments": []
+  },
+  {
+    "ticker": "AMD",
+    "cik": 2488,
+    "cutoff": "2026-11-30",
+    "accession": "0000002488-26-000018",
+    "period_end": "2025-12-27",
+    "filing_date": "2026-02-04",
+    "accepted": "2026-02-03T23:14:52.000Z",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "submission_source_url": "https://data.sec.gov/submissions/CIK0000002488.json",
+    "retrieved_at_utc": "2026-12-02T01:43:14.469237+00:00",
+    "html_sha256": "46e0bdd872aba4d749b73e58c9cf9b7abfaa65ecb806d2598abbf16d1329d1db",
+    "text_sha256": "32afd365f63ac14f370b46474b6a6d933c2fc19a64f50a2e6200377e26725317",
+    "amendments": [
+      {
+        "accession": "0000002488-26-000021",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000021/amd-20251227.htm",
+        "filename": "amendment_0000002488-26-000021.txt",
+        "text_sha256": "7c90ff59238b8f2544cb083f9426b5675c75d9b94601097fb67acbd78fbaa40a"
+      }
+    ]
+  },
+  {
+    "ticker": "AVGO",
+    "cik": 1730168,
+    "cutoff": "2026-11-30",
+    "accession": "0001730168-25-000121",
+    "period_end": "2025-11-02",
+    "filing_date": "2025-12-18",
+    "accepted": "2025-12-18T21:04:47.000Z",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "submission_source_url": "https://data.sec.gov/submissions/CIK0001730168.json",
+    "retrieved_at_utc": "2026-12-02T01:43:16.986867+00:00",
+    "html_sha256": "42cb743a7d6d12ec8f8be7a17f4d185e2dec699688a45d68ad57527970801f15",
+    "text_sha256": "faa510d8293fd8c8d199dc867973cd4d93be0a012c2fced0d246cafa720e9ad1",
+    "amendments": []
+  },
+  {
+    "ticker": "LRCX",
+    "cik": 707549,
+    "cutoff": "2026-11-30",
+    "accession": "0000707549-26-000037",
+    "period_end": "2026-06-28",
+    "filing_date": "2026-08-07",
+    "accepted": "2026-08-07T20:06:32.000Z",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "submission_source_url": "https://data.sec.gov/submissions/CIK0000707549.json",
+    "retrieved_at_utc": "2026-12-02T01:43:18.052140+00:00",
+    "html_sha256": "9ef307ec0dea9260dce67dd38266d9477b8a9eac9a6107a1cae457056a4e556c",
+    "text_sha256": "8a85f3df6671a7f85875d0eac6161da8e56aa168fd0aa3af5f8d5a0bc4137397",
+    "amendments": []
+  },
+  {
+    "ticker": "KLAC",
+    "cik": 319201,
+    "cutoff": "2026-11-30",
+    "accession": "0000319201-26-000027",
+    "period_end": "2026-06-30",
+    "filing_date": "2026-08-06",
+    "accepted": "2026-08-06T20:35:27.000Z",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "submission_source_url": "https://data.sec.gov/submissions/CIK0000319201.json",
+    "retrieved_at_utc": "2026-12-02T01:43:19.362383+00:00",
+    "html_sha256": "3932a7f8d72911a7ddc78300da6af1057246672a4208ce3829e392c96d632600",
+    "text_sha256": "48be28763c71a28ec509741f5f663c3c9ee2f2c9d2879cff2158c971d04630d9",
+    "amendments": []
+  }
+]

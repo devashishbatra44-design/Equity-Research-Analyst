@@ -1,0 +1,45 @@
+{
+  "prepared_at_utc": "2026-12-03T19:25:16.617598+00:00",
+  "status": "prepared_with_approved_historical_corrections",
+  "source_hashes": {
+    "SUNE": {
+      "live_report.md": "85d7c1d98f516c105b0b0123b49ef03bfa7767c6d0a573489d1918db094de46c",
+      "10-k.txt": "708d35d0cf3495d44f37ed2d539a6072aa64da65a50d0afaefc9c7028cdd653b",
+      "10-q.txt": "faa6b1573577164706bc550379351fef3018b84fec66b4cad7549122cd7b2f99",
+      "8-k.txt": "e02e5a76a19713c0af63a262c1d6ca4d1b3b96fa00dcce5c11c3b62688344bf4",
+      "exhibit-99-1.txt": "b3cd2ed5ea2be50a606b0346b4adae143ea5c9546965f1b50068706e64ce91db",
+      "facts.json": "67bf27d6c178eabcc816d97cc56229fa2b5324a84a9ab388499f70eac4217d59",
+      "calculations.json": "04e722315dafa3365be5438c138aa83d57106981bcd241cdfb2f5dd312bad525",
+      "manifest.json": "cd0e6b2366211117af8ba40c45f48ea26408ebd242c97a283fcbd68f1e69bb93"
+    },
+    "WFCF": {
+      "report.md": "bd980331293bf469618afbadb47c438480b298a9be2bf715beaa5f07fd8718d3",
+      "10-k.txt": "55135df572c1690f6ada3117ac4820fe169fb4e4e130658cce7c15e9fec0c0be",
+      "10-q.txt": "64c1376c65a3895806e86cf5b8bd6c71bff99b098400ef7ad464896b209b5486",
+      "8-k.txt": "8d448c47757fcd541ad9c10018500150cb6b9a918f425aabcf4b40051ae3860b",
+      "exhibit-99-1.txt": "2fad026b8e28ff06065563ed52699e02503e6666b6d49cd8aeb83c3c86d2f6f9",
+      "facts.json": "9c6b8fb3ae100f133a30c639ba603cede63269582140db0efc27bd0991d5762d",
+      "calculations.json": "a0430f9395961d1b5885c434f4ed1559799110bca90d9be0529322f86fa90503",
+      "manifest.json": "f1f7328f9ccc80930b3083376929b036bfea29b78fb764d8d74f536013266d80",
+      "peers.json": "2e68de7e0739d30c3cc23b9edff470305d7ecf21e2211877159b3e673a8ddec2"
+    }
+  },
+  "source_commits": {
+    "WFCF": "16b99e624e6ab0ca431716d825550f35bfac3b31",
+    "SUNE": "92e0adc31145b54f1705f4501e2039ce5a5e3efd"
+  },
+  "output_hashes": {
+    "CORRECTION_CHANGELOG.md": "6afd4fefe7f8e6069a80d45a486452068ccecbc679e9ba890c743ee62dec7e49",
+    "SUNE_CORRECTED_DRAFT_20261203.md": "f59fbb156d0e8352117face84a2b7adfb667f703512a1b5aac159651658f06b2",
+    "WFCF_CORRECTED_DRAFT_20261203.md": "6dbf84ba9ee055b7325b8da82180a66c366ff3cb5e99c80f2f894eff3beebb55"
+  },
+  "original_sources_unchanged": true,
+  "model_called": false,
+  "new_numeric_verifier_acceptance_claimed": false,
+  "SUNE_recommendation_status": "approved_Sell_low_conviction_client_suitability",
+  "historical_audit_counts_changed": false,
+  "published": false,
+  "heading_approval_record": "week05/evidence/local_completion_20261202/SUNE_HEADING_APPROVAL_20261203.json",
+  "recommendation_approval_record": "week05/evidence/local_completion_20261202/SUNE_RECOMMENDATION_APPROVAL_20261203.json",
+  "last_updated_at_utc": "2026-12-03T19:45:01.185816+00:00"
+}

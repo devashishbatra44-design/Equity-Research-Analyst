@@ -1,0 +1,60 @@
+{
+  "status": "three_authorized_urgent_reminders_sent",
+  "recorded_at_utc": "2026-12-04T01:12:39.086321+00:00",
+  "user_authorization_verbatim": "Can you please send a reminder to Shivani, Jeenay and Jason and ask them to do this urgently",
+  "channel": "Their established GitHub issues 6, 5 and 7",
+  "messages": [
+    {
+      "recipient": "shivani",
+      "github_login": "shivanirathipurdue",
+      "task": "W5-08",
+      "issue": 6,
+      "comment_id": 7397565613,
+      "comment_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/6#issuecomment-7397565613",
+      "sent_at_utc": "2026-12-04T01:11:31Z",
+      "sent_at_Eastern": "2026-12-03T20:11:31-05:00",
+      "message_body": "@shivanirathipurdue \u2014 **urgent reminder from Devashish**: please prioritize your remaining Week 5 financial/control review so we can audit the results and finish integration.\n\nThe exact replacement NVDA/AMAT/FDXF evidence is published at `95e7f9a453c04736879d779b7bcf6be620535fc9` on `review/week5-evidence-20261203`. Packet instructions: https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/95e7f9a453c04736879d779b7bcf6be620535fc9/week05/review_packets/20261203/README.md\n\nPlease review the actual replacement packets and update PR #11 with your own findings: filing/core-claim checks, AMAT valuation-period/EPS basis, FDXF transaction/registration facts, numeric coverage, canonical Manager/verifier records, file inventories and planted-error refusals. Preserve the stated missing-input limits. Your earlier work remains credited. The new Windows/Linux validation matrix remains waived.\n\nPlease reply as soon as possible with acknowledgement and your expected completion time. If blocked, identify the exact blocker and what you need. If already completed, send the actual review commit/PR and evidence. Record the exact snapshot, commands/environment, findings and failed attempts; acceptance follows our audit of the returned results. Please keep PR #11 open until its review is actually complete.\n\nSent on Devashish's behalf with OpenAI Codex assistance.\n",
+      "message_sha256": "8567fc7d43ad8a593dcf0d39953643431b456113545713fdea38d7a86c7ba2f9",
+      "successful_GitHub_POST_received": true,
+      "GET_comment_metadata_and_length_verified": true,
+      "acknowledgement_or_completion_inferred": false
+    },
+    {
+      "recipient": "jeenay",
+      "github_login": "jeenaydedhia",
+      "task": "W5-09",
+      "issue": 5,
+      "comment_id": 7397568305,
+      "comment_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7397568305",
+      "sent_at_utc": "2026-12-04T01:11:41Z",
+      "sent_at_Eastern": "2026-12-03T20:11:41-05:00",
+      "message_body": "@jeenaydedhia \u2014 **urgent reminder from Devashish**: please prioritize your remaining Week 5 independent offline replay so we can audit the results and finish integration.\n\nThe exact replacement NVDA/AMAT/FDXF packets are published at `95e7f9a453c04736879d779b7bcf6be620535fc9` on `review/week5-evidence-20261203`. Packet instructions: https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/95e7f9a453c04736879d779b7bcf6be620535fc9/week05/review_packets/20261203/README.md\n\nPlease use a clean clone, verify the network guard, replay all three packets without network/model calls, compare final report bytes/SHA-256 and confirm that all original source-file hashes remain unchanged. Return your own commands, actual environment, time/time zone, results, findings, failures/retries and help received. Your earlier negative audits remain credited. The new Windows/Linux matrix remains waived.\n\nPlease reply as soon as possible with acknowledgement and your expected completion time. If blocked, identify the exact blocker and what you need. If already completed, send the actual review commit and evidence.\n\nPlease also confirm the status of the separately requested Week 6 fresh README-only ready check at `8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293`. Keep its own-machine/key, chosen-company and help/result record separate from this Week 5 saved-packet replay. We will audit actual evidence before marking either requirement complete.\n\nSent on Devashish's behalf with OpenAI Codex assistance.\n",
+      "message_sha256": "c7583ff1ad80109adb6ed66a8ea699263b84f8f207b2894abb1086555f442230",
+      "successful_GitHub_POST_received": true,
+      "GET_comment_metadata_and_length_verified": true,
+      "acknowledgement_or_completion_inferred": false
+    },
+    {
+      "recipient": "jason",
+      "github_login": "jasonliao89",
+      "task": "W5-04",
+      "issue": 7,
+      "comment_id": 7397570830,
+      "comment_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/7#issuecomment-7397570830",
+      "sent_at_utc": "2026-12-04T01:11:50Z",
+      "sent_at_Eastern": "2026-12-03T20:11:50-05:00",
+      "message_body": "@jasonliao89 \u2014 **urgent reminder from Devashish**: please prioritize your own clean replacement seeker/filing-provenance contribution and replacement PR so we can finish the Week 5 review and integration.\n\nThe latest approved technical source and exact replacement packets are now published at `95e7f9a453c04736879d779b7bcf6be620535fc9` on `review/week5-evidence-20261203`. Packet instructions: https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/95e7f9a453c04736879d779b7bcf6be620535fc9/week05/review_packets/20261203/README.md\n\nUse a clean checkout of this rewritten history. Recreate your authored review changes as a clean new commit/replacement PR, with exact filing references, snapshot and actual findings. Keep PR #12's pre-rewrite ancestry out of integration. The earlier NVDA/AMAT input and replacement-evidence access blockers have been resolved; those approved packets are now available. The new Windows/Linux validation matrix remains waived. No new model rerun is requested by this reminder.\n\nPlease reply as soon as possible with acknowledgement and your expected completion time. If blocked, identify the exact blocker and what you need. If already completed, send the clean replacement commit/PR link. Preserve your own authorship and actual outcomes. We will audit the contribution before any merge; please do not merge the old PR.\n\nSent on Devashish's behalf with OpenAI Codex assistance.\n",
+      "message_sha256": "98762f23bec0fa53cc5b2e1143d5e211685c3022ad4face85f706ff0447970c0",
+      "successful_GitHub_POST_received": true,
+      "GET_comment_metadata_and_length_verified": true,
+      "acknowledgement_or_completion_inferred": false
+    }
+  ],
+  "acknowledgement_and_expected_completion_time_requested": true,
+  "specific_blocker_requested_if_blocked": true,
+  "new_deadline_invented": false,
+  "completion_or_passing_review_claimed": false,
+  "new_model_runs_or_cross_platform_matrix_requested": false,
+  "merge_performed": false,
+  "background_monitor_or_repeated_reminder_schedule_created": false
+}

@@ -1,20 +1,18 @@
 # Team contribution status
 
-Checked: December 1, 2026.
+Checked December 4, 2026. Historical negative findings remain credited.
 
-| Member | Confirmed role | Repository evidence | Current status |
-|---|---|---|---|
-| Devashish Batra | Joined-desk coordinator, verifier integration, factor method, live-record runner | Local implementation and existing repository commits | Present |
-| Jeenay Vipul Dedhia | Replay and reproducibility reviewer | Merged PRs #8 and #9; independent audit and follow-up in issue #5; `manual.md` and `audits.md` drafts at `75b5eea` on `jeenay/checkpoint4-docs` | Confirmed replay controls and 236 offline tests at `daf477a` on CrewAI 1.15.45/macOS; draft documents are located and reviewed. Human audit marks, ready check and document integration remain pending; company-run acceptance awaits valid replacements |
-| Shivani Rathi | Worksheet and numeric-control reviewer | PR #10 merged; PR #11 updated at `85da1fc`; role confirmation in issue #6 | Reviewed through `a114706` on CrewAI 1.15.45/Windows; found two CRLF replay-test failures; native retest of the correction and fresh company evidence remain pending |
-| Kuan-Jie Liao (Jason) | Seeker and filing-provenance reviewer | Role confirmation in issue #7; review file proposed in pull request #12 | Contribution file present in an unsafe old-history PR; recreate it from rewritten `main`, then supply the CrewAI 1.15.45 run evidence |
+| Member | Recorded contribution | Current remaining work |
+|---|---|---|
+| Devashish Batra | Joined-desk implementation/integration; approved inputs; replacement local runs; completed hand drawing; guided historical financial decisions; verified Checkpoint 3 submission | Diagram improvement and user-approved LSEG Costco work are complete; final review and approval remain |
+| Jeenay Vipul Dedhia | Merged replay reviews; negative historical audits; original manual/audit drafts; replacement-packet independent offline replay at 95e7f9a returned in 06e70e8 and coordinator-audited | Review-file integration remains pending; separate Week 6 README-only fresh ready check remains pending |
+| Shivani Rathi | PR #10 merged; PR #11 control/source review; actual Windows 308-test/clean-hook retest; genuine role paragraph preserved | Replacement-packet review returned at 26a0653 and coordinator-audited. Exact-blob checks pass; the Windows checkout rule is fixed and published at a93e50c. PR #11 remains open pending integration |
+| Kuan-Jie Liao (Jason) | Seeker/provenance review proposed in PR #12; role confirmed | Own clean replacement commit/PR without pre-rewrite ancestry |
 
-The course requires each member to be named beside work that exists in the repository. A confirmation comment is not a substitute for Jason's own contribution. The team must not fabricate or author that contribution for him.
+Shivani's [authored paragraph](team_roles/SHIVANI.md) is copied verbatim from her updated commit 26a06538f37cd0cec1c7b781845cbe44dfc1985d. The earlier fc16c72 source is archived. [Provenance](evidence/local_completion_20261202/SHIVANI_ROLE_PROVENANCE_20261203.json). Copying it does not merge PR #11 or certify later replacement runs.
 
-Shivani's pull request #10 is merged. Pull request #11 remains open with changes requested. Jason opened pull request #12 with his review, but its branch retains the pre-rewrite ancestry and cannot be merged. Pull request #12 has changes requested. Jason must recreate the branch from rewritten `main` and must still run the fresh AMAT and FDXF desks with CrewAI 1.15.45.
+All three replacement workflows and local guarded replay checks are complete on CrewAI 1.9.3 / Python 3.12.10 / Darwin x86_64. The exact tested source is published at 8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293. Full replacement evidence is published at 95e7f9a453c04736879d779b7bcf6be620535fc9. The new platform matrix was waived. Jeenay later supplied Linux aarch64 / Python 3.12.16 / CrewAI 1.15.45 offline evidence at 95e7f9a. The reported result is 332 tests passed and identical reports for all three saved replays. This does not establish live model equivalence or a new full Windows matrix. PR #13 remains a draft and PR #12 is not safe to merge as-is.
 
-The actual Lab 09 partner choices remain NVDA and AMAT. Both need complete replacement acceptance evidence. FDXF is the additional spinoff regression run. See [the acceptance checklist](ACCEPTANCE_CHECKLIST.md). Review work that finds a defect counts as a contribution; it does not establish that the desk passes.
+The completed defined WFCF/SUNE historical human audits do not supply the independent reviews of replacement NVDA/AMAT/FDXF packets. No member's unprovided paragraph or personal confirmation is invented.
 
-Current automation evidence: Windows and Linux each pass 308 tests on CrewAI 1.15.45 at `0628c0cb6681e7952c1ff593b200520c53e634e4`, with clean dependency checks and passing numeric hooks. [CI result](https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/46684852881). The AMAT period correction and bounded FDXF extraction are included. This resolves automated compatibility testing. It does not replace Shivani's own review or Jason's fresh company evidence. Integration PR #13 remains a draft. NVDA/AMAT human input drafts still require approval.
-
-Jeenay's new document branch adds only the two root drafts and descends from `97995cb`. The Downloads copies match it exactly. See [the document review](CHECKPOINT4_DOCS_REVIEW_2026-12-01.md). Proposed audit counts are not accepted human results. Each member's personal role paragraph remains their own task.
+[Jeenay coordinator audit](evidence/local_completion_20261202/JEENAY_REPLAY_COORDINATOR_AUDIT_20261204.md). The authored review remains unchanged, including its Claude disclosure. The Python requirement fix is published at 721a6d8 with approval. Jeenay received the review-only PR request. Final integration remains pending.

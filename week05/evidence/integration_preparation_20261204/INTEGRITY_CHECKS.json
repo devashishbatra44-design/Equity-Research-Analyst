@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-12-04T06:29:28.697116+00:00",
+  "status": "passed",
+  "runtime_source_tests_and_dependency_files_match_published_721a6d8": 81,
+  "frozen_issuer_input_files_unchanged": 28,
+  "earlier_authored_review_files_preserved_from_main": 7,
+  "new_authored_review_and_role_files_byte_identical": 3,
+  "original_authored_review_commits_are_ancestors_of_local_candidate": true,
+  "old_PR12_head_excluded_from_ancestry": true,
+  "historical_report_filing_and_correction_hashes_match_manifest": true,
+  "original_drawing_and_updated_diagram_artifact_hashes_match": true,
+  "source_version_and_Week6_ready_check_limits_preserved": true,
+  "root_HEAD_and_index_unchanged": true,
+  "publication_scan": {
+    "scope": "All candidate tracked file bytes; configured secrets and common credential patterns; new file extensions",
+    "tracked_files_scanned": 1279,
+    "configured_secret_values_checked_without_disclosure": 3,
+    "credential_findings_count": 0,
+    "blocked_new_private_export_or_receipt_paths": [],
+    "secret_values_printed_or_saved": false,
+    "license_terms_globally_certified": false
+  },
+  "authored_source_document_diff_check": "passed",
+  "immutable_capture_whitespace_scope": "Public SEC captures and saved patch context retain original bytes; raw whitespace is not normalized",
+  "main_merged": false,
+  "candidate_published": false
+}

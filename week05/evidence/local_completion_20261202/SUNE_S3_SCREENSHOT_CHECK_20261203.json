@@ -1,0 +1,23 @@
+{
+  "status": "visual_corroboration_S3_human_mark_pending",
+  "source": "User-provided screenshot of LSEG Price History",
+  "source_path": "/var/folders/m4/1s90h7wj28z98980cpy4l71h0000gn/T/TemporaryItems/NSIRD_screencaptureui_3gcCme/Screenshot 2026-12-03 at 2.13.47 PM.png",
+  "source_sha256": "6dc7deae98a812cda4ba13a4d21cf344f3b019c2ccde7d69370cd93974bbdfa2",
+  "instrument_displayed": "SUNE.OQ",
+  "company_displayed": "SUNATION ENERGY INC",
+  "currency_displayed": "USD",
+  "interval_displayed": "Daily",
+  "currency_conversion": "None",
+  "target_exchange_date": "2026-11-20",
+  "target_Close_USD": "1.71",
+  "target_Adjusted_Close": "--",
+  "target_volume_displayed": "7513",
+  "saved_Nasdaq_derived_volume": "59280",
+  "close_matches_saved_input": true,
+  "volume_matches_saved_input": false,
+  "scope": "Visual corroboration of date, instrument and closing-price amount. No human S3 confirmation yet; volume discrepancy is separate.",
+  "history_dropdown": "3 Months",
+  "rendered_table_period_label": "1 MONTH",
+  "export_instruction": "Click Update View to apply selected history setting, then the green Excel icon at upper right.",
+  "raw_image_copied_to_review_archive": false
+}

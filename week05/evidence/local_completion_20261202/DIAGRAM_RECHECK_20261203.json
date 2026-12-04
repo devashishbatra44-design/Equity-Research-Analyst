@@ -1,0 +1,11 @@
+{
+  "drawing": "week05/evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg",
+  "sha256": "f4c67bbd212604885cd6ebc04a3ed3db2f1c101f558fbec55a5dda760178a02b",
+  "drawing_received_and_creation_complete": true,
+  "user_confirmed_previously_done": true,
+  "mapped_file_entries": 100,
+  "functional_mapping_complete": true,
+  "saved_hand_drawing_has_two_explicit_labels": false,
+  "remaining_narrow_action": "Confirm or provide the later hand correction for screen.json and screen.md; do not request a new complete drawing.",
+  "original_drawing_unchanged": true
+}

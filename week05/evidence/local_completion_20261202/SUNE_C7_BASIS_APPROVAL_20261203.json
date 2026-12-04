@@ -1,0 +1,43 @@
+{
+  "id": "SUNE_C7_basis_approval",
+  "ticker": "SUNE",
+  "claim_id": "SUNE_core_7",
+  "status": "approved",
+  "reviewer": "Devashish Batra",
+  "human_reply_verbatim": "Approve C7 at 0.2711x on the carrying-amount basis, excluding operating leases",
+  "recorded_at_utc": "2026-12-03T18:59:22.107905+00:00",
+  "review_date_eastern": "2026-12-03",
+  "period_end": "2025-12-31",
+  "units": "USD for numerator and denominator; dimensionless ratio in x",
+  "basis": "Balance-sheet carrying amount of loans payable and related interest, including current portions and related-party balances; operating leases excluded",
+  "numerator_USD": "6599620",
+  "denominator_equity_USD": "24345006",
+  "ratio_rounded_4dp": "0.2711",
+  "filing_form": "10-K",
+  "accession": "0000022701-26-000003",
+  "source_lines": [
+    2785,
+    2786,
+    2790,
+    2791,
+    2806
+  ],
+  "source_files_sha256": {
+    "live_report.md": "85d7c1d98f516c105b0b0123b49ef03bfa7767c6d0a573489d1918db094de46c",
+    "10-k.txt": "708d35d0cf3495d44f37ed2d539a6072aa64da65a50d0afaefc9c7028cdd653b",
+    "10-q.txt": "faa6b1573577164706bc550379351fef3018b84fec66b4cad7549122cd7b2f99",
+    "8-k.txt": "e02e5a76a19713c0af63a262c1d6ca4d1b3b96fa00dcce5c11c3b62688344bf4",
+    "exhibit-99-1.txt": "b3cd2ed5ea2be50a606b0346b4adae143ea5c9546965f1b50068706e64ce91db",
+    "facts.json": "67bf27d6c178eabcc816d97cc56229fa2b5324a84a9ab388499f70eac4217d59",
+    "calculations.json": "04e722315dafa3365be5438c138aa83d57106981bcd241cdfb2f5dd312bad525",
+    "manifest.json": "cd0e6b2366211117af8ba40c45f48ea26408ebd242c97a283fcbd68f1e69bb93"
+  },
+  "principal_schedule_USD": "6643856",
+  "principal_minus_carrying_difference_USD": "44236",
+  "principal_difference_status": "unreconciled_disclosed_not_assumed_discount_or_interest",
+  "historical_mark": "Missing",
+  "historical_missing_count_changed": false,
+  "historical_report_unchanged": true,
+  "E17_mark_changed": false,
+  "S3_mark_changed": false
+}

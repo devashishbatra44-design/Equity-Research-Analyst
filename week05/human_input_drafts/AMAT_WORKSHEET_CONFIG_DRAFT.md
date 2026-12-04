@@ -1,5 +1,7 @@
 # AMAT worksheet configuration — review draft
 
+Historical draft retained. Devashish subsequently approved the presented values and rules. Use [the frozen AMAT configuration](../approved_inputs/AMAT/HUMAN_WORKSHEET_CONFIG.md). The older draft below is not a current approval request or command input.
+
 Status: client profile, persona scope and annual-period policy approved. The complete configuration remains UNAPPROVED. Do not use as a frozen command input.
 
 Scope: a new AMAT run only. The [client approval](CLIENT_PROFILE_APPROVAL.md), [persona scope approval](PERSONA_SCOPE_REVIEW.md) and [annual-period approval](ANNUAL_PERIOD_REVIEW.md) cover this issuer. Other proposed rules in [the review note](README.md) still need human approval.

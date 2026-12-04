@@ -1,0 +1,44 @@
+{
+  "status": "complete_for_user_authorized_AI_improvement_scope",
+  "completed_at_utc": "2026-12-04T01:27:35.317055+00:00",
+  "user_authorization_verbatim": "There is no more space for me to update the existing drawing, you can update that at your end, since the prof. had allowed us in class that any improvements in the drawing can be done by AI itself, we had to onlky provide the fist draft",
+  "class_permission_basis": "Devashish reports professor permitted AI improvements after the human first draft",
+  "separate_written_instructor_confirmation_provided": false,
+  "user_authorized_AI_edits": true,
+  "human_original_draft_already_supplied_and_confirmed": true,
+  "original_drawing": "week05/evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg",
+  "original_drawing_sha256": "f4c67bbd212604885cd6ebc04a3ed3db2f1c101f558fbec55a5dda760178a02b",
+  "preferred_current_diagram": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.pdf",
+  "preferred_current_diagram_sha256": "da9f69f62e3a527b30d917fab95cf4998fc921a82f0cbca28fbc82b4ed9ac4e5",
+  "PNG_preview": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.png",
+  "PNG_sha256": "e057f03ec8e79ce61765194f99991c0827241b197bcbfb69d06e6f40a78ff370",
+  "all_actual_file_entries_rechecked": 100,
+  "verified_connections": [
+    {
+      "file": "screen.json",
+      "writer": "2. Seeker / joined-desk screen",
+      "readers": [
+        "6. Numeric hook"
+      ]
+    },
+    {
+      "file": "screen.md",
+      "writer": "2. Seeker / joined-desk screen",
+      "readers": [
+        "6. Numeric hook",
+        "7. Final report"
+      ]
+    }
+  ],
+  "no_added_processing_steps": true,
+  "original_JPEG_embedded_byte_identically_in_PDF": true,
+  "AI_additions_distinguished_from_human_original": true,
+  "AI_preview_generated_with": "built-in image_gen.imagegen",
+  "full_resolution_PDF_method": "Original JPEG embedded without image alteration; vector text/arrows in added margin",
+  "prompt_record": "week05/evidence/local_completion_20261202/DIAGRAM_AI_EDIT_PROMPT_20261203.json",
+  "artifact_checks": "week05/evidence/local_completion_20261202/DIAGRAM_ARTIFACT_CHECK_20261203.json",
+  "new_handwriting_or_post_edit_human_visual_approval_claimed": false,
+  "step4_complete": true,
+  "published": false,
+  "main_merge_performed": false
+}

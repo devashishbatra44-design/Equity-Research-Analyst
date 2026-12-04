@@ -1,0 +1,15 @@
+{
+  "status": "latest_authored_paragraph_copied_verbatim",
+  "author": "Shivani Rathi",
+  "source_commit": "26a06538f37cd0cec1c7b781845cbe44dfc1985d",
+  "source_PR": 11,
+  "source_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/26a06538f37cd0cec1c7b781845cbe44dfc1985d/week05/team_roles/SHIVANI.md",
+  "source_blob_sha": "5377c7bc1bcb2e524c0b64bc4813915c6d0dcf23",
+  "local_file": "week05/team_roles/SHIVANI.md",
+  "sha256": "6d0d73827048b08e4696f1aebfae2046f73ed634c1a8ca2f2d6115cf74377045",
+  "previous_provenance": "week05/evidence/local_completion_20261202/SHIVANI_ROLE_PROVENANCE_fc16c72.json",
+  "independent_reviewer_authorship_preserved": true,
+  "reviewer_assistance_disclosed": "Reviewer reports Antigravity assistance under her direction; coordinator audit uses OpenAI Codex",
+  "PR_merged": false,
+  "updated_at_utc": "2026-12-04T05:13:10.682396+00:00"
+}

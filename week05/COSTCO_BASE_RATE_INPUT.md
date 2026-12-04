@@ -45,3 +45,9 @@ Negative CRSP prices can denote bid/ask averages rather than actual closing trad
 The result contains licensed close values. The command refuses repository-local input or output paths, never prints close values, and refuses to overwrite an earlier result. Do not upload this private result to GitHub. Prepare any course-facing derived table only after checking the course and license requirements.
 
 Still pending: the actual licensed extract, verified eight-release selection, calculated company result, and Devashish's one-row hand check.
+
+December 3 preparation: the eight releases strictly before the September 24, 2026 reference release have been verified against public SEC sources. [Schedule, source hashes and exact export specification](evidence/costco_base_rate_20261203/README.md). Human event selection, CRSP security/session coverage, licensed price input and one human hand check remain pending. No company result is claimed.
+
+Later December 3 result: the 19:08 LSEG export covers all eight pairs. The separate LSEG-derived median absolute reaction is **2.3277%**. [Result, exact source cells and limits](evidence/costco_base_rate_20261203/LSEG_DERIVED_BASE_RATE_20261203.md). The WRDS-only calculator was not modified and no WRDS source is falsely attributed. Human event selection, one hand check and source-substitution approval remain open.
+
+Current user decision: Devashish explicitly approved all eight events and LSEG instead of WRDS. The LSEG calculation (median 2.3277%) and user arithmetic confirmation are complete. [Exact approval](evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json). Original WRDS instructions are retained for course trace; instructor acceptance of the user-selected source deviation is not claimed.

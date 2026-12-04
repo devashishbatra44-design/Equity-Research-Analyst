@@ -1,0 +1,17 @@
+{
+  "created_at_utc": "2026-12-03T20:48:48.643374+00:00",
+  "archive": "outputs/FIN67110_Week5_Review_2026-12-03.zip",
+  "sha256": "1e76d42ca06ee35d331b39b9022f53e6252c06c18449b392e3f79590063bb396",
+  "bytes": 33516810,
+  "member_count": 699,
+  "CRC_and_all_member_hashes_passed": true,
+  "configured_secret_and_common_credential_scan_findings": 0,
+  "private_receipt_included_for_local_review_only": true,
+  "raw_licensed_exports_or_close_lists_included": false,
+  "original_December2_archive_unchanged": true,
+  "original_report_and_source_hashes_unchanged": true,
+  "full_archive_publication_performed": false,
+  "candidate_evidence_publication_performed": false,
+  "main_merge_performed": false,
+  "scope_limit": "Integrity/packaging and correction-specific checks; independent financial review and ready check are not certified."
+}

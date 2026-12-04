@@ -2,7 +2,7 @@
   "completed_at_utc": "2026-12-03T02:26:54.114531+00:00",
   "local_technical_scope_complete": true,
   "course_human_requirements_complete": false,
-  "native_windows_linux_validation": "waived_by_user_not_performed",
+  "native_windows_linux_validation": "new_matrix_was_waived; later_Jeenay_Linux_offline_review_received_at_95e7f9a; no_new_full_Windows_matrix_inferred",
   "full_offline_tests": {
     "passed": 332,
     "failed": 0,
@@ -18,18 +18,331 @@
   "current_code_reaudit_all_preferred_packets": "passed",
   "original_draft_provenance_preserved": true,
   "remaining_human_records": [
-    "Signed financial audit marks and debt-definition decisions",
-    "Independent README-only fresh-clone ready check",
-    "Four member-written role paragraphs",
-    "Devashish drawing confirmation and two added filename labels"
+    "Independent README-only fresh-clone ready check (Week 6)",
+    "Member-written paragraphs for Devashish, Jason and Jeenay (later manual)"
   ],
   "other_course_records_not_certified": [
     "Additional qualifying live week",
-    "Licensed empirical base-rate inputs and human hand check",
-    "Brightspace submission and receipt",
+    "Formal instructor acceptance of the user-approved LSEG substitution for the Costco WRDS/CRSP requirement",
     "Member presentation and individual peer evaluation",
     "Roster exception and GitHub retained-history cleanup"
   ],
-  "publication_performed": false,
-  "merged_to_main": false
+  "publication_performed": true,
+  "merged_to_main": false,
+  "historical_hand_audits": {
+    "WFCF": {
+      "status": "complete_from_guided_human_confirmations",
+      "errors": 0,
+      "missing": 2,
+      "summary": "week05/evidence/local_completion_20261202/WFCF_HUMAN_AUDIT_SUMMARY.json"
+    },
+    "SUNE": {
+      "status": "complete_from_guided_human_confirmations_for_defined_scope",
+      "core_errors": 0,
+      "core_missing": 3,
+      "final_narrative_error_total": 1,
+      "structural_missing": 2,
+      "explicit_holds": [],
+      "summary": "week05/evidence/local_completion_20261202/SUNE_HUMAN_AUDIT_SUMMARY.json",
+      "C7_basis_approved": "0.2711x carrying-amount basis; operating leases excluded",
+      "principal_difference_disclosed_unreconciled_USD": "44236",
+      "reviewed_core_and_additional_narrative_errors": 1,
+      "E17_mark": "Unsupported",
+      "E17_replacement_approved": true,
+      "errors": 1,
+      "missing": 3,
+      "S3_mark": "Correct, close only; later LSEG corroboration",
+      "separate_volume_discrepancy": "open",
+      "completed_at_utc": "2026-12-03T19:20:52.162337+00:00"
+    }
+  },
+  "last_human_audit_update_at_utc": "2026-12-03T19:20:52.162337+00:00",
+  "supplemental_data_quality_issues": {
+    "open": [
+      "SUNE historical volume source disagreement"
+    ],
+    "record": "week05/evidence/local_completion_20261202/SUPPLEMENTAL_DATA_QUALITY_ISSUES.json",
+    "scope": "Separate from S3 closing-price claim and original core audit counts; historical liquidity not independently reverified"
+  },
+  "historical_hand_audits_complete_for_defined_scope": true,
+  "remaining_report_corrections": [],
+  "correction_drafts": {
+    "folder": "week05/evidence/local_completion_20261202/corrected_reports_20261203",
+    "WFCF": "prepared",
+    "SUNE": "prepared_with_approved_qualified_recommendation",
+    "SUNE_fourth_heading": "approved_and_applied",
+    "original_historical_audits_unchanged": true
+  },
+  "SUNE_recommendation_research": {
+    "status": "completed_with_human_qualified_rating_approval",
+    "record": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/REVIEW.md",
+    "proposed_rating": "Sell, low conviction, explicitly client-suitability based; price-based Sell not established",
+    "fair_value_not_computed": true,
+    "original_historical_audits_unchanged": true,
+    "new_human_approval_recorded": true,
+    "approved_rating": "Sell \u2014 low conviction, explicitly client-suitability based; price-based Sell not established",
+    "approval_record": "week05/evidence/local_completion_20261202/SUNE_RECOMMENDATION_APPROVAL_20261203.json"
+  },
+  "independent_ready_check": {
+    "status": "source_handoff_sent_to_Jeenay_awaiting_reply_and_actual_run_evidence",
+    "request_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7391236889",
+    "request_record": "week05/evidence/local_completion_20261202/JEENAY_READY_CHECK_REQUEST_20261203.json",
+    "source_access_status": "approved_snapshot_published_on_new_review_branch",
+    "source_publication_plan": "week05/evidence/local_completion_20261202/READY_CHECK_SOURCE_PUBLICATION_PLAN_20261203.json",
+    "passed": false,
+    "actual_run_evidence_received": false,
+    "source_commit": "8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293",
+    "source_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/review/local-completion-20261202",
+    "source_handoff_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7391444078"
+  },
+  "publication_scope": {
+    "branch": "review/local-completion-20261202",
+    "commit": "8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293",
+    "purpose": "independent technical ready check",
+    "latest_December3_human_corrections_included": false,
+    "record": "week05/evidence/local_completion_20261202/JEENAY_SOURCE_HANDOFF_20261203.json",
+    "additional_evidence_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
+    "additional_evidence_branch": "review/week5-evidence-20261203",
+    "packet_checkout_fix_commit": "a93e50cb04e82184553513d21ed845f840df0454"
+  },
+  "checkpoint3_submission": {
+    "status": "submission_receipt_verified_from_user_screenshot",
+    "assignment": "Team 1: Checkpoint 3",
+    "assignment_type": "Group assignment",
+    "group": "Team 1",
+    "learner": "Devashish Batra",
+    "submission_id": "24038859",
+    "submitted_display": "Nov 30, 2026 3:33 AM",
+    "display_timezone": "not shown",
+    "attachment": "CHECKPOINT3_PROPOSAL.md",
+    "attachment_size_display": "5.88 KB",
+    "text_submission_size_display": "370 Bytes",
+    "earlier_entry": {
+      "id": "24038841",
+      "submitted_display": "Nov 30, 2026 3:20 AM",
+      "file_deleted_label": true
+    },
+    "extension_date": "2026-11-30",
+    "extension_exact_time": "not stated in saved announcement",
+    "assessment": "The attached proposal submission is shown on the extended due date. Devashish confirms it was submitted successfully on time.",
+    "user_confirmation_verbatim": "Check point three was submitted sucessfully on time, also continue what you are doing",
+    "image": "week05/evidence/checkpoint3_brightspace_receipt_20261203.png",
+    "image_sha256": "1c113680bb96724369df74e5c19788ef329cd1cf5c747b3d58a56990243d24bd",
+    "verified_at_utc": "2026-12-03T20:43:05.466773+00:00",
+    "attachment_contents_byte_matched": false,
+    "instructor_grade_or_acceptance_inferred": false
+  },
+  "drawing_status": {
+    "completed_drawing_received": true,
+    "user_reconfirmed": true,
+    "file_mapping_entries": 100,
+    "remaining": null,
+    "actual_file_mapping_rechecked": true,
+    "mapped_entries": 100,
+    "final_hand_edit_instructions": "week05/DIAGRAM_TWO_LABEL_HAND_EDIT_20261203.md",
+    "final_check_record": "week05/evidence/local_completion_20261202/DIAGRAM_FINAL_HAND_EDIT_CHECK_20261203.json",
+    "status": "complete_with_user_authorized_AI_additions",
+    "step4_complete": true,
+    "current_diagram": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.pdf",
+    "current_diagram_preview": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.png",
+    "all_required_filenames_present": true,
+    "human_hand_edit_required": false,
+    "user_reported_instructor_AI_improvements_permission": true,
+    "completion_record": "week05/evidence/local_completion_20261202/DIAGRAM_AI_UPDATE_COMPLETION_20261203.json"
+  },
+  "member_roles": {
+    "Shivani": "genuine_paragraph_copied_with_provenance",
+    "Devashish": "pending",
+    "Jason": "pending",
+    "Jeenay": "pending"
+  },
+  "last_evidence_reconciliation_at_utc": "2026-12-04T06:10:20.536327+00:00",
+  "corrected_report_review": {
+    "status": "correction_specific_review_completed",
+    "record": "week05/evidence/local_completion_20261202/WEEK5_FINAL_LOCAL_REVIEW_20261203.json",
+    "full_new_verifier_or_model_pass_claimed": false
+  },
+  "week5_evidence_handoff": {
+    "status": "both_independent_reviews_received_and_coordinator_audited_final_integration_pending",
+    "commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
+    "plan": "week05/evidence/local_completion_20261202/WEEK5_EVIDENCE_PUBLICATION_PLAN_20261203.json",
+    "source_access_status": "exact_evidence_commit_published",
+    "source_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/review/week5-evidence-20261203",
+    "Shivani_handoff_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/6#issuecomment-7391945834",
+    "Jeenay_handoff_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7391948486",
+    "receipt": "week05/evidence/local_completion_20261202/WEEK5_PUBLICATION_AND_HANDOFF_RECEIPT_20261203.json",
+    "latest_packet_checkout_commit": "a93e50cb04e82184553513d21ed845f840df0454",
+    "latest_packet_checkout_branch": "review/week5-packet-newlines-20261203",
+    "latest_Jeenay_handoff_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7402736697"
+  },
+  "remaining_week5_acceptance": [
+    "Jason own clean replacement contribution",
+    "Integrate accepted contributions, approve final main merge and run merged-state checks"
+  ],
+  "remaining_shared_administrative_records": [
+    "Written four-person team clarification",
+    "Old fork/retained-history cleanup outcome",
+    "Original scope of previously deferred Step 10"
+  ],
+  "review_packet_refresh": {
+    "status": "prepared_locally_with_latest_December3_records",
+    "archive": "outputs/FIN67110_Week5_Review_2026-12-03.zip",
+    "scope": "Local private review overlay; not published, merged or submitted",
+    "record": "week05/evidence/local_completion_20261202/WEEK5_REFRESH_ARCHIVE_CHECKS_20261203.json"
+  },
+  "Costco_base_rate": {
+    "status": "complete_for_user_approved_LSEG_scope_course_source_deviation_disclosed",
+    "public_schedule": "week05/evidence/costco_base_rate_20261203/README.md",
+    "release_count": 8,
+    "reference_filing_excluded": "0000909832-26-000084",
+    "required_daily_export_start": "2024-09-26",
+    "required_daily_export_end": "2026-05-29",
+    "direct_WRDS_connection": "timeout_after_sandbox_retry",
+    "licensed_prices_retrieved": false,
+    "reactions_or_median_computed": true,
+    "human_event_selection": "explicitly_approved_by_Devashish",
+    "human_one_row_hand_check": "confirmed_by_Devashish_after_review_of_shown_arithmetic",
+    "credentials_disclosed": false,
+    "supplied_price_history_check": {
+      "record": "week05/evidence/costco_base_rate_20261203/SUPPLIED_PRICE_HISTORY_CHECK_20261203.json",
+      "input_sha256": "809eb6321ce41761f652e9e922027693a386f7e03f170f4c96240a08a52680aa",
+      "complete_required_pairs": 0,
+      "source_requirement_met": false,
+      "date_requirement_met": false,
+      "original_workbook_unchanged": true,
+      "source_confirmed_by_user": "LSEG Workspace"
+    },
+    "WRDS_CRSP_requirement_satisfied": false,
+    "Nasdaq_availability_check": {
+      "record": "week05/evidence/costco_base_rate_20261203/NASDAQ_AVAILABILITY_CHECK_20261203.json",
+      "complete_pairs": 7,
+      "required_pairs": 8,
+      "missing_dates": [
+        "2024-09-26",
+        "2024-09-27"
+      ],
+      "median_computed": false
+    },
+    "latest_LSEG_export": {
+      "input_sha256": "a2afc8af1ebe6668a5b790c2d3f5f5e862eba41273244e7c6521f3a387e1aaba",
+      "record": "week05/evidence/costco_base_rate_20261203/LSEG_1908_CALCULATION_20261203.json",
+      "export_start": "2024-07-01",
+      "export_end": "2026-12-03",
+      "complete_required_pairs": 8,
+      "required_pairs": 8,
+      "input_unchanged": true
+    },
+    "supplemental_LSEG_calculation": {
+      "status": "complete_and_accepted_by_Devashish_on_LSEG_basis",
+      "median_absolute_reaction_percent": "2.32769743433769163595857733465453755042434110",
+      "display_percent": "2.3277",
+      "report": "week05/evidence/costco_base_rate_20261203/LSEG_DERIVED_BASE_RATE_20261203.md",
+      "independent_arithmetic_check": "passed",
+      "Nasdaq_event_return_matches_at_4dp": 7,
+      "Nasdaq_price_level_matches": 0,
+      "price_level_difference_cause": "unresolved; almost constant scaling across fourteen observations"
+    },
+    "instructor_source_substitution_approval": "not provided",
+    "LSEG_licensed_export_received": true,
+    "licensed_prices_retrieved_scope": "Direct WRDS/CRSP query; no such rows retrieved. Separate user-supplied LSEG export is now available.",
+    "human_arithmetic_confirmation_record": "week05/evidence/costco_base_rate_20261203/HUMAN_ARITHMETIC_CONFIRMATION_20261203.json",
+    "human_median_confirmation": "2.3277% displayed median confirmed",
+    "source_choice": "LSEG Workspace explicitly approved by Devashish",
+    "user_approved_scope_complete": true,
+    "selection_and_source_approval_record": "week05/evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json",
+    "course_source_deviation": "WRDS/CRSP wording retained; LSEG substituted by user choice; no instructor acceptance established"
+  },
+  "course_source_deviations": [
+    {
+      "item": "Costco eight-release base rate",
+      "course_source": "WRDS/CRSP",
+      "selected_source": "LSEG Workspace",
+      "user_explicitly_approved": true,
+      "instructor_acceptance_established": false,
+      "record": "week05/evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json"
+    }
+  ],
+  "urgent_team_reminders": {
+    "status": "sent_to_Shivani_Jeenay_and_Jason_awaiting_acknowledgements_or_results",
+    "record": "week05/evidence/local_completion_20261202/URGENT_TEAM_REMINDERS_20261203.json",
+    "sent_at_utc": [
+      "2026-12-04T01:11:31Z",
+      "2026-12-04T01:11:41Z",
+      "2026-12-04T01:11:50Z"
+    ],
+    "links": {
+      "shivani": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/6#issuecomment-7397565613",
+      "jeenay": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7397568305",
+      "jason": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/7#issuecomment-7397570830"
+    },
+    "task_completion_changed": false
+  },
+  "Shivani_independent_review": {
+    "status": "received_and_coordinator_audited_packaging_fix_published",
+    "source_review_commit": "26a06538f37cd0cec1c7b781845cbe44dfc1985d",
+    "evidence_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
+    "record": "week05/evidence/local_completion_20261202/SHIVANI_REVIEW_COORDINATOR_AUDIT_20261203.json",
+    "reviewer_assistance_disclosed": true,
+    "original_failed_checkout_retained": true,
+    "one_line_fix_local_checkout_test": "100 mismatches before, zero after",
+    "fix_publication_status": "published_at_a93e50cb04e82184553513d21ed845f840df0454",
+    "PR11_merged": false,
+    "reviewer_notification_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/6#issuecomment-7402733800"
+  },
+  "review_packet_newline_fix": {
+    "candidate_commit": "a93e50cb04e82184553513d21ed845f840df0454",
+    "branch": "review/week5-packet-newlines-20261203",
+    "status": "published_and_Shivani_Jeenay_notified",
+    "publication_plan": "week05/evidence/local_completion_20261202/REVIEW_PACKET_NEWLINE_PUBLICATION_PLAN_20261203.json",
+    "published_commit": "a93e50cb04e82184553513d21ed845f840df0454",
+    "source_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/review/week5-packet-newlines-20261203",
+    "publication_receipt": "week05/evidence/local_completion_20261202/REVIEW_PACKET_NEWLINE_PUBLICATION_RECEIPT_20261204.json"
+  },
+  "Jeenay_independent_replay": {
+    "status": "received_and_coordinator_audited_requirement_satisfied",
+    "review_commit": "06e70e8ad989ac93d5b7204720bd92be45fc4fe7",
+    "evidence_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
+    "review_file": "week05/team_reviews/JEENAY_INDEPENDENT_REPLAY_20261203.md",
+    "coordinator_audit": "week05/evidence/local_completion_20261202/JEENAY_REPLAY_COORDINATOR_AUDIT_20261204.json",
+    "reviewer_reported_environment": {
+      "OS": "Ubuntu 22.04.5 LTS",
+      "kernel": "Linux 6.8.0-149-generic",
+      "architecture": "aarch64",
+      "Python": "3.12.16",
+      "CrewAI": "1.15.45",
+      "uv": "0.13.9"
+    },
+    "raw_execution_logs_supplied": false,
+    "fresh_README_only_ready_check_passed": false,
+    "PR_created_or_merged_by_coordinator": false,
+    "review_only_PR_request_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7403127104"
+  },
+  "Python_floor_fix": {
+    "status": "published_and_Jeenay_review_only_PR_requested",
+    "candidate_commit": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+    "plan": "week05/evidence/local_completion_20261202/PYTHON_FLOOR_PUBLICATION_PLAN_20261204.json",
+    "runtime_logic_changed": false,
+    "packet_bytes_changed": false,
+    "published_commit": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+    "publication_receipt": "week05/evidence/local_completion_20261202/PYTHON_FLOOR_PUBLICATION_RECEIPT_20261204.json"
+  },
+  "integration_candidate": {
+    "status": "available_work_integrated_locally_and_validated_Jason_contribution_pending",
+    "checkout": "/private/tmp/week5_integration_20261204",
+    "base_published_commit": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+    "main_parent": "4914ffe706f4c25923bd720f2ea1bdeba30da972",
+    "Shivani_review_commit": "26a06538f37cd0cec1c7b781845cbe44dfc1985d",
+    "Jeenay_review_commit": "06e70e8ad989ac93d5b7204720bd92be45fc4fe7",
+    "published": false,
+    "main_merged": false,
+    "Jason_contribution_invented": false,
+    "validation_record": "week05/evidence/integration_preparation_20261204/SUMMARY.json",
+    "offline_tests_passed": 332,
+    "guarded_replays_passed": [
+      "NVDA",
+      "AMAT",
+      "FDXF"
+    ],
+    "broken_local_links": 0
+  }
 }
