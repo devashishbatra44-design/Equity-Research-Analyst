@@ -25,8 +25,10 @@ Join line: The fixed team saves `verified_report.md` and the full worksheet read
 
 Run these commands from this repository. Activating this repository's environment prevents another project's Python environment from being used by mistake.
 
+Use Python 3.11–3.13. Python 3.12 is recommended and is used below. The desk imports `enum.StrEnum`, which requires Python 3.11 or later.
+
 ```bash
-python3 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r week02/requirements.txt
 python -m pip install -e equity_research_crewai
