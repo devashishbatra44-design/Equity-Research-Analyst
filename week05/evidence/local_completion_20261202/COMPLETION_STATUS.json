@@ -2,7 +2,7 @@
   "completed_at_utc": "2026-12-03T02:26:54.114531+00:00",
   "local_technical_scope_complete": true,
   "course_human_requirements_complete": false,
-  "native_windows_linux_validation": "new_matrix_was_waived; later_Jeenay_Linux_offline_review_received_at_95e7f9a; no_new_full_Windows_matrix_inferred",
+  "native_windows_linux_validation": "actual_native_CI_at_166cc095_passed_332_each; merge407b045_has_identical_tree; prior_waiver_and_earlier_review_results_retained",
   "full_offline_tests": {
     "passed": 332,
     "failed": 0,
@@ -27,7 +27,7 @@
     "GitHub retained-history cleanup remains open as a separate repository-hygiene item"
   ],
   "publication_performed": true,
-  "merged_to_main": false,
+  "merged_to_main": true,
   "historical_hand_audits": {
     "WFCF": {
       "status": "complete_from_guided_human_confirmations",
@@ -158,14 +158,14 @@
     "Jason": "pending",
     "Jeenay": "pending"
   },
-  "last_evidence_reconciliation_at_utc": "2026-12-04T19:06:50.646410+00:00",
+  "last_evidence_reconciliation_at_utc": "2026-12-04T19:48:13.907746+00:00",
   "corrected_report_review": {
     "status": "correction_specific_review_completed",
     "record": "week05/evidence/local_completion_20261202/WEEK5_FINAL_LOCAL_REVIEW_20261203.json",
     "full_new_verifier_or_model_pass_claimed": false
   },
   "week5_evidence_handoff": {
-    "status": "both_independent_reviews_received_and_coordinator_audited_final_integration_pending",
+    "status": "both_independent_reviews_received_audited_and_merged_PR16",
     "commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
     "plan": "week05/evidence/local_completion_20261202/WEEK5_EVIDENCE_PUBLICATION_PLAN_20261203.json",
     "source_access_status": "exact_evidence_commit_published",
@@ -177,10 +177,7 @@
     "latest_packet_checkout_branch": "review/week5-packet-newlines-20261203",
     "latest_Jeenay_handoff_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7402736697"
   },
-  "remaining_week5_acceptance": [
-    "Approve and publish the clean preserved review/coordinator provenance contribution with the refreshed integration",
-    "Approve final main merge, run merged-state checks and update/close completed records"
-  ],
+  "remaining_week5_acceptance": [],
   "remaining_shared_administrative_records": [
     "Old fork/retained-history cleanup outcome"
   ],
@@ -266,8 +263,10 @@
       "course_source": "WRDS/CRSP",
       "selected_source": "LSEG Workspace",
       "user_explicitly_approved": true,
-      "instructor_acceptance_established": false,
-      "record": "week05/evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json"
+      "instructor_acceptance_established": true,
+      "record": "week05/evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json",
+      "instructor_acceptance_basis": "Devashish reported instructor permission during lecture; no separate written approval claimed",
+      "acceptance_record": "week05/evidence/costco_base_rate_20261203/LSEG_CLASSROOM_APPROVAL_20261204.json"
     }
   ],
   "urgent_team_reminders": {
@@ -286,7 +285,7 @@
     "task_completion_changed": false
   },
   "Shivani_independent_review": {
-    "status": "received_and_coordinator_audited_packaging_fix_published",
+    "status": "received_coordinator_audited_and_merged_PR16",
     "source_review_commit": "26a06538f37cd0cec1c7b781845cbe44dfc1985d",
     "evidence_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
     "record": "week05/evidence/local_completion_20261202/SHIVANI_REVIEW_COORDINATOR_AUDIT_20261203.json",
@@ -294,7 +293,7 @@
     "original_failed_checkout_retained": true,
     "one_line_fix_local_checkout_test": "100 mismatches before, zero after",
     "fix_publication_status": "published_at_a93e50cb04e82184553513d21ed845f840df0454",
-    "PR11_merged": false,
+    "PR11_merged": true,
     "reviewer_notification_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/6#issuecomment-7402733800"
   },
   "review_packet_newline_fix": {
@@ -307,7 +306,7 @@
     "publication_receipt": "week05/evidence/local_completion_20261202/REVIEW_PACKET_NEWLINE_PUBLICATION_RECEIPT_20261204.json"
   },
   "Jeenay_independent_replay": {
-    "status": "complete_and_PR15_returned_coordinator_audited",
+    "status": "received_coordinator_audited_and_merged_PR16",
     "review_commit": "06e70e8ad989ac93d5b7204720bd92be45fc4fe7",
     "evidence_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
     "review_file": "week05/team_reviews/JEENAY_INDEPENDENT_REPLAY_20261203.md",
@@ -328,10 +327,11 @@
     "PR_head": "b793e138e2df8d107eff2b880018a709c1a3121f",
     "added_diagram_note_received_and_audited": true,
     "latest_submission_audit": "week05/evidence/local_completion_20261202/TEAM_SUBMISSION_AUDIT_20261204.json",
-    "forwarded_status_reconciliation": "week05/evidence/local_completion_20261202/JEENAY_FORWARDED_STATUS_RECONCILIATION_20261204.json"
+    "forwarded_status_reconciliation": "week05/evidence/local_completion_20261202/JEENAY_FORWARDED_STATUS_RECONCILIATION_20261204.json",
+    "PR15_merged": true
   },
   "Python_floor_fix": {
-    "status": "published_and_Jeenay_review_only_PR_requested",
+    "status": "merged_PR16_Python_minimum_3_11_setup_3_12",
     "candidate_commit": "721a6d824a1450f2cd67d13e5f60ec770d277891",
     "plan": "week05/evidence/local_completion_20261202/PYTHON_FLOOR_PUBLICATION_PLAN_20261204.json",
     "runtime_logic_changed": false,
@@ -340,14 +340,14 @@
     "publication_receipt": "week05/evidence/local_completion_20261202/PYTHON_FLOOR_PUBLICATION_RECEIPT_20261204.json"
   },
   "integration_candidate": {
-    "status": "all_current_Week5_review_work_complete_locally_publication_and_merge_pending",
+    "status": "merged_PR16_actual_merged_state_verified",
     "checkout": "/private/tmp/week5_integration_20261204",
     "base_published_commit": "721a6d824a1450f2cd67d13e5f60ec770d277891",
     "main_parent": "4914ffe706f4c25923bd720f2ea1bdeba30da972",
     "Shivani_review_commit": "26a06538f37cd0cec1c7b781845cbe44dfc1985d",
     "Jeenay_review_commit": "06e70e8ad989ac93d5b7204720bd92be45fc4fe7",
-    "published": false,
-    "main_merged": false,
+    "published": true,
+    "main_merged": true,
     "Jason_contribution_invented": false,
     "validation_record": "week05/evidence/integration_refresh_20261204/SUMMARY.json",
     "offline_tests_passed": 332,
@@ -357,13 +357,22 @@
       "FDXF"
     ],
     "broken_local_links": 0,
-    "local_candidate_commit": null,
+    "local_candidate_commit": "166cc0958f8bf2264e29bb4a109b7e559078764c",
     "local_review_folder": "/Users/devashish/Desktop/The Boss DB/outputs/FIN67110_Week5_Integration_2026-12-04",
-    "publication_performed": false,
+    "publication_performed": true,
     "documentation_amendments_after_frozen_3d8f979": "applied_to_current_local_refresh",
     "local_checkout": "/private/tmp/week5_integration_20261204",
     "checked_local_links": 225,
-    "wait_for_Jason_laptop_required": false
+    "wait_for_Jason_laptop_required": false,
+    "reviewed_source_head": "166cc0958f8bf2264e29bb4a109b7e559078764c",
+    "main_merge_commit": "407b04589f599be2564c7cea44a1441cee7282f0",
+    "merged_at": "2026-12-04T19:34:44Z",
+    "latest_validation_record": "week05/evidence/week5_closeout_20261204/MERGED_STATE_CHECKS.json",
+    "merge_tree_equals_reviewed_source": true,
+    "published_commit": "166cc0958f8bf2264e29bb4a109b7e559078764c",
+    "PR_number": 16,
+    "PR_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/16",
+    "tree": "8dd9f6f07cf89011c13ca71583f1087af8c9fa10"
   },
   "unscoped_coordination_notes": {
     "U-10": {
@@ -400,11 +409,12 @@
     "latest_check_record": "week05/evidence/local_completion_20261202/JASON_SUBMISSION_RECHECK_20261204.json",
     "current_requirement_superseded_by_user_reassignment": true,
     "replacement_record": "week05/evidence/local_completion_20261202/COORDINATOR_REVIEW_TAKEOVER_20261204.json",
-    "replacement_status": "completed_locally_by_coordinator_not_claimed_as_new_Jason_work"
+    "replacement_status": "completed_published_and_merged_by_coordinator_not_claimed_as_new_Jason_work",
+    "old_PR12_closed_without_merge": true
   },
   "coordinator_provenance_takeover": {
     "recorded_at_utc": "2026-12-04T19:06:50.646410+00:00",
-    "status": "review_task_reassigned_and_completed_locally_by_coordinator_with_AI_assistance",
+    "status": "completed_published_and_merged_PR16_by_coordinator_with_AI_assistance",
     "reason_as_reported_by_user": "Jason is having laptop problems",
     "user_request_verbatim": "Or may be if just we can only do it completely",
     "previous_owner": "Kuan-Jie Liao (Jason)",
@@ -414,8 +424,46 @@
     "new_Jason_attestation_or_role_paragraph_claimed": false,
     "wait_for_Jason_laptop_required_for_this_review_task": false,
     "clean_contribution_commit": "5d7ab77c2e6284caa70fcf5fc4fdf9dcabe35eb3",
-    "publication_performed": false,
+    "publication_performed": true,
     "Jason_old_fork_cleanup_and_later_personal_obligations_complete": false,
-    "record": "week05/evidence/local_completion_20261202/COORDINATOR_REVIEW_TAKEOVER_20261204.json"
+    "record": "week05/evidence/local_completion_20261202/COORDINATOR_REVIEW_TAKEOVER_20261204.json",
+    "main_merge_commit": "407b04589f599be2564c7cea44a1441cee7282f0"
+  },
+  "week5_complete": true,
+  "week5_closeout_record": "week05/evidence/week5_closeout_20261204/CLOSEOUT.json",
+  "latest_merged_state_verification": "week05/evidence/week5_closeout_20261204/MERGED_STATE_CHECKS.json",
+  "automatic_integration_CI": {
+    "head": "166cc0958f8bf2264e29bb4a109b7e559078764c",
+    "checks": [
+      {
+        "OS": "ubuntu-latest",
+        "Python": "3.12.16",
+        "CrewAI": "1.15.45",
+        "tested_head": "166cc0958f8bf2264e29bb4a109b7e559078764c",
+        "passed": 332,
+        "seconds": 61.87,
+        "pip_check": "clean",
+        "numeric_hook": "success",
+        "job_id": 145306306513,
+        "url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/47408758639/job/145306306513",
+        "log_excerpt": "week05/evidence/week5_closeout_20261204/CI_JOB_145306306513_SUMMARY.txt"
+      },
+      {
+        "OS": "windows-latest",
+        "Python": "3.12.10",
+        "CrewAI": "1.15.45",
+        "tested_head": "166cc0958f8bf2264e29bb4a109b7e559078764c",
+        "passed": 332,
+        "seconds": 66.18,
+        "pip_check": "clean",
+        "numeric_hook": "success",
+        "job_id": 145306307037,
+        "url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/47408758639/job/145306307037",
+        "log_excerpt": "week05/evidence/week5_closeout_20261204/CI_JOB_145306307037_SUMMARY.txt"
+      }
+    ],
+    "passing_result_claimed": true,
+    "observed_evidence": "week05/evidence/week5_closeout_20261204/GITHUB_STATE.json",
+    "prior_attempt_retained": "week05/evidence/week5_closeout_20261204/CLOSEOUT.json"
   }
 }

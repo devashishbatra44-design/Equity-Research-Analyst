@@ -1,5 +1,13 @@
 # Week 5 current status — updated December 4, 2026
 
+Week 5 is complete for the agreed scope. PR #16 merged at `407b04589f599be2564c7cea44a1441cee7282f0`. All 332 tests pass on the actual merged state on Intel macOS / Python 3.12.10 / CrewAI 1.9.3. The reviewed tree also passed 332 tests on each native Linux and Windows CI job under CrewAI 1.15.45. All three guarded merged-state replays are byte-identical, with zero new fetches.
+
+Completed review issues are closed. Jason's old PR is closed as superseded without merging its ancestry. The separate Week 6 ready check and repository history cleanup remain open. See [final Week 5 evidence](evidence/week5_closeout_20261204/README.md).
+
+## Retained earlier status entries
+
+The entries below describe earlier preparation and publication stages. Their pending-publication, open-PR and no-main-merge labels are historical and are superseded by the final evidence above.
+
 Local technical implementation, three replacement runs, relocated guarded replay, both thirteen-row comparisons and correction-specific report checks are complete. The source remains the 332-test validated code. No new model calls or Windows/Linux validation were needed for this packaging work.
 
 The completed human first draft was already supplied. Devashish authorized AI improvements and reported the professor allowed them after that draft. The two screen-file connections are added and verified; all 100 file entries remain mapped. The preferred PDF preserves the exact original JPEG. Step 4 is complete.

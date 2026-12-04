@@ -4,7 +4,7 @@ Instructor update: Checkpoint 3 is due November 30, 2026. The announcement does 
 
 ## Joined desk
 
-Current acceptance status: technical work, teammate reviews and the user-reassigned coordinator provenance review are complete locally. Final publication, approved integration and merged-state checks remain pending. The December 2 NVDA/AMAT/FDXF replacement packets pass local checks on CrewAI 1.9.3, with 332 offline tests passing. Historical invalid runs remain preserved and refused. See [current acceptance](ACCEPTANCE_CHECKLIST.md) and [replacement evidence](evidence/FRESH_LOCAL_VALIDATION_20261202.json). Checkpoint 3 submission is now verified from the user's screenshot.
+Current acceptance status: the agreed Week 5 work is complete and merged through PR #16 at `407b045`. The actual merged state passes 332 offline tests on macOS / CrewAI 1.9.3 and all three guarded report replays. The same reviewed tree passes 332 tests on each Windows and Linux CI platform under CrewAI 1.15.45. Independent review credit and original failures are preserved. See [final Week 5 evidence](evidence/week5_closeout_20261204/README.md). The Week 6 ready check and repository history cleanup remain separate.
 
 The join line is: The fixed team saves `verified_report.md`; the worksheet reads that saved run through a pipeline join; the analyst's persona step is a code call; and the hook checks `screen.md`, `persona_output.md`, `verified_report.md`, `worksheet.json`, and the final `report.md` before success.
 

@@ -1,0 +1,258 @@
+{
+  "observed_at_utc": "2026-12-04T19:48:13.907746+00:00",
+  "main": {
+    "object": {
+      "sha": "407b04589f599be2564c7cea44a1441cee7282f0",
+      "type": "commit",
+      "url": "https://api.github.com/repos/devashishbatra44-design/Equity-Research-Analyst/git/commits/407b04589f599be2564c7cea44a1441cee7282f0"
+    },
+    "ref": "refs/heads/main"
+  },
+  "issue5": {
+    "closed_at": "2026-12-04T19:44:53Z",
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5",
+    "number": 5,
+    "state": "closed",
+    "state_reason": "completed"
+  },
+  "issue6": {
+    "closed_at": "2026-12-04T19:34:49Z",
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/6",
+    "number": 6,
+    "state": "closed",
+    "state_reason": "completed"
+  },
+  "issue7": {
+    "closed_at": "2026-12-04T19:44:55Z",
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/7",
+    "number": 7,
+    "state": "closed",
+    "state_reason": "completed"
+  },
+  "pr11": {
+    "base": {
+      "ref": "main"
+    },
+    "closed_at": "2026-12-04T19:34:47Z",
+    "head": {
+      "sha": "26a06538f37cd0cec1c7b781845cbe44dfc1985d"
+    },
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/11",
+    "merge_commit_sha": "2934e56eab62d5e6e668cf9234c419349a7a31cf",
+    "merged": true,
+    "merged_at": "2026-12-04T19:34:46Z",
+    "number": 11,
+    "state": "closed"
+  },
+  "pr12": {
+    "base": {
+      "ref": "main"
+    },
+    "closed_at": "2026-12-04T19:44:56Z",
+    "head": {
+      "sha": "8d5ead25d1690ff120d5d459a0b705f3de89e1b4"
+    },
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/12",
+    "merge_commit_sha": "1bbbefbf49bf7ed3dae67d1b495313618b7daf4a",
+    "merged": false,
+    "merged_at": null,
+    "number": 12,
+    "state": "closed"
+  },
+  "pr13": {
+    "base": {
+      "ref": "main"
+    },
+    "closed_at": "2026-12-04T19:34:47Z",
+    "head": {
+      "sha": "b78d8022daf18c8e23444b6b8904adee56af655f"
+    },
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/13",
+    "merge_commit_sha": "b78d8022daf18c8e23444b6b8904adee56af655f",
+    "merged": true,
+    "merged_at": "2026-12-04T19:34:46Z",
+    "number": 13,
+    "state": "closed"
+  },
+  "pr14": {
+    "base": {
+      "ref": "jason-crewai-run-20261130"
+    },
+    "closed_at": null,
+    "head": {
+      "sha": "a37f29d9d109c9779edc6cab7665a5ac1eb612c9"
+    },
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/14",
+    "merge_commit_sha": "16d7098d0bf778376ed2eacc213e8349e24f470c",
+    "merged": false,
+    "merged_at": null,
+    "number": 14,
+    "state": "open"
+  },
+  "pr15": {
+    "base": {
+      "ref": "main"
+    },
+    "closed_at": "2026-12-04T19:34:47Z",
+    "head": {
+      "sha": "b793e138e2df8d107eff2b880018a709c1a3121f"
+    },
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/15",
+    "merge_commit_sha": "8df02f4cf8aa4dc729faa9ceaa0de950ef36c34c",
+    "merged": true,
+    "merged_at": "2026-12-04T19:34:46Z",
+    "number": 15,
+    "state": "closed"
+  },
+  "pr16": {
+    "base": {
+      "ref": "main"
+    },
+    "closed_at": "2026-12-04T19:34:44Z",
+    "head": {
+      "sha": "166cc0958f8bf2264e29bb4a109b7e559078764c"
+    },
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/16",
+    "merge_commit_sha": "407b04589f599be2564c7cea44a1441cee7282f0",
+    "merged": true,
+    "merged_at": "2026-12-04T19:34:44Z",
+    "number": 16,
+    "state": "closed"
+  },
+  "ci": {
+    "jobs": [
+      {
+        "completed_at": "2026-12-04T19:30:58Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/47408758639/job/145306306513",
+        "id": 145306306513,
+        "name": "offline-tests (ubuntu-latest)",
+        "started_at": "2026-12-04T19:29:08Z",
+        "status": "completed",
+        "steps": [
+          {
+            "conclusion": "success",
+            "name": "Set up job",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Install one consistent dependency set",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Check dependency consistency and CrewAI version",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Run tests with a startup network guard",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Run saved worksheet numeric hook",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Complete job",
+            "status": "completed"
+          }
+        ]
+      },
+      {
+        "completed_at": "2026-12-04T19:32:05Z",
+        "conclusion": "success",
+        "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/47408758639/job/145306307037",
+        "id": 145306307037,
+        "name": "offline-tests (windows-latest)",
+        "started_at": "2026-12-04T19:29:08Z",
+        "status": "completed",
+        "steps": [
+          {
+            "conclusion": "success",
+            "name": "Set up job",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Install one consistent dependency set",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Check dependency consistency and CrewAI version",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Run tests with a startup network guard",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Run saved worksheet numeric hook",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Complete job",
+            "status": "completed"
+          }
+        ]
+      }
+    ]
+  },
+  "main_CI": {
+    "id": 47409759971,
+    "head_sha": "407b04589f599be2564c7cea44a1441cee7282f0",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/47409759971",
+    "created_at": "2026-12-04T19:34:47Z",
+    "updated_at": "2026-12-04T19:38:01Z",
+    "basis": "Observed GitHub workflow metadata; per-platform counts above are retained from the reviewed-head job logs"
+  }
+}

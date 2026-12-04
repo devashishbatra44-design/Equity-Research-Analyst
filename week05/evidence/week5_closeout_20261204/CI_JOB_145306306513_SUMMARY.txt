@@ -1,0 +1,5 @@
+offline-tests (ubuntu-latest)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-04T19:29:12.5382540Z Successfully set up CPython (3.12.16)
+offline-tests (ubuntu-latest)	Check dependency consistency and CrewAI version	2026-12-04T19:29:50.2205897Z ^[[36;1mpython -c "from importlib.metadata import version; assert version('crewai') == '1.15.45'; print('CrewAI 1.15.45')"^[[0m
+offline-tests (ubuntu-latest)	Check dependency consistency and CrewAI version	2026-12-04T19:29:50.5709538Z No broken requirements found.
+offline-tests (ubuntu-latest)	Check dependency consistency and CrewAI version	2026-12-04T19:29:50.6611769Z CrewAI 1.15.45
+offline-tests (ubuntu-latest)	Run tests with a startup network guard	2026-12-04T19:30:53.8648747Z 332 passed in 61.87s (0:01:01)

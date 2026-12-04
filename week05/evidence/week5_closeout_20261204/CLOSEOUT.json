@@ -1,0 +1,125 @@
+{
+  "recorded_at_utc": "2026-12-04T19:48:13.907746+00:00",
+  "scope": "Agreed Week 5 Lab 08/09 implementation, accepted replacement evidence, reviews and integration",
+  "week5_complete": true,
+  "remaining_week5_acceptance": [],
+  "course_human_requirements_complete": false,
+  "completion_authorization": {
+    "user_request": "Okay lets complete whatever is left in week 5",
+    "prior_context": "Approved integration publication and coordinator takeover; continue final completion",
+    "new_teammate_attestation_invented": false
+  },
+  "integration": {
+    "PR": 16,
+    "url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/16",
+    "reviewed_head": "166cc0958f8bf2264e29bb4a109b7e559078764c",
+    "merge_commit": "407b04589f599be2564c7cea44a1441cee7282f0",
+    "merged_at": "2026-12-04T19:34:44Z",
+    "merge_tree_equals_reviewed_head": true
+  },
+  "native_CI": [
+    {
+      "OS": "ubuntu-latest",
+      "Python": "3.12.16",
+      "CrewAI": "1.15.45",
+      "tested_head": "166cc0958f8bf2264e29bb4a109b7e559078764c",
+      "passed": 332,
+      "seconds": 61.87,
+      "pip_check": "clean",
+      "numeric_hook": "success",
+      "job_id": 145306306513,
+      "url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/47408758639/job/145306306513",
+      "log_excerpt": "week05/evidence/week5_closeout_20261204/CI_JOB_145306306513_SUMMARY.txt"
+    },
+    {
+      "OS": "windows-latest",
+      "Python": "3.12.10",
+      "CrewAI": "1.15.45",
+      "tested_head": "166cc0958f8bf2264e29bb4a109b7e559078764c",
+      "passed": 332,
+      "seconds": 66.18,
+      "pip_check": "clean",
+      "numeric_hook": "success",
+      "job_id": 145306307037,
+      "url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/47408758639/job/145306307037",
+      "log_excerpt": "week05/evidence/week5_closeout_20261204/CI_JOB_145306307037_SUMMARY.txt"
+    }
+  ],
+  "local_merged_state": "week05/evidence/week5_closeout_20261204/MERGED_STATE_CHECKS.json",
+  "local_result": {
+    "OS": "Darwin x86_64",
+    "Python": "3.12.10",
+    "CrewAI": "1.9.3",
+    "passed": 332,
+    "seconds": 95.14,
+    "dependency_check": "clean",
+    "guarded_replay_tickers": [
+      "NVDA",
+      "AMAT",
+      "FDXF"
+    ],
+    "all_reports_identical": true,
+    "new_fetches_each": 0,
+    "all_100_original_run_hashes_match": true,
+    "tracked_files_unchanged": 1315
+  },
+  "closed_Week5_issues": [
+    5,
+    6,
+    7
+  ],
+  "absorbed_review_PRs": [
+    11,
+    13,
+    15
+  ],
+  "PR12": {
+    "closed_without_merge": true,
+    "reason": "Superseded by clean historical-file preservation and user-reassigned coordinator provenance contribution in PR16",
+    "old_fork_deleted": false,
+    "historical_file_blob_preserved": "30104a088f9802b3148b6bb850f60f5e80c275c8"
+  },
+  "PR14": "Left open: later Checkpoint 4 draft",
+  "retained_retries": [
+    {
+      "head": "6268700eb01be95ca5972799bf4b9d91c5af4b48",
+      "platform": "windows-latest",
+      "failed": 1,
+      "passed": 331,
+      "seconds": 64.39,
+      "failure": "Test used default text decoding for a UTF-8 file",
+      "fix": "Explicit UTF-8 read in one test assertion at 166cc095; no production logic change",
+      "record": "week05/evidence/integration_refresh_20261204/WINDOWS_UTF8_TEST_FIX.json"
+    },
+    {
+      "log": "/private/tmp/week5_main_verification_20261204/offline_tests.log",
+      "failed": 1,
+      "passed": 331,
+      "seconds": 95.97,
+      "failure": "Sandbox denied loopback bind in the Windows socketpair-fallback guard test; no product/test code changed for the retry",
+      "private_log_sha256": "5fdd836033ee0ebbf05eecf686e52641d03295bbb751b9ba86585ca5406526da"
+    }
+  ],
+  "preserved_scope_limits": [
+    "Independent README-only chosen-company ready check remains pending under Week 6; closing Issue5 does not certify it",
+    "Later personal role paragraphs, live-week evidence, presentation, peer evaluation and final submission are not certified",
+    "Old fork, retained PR refs and cache cleanup remain open; closing PR12 is not a purge",
+    "SUNE historical volume disagreement and debt reconciliation limits remain disclosed",
+    "FDXF unavailable price and recurring-cost values remain unknown",
+    "Historical failed runs and historical source/timing deviations are not rewritten"
+  ],
+  "Week4_issues_1_and_3": "Left open under their distinct original completion criteria; no claim that clean file preservation merged unsafe PR12",
+  "root_HEAD_and_index_preserved": true,
+  "raw_licensed_exports_published": false,
+  "AI_assistance": "OpenAI Codex; independent reviewers retain their own authored disclosures",
+  "actual_merge_main_CI": {
+    "id": 47409759971,
+    "head_sha": "407b04589f599be2564c7cea44a1441cee7282f0",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/47409759971",
+    "created_at": "2026-12-04T19:34:47Z",
+    "updated_at": "2026-12-04T19:38:01Z",
+    "basis": "Observed GitHub workflow metadata; per-platform counts above are retained from the reviewed-head job logs"
+  }
+}

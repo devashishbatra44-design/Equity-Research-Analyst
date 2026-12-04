@@ -8,6 +8,8 @@ SEC filings remain authoritative for every audited claim.
 
 ## Course work
 
+Week 5 is complete for the agreed scope. [Final evidence and merged-state checks](week05/evidence/week5_closeout_20261204/README.md). Later course work and repository history cleanup remain separate.
+
 - Main list of pending work by week, owner and dependency: [weekly work tracker](WEEKLY_WORK_TRACKER.md).
 - Week 1 setup and learning notes: [week01/README.md](week01/README.md)
 - Week 2 desk, readings, run status, and audit notes: [week02/README.md](week02/README.md)

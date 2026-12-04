@@ -1,6 +1,8 @@
 # Refreshed Week 5 integration review
 
-The available Week 5 implementation, teammate reviews and user-reassigned coordinator provenance task are complete locally. Publication and final main merge remain pending approval. No new Jason attestation is claimed.
+The agreed Week 5 work is complete and merged through PR #16 at `407b045`. Actual merged-state checks pass. See [final Week 5 evidence](evidence/week5_closeout_20261204/README.md). No new Jason attestation is claimed.
+
+The preparation review below is retained as historical context. Its pending-publication and pending-merge instructions are superseded by the final evidence.
 
 ## Changes since prepared candidate 3d8f979
 

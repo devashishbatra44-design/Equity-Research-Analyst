@@ -2,7 +2,7 @@
 
 Historical trace checked: November 30, 2026. Current summary updated: December 4, 2026.
 
-Current acceptance status: replacement runs, controls and teammate reviews are complete and coordinator-audited. The user-reassigned coordinator provenance review is also complete. Final publication and approved integration remain pending. [December 3 current status](CURRENT_STATUS_20261203.md) supersedes the older technical pending labels in the historical trace below. The historical failures remain preserved in [the corrective audit](REPLAY_REMEDIATION_2026-11-30.md).
+Current acceptance status: the agreed Week 5 replacement runs, controls, independent reviews, reassigned provenance review and integration are complete. PR #16 merged at `407b045`; merged-state checks pass. See [final Week 5 evidence](evidence/week5_closeout_20261204/README.md). The historical trace below retains original failures and their dates.
 
 ## Current replacement evidence
 
@@ -15,10 +15,10 @@ The historical tables below retain their November 30 findings. These later resul
 | D14: verified core claims and controls | Complete for the accepted replacement packets; old refusals remain historical | `review_packets/20261203/PACKET_INDEX.json`; Shivani's source review |
 | P03 / P04: replacement NVDA and AMAT runs | Complete on Intel Mac / Python 3.12.10 / CrewAI 1.9.3, with separate Linux / Python 3.12.16 / CrewAI 1.15.45 offline review | `review_packets/20261203/README.md` |
 | P06: partner measurements | Both thirteen-row comparisons complete; filing review is separately audited | `THREE_COLUMN_MEASUREMENT_NVDA_20261202.md`; `THREE_COLUMN_MEASUREMENT_AMAT_20261202.md` |
-| Diagram file connections | Complete under Devashish's authorized AI improvement scope after his human first draft | `evidence/checkpoint3_desk_diagram_ai_update_20261203.pdf` |
+| Diagram file connections | Complete under Devashish's authorized AI improvement scope after his human first draft | `evidence/checkpoint3_desk_diagram_ai_update_20261204.pdf` |
 | Costco base rate | Complete for the user-approved LSEG scope; instructor classroom permission for LSEG is recorded from Devashish and the source exception is closed | `evidence/costco_base_rate_20261203/SELECTION_AND_LSEG_APPROVAL_20261203.json` |
 
-No new full Windows matrix, live model equivalence, Week 6 ready check or main merge is inferred. See [current status](CURRENT_STATUS_20261203.md).
+Actual reviewed-head native Windows/Linux results and actual main verification are recorded in the final evidence. They do not establish fresh live-model equivalence or the separate Week 6 ready check.
 
 ## Lab 08: one desk
 
