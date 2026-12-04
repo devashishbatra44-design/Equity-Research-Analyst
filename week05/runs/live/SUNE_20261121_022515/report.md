@@ -1,6 +1,8 @@
 # SUNation Energy, Inc. (SUNE) — filings read: 10-K accession 0000022701-26-000003; 10-Q accession 0000022701-26-000010; 8-K accession 0001213900-26-122794 and Exhibit 99.1
 # Run time: 2026-11-21T02:29:18-05:00
 
+> Correction notice, November 29, 2026: this is a human-audited correction, not an exact reconstruction of the saved role outputs. The raw Advisor said `Sell`, and the Manager failed after one retry. See `REPORT_CORRECTION.md`.
+
 # Overview
 
 SUNation Energy, Inc. operates solar, battery-storage, and grid-services businesses in New York and Hawaii (10-k.txt:1805). The November 20, 2026, earnings release reported Q3 2026 revenue of $11.20 million, compared with $18.99 million in Q3 2025 (exhibit-99-1.txt:112). It reported a Q3 2026 net loss of $11.82 million and $9.82 million of goodwill and intangible-asset impairment charges (exhibit-99-1.txt:114; exhibit-99-1.txt:115).
@@ -24,8 +26,11 @@ Annual operating margin was -2.3267% (calculations.json:operating_margin).
 Annual net income attributable to the company was $-10.893 million (facts.json:net_income).
 Annual GAAP diluted EPS was $-4.38 (facts.json:diluted_eps).
 Return on average equity was -66.2331% (calculations.json:return_on_average_equity).
-Debt to equity was not stated in the supplied filings because the required inputs were unavailable.
+Debt to equity was 0.2729x (calculations.json:debt_to_equity).
 Free cash flow was $906,384.00 (calculations.json:free_cash_flow).
+Quarter total revenue was $11.200 million (exhibit-99-1.txt:112).
+Quarter revenue growth was -41.0216% (calculations.json:quarter_revenue_growth).
+Quarter GAAP diluted EPS was $-1.81 (exhibit-99-1.txt:115).
 
 The release reported $2.79 million of cash and cash equivalents and a $5.35 million working-capital deficit at September 30, 2026 (exhibit-99-1.txt:124). It also reported $6.54 million of cash used in operating activities for the nine months ended September 30, 2026 (exhibit-99-1.txt:124). These post-FY figures show that the positive FY 2025 free-cash-flow result did not continue through the first nine months of 2026.
 
@@ -48,3 +53,5 @@ Insight: The deciding risk is liquidity because the release states that SUNation
 This is a learning exercise, not financial advice.
 
 AI assistance: OpenAI Codex, CrewAI, and Purdue GenAI Studio. The saved verifier checks the filing and calculation claims.
+
+Any remaining errors are my own.

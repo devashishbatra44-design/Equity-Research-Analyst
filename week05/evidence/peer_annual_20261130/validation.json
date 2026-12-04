@@ -1,0 +1,28 @@
+{
+  "scope": "Standalone public annual-input schedule only; not the CrewAI desk or acceptance suite",
+  "all_passed": true,
+  "check_count": 4,
+  "checks": [
+    {
+      "check": "Offline clean rebuild is byte-identical for all six input schedules",
+      "passed": true
+    },
+    {
+      "check": "Modified saved filing fails its source hash",
+      "passed": true,
+      "result": "refused; no completed numeric schedule"
+    },
+    {
+      "check": "A prior-period earnings fact cannot replace the chosen annual input",
+      "passed": true,
+      "result": "refused; no completed numeric schedule"
+    },
+    {
+      "check": "A filing after the benchmark cutoff is refused",
+      "passed": true,
+      "result": "refused; no completed numeric schedule"
+    }
+  ],
+  "licensed_values_read": false,
+  "model_calls_made": false
+}

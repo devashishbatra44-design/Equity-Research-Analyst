@@ -1,0 +1,30 @@
+{
+  "status": "approved_fix_published_and_review_only_PR_requested",
+  "recorded_at_utc": "2026-12-04T06:10:20.536327+00:00",
+  "user_approval_verbatim": "okay approved",
+  "approval_context": "Publish 721a6d8 and ask Jeenay to open the review-only PR",
+  "published_commit": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+  "published_branch": "review/week5-python-floor-20261204",
+  "remote_tip_verified": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+  "commit_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/commit/721a6d824a1450f2cd67d13e5f60ec770d277891",
+  "changed_files": [
+    "README.md",
+    "equity_research_crewai/pyproject.toml"
+  ],
+  "runtime_logic_changed": false,
+  "CrewAI_pins_changed": false,
+  "packet_bytes_changed": false,
+  "message": {
+    "body": "@jeenaydedhia \u2014 Devashish received your independent replay review at `06e70e8ad989ac93d5b7204720bd92be45fc4fe7`. The attachment matches your published file. The coordinator checked the branch scope, evidence-tree file counts, all 100 packet hashes and all three report sizes/hashes. Your Week 5 offline replay item is complete for evidence commit `95e7f9a` on Linux aarch64 / Python 3.12.16 / CrewAI 1.15.45. Your actual versions, retries, failures and Claude disclosure remain unchanged.\n\nPlease open a review-only PR from `review/week5-jeenay-independent-replay-20261203` to `main`. Keep it to your single authored review file. Use `Refs #5` rather than an automatic closing keyword. Leave merging to Devashish after final integration review. Do not rebase or relabel your tested evidence commit as a later fix.\n\nYour Python-floor finding is confirmed. Devashish approved the separate two-file correction, and it is now published:\n\n- Branch: `review/week5-python-floor-20261204`\n- Exact commit: `721a6d824a1450f2cd67d13e5f60ec770d277891`\n- Change: https://github.com/devashishbatra44-design/Equity-Research-Analyst/commit/721a6d824a1450f2cd67d13e5f60ec770d277891\n\nIt sets `requires-python = \">=3.11,<3.14\"` and recommends Python 3.12 in setup. Runtime logic, CrewAI pins and packet bytes are unchanged. Metadata boundary checks pass; 12 existing spinoff-seeker tests passed locally on Python 3.12.10 / CrewAI 1.9.3. This does not relabel your Linux review or claim new Python 3.11/3.13 runtime results. Nothing was merged into main.\n\nFor current coordination: Shivani's financial/control review has now returned and passed the bounded coordinator audit. The diagram update is also complete with Devashish's authorization. Your review's original scope and creation-time manual-check labels remain preserved. Your separate Week 6 README-only fresh chosen-company/key ready check remains pending; this saved offline replay does not fill that requirement.\n\nSent on Devashish's behalf with OpenAI Codex assistance.\n",
+    "created_at": "2026-12-04T06:09:11Z",
+    "html_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7403127104",
+    "id": 7403127104,
+    "body_verified_by_GET": true
+  },
+  "message_body_sha256": "94ce0ed1ae05305b8edacd07a5b319af52e0a55067ca33ada518e216597e5a19",
+  "main_merged": false,
+  "PR_created_by_coordinator": false,
+  "issue_closed": false,
+  "reviewer_evidence_commit_relabelled": false,
+  "new_Linux_run_or_model_run_performed": false
+}

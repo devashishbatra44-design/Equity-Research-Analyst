@@ -1,0 +1,11 @@
+# Run snapshots contain hash-checked evidence. Keep their original bytes on
+# checkout and commit, including on Windows with core.autocrlf enabled.
+week02/runs/** -text
+week03/runs/** -text
+week04/runs/** -text
+week05/runs/** -text
+week05/review_packets/** -text
+# Later audit records and public filing captures also have recorded hashes.
+week05/evidence/** -text
+week05/evidence/*.pdf binary
+outputs/FIN67110_Fresh_Desk_2026-12-02/historical_audit_sources/** -text

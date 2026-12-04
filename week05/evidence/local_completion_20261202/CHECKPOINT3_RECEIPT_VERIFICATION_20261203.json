@@ -1,0 +1,27 @@
+{
+  "status": "submission_receipt_verified_from_user_screenshot",
+  "assignment": "Team 1: Checkpoint 3",
+  "assignment_type": "Group assignment",
+  "group": "Team 1",
+  "learner": "Devashish Batra",
+  "submission_id": "24038859",
+  "submitted_display": "Nov 30, 2026 3:33 AM",
+  "display_timezone": "not shown",
+  "attachment": "CHECKPOINT3_PROPOSAL.md",
+  "attachment_size_display": "5.88 KB",
+  "text_submission_size_display": "370 Bytes",
+  "earlier_entry": {
+    "id": "24038841",
+    "submitted_display": "Nov 30, 2026 3:20 AM",
+    "file_deleted_label": true
+  },
+  "extension_date": "2026-11-30",
+  "extension_exact_time": "not stated in saved announcement",
+  "assessment": "The attached proposal submission is shown on the extended due date. Devashish confirms it was submitted successfully on time.",
+  "user_confirmation_verbatim": "Check point three was submitted sucessfully on time, also continue what you are doing",
+  "image": "week05/evidence/checkpoint3_brightspace_receipt_20261203.png",
+  "image_sha256": "1c113680bb96724369df74e5c19788ef329cd1cf5c747b3d58a56990243d24bd",
+  "verified_at_utc": "2026-12-03T20:43:05.466773+00:00",
+  "attachment_contents_byte_matched": false,
+  "instructor_grade_or_acceptance_inferred": false
+}

@@ -1,0 +1,406 @@
+{
+  "company": {
+    "ticker": "FDXF",
+    "legal_name": "FedEx Freight Holding Company, Inc.",
+    "cik": 2082247,
+    "cik_10_digit": "0002082247"
+  },
+  "company_facts_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002082247.json",
+  "reference_fiscal_year": {
+    "fiscal_year": 2026,
+    "period_start": "2025-06-01",
+    "period_end": "2026-05-31",
+    "selected_revenue_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "prior_fiscal_year": {
+    "fiscal_year": 2025,
+    "period_start": "2024-06-01",
+    "period_end": "2025-05-31"
+  },
+  "concepts": {
+    "total_revenue": {
+      "concept": "total_revenue",
+      "label": "Total revenue",
+      "status": "available",
+      "selected_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+      "selection_reason": "Selected the candidate with current-and-prior annual coverage whose latest valid 10-K fiscal-year end is newest (2026-05-31); when candidate years tied, selected the larger total-revenue value, with tag priority as the final tie-breaker.",
+      "current": {
+        "value": 8795000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2026,
+        "fiscal_period": "FY",
+        "period_start": "2025-06-01",
+        "period_end": "2026-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2025",
+        "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "prior": {
+        "value": 8892000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2025,
+        "fiscal_period": "FY",
+        "period_start": "2024-06-01",
+        "period_end": "2025-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2024",
+        "xbrl_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "rejected_candidate_tags": {
+        "Revenues": "tag absent from us-gaap company facts",
+        "RevenueFromContractWithCustomerIncludingAssessedTax": "tag absent from us-gaap company facts",
+        "SalesRevenueNet": "tag absent from us-gaap company facts",
+        "SalesRevenueGoodsNet": "tag absent from us-gaap company facts"
+      }
+    },
+    "operating_income": {
+      "concept": "operating_income",
+      "label": "Operating income",
+      "status": "available",
+      "selected_tag": "us-gaap:OperatingIncomeLoss",
+      "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+      "current": {
+        "value": 540000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2026,
+        "fiscal_period": "FY",
+        "period_start": "2025-06-01",
+        "period_end": "2026-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2025",
+        "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "prior": {
+        "value": 1404000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2025,
+        "fiscal_period": "FY",
+        "period_start": "2024-06-01",
+        "period_end": "2025-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2024",
+        "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "rejected_candidate_tags": {}
+    },
+    "net_income": {
+      "concept": "net_income",
+      "label": "Net income",
+      "status": "available",
+      "selected_tag": "us-gaap:NetIncomeLoss",
+      "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+      "current": {
+        "value": 655000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2026,
+        "fiscal_period": "FY",
+        "period_start": "2025-06-01",
+        "period_end": "2026-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2025",
+        "xbrl_tag": "us-gaap:NetIncomeLoss",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "prior": {
+        "value": 1346000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2025,
+        "fiscal_period": "FY",
+        "period_start": "2024-06-01",
+        "period_end": "2025-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2024",
+        "xbrl_tag": "us-gaap:NetIncomeLoss",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "rejected_candidate_tags": {}
+    },
+    "diluted_eps": {
+      "concept": "diluted_eps",
+      "label": "Diluted earnings per share",
+      "status": "available",
+      "selected_tag": "us-gaap:EarningsPerShareDiluted",
+      "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+      "current": {
+        "value": 4.38,
+        "unit": "USD/share",
+        "source_unit_key": "USD/shares",
+        "fiscal_year": 2026,
+        "fiscal_period": "FY",
+        "period_start": "2025-06-01",
+        "period_end": "2026-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2025",
+        "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "prior": {
+        "value": 9,
+        "unit": "USD/share",
+        "source_unit_key": "USD/shares",
+        "fiscal_year": 2025,
+        "fiscal_period": "FY",
+        "period_start": "2024-06-01",
+        "period_end": "2025-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2024",
+        "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "rejected_candidate_tags": {}
+    },
+    "stockholders_equity": {
+      "concept": "stockholders_equity",
+      "label": "Stockholders' equity",
+      "status": "available",
+      "selected_tag": "us-gaap:StockholdersEquity",
+      "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+      "current": {
+        "value": -497000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2026,
+        "fiscal_period": "FY",
+        "period_start": null,
+        "period_end": "2026-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": null,
+        "xbrl_tag": "us-gaap:StockholdersEquity",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "prior": {
+        "value": 2393000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2025,
+        "fiscal_period": "FY",
+        "period_start": null,
+        "period_end": "2025-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2025Q2I",
+        "xbrl_tag": "us-gaap:StockholdersEquity",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "rejected_candidate_tags": {}
+    },
+    "long_term_debt": {
+      "concept": "long_term_debt",
+      "label": "Long-term debt",
+      "status": "available",
+      "selected_tag": "us-gaap:LongTermDebt",
+      "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period; prior-period coverage was unavailable.",
+      "current": {
+        "value": 4264000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2026,
+        "fiscal_period": "FY",
+        "period_start": null,
+        "period_end": "2026-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": null,
+        "xbrl_tag": "us-gaap:LongTermDebt",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "prior": null,
+      "rejected_candidate_tags": {
+        "LongTermDebtNoncurrent": "tag absent from us-gaap company facts",
+        "LongTermDebtAndFinanceLeaseObligationsNoncurrent": "tag absent from us-gaap company facts"
+      }
+    },
+    "current_long_term_debt": {
+      "concept": "current_long_term_debt",
+      "label": "Current portion of long-term debt",
+      "status": "unavailable",
+      "reason": "No candidate tag aligns to the reference fiscal year ending 2026-05-31.",
+      "selected_tag": null,
+      "selection_reason": null,
+      "current": null,
+      "prior": null,
+      "rejected_candidate_tags": {
+        "DebtCurrent": "tag absent from us-gaap company facts",
+        "ShortTermBorrowings": "tag absent from us-gaap company facts",
+        "LongTermDebtCurrent": "tag absent from us-gaap company facts",
+        "LongTermDebtAndFinanceLeaseObligationsCurrent": "tag absent from us-gaap company facts",
+        "CurrentPortionOfLongTermDebt": "tag absent from us-gaap company facts"
+      }
+    },
+    "cash_from_operations": {
+      "concept": "cash_from_operations",
+      "label": "Net cash provided by operating activities",
+      "status": "available",
+      "selected_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+      "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+      "current": {
+        "value": 167000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2026,
+        "fiscal_period": "FY",
+        "period_start": "2025-06-01",
+        "period_end": "2026-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2025",
+        "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "prior": {
+        "value": 1531000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2025,
+        "fiscal_period": "FY",
+        "period_start": "2024-06-01",
+        "period_end": "2025-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2024",
+        "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "rejected_candidate_tags": {}
+    },
+    "property_equipment_additions": {
+      "concept": "property_equipment_additions",
+      "label": "Additions to property and equipment",
+      "status": "available",
+      "selected_tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+      "selection_reason": "Selected the highest-priority candidate aligned to the revenue reference period with prior-period coverage.",
+      "current": {
+        "value": 379000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2026,
+        "fiscal_period": "FY",
+        "period_start": "2025-06-01",
+        "period_end": "2026-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2025",
+        "xbrl_tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "prior": {
+        "value": 437000000,
+        "unit": "USD",
+        "source_unit_key": "USD",
+        "fiscal_year": 2025,
+        "fiscal_period": "FY",
+        "period_start": "2024-06-01",
+        "period_end": "2025-05-31",
+        "filing_form": "10-K",
+        "filing_date": "2026-08-05",
+        "accession_number": "0001628280-26-053359",
+        "frame": "CY2024",
+        "xbrl_tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/0001628280-26-053359-index.html"
+      },
+      "rejected_candidate_tags": {
+        "PaymentsToAcquirePropertyPlantAndEquipment": "tag absent from us-gaap company facts",
+        "PaymentsForAdditionsToPropertyPlantAndEquipment": "tag absent from us-gaap company facts"
+      }
+    }
+  },
+  "earnings_release_extraction": {
+    "source_filename": "exhibit-99-1.txt",
+    "claims": {
+      "total_revenue": {
+        "label": "Quarterly total revenue",
+        "status": "found",
+        "quoted_source_text": "Revenue | $ 839 | $ 745 | $ 2,442 | $ 2,259 | $ 3,281 | $ 3,004",
+        "source_line_start": 437,
+        "source_line_end": 437,
+        "candidates": [
+          {
+            "line_start": 437,
+            "line_end": 437,
+            "text": "Revenue | $ 839 | $ 745 | $ 2,442 | $ 2,259 | $ 3,281 | $ 3,004",
+            "score": 12
+          }
+        ],
+        "note": "Quoted source text; no value was calculated, inferred, or paraphrased."
+      },
+      "diluted_eps": {
+        "label": "Quarterly diluted EPS",
+        "status": "candidate_ambiguity",
+        "quoted_source_text": null,
+        "source_line_start": null,
+        "source_line_end": null,
+        "candidates": [
+          {
+            "line_start": 406,
+            "line_end": 406,
+            "text": "Diluted earnings per share before MTM retirement plan accounting adjustments (non-GAAP) 3 | $ | 0.15 to 0.25",
+            "score": 9
+          },
+          {
+            "line_start": 410,
+            "line_end": 410,
+            "text": "Diluted earnings per share with adjustments (non-GAAP) 3 | $ | 0.65 to 0.75",
+            "score": 9
+          },
+          {
+            "line_start": 414,
+            "line_end": 414,
+            "text": "Diluted earnings per share before MTM retirement plan accounting adjustments (non-GAAP) 3 | $ | 1.69 to 1.79",
+            "score": 9
+          },
+          {
+            "line_start": 418,
+            "line_end": 418,
+            "text": "Diluted earnings per share with adjustments (non-GAAP) 3 | $ | 2.80 to 2.90",
+            "score": 9
+          }
+        ],
+        "note": "Quoted source text; no value was calculated, inferred, or paraphrased."
+      },
+      "annual_diluted_eps": {
+        "label": "Full-year release GAAP diluted EPS",
+        "status": "not_found",
+        "source_filename": "exhibit-99-1.txt",
+        "unit": "USD/share",
+        "period_end": null,
+        "accession_number": "0001628280-26-068228",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026068228/fdxf-q3ty26earningsrelease.htm",
+        "candidates": [],
+        "reason": "No explicit completed full-year end date; quarterly EPS is not annualized."
+      }
+    }
+  }
+}

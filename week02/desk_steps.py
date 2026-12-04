@@ -26,6 +26,11 @@ import requests
 from bs4 import BeautifulSoup, NavigableString
 from dotenv import load_dotenv
 
+try:
+    from .valuation_basis import extract_annual_eps, pe_calculations
+except ImportError:  # Direct script invocation from the repository root.
+    from valuation_basis import extract_annual_eps, pe_calculations
+
 
 PROGRAM_VERSION = "1.0.0"
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -1126,12 +1131,14 @@ def calculate_measures(facts: dict[str, Any], price: float | None) -> dict[str, 
     debt = value_at(facts, "long_term_debt")
     current_debt = value_at(facts, "current_long_term_debt")
     debt_tag = facts["concepts"]["long_term_debt"].get("selected_tag")
-    if debt is not None and current_debt is not None and equity not in (None, 0):
+    if debt is not None and equity not in (None, 0) and (
+        debt_tag == "us-gaap:LongTermDebt" or current_debt is not None
+    ):
         if debt_tag == "us-gaap:LongTermDebt":
             result = debt / equity
             results["debt_to_equity"] = calculation(
                 "Debt to equity", "Long-term debt including current portion / Stockholders' equity",
-                {"long_term_debt_including_current_portion": debt, "current_portion_disclosed_separately": current_debt, "stockholders_equity": equity},
+                {"long_term_debt_including_current_portion": debt, "stockholders_equity": equity},
                 {"period_end": period_at(facts, "stockholders_equity")}, "ratio",
                 f"{debt} / {equity}", result,
                 note="The selected us-gaap:LongTermDebt fact includes the current portion. The current fact is not added again.",
@@ -1167,29 +1174,7 @@ def calculate_measures(facts: dict[str, Any], price: float | None) -> dict[str, 
             "Cash from operations or property-and-equipment additions is missing.",
         )
 
-    diluted_eps = value_at(facts, "diluted_eps")
-    if price is None:
-        reason = "--price was not supplied."
-    elif diluted_eps in (None, 0):
-        reason = "Diluted EPS is missing or zero."
-    else:
-        reason = None
-    if reason is None:
-        result = price / diluted_eps
-        note = "Price divided by latest fiscal-year diluted EPS. This is not labeled TTM P/E."
-        if diluted_eps < 0:
-            note += " The arithmetic result is not economically meaningful because diluted EPS is negative."
-        results["price_to_earnings"] = calculation(
-            "Price-to-earnings ratio", "User-supplied share price / Latest fiscal-year diluted EPS",
-            {"share_price": price, "diluted_eps": diluted_eps},
-            {"diluted_eps_period_end": period_at(facts, "diluted_eps")}, "multiple",
-            f"{price} / {diluted_eps}", result, note=note,
-        )
-    else:
-        results["price_to_earnings"] = calculation(
-            "Price-to-earnings ratio", "User-supplied share price / Latest fiscal-year diluted EPS", {}, {}, "multiple", "", None, reason,
-            note="Price divided by latest fiscal-year diluted EPS. This is not TTM P/E.",
-        )
+    results.update(pe_calculations(facts, price))
 
     return {"definition": "All ratios use the stated filing periods and total-revenue definition.", "calculations": results}
 
@@ -1304,6 +1289,7 @@ def extract_release_claims(run_folder: Path) -> dict[str, Any]:
             print(f"{label}: several source lines are equally plausible; candidates follow.")
             for candidate in top:
                 print(f"  {filename}:{candidate['line_start']}: {candidate['text']}")
+    output["claims"]["annual_diluted_eps"] = extract_annual_eps(run_folder)
     return output
 
 
@@ -1585,6 +1571,11 @@ def execute_step(
             facts = json.loads(facts_path.read_text(encoding="utf-8"))
             facts["earnings_release_extraction"] = release
             write_json(facts_path, facts)
+            calculations_path = require_file(run_folder, "calculations.json", 6)
+            calculations = json.loads(calculations_path.read_text(encoding="utf-8"))
+            saved_price = args.price if args.price is not None else manifest.get("arguments", {}).get("price")
+            calculations.setdefault("calculations", {}).update(pe_calculations(facts, saved_price))
+            write_json(calculations_path, calculations)
             statuses = {key: item["status"] for key, item in release["claims"].items()}
             mark_step(manifest, 6, "success", extraction_statuses=statuses)
 
@@ -1647,12 +1638,18 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--price-date", help="Date of the supplied closing share price (YYYY-MM-DD)")
     parser.add_argument("--price-source", help="Source URL or label for the supplied closing share price")
     parser.add_argument("--step", type=int, choices=range(1, 8), help="Run one step only")
+    parser.add_argument("--run-folder", type=Path, help="Coordinator-owned folder for a fresh full run")
+    parser.add_argument("--started-at", help="Coordinator command start time, ISO format")
     return parser
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
+    if args.run_folder and args.step:
+        parser.error("--run-folder is only valid for a full fresh run")
+    if args.started_at and not args.run_folder:
+        parser.error("--started-at requires --run-folder")
     if args.price is not None and args.price <= 0:
         parser.error("--price must be greater than zero")
     if args.price_date and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.price_date):
@@ -1681,8 +1678,15 @@ def main(argv: list[str] | None = None) -> int:
 
         print_step(1)
         company = resolve_ticker(client, args.ticker)
-        now = datetime.now().astimezone()
-        run_folder = create_run_folder(company, now)
+        now = datetime.fromisoformat(args.started_at) if args.started_at else datetime.now().astimezone()
+        if args.run_folder:
+            run_folder = args.run_folder.resolve()
+            bootstrap = {"registry.json", "screen.json", "screen.md", "pick.json", "HUMAN_INVESTOR_PERSONA.md", "HUMAN_WORKSHEET_CONFIG.md", "frozen_numeric_config.json"}
+            if run_folder.exists() and any(path.name not in bootstrap for path in run_folder.iterdir()):
+                raise DeskError("The coordinator folder already contains data; refusing to overwrite it.")
+            run_folder.mkdir(parents=True, exist_ok=True)
+        else:
+            run_folder = create_run_folder(company, now)
         manifest = new_manifest(company, args, now)
         print(f"Ticker: {company.ticker} | Company: {company.name} | CIK: {company.cik} ({company.cik10})")
         mark_step(manifest, 1, "success")

@@ -1,0 +1,443 @@
+{
+  "ticker": "SUNE",
+  "source_commit": "92e0adc31145b54f1705f4501e2039ce5a5e3efd",
+  "report_path_at_commit": "week05/runs/live/SUNE_20261121_022515/live_report.md",
+  "file_sha256": {
+    "live_report.md": "85d7c1d98f516c105b0b0123b49ef03bfa7767c6d0a573489d1918db094de46c",
+    "10-k.txt": "708d35d0cf3495d44f37ed2d539a6072aa64da65a50d0afaefc9c7028cdd653b",
+    "10-q.txt": "faa6b1573577164706bc550379351fef3018b84fec66b4cad7549122cd7b2f99",
+    "8-k.txt": "e02e5a76a19713c0af63a262c1d6ca4d1b3b96fa00dcce5c11c3b62688344bf4",
+    "exhibit-99-1.txt": "b3cd2ed5ea2be50a606b0346b4adae143ea5c9546965f1b50068706e64ce91db",
+    "facts.json": "67bf27d6c178eabcc816d97cc56229fa2b5324a84a9ab388499f70eac4217d59",
+    "calculations.json": "04e722315dafa3365be5438c138aa83d57106981bcd241cdfb2f5dd312bad525",
+    "manifest.json": "cd0e6b2366211117af8ba40c45f48ea26408ebd242c97a283fcbd68f1e69bb93"
+  },
+  "financial_section": "Valuation Insights",
+  "all_non_citation_numeric_tokens_in_section": [
+    {
+      "id": 1,
+      "report_line": 16,
+      "token": "2025",
+      "report_sentence": "FY 2025 revenue was $71,905,527, and FY 2025 net loss was $10,892,833 (facts.json:total_revenue; facts.json:net_income). FY 2025 operating cash flow was $954,978, and capital expenditures were $48,594, producing code-calculated free cash flow of $906,384 (facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow).",
+      "citations": [
+        "facts.json:total_revenue; facts.json:net_income",
+        "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
+      ],
+      "human_mark": null,
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 2,
+      "report_line": 16,
+      "token": "$71,905,527,",
+      "report_sentence": "FY 2025 revenue was $71,905,527, and FY 2025 net loss was $10,892,833 (facts.json:total_revenue; facts.json:net_income). FY 2025 operating cash flow was $954,978, and capital expenditures were $48,594, producing code-calculated free cash flow of $906,384 (facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow).",
+      "citations": [
+        "facts.json:total_revenue; facts.json:net_income",
+        "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Same values as C1 and C4; the word loss supplies the negative sign",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E1",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 3,
+      "report_line": 16,
+      "token": "2025",
+      "report_sentence": "FY 2025 revenue was $71,905,527, and FY 2025 net loss was $10,892,833 (facts.json:total_revenue; facts.json:net_income). FY 2025 operating cash flow was $954,978, and capital expenditures were $48,594, producing code-calculated free cash flow of $906,384 (facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow).",
+      "citations": [
+        "facts.json:total_revenue; facts.json:net_income",
+        "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
+      ],
+      "human_mark": null,
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 4,
+      "report_line": 16,
+      "token": "$10,892,833",
+      "report_sentence": "FY 2025 revenue was $71,905,527, and FY 2025 net loss was $10,892,833 (facts.json:total_revenue; facts.json:net_income). FY 2025 operating cash flow was $954,978, and capital expenditures were $48,594, producing code-calculated free cash flow of $906,384 (facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow).",
+      "citations": [
+        "facts.json:total_revenue; facts.json:net_income",
+        "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Same values as C1 and C4; the word loss supplies the negative sign",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E1",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 5,
+      "report_line": 16,
+      "token": "2025",
+      "report_sentence": "FY 2025 revenue was $71,905,527, and FY 2025 net loss was $10,892,833 (facts.json:total_revenue; facts.json:net_income). FY 2025 operating cash flow was $954,978, and capital expenditures were $48,594, producing code-calculated free cash flow of $906,384 (facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow).",
+      "citations": [
+        "facts.json:total_revenue; facts.json:net_income",
+        "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
+      ],
+      "human_mark": null,
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 6,
+      "report_line": 16,
+      "token": "$954,978,",
+      "report_sentence": "FY 2025 revenue was $71,905,527, and FY 2025 net loss was $10,892,833 (facts.json:total_revenue; facts.json:net_income). FY 2025 operating cash flow was $954,978, and capital expenditures were $48,594, producing code-calculated free cash flow of $906,384 (facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow).",
+      "citations": [
+        "facts.json:total_revenue; facts.json:net_income",
+        "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Same cash-flow rows used in C8; capex is an outflow magnitude",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E2",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 7,
+      "report_line": 16,
+      "token": "$48,594,",
+      "report_sentence": "FY 2025 revenue was $71,905,527, and FY 2025 net loss was $10,892,833 (facts.json:total_revenue; facts.json:net_income). FY 2025 operating cash flow was $954,978, and capital expenditures were $48,594, producing code-calculated free cash flow of $906,384 (facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow).",
+      "citations": [
+        "facts.json:total_revenue; facts.json:net_income",
+        "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Same cash-flow rows used in C8; capex is an outflow magnitude",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E2",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 8,
+      "report_line": 16,
+      "token": "$906,384",
+      "report_sentence": "FY 2025 revenue was $71,905,527, and FY 2025 net loss was $10,892,833 (facts.json:total_revenue; facts.json:net_income). FY 2025 operating cash flow was $954,978, and capital expenditures were $48,594, producing code-calculated free cash flow of $906,384 (facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow).",
+      "citations": [
+        "facts.json:total_revenue; facts.json:net_income",
+        "facts.json:cash_from_operations; facts.json:property_equipment_additions; calculations.json:free_cash_flow"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Both displays equal CFO less capex",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E3",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 9,
+      "report_line": 20,
+      "token": "$71.906 million",
+      "report_sentence": "Annual total revenue was $71.906 million (facts.json:total_revenue).",
+      "citations": [
+        "facts.json:total_revenue"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "USD71,905,527 rounds to USD71.906m",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_1",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 10,
+      "report_line": 21,
+      "token": "26.4568%",
+      "report_sentence": "Annual revenue growth was 26.4568% (calculations.json:revenue_growth).",
+      "citations": [
+        "calculations.json:revenue_growth"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "(71,905,527 / 56,861,753 \u2212 1) \u00d7 100 = 26.4568%",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_2",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 11,
+      "report_line": 22,
+      "token": "-1.673 million",
+      "report_sentence": "Annual operating income was $-1.673 million (facts.json:operating_income).",
+      "citations": [
+        "facts.json:operating_income"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Operating loss USD1,673,037; \u22121,673,037 / 71,905,527 \u00d7 100 = \u22122.3267%",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_3",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 12,
+      "report_line": 23,
+      "token": "-2.3267%",
+      "report_sentence": "Annual operating margin was -2.3267% (calculations.json:operating_margin).",
+      "citations": [
+        "calculations.json:operating_margin"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Operating loss USD1,673,037; \u22121,673,037 / 71,905,527 \u00d7 100 = \u22122.3267%",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_3",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 13,
+      "report_line": 24,
+      "token": "-10.893 million",
+      "report_sentence": "Annual net income attributable to the company was $-10.893 million (facts.json:net_income).",
+      "citations": [
+        "facts.json:net_income"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Net loss attributable to common shareholders is USD10,892,833",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_4",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 14,
+      "report_line": 25,
+      "token": "-4.38",
+      "report_sentence": "Annual GAAP diluted EPS was $-4.38 (facts.json:diluted_eps).",
+      "citations": [
+        "facts.json:diluted_eps"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Diluted net loss is USD4.38/share",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_5",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 15,
+      "report_line": 26,
+      "token": "-66.2331%",
+      "report_sentence": "Return on average equity was -66.2331% (calculations.json:return_on_average_equity).",
+      "citations": [
+        "calculations.json:return_on_average_equity"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "\u221210,892,833 / ((24,345,006 + 8,547,416) / 2) \u00d7 100 = \u221266.2331%",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_6",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 16,
+      "report_line": 28,
+      "token": "$906,384.00",
+      "report_sentence": "Free cash flow was $906,384.00 (calculations.json:free_cash_flow).",
+      "citations": [
+        "calculations.json:free_cash_flow"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "CFO USD954,978 \u2212 capex outflow USD48,594 = USD906,384",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_core_8",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 17,
+      "report_line": 30,
+      "token": "$2.79 million",
+      "report_sentence": "The release reported $2.79 million of cash and cash equivalents and a $5.35 million working-capital deficit at September 30, 2026 (exhibit-99-1.txt:124). It also reported $6.54 million of cash used in operating activities for the nine months ended September 30, 2026 (exhibit-99-1.txt:124). These post-FY figures show that the positive FY 2025 free-cash-flow result did not continue through the first nine months of 2026.",
+      "citations": [
+        "exhibit-99-1.txt:124",
+        "exhibit-99-1.txt:124"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Release states USD2.79m",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E4",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 18,
+      "report_line": 30,
+      "token": "$5.35 million",
+      "report_sentence": "The release reported $2.79 million of cash and cash equivalents and a $5.35 million working-capital deficit at September 30, 2026 (exhibit-99-1.txt:124). It also reported $6.54 million of cash used in operating activities for the nine months ended September 30, 2026 (exhibit-99-1.txt:124). These post-FY figures show that the positive FY 2025 free-cash-flow result did not continue through the first nine months of 2026.",
+      "citations": [
+        "exhibit-99-1.txt:124",
+        "exhibit-99-1.txt:124"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Release states a deficit; it is negative working capital",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E5",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 19,
+      "report_line": 30,
+      "token": "30,",
+      "report_sentence": "The release reported $2.79 million of cash and cash equivalents and a $5.35 million working-capital deficit at September 30, 2026 (exhibit-99-1.txt:124). It also reported $6.54 million of cash used in operating activities for the nine months ended September 30, 2026 (exhibit-99-1.txt:124). These post-FY figures show that the positive FY 2025 free-cash-flow result did not continue through the first nine months of 2026.",
+      "citations": [
+        "exhibit-99-1.txt:124",
+        "exhibit-99-1.txt:124"
+      ],
+      "human_mark": null,
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 20,
+      "report_line": 30,
+      "token": "2026",
+      "report_sentence": "The release reported $2.79 million of cash and cash equivalents and a $5.35 million working-capital deficit at September 30, 2026 (exhibit-99-1.txt:124). It also reported $6.54 million of cash used in operating activities for the nine months ended September 30, 2026 (exhibit-99-1.txt:124). These post-FY figures show that the positive FY 2025 free-cash-flow result did not continue through the first nine months of 2026.",
+      "citations": [
+        "exhibit-99-1.txt:124",
+        "exhibit-99-1.txt:124"
+      ],
+      "human_mark": null,
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 21,
+      "report_line": 30,
+      "token": "$6.54 million",
+      "report_sentence": "The release reported $2.79 million of cash and cash equivalents and a $5.35 million working-capital deficit at September 30, 2026 (exhibit-99-1.txt:124). It also reported $6.54 million of cash used in operating activities for the nine months ended September 30, 2026 (exhibit-99-1.txt:124). These post-FY figures show that the positive FY 2025 free-cash-flow result did not continue through the first nine months of 2026.",
+      "citations": [
+        "exhibit-99-1.txt:124",
+        "exhibit-99-1.txt:124"
+      ],
+      "human_mark": "Correct",
+      "human_filing_value": "Release states cash used; it is negative CFO. This is a nine-month period, not FY2025 or Q3 alone",
+      "human_auditor": "Devashish Batra",
+      "classification": "financial_value",
+      "human_review_record_id": "SUNE_batch_E6",
+      "human_review_status": "confirmed",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 22,
+      "report_line": 30,
+      "token": "30,",
+      "report_sentence": "The release reported $2.79 million of cash and cash equivalents and a $5.35 million working-capital deficit at September 30, 2026 (exhibit-99-1.txt:124). It also reported $6.54 million of cash used in operating activities for the nine months ended September 30, 2026 (exhibit-99-1.txt:124). These post-FY figures show that the positive FY 2025 free-cash-flow result did not continue through the first nine months of 2026.",
+      "citations": [
+        "exhibit-99-1.txt:124",
+        "exhibit-99-1.txt:124"
+      ],
+      "human_mark": null,
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 23,
+      "report_line": 30,
+      "token": "2026",
+      "report_sentence": "The release reported $2.79 million of cash and cash equivalents and a $5.35 million working-capital deficit at September 30, 2026 (exhibit-99-1.txt:124). It also reported $6.54 million of cash used in operating activities for the nine months ended September 30, 2026 (exhibit-99-1.txt:124). These post-FY figures show that the positive FY 2025 free-cash-flow result did not continue through the first nine months of 2026.",
+      "citations": [
+        "exhibit-99-1.txt:124",
+        "exhibit-99-1.txt:124"
+      ],
+      "human_mark": null,
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 24,
+      "report_line": 30,
+      "token": "2025",
+      "report_sentence": "The release reported $2.79 million of cash and cash equivalents and a $5.35 million working-capital deficit at September 30, 2026 (exhibit-99-1.txt:124). It also reported $6.54 million of cash used in operating activities for the nine months ended September 30, 2026 (exhibit-99-1.txt:124). These post-FY figures show that the positive FY 2025 free-cash-flow result did not continue through the first nine months of 2026.",
+      "citations": [
+        "exhibit-99-1.txt:124",
+        "exhibit-99-1.txt:124"
+      ],
+      "human_mark": null,
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    },
+    {
+      "id": 25,
+      "report_line": 30,
+      "token": "2026",
+      "report_sentence": "The release reported $2.79 million of cash and cash equivalents and a $5.35 million working-capital deficit at September 30, 2026 (exhibit-99-1.txt:124). It also reported $6.54 million of cash used in operating activities for the nine months ended September 30, 2026 (exhibit-99-1.txt:124). These post-FY figures show that the positive FY 2025 free-cash-flow result did not continue through the first nine months of 2026.",
+      "citations": [
+        "exhibit-99-1.txt:124",
+        "exhibit-99-1.txt:124"
+      ],
+      "human_mark": null,
+      "human_filing_value": "Year/day label; reviewed with the associated period, excluded as a standalone financial amount.",
+      "human_auditor": "Devashish Batra",
+      "classification": "period_label",
+      "human_review_record_id": "SUNE_batch_E16",
+      "human_review_status": "confirmed_classification",
+      "batch_receipt": "SUNE_BATCH_CONFIRMATION.json"
+    }
+  ],
+  "scope": "All 16 financial-value tokens confirmed Correct. Nine year/day tokens classified. This does not close the E17 narrative inference or the other explicit holds.",
+  "human_marked_rows": 16,
+  "human_classified_nonfinancial_rows": 9,
+  "human_review": {
+    "reviewer": "Devashish Batra",
+    "recorded_at_utc": "2026-12-03T06:14:09.186283+00:00",
+    "receipt": "SUNE_BATCH_CONFIRMATION.json"
+  }
+}

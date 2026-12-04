@@ -1,0 +1,71 @@
+{
+  "checked_at_utc": "2026-12-04T14:50:01.633524+00:00",
+  "scope": "Week 5 submission and bounded coordinator audit; no new teammate execution is inferred",
+  "Jeenay": {
+    "status": "Week5_review_and_PR_handoff_complete_coordinator_audited",
+    "PR": 15,
+    "PR_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/15",
+    "PR_state": "OPEN",
+    "merged": false,
+    "base_branch": "main",
+    "base_commit": "4914ffe706f4c25923bd720f2ea1bdeba30da972",
+    "current_PR_head": "b793e138e2df8d107eff2b880018a709c1a3121f",
+    "original_review_commit": "06e70e8ad989ac93d5b7204720bd92be45fc4fe7",
+    "tested_evidence_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
+    "commits": 2,
+    "changed_files": [
+      {
+        "path": "week05/team_reviews/JEENAY_INDEPENDENT_REPLAY_20261203.md",
+        "Git_blob_sha1": "5674be99c977d38d2932961040522c0a03d8cf61",
+        "sha256": "b70f14d9626ca1dde83ce4668a062285554cf93d66de14449d4d4c50a28a8fc0"
+      },
+      {
+        "path": "week05/team_reviews/JEENAY_DIAGRAM_VERIFICATION_20261204.md",
+        "Git_blob_sha1": "5da9b127b9b0eac479ede94da61f585a3902b35b",
+        "sha256": "dcd4ed42cd60228bd896771b40cc26fe42d2ff93dd76ee57bbe7832443298d43"
+      }
+    ],
+    "source_changes": false,
+    "original_replay_review_bytes_unchanged": true,
+    "issue_confirmation_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7404554884",
+    "issue_comment_head_is_historical": "Issue comment reports 06e70e8 before the later b793e13 diagram note; current PR head has two documentation files",
+    "scope_addition_accepted": "Additional authored diagram review is relevant documentation; no runtime or evidence mutation",
+    "diagram_findings_audit": {
+      "table_lists_distinct_files": 6,
+      "new_findings_beyond_previously_added_screen_files": [
+        "HUMAN_INVESTOR_PERSONA.md",
+        "calculations.json",
+        "filings.json",
+        "node_records.json"
+      ],
+      "minor_count_wording_inconsistency": "The prose says five places but the table lists six filenames; table used as the finding inventory",
+      "physical_hand_only_requirement_superseded": "Existing user authorization permits AI improvements after the human first draft",
+      "coordinator_resolution": "Added canonical filename key in separately versioned PDF; original JPEG unchanged",
+      "resolution_record": "week05/evidence/local_completion_20261202/DIAGRAM_AI_UPDATE_COMPLETION_20261204.json"
+    },
+    "Week6_fresh_README_only_ready_check_complete": false
+  },
+  "Jason": {
+    "status": "clean_replacement_submission_not_found_in_checked_repositories",
+    "official_repository_checked": "devashishbatra44-design/Equity-Research-Analyst",
+    "fork_checked": "jasonliao89/Equity-Research-Analyst",
+    "fork_last_push_reported_by_GitHub": "2026-11-30T07:14:18Z",
+    "official_Jason_named_branch": "jason-crewai-run-20261130",
+    "official_Jason_named_branch_head": "b78d8022daf18c8e23444b6b8904adee56af655f",
+    "existing_old_PR": 12,
+    "old_PR_head": "8d5ead25d1690ff120d5d459a0b705f3de89e1b4",
+    "clean_replacement_PR_found": false,
+    "new_Week5_provenance_review_found": false,
+    "new_Issue7_reply_found": false,
+    "limitations": "Checked official repository PRs/branches, Issue #7 replies and the known fork; unpublished local work or another unprovided repository is not visible"
+  },
+  "main_merge_performed": false,
+  "public_comment_or_message_sent": false,
+  "existing_integration_commit_3d8f979_rewritten": false,
+  "next_integration_refresh_requires": [
+    "Jeenay b793e13 diagram-note commit",
+    "December 4 canonical filename PDF and mapping",
+    "Previously recorded LSEG classroom approval and four-person roster closure",
+    "Jason accepted clean contribution when received"
+  ]
+}

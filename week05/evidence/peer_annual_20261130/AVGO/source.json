@@ -1,0 +1,15 @@
+{
+  "ticker": "AVGO",
+  "cik": 1730168,
+  "cutoff": "2026-11-30",
+  "accession": "0001730168-25-000121",
+  "period_end": "2025-11-02",
+  "filing_date": "2025-12-18",
+  "accepted": "2025-12-18T21:04:47.000Z",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+  "submission_source_url": "https://data.sec.gov/submissions/CIK0001730168.json",
+  "retrieved_at_utc": "2026-12-02T01:43:16.986867+00:00",
+  "html_sha256": "42cb743a7d6d12ec8f8be7a17f4d185e2dec699688a45d68ad57527970801f15",
+  "text_sha256": "faa510d8293fd8c8d199dc867973cd4d93be0a012c2fced0d246cafa720e9ad1",
+  "amendments": []
+}

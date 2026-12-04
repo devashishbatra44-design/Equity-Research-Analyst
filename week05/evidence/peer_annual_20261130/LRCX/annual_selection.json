@@ -1,0 +1,98 @@
+{
+  "cutoff": "2026-11-30",
+  "source_url": "https://data.sec.gov/submissions/CIK0000707549.json",
+  "submissions_sha256": "9c7bf02b19fd815d4b260060f2e91e3e332fe071dba0c248ef7373908952cea4",
+  "selected_accession": "0000707549-26-000037",
+  "recent_annual_rows": [
+    {
+      "form": "10-K",
+      "filingDate": "2026-08-07",
+      "reportDate": "2026-06-28",
+      "accessionNumber": "0000707549-26-000037",
+      "acceptanceDateTime": "2026-08-07T20:06:32.000Z",
+      "primaryDocument": "lrcx-20260628.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2025-08-11",
+      "reportDate": "2025-06-29",
+      "accessionNumber": "0000707549-25-000075",
+      "acceptanceDateTime": "2025-08-11T20:35:11.000Z",
+      "primaryDocument": "lrcx-20250629.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2024-08-29",
+      "reportDate": "2024-06-30",
+      "accessionNumber": "0000707549-24-000106",
+      "acceptanceDateTime": "2024-08-29T18:10:55.000Z",
+      "primaryDocument": "lrcx-20240630.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2023-08-15",
+      "reportDate": "2023-06-25",
+      "accessionNumber": "0000707549-23-000102",
+      "acceptanceDateTime": "2023-08-15T20:04:08.000Z",
+      "primaryDocument": "lrcx-20230625.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2022-08-24",
+      "reportDate": "2022-06-26",
+      "accessionNumber": "0000707549-22-000107",
+      "acceptanceDateTime": "2022-08-24T20:09:20.000Z",
+      "primaryDocument": "lrcx-20220626.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2021-08-17",
+      "reportDate": "2021-06-27",
+      "accessionNumber": "0000707549-21-000136",
+      "acceptanceDateTime": "2021-08-17T20:06:57.000Z",
+      "primaryDocument": "lrcx-20210627.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2020-08-18",
+      "reportDate": "2020-06-28",
+      "accessionNumber": "0000707549-20-000138",
+      "acceptanceDateTime": "2020-08-18T20:30:43.000Z",
+      "primaryDocument": "lrcx10k2020document.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2019-08-20",
+      "reportDate": "2019-06-30",
+      "accessionNumber": "0000707549-19-000124",
+      "acceptanceDateTime": "2019-08-20T20:15:59.000Z",
+      "primaryDocument": "lrcx10k2019document.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2018-08-14",
+      "reportDate": "2018-06-24",
+      "accessionNumber": "0000707549-18-000115",
+      "acceptanceDateTime": "2018-08-14T20:18:51.000Z",
+      "primaryDocument": "lrcx_10kx2018xdocument.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2017-08-15",
+      "reportDate": "2017-06-25",
+      "accessionNumber": "0000707549-17-000100",
+      "acceptanceDateTime": "2017-08-15T20:08:17.000Z",
+      "primaryDocument": "lrcx_10kx2017xdocument.htm"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2016-08-17",
+      "reportDate": "2016-06-26",
+      "accessionNumber": "0000707549-16-000050",
+      "acceptanceDateTime": "2016-08-16T23:26:13.000Z",
+      "primaryDocument": "lrcx_10kx2016xdocument.htm"
+    }
+  ],
+  "later_cutoff_eligible_amendments": [],
+  "amendment_reviews": []
+}

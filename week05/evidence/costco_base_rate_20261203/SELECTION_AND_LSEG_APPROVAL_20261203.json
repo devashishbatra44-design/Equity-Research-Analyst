@@ -1,0 +1,51 @@
+{
+  "status": "explicit_user_approval_recorded_and_applied",
+  "reviewer": "Devashish Batra",
+  "recorded_at_utc": "2026-12-04T00:45:43.424995+00:00",
+  "human_reply_verbatim": "Approve the eight-release selection and the we can use LSEG instead of WRDS as well both are relaiable sourses",
+  "approved_release_dates": [
+    "2024-09-26",
+    "2024-12-12",
+    "2025-03-06",
+    "2025-05-29",
+    "2025-09-25",
+    "2025-12-11",
+    "2026-03-05",
+    "2026-05-28"
+  ],
+  "approved_accessions": [
+    "0000909832-24-000043",
+    "0000909832-24-000075",
+    "0000909832-25-000012",
+    "0000909832-25-000031",
+    "0000909832-25-000093",
+    "0000909832-25-000164",
+    "0000909832-26-000025",
+    "0000909832-26-000046"
+  ],
+  "reference_release_excluded": "0000909832-26-000084",
+  "reference_release_date": "2026-09-24",
+  "events_record_sha256": "6a32fc95220e8f2c5357585e3dbb1e6b519152edb6f0131649cd7fbe4768616a",
+  "source_selected_by_user": "LSEG Workspace instead of WRDS/CRSP",
+  "input_sha256": "a2afc8af1ebe6668a5b790c2d3f5f5e862eba41273244e7c6521f3a387e1aaba",
+  "median_absolute_reaction_percent_4dp": "2.3277",
+  "approved_scope_completed": [
+    "Eight-release selection",
+    "LSEG source choice",
+    "Eight-event calculation",
+    "Previously recorded user arithmetic confirmation"
+  ],
+  "source_difference_treatment": "Disclosed user-approved deviation from the course WRDS/CRSP wording",
+  "instructor_source_substitution_approval": "Approved in class, as reported by Devashish on December 4, 2026",
+  "WRDS_CRSP_data_retrieved": false,
+  "formal_course_source_condition_certified": false,
+  "price_level_scaling_cause_resolved": false,
+  "Nasdaq_and_LSEG_price_levels_declared_equivalent": false,
+  "no_new_export_required_for_user_approved_LSEG_scope": true,
+  "publication_or_instructor_contact_authorized_by_this_record": false,
+  "instructor_classroom_approval_record": "week05/evidence/costco_base_rate_20261203/LSEG_CLASSROOM_APPROVAL_20261204.json",
+  "source_exception_open": false,
+  "source_exception_status": "accepted_and_closed_on_reported_classroom_permission",
+  "separate_written_instructor_confirmation_provided": false,
+  "strict_WRDS_condition_flags_scope": "False strict-WRDS/independent-formal-certification flags do not reopen the accepted LSEG classroom exception; no WRDS data or independent written certification is claimed."
+}

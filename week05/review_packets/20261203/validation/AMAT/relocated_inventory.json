@@ -1,0 +1,217 @@
+{
+  "run_folder": "/Users/devashish/Desktop/The Boss DB/week05/review_packets/20261203/joined_reports/AMAT",
+  "ready_for_independent_review": true,
+  "numeric_claim_count": 11,
+  "files": [
+    "10-k.txt",
+    "10-q.txt",
+    "8-k.txt",
+    "HUMAN_INVESTOR_PERSONA.md",
+    "HUMAN_WORKSHEET_CONFIG.md",
+    "calculations.json",
+    "exhibit-99-1.txt",
+    "facts.json",
+    "filings.json",
+    "frozen_numeric_config.json",
+    "hook_result.json",
+    "manager_review.json",
+    "manifest.json",
+    "market_summary.json",
+    "model_input.md",
+    "node_order.json",
+    "node_records.json",
+    "one_desk_manifest.json",
+    "ownership_audit.json",
+    "peers.json",
+    "persona_output.md",
+    "pick.json",
+    "registry.json",
+    "report.md",
+    "role_outputs.json",
+    "screen.json",
+    "screen.md",
+    "verified_report.md",
+    "verifier_input.json",
+    "verifier_output.json",
+    "worksheet.json",
+    "worksheet.md",
+    "worksheet_calculations.json"
+  ],
+  "missing_required": [],
+  "duplicate_outputs": [],
+  "unmapped_files": [],
+  "inventory": [
+    {
+      "file": "10-k.txt",
+      "writer": "SEC filing step",
+      "reader": "Team roles, verifier, worksheet builder"
+    },
+    {
+      "file": "10-q.txt",
+      "writer": "SEC filing step",
+      "reader": "Team roles, verifier and spinoff fact extraction"
+    },
+    {
+      "file": "8-k.txt",
+      "writer": "SEC filing step",
+      "reader": "Team roles and verifier"
+    },
+    {
+      "file": "HUMAN_INVESTOR_PERSONA.md",
+      "writer": "Worksheet step copies the frozen human file",
+      "reader": "Persona call and numeric hook"
+    },
+    {
+      "file": "HUMAN_WORKSHEET_CONFIG.md",
+      "writer": "Worksheet step copies the frozen human file",
+      "reader": "Configuration freezer and audit review"
+    },
+    {
+      "file": "calculations.json",
+      "writer": "Deterministic team calculation step",
+      "reader": "Team roles and verifier"
+    },
+    {
+      "file": "exhibit-99-1.txt",
+      "writer": "SEC filing step",
+      "reader": "Team roles and verifier"
+    },
+    {
+      "file": "facts.json",
+      "writer": "SEC XBRL fact step",
+      "reader": "Team roles, verifier, worksheet builder, persona handoff"
+    },
+    {
+      "file": "filings.json",
+      "writer": "SEC filing step",
+      "reader": "Team context and verifier"
+    },
+    {
+      "file": "frozen_numeric_config.json",
+      "writer": "Deterministic configuration freezer",
+      "reader": "Worksheet builder and numeric hook"
+    },
+    {
+      "file": "hook_result.json",
+      "writer": "Joined-desk hook",
+      "reader": "Final audit review"
+    },
+    {
+      "file": "manager_review.json",
+      "writer": "Strategy Manager and deterministic checks",
+      "reader": "Verifier and audit review"
+    },
+    {
+      "file": "manifest.json",
+      "writer": "SEC filing step",
+      "reader": "Team context, screen metadata, ownership audit, worksheet builder"
+    },
+    {
+      "file": "market_summary.json",
+      "writer": "LSEG reader or explicit unavailable-result writer",
+      "reader": "Worksheet builder and numeric hook"
+    },
+    {
+      "file": "model_input.md",
+      "writer": "Persona-call wrapper",
+      "reader": "Persona model and audit review"
+    },
+    {
+      "file": "node_order.json",
+      "writer": "CrewAI team flow",
+      "reader": "Audit review"
+    },
+    {
+      "file": "node_records.json",
+      "writer": "CrewAI team flow",
+      "reader": "Audit review"
+    },
+    {
+      "file": "one_desk_manifest.json",
+      "writer": "Joined-desk coordinator after success",
+      "reader": "Replay and audit review"
+    },
+    {
+      "file": "ownership_audit.json",
+      "writer": "SEC ownership-audit step",
+      "reader": "Worksheet builder, persona handoff, final filing inventory"
+    },
+    {
+      "file": "peers.json",
+      "writer": "Peer-data step",
+      "reader": "Team roles and verifier"
+    },
+    {
+      "file": "persona_output.md",
+      "writer": "One bounded persona call",
+      "reader": "Worksheet reference and output hook"
+    },
+    {
+      "file": "pick.json",
+      "writer": "Joined-desk pick step; screen mode includes saved report path/hash, selected company and selection method",
+      "reader": "Offline replay and audit review"
+    },
+    {
+      "file": "registry.json",
+      "writer": "Joined-desk screen step copies the frozen registry",
+      "reader": "Screen step and worksheet builder"
+    },
+    {
+      "file": "report.md",
+      "writer": "Joined final-report assembly",
+      "reader": "Output hook and submission review"
+    },
+    {
+      "file": "role_outputs.json",
+      "writer": "CrewAI team flow",
+      "reader": "Strategy Manager, report assembly, audit review"
+    },
+    {
+      "file": "screen.json",
+      "writer": "Joined-desk screen step",
+      "reader": "Hook and audit review"
+    },
+    {
+      "file": "screen.md",
+      "writer": "Joined-desk screen step",
+      "reader": "Hook and final-report assembly"
+    },
+    {
+      "file": "verified_report.md",
+      "writer": "Verifier",
+      "reader": "Hook and joined final-report assembly"
+    },
+    {
+      "file": "verifier_input.json",
+      "writer": "Verifier preparation step",
+      "reader": "Verifier"
+    },
+    {
+      "file": "verifier_output.json",
+      "writer": "Verifier",
+      "reader": "Hook and audit review"
+    },
+    {
+      "file": "worksheet.json",
+      "writer": "Deterministic worksheet builder",
+      "reader": "Numeric hook"
+    },
+    {
+      "file": "worksheet.md",
+      "writer": "Deterministic worksheet builder",
+      "reader": "Numeric hook and final-report assembly"
+    },
+    {
+      "file": "worksheet_calculations.json",
+      "writer": "Deterministic worksheet builder, including cited spinoff facts when applicable",
+      "reader": "Persona handoff and audit review"
+    }
+  ],
+  "errors": [],
+  "manual_checks_remaining": [
+    "filing spot-checks",
+    "human diagram arrows",
+    "configuration approval provenance",
+    "independent offline replay"
+  ]
+}

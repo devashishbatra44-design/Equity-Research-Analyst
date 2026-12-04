@@ -1,0 +1,34 @@
+{
+  "prepared_at_utc": "2026-12-04T19:04:39.437158+00:00",
+  "status": "complete_locally_publication_pending",
+  "user_scope_change": "User asked whether we can complete the work ourselves after reporting Jason laptop problems",
+  "new_review_owner": "Devashish Batra with OpenAI Codex assistance; no new Jason attestation",
+  "local_repository": "/private/tmp/week5_coordinator_provenance_20261204",
+  "local_candidate_commit": "5d7ab77c2e6284caa70fcf5fc4fdf9dcabe35eb3",
+  "local_branch": "review/week5-coordinator-provenance-20261204",
+  "clean_base_main": "4914ffe706f4c25923bd720f2ea1bdeba30da972",
+  "changed_files": [
+    "week04/team_reviews/JASON_SEEKER_REVIEW.md",
+    "week05/team_reviews/COORDINATOR_WEEK5_FILING_PROVENANCE_REVIEW_20261204.md",
+    "week05/evidence/provenance_review_20261204/REVIEW_CHECKS.json",
+    "week05/evidence/provenance_review_20261204/HISTORICAL_REVIEW_PROVENANCE.json",
+    "week05/audit_filing_provenance_20261204.py"
+  ],
+  "old_PR12_head_excluded_from_ancestry": true,
+  "historical_Jason_file_bytes_and_authorship_preserved": true,
+  "checks": {
+    "original_run_hashes": 100,
+    "first_line_accessions": 174,
+    "unchanged_packet_files": 120,
+    "ownership_metadata_records": 164,
+    "primary_financial_filing_identity_records": 9,
+    "registration_identity_checks": 1,
+    "new_model_calls": 0,
+    "new_SEC_fetches": 0
+  },
+  "runtime_code_and_packets_changed": false,
+  "publication_performed": false,
+  "main_merge_performed": false,
+  "root_HEAD_and_index_unchanged": true,
+  "permission_rule": "AGENTS.md: Ask before changing GitHub visibility or publishing user work."
+}

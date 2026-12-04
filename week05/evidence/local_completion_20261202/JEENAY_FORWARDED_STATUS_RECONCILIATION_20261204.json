@@ -1,0 +1,70 @@
+{
+  "reconciled_at_utc": "2026-12-04T17:55:25.751918+00:00",
+  "input_source": "Jeenay status message forwarded by Devashish in this conversation",
+  "conclusion": "Jeenay required Week5 review submission is complete; forwarded message mixes historical snapshots with separate later tasks and an unverified alternate Costco calculation",
+  "items": {
+    "offline_replay": {
+      "status": "complete_and_audited",
+      "PR": 15,
+      "PR_head": "b793e138e2df8d107eff2b880018a709c1a3121f",
+      "reviewed_evidence_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
+      "new_native_validation_scope": "Reported Linux offline tests/replays on CrewAI 1.15.45; no new full Windows matrix or live model equivalence inferred"
+    },
+    "diagram": {
+      "status": "review_complete_and_additional_label_findings_resolved_locally",
+      "record": "week05/evidence/local_completion_20261202/DIAGRAM_AI_UPDATE_COMPLETION_20261204.json",
+      "hand_only_edit_instruction_superseded_by_existing_user_authorization": true
+    },
+    "Python_floor": {
+      "status": "fixed_and_published_not_yet_merged_to_main",
+      "published_fix": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+      "requirement": ">=3.11,<3.14",
+      "README_recommends_Python": "3.12",
+      "forwarded_old_setup_run": "User-forwarded reviewer claim of 3.10 collection failure and 3.12 success at 0628c0c; separate from the already audited 95e7f9a replay",
+      "old_setup_run_raw_evidence_received_in_PR15": false
+    },
+    "accepted_Costco_work": {
+      "status": "complete_on_user_and_reported_instructor_approved_LSEG_basis",
+      "selection_rule": "The eight most recent Item 2.02 operating-results 8-K releases strictly before the reference September 24, 2026 earnings release. Exclude the reference release.",
+      "reference_filing": "0000909832-26-000084",
+      "reference_filing_date": "2026-09-24",
+      "human_one_row_hand_check_complete": true,
+      "source_exception_closed": true,
+      "record": "week05/evidence/costco_base_rate_20261203/LSEG_1908_CALCULATION_20261203.json"
+    },
+    "Jeenay_alternate_CRSP_calculation": {
+      "status": "reported_but_not_independently_audited_or_adopted",
+      "source_of_claims": "User-forwarded Jeenay message; no underlying private result or raw evidence supplied for this review",
+      "reported_annual_data_end": "2025-12-31",
+      "reported_reference_run_at": "2026-11-12T00:40:37-05:00",
+      "reported_hand_check": "pending",
+      "reported_CRSP_identifier_and_access_controls_verified": false,
+      "same_displayed_median_is_not_proof_of_same_inputs_or_independent_validation": true,
+      "event_window_matches_accepted_LSEG_selection": false,
+      "adopted_as_replacement_for_approved_LSEG_result": false,
+      "raw_licensed_CRSP_result_copied_to_repository": false,
+      "new_CRSP_hand_check_or_access_request_required_for_completed_LSEG_work": false
+    },
+    "historical_WFCF_SUNE_human_audits": {
+      "status": "complete_for_defined_scope_from_Devashish_confirmations",
+      "blank_cells_and_uncertified_identity_in_old_drafts_are_historical": true,
+      "WFCF_summary": "week05/evidence/local_completion_20261202/WFCF_HUMAN_AUDIT_SUMMARY.json",
+      "SUNE_summary": "week05/evidence/local_completion_20261202/SUNE_HUMAN_AUDIT_SUMMARY.json",
+      "debt_basis_decisions_already_recorded": true,
+      "SUNE_principal_carrying_amount_difference_cause_resolved": false,
+      "SUNE_volume_disagreement_still_open": true,
+      "reproducibility_is_not_financial_accuracy_certification": true
+    },
+    "fresh_README_only_ready_check": {
+      "status": "pending_actual_eligible_runner_chosen_company_report",
+      "course_workstream": "Week6 / Session10; separate from Week5 saved replay",
+      "setup_only_execution_satisfies_ready_check": false,
+      "Jeenay_eligibility": "Can be runner if he did not write the tested README and can use his own machine and permitted key; confirm actual conditions rather than assume",
+      "runner_chosen_or_new_assignment_sent_this_turn": false,
+      "audits_first_line_remains_PENDING": true
+    }
+  },
+  "main_merge_performed": false,
+  "public_message_sent": false,
+  "financial_results_or_human_audit_marks_changed": false
+}

@@ -1,0 +1,65 @@
+{
+  "scope": "AI-assisted basis analysis; annual gross-margin human mark remains pending",
+  "filing": "10-K",
+  "accession": "0001493152-26-008155",
+  "source_file": "outputs/FIN67110_Fresh_Desk_2026-12-02/historical_audit_sources/WFCF/10-k.txt",
+  "source_sha256": "55135df572c1690f6ada3117ac4820fe169fb4e4e130658cce7c15e9fec0c0be",
+  "source_lines": [
+    1366,
+    1367,
+    1371,
+    1372,
+    1428,
+    1429,
+    1430,
+    1431,
+    1438,
+    1439,
+    1920,
+    1925,
+    1931
+  ],
+  "period_comparison": [
+    {
+      "fiscal_year_end": "2025-12-31",
+      "input_currency_unit": "USD thousands",
+      "mda_verification_certification_and_products": {
+        "revenue": "23718",
+        "cost_of_revenue": "14515",
+        "calculated_margin_percent": "38.80175394215363858672738005",
+        "reported_margin_percent": "38.8"
+      },
+      "consolidated": {
+        "gross_profit": "9508",
+        "revenue": "24892",
+        "calculated_margin_percent": "38.19701108789972681986180299",
+        "four_decimal_margin_percent": "38.1970"
+      }
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "input_currency_unit": "USD thousands",
+      "mda_verification_certification_and_products": {
+        "revenue": "24355",
+        "cost_of_revenue": "14162",
+        "calculated_margin_percent": "41.85177581605419831656743995",
+        "reported_margin_percent": "41.9"
+      },
+      "consolidated": {
+        "gross_profit": "10562",
+        "revenue": "25746",
+        "calculated_margin_percent": "41.02384836479453118931096093",
+        "four_decimal_margin_percent": "41.0238"
+      }
+    }
+  ],
+  "report_line": 6,
+  "proposed_mark": "Correct on company MD&A definition, with explicit basis clarification",
+  "human_confirmed": true,
+  "audit_guidance_url": "https://cinderzhang.github.io/FIN67110-Fall2026/reference/audit-checklist.html",
+  "retrieved_guide_sha256": "284e39755ffdb66ddbd2f18a8ac5daefa356ab34fad2d76efb7e3389525c8663",
+  "human_mark": "Correct",
+  "human_reply_verbatim": "correct",
+  "human_confirmation_recorded_at_utc": "2026-12-03T03:18:55.573821+00:00",
+  "human_confirmation_scope": "Company MD&A definition with explicit basis clarification"
+}

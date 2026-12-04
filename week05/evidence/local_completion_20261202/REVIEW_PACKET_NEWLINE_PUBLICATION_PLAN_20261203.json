@@ -1,0 +1,29 @@
+{
+  "prepared_at_utc": "2026-12-04T05:05:25.682778+00:00",
+  "status": "published_with_Devashish_approval",
+  "candidate_repository": "/private/tmp/week5_newline_fix_candidate_20261203",
+  "base_published_evidence_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
+  "candidate_commit": "a93e50cb04e82184553513d21ed845f840df0454",
+  "candidate_branch": "review/week5-packet-newlines-20261203",
+  "changed_files": [
+    ".gitattributes"
+  ],
+  "insertions": 1,
+  "deletions": 0,
+  "exact_added_line": "week05/review_packets/** -text",
+  "evidence_packet_bytes_changed": false,
+  "source_logic_or_CrewAI_version_changed": false,
+  "new_raw_or_licensed_inputs_added": false,
+  "proof_record": "week05/evidence/local_completion_20261202/SHIVANI_REVIEW_COORDINATOR_AUDIT_20261203.json",
+  "patch_record": "week05/evidence/local_completion_20261202/REVIEW_PACKET_NEWLINE_FIX_20261203.patch",
+  "root_branch_and_index_unchanged": true,
+  "publication_performed": true,
+  "main_merge_performed": false,
+  "permission_rule": "AGENTS.md: Ask before changing GitHub visibility or publishing user work.",
+  "published_commit": "a93e50cb04e82184553513d21ed845f840df0454",
+  "remote_tip_verified": "a93e50cb04e82184553513d21ed845f840df0454",
+  "source_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/review/week5-packet-newlines-20261203",
+  "user_approval_verbatim": "yes",
+  "publication_receipt": "week05/evidence/local_completion_20261202/REVIEW_PACKET_NEWLINE_PUBLICATION_RECEIPT_20261204.json",
+  "last_updated_at_utc": "2026-12-04T05:48:35.242981+00:00"
+}

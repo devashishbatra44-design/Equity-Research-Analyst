@@ -1,0 +1,323 @@
+{
+  "claims": [
+    {
+      "id": "F1",
+      "claim": "Announced implied equity value per pre-merger SUNE share",
+      "value": "2.26",
+      "units": "USD/share",
+      "period_or_transaction_date": "June 8, 2026 announcement, conditional on closing",
+      "source_id": "JUNE_RELEASE",
+      "form_and_section": "8-K Exhibit 99.1",
+      "accession": "0001213900-26-066011",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026066011/ea029387601ex99-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20260608_merger_announcement.txt",
+      "source_lines": [
+        28
+      ],
+      "qualifications": [
+        "Approximately; issuer transaction-implied value, not a cash offer, fair-value finding or November 20 guaranteed price"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F2",
+      "claim": "Initial expected legacy SUNation ownership",
+      "value": "1.8",
+      "units": "percent",
+      "period_or_transaction_date": "June 8, 2026 pro forma closing projection",
+      "source_id": "JUNE_RELEASE",
+      "form_and_section": "8-K Exhibit 99.1",
+      "accession": "0001213900-26-066011",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026066011/ea029387601ex99-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20260608_merger_announcement.txt",
+      "source_lines": [
+        81
+      ],
+      "qualifications": [
+        "Approximately; subject to closing net-cash adjustments; later financing and securities can change ownership; not a final percentage"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F3",
+      "claim": "Initial expected legacy Suniva ownership",
+      "value": "98.2",
+      "units": "percent",
+      "period_or_transaction_date": "June 8, 2026 pro forma closing projection",
+      "source_id": "JUNE_RELEASE",
+      "form_and_section": "8-K Exhibit 99.1",
+      "accession": "0001213900-26-066011",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026066011/ea029387601ex99-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20260608_merger_announcement.txt",
+      "source_lines": [
+        80
+      ],
+      "qualifications": [
+        "Approximately; a relative ownership allocation, not a 98.2% loss of legacy SUNE investment value"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F4",
+      "claim": "Announced Suniva debt-and-equity capital raise",
+      "value": "835000000",
+      "units": "USD",
+      "period_or_transaction_date": "September 8, 2026 announcement",
+      "source_id": "SUNIVA_FINANCING",
+      "form_and_section": "425 Exhibit 99.1",
+      "accession": "0001213900-26-098104",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026098104/ea030487601ex99-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20260908_Suniva_financing.txt",
+      "source_lines": [
+        10
+      ],
+      "qualifications": [
+        "Announced completed; mix of credit facilities and equity, not USD835 million of unrestricted cash available to SUNation"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F5",
+      "claim": "Suniva factory funding qualification",
+      "value": "conditions",
+      "units": "text",
+      "period_or_transaction_date": "November 10, 2026 update",
+      "source_id": "NOV_EXPANSION",
+      "form_and_section": "8-K Exhibit 99.1",
+      "accession": "0001213900-26-117738",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026117738/ea031159801ex99-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20261110_Suniva_expansion.txt",
+      "source_lines": [
+        17,
+        67
+      ],
+      "qualifications": [
+        "Credit-facility funding remains subject to conditions from time to time; project funding expectation is not an unconditional SUNation cash guarantee"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F6",
+      "claim": "Amended base Parent Equity Value",
+      "value": "14719624",
+      "units": "USD",
+      "period_or_transaction_date": "September 4, 2026 amendment",
+      "source_id": "SEPT_AMENDMENT",
+      "form_and_section": "8-K Exhibit 2.1",
+      "accession": "0001213900-26-098107",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026098107/ea030487602ex2-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20260904_merger_amendment.txt",
+      "source_lines": [
+        104
+      ],
+      "qualifications": [
+        "Contract allocation definition adds Debt Conversion Amount and net Parent financing proceeds after original agreement and at/before closing; not independent fair value"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F7",
+      "claim": "Related-party debt repayment/conversion cap",
+      "value": "2608303",
+      "units": "USD",
+      "period_or_transaction_date": "September 4, 2026 amendment",
+      "source_id": "SEPT_AMENDMENT",
+      "form_and_section": "8-K Exhibit 2.1",
+      "accession": "0001213900-26-098107",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026098107/ea030487602ex2-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20260904_merger_amendment.txt",
+      "source_lines": [
+        164,
+        217
+      ],
+      "qualifications": [
+        "Up to; reasonable-best-efforts repayment or conversion; no assumption all converts; shareholder approval and amended fallback terms apply"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F8",
+      "claim": "Fixed debt conversion price",
+      "value": "2.26",
+      "units": "USD/share",
+      "period_or_transaction_date": "September 4, 2026 amendment",
+      "source_id": "SEPT_AMENDMENT",
+      "form_and_section": "8-K Exhibit 2.1",
+      "accession": "0001213900-26-098107",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026098107/ea030487602ex2-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20260904_merger_amendment.txt",
+      "source_lines": [
+        226
+      ],
+      "qualifications": [
+        "Conversion-share quotient rounded down; not an unconditional cash price for public shareholders"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F9",
+      "claim": "Starting amended Parent Target Net Cash",
+      "value": "-2500000",
+      "units": "USD",
+      "period_or_transaction_date": "September 4, 2026 amendment",
+      "source_id": "SEPT_AMENDMENT",
+      "form_and_section": "8-K Exhibit 2.1",
+      "accession": "0001213900-26-098107",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026098107/ea030487602ex2-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20260904_merger_amendment.txt",
+      "source_lines": [
+        231
+      ],
+      "qualifications": [
+        "Target increases dollar-for-dollar for net Parent pre-close equity financing above USD2.1 million; cannot increase above negative USD1.5 million; contract net cash is not GAAP working capital"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F10",
+      "claim": "Net financing threshold for target adjustment",
+      "value": "2100000",
+      "units": "USD",
+      "period_or_transaction_date": "September 4, 2026 amendment",
+      "source_id": "SEPT_AMENDMENT",
+      "form_and_section": "8-K Exhibit 2.1",
+      "accession": "0001213900-26-098107",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026098107/ea030487602ex2-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20260904_merger_amendment.txt",
+      "source_lines": [
+        232,
+        233
+      ],
+      "qualifications": [
+        "Use net financing, not gross proceeds; adjustment only for amounts above this threshold, subject to cap"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F11",
+      "claim": "Cap on upward adjustment of target net cash",
+      "value": "-1500000",
+      "units": "USD",
+      "period_or_transaction_date": "September 4, 2026 amendment",
+      "source_id": "SEPT_AMENDMENT",
+      "form_and_section": "8-K Exhibit 2.1",
+      "accession": "0001213900-26-098107",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026098107/ea030487602ex2-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20260904_merger_amendment.txt",
+      "source_lines": [
+        234
+      ],
+      "qualifications": [
+        "Maximum adjusted target; not unrestricted cash at closing"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F12",
+      "claim": "Affiliated revolver capacity",
+      "value": "1500000",
+      "units": "USD",
+      "period_or_transaction_date": "As described in October 15, 2026 8-K",
+      "source_id": "CREDIT_SUMMARY",
+      "form_and_section": "8-K Items 1.01 and 2.03",
+      "accession": "0001213900-26-109850",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026109850/ea0308651-8k_sunation.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20261015_credit_summary.txt",
+      "source_lines": [
+        107
+      ],
+      "qualifications": [
+        "Borrowing capacity, not cash balance; draws subject to agreement"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F13",
+      "claim": "Affiliated revolver annualized interest rate",
+      "value": "8",
+      "units": "percent/year",
+      "period_or_transaction_date": "October 15, 2026 8-K description",
+      "source_id": "CREDIT_SUMMARY",
+      "form_and_section": "8-K Items 1.01 and 2.03",
+      "accession": "0001213900-26-109850",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026109850/ea0308651-8k_sunation.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20261015_credit_summary.txt",
+      "source_lines": [
+        100
+      ],
+      "qualifications": [
+        "Applies to drawn loans; related-party facility"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F14",
+      "claim": "Extended revolver maturity",
+      "value": "2027-04-15",
+      "units": "date",
+      "period_or_transaction_date": "October 15, 2026 amendment",
+      "source_id": "CREDIT_AMENDMENT",
+      "form_and_section": "8-K Exhibit 10.1",
+      "accession": "0001213900-26-109850",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026109850/ea030865101ex10-1.htm",
+      "cached_text_path": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/sources/20261015_credit_amendment.txt",
+      "source_lines": [
+        39
+      ],
+      "qualifications": [
+        "Subject to subsequent repayment, amendment or termination; not permanent funding"
+      ],
+      "status": "primary_source_checked_not_new_human_mark"
+    },
+    {
+      "id": "F15",
+      "claim": "SUNation cash and working-capital deficit",
+      "values": {
+        "cash": "2.79",
+        "working_capital": "-5.35"
+      },
+      "units": "USD millions",
+      "period": "2026-09-30",
+      "form_and_section": "8-K Exhibit 99.1, Balance Sheet and Liquidity",
+      "accession": "0001213900-26-122794",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026122794/ea031315501ex99-1.htm",
+      "cached_text_path": "outputs/FIN67110_Fresh_Desk_2026-12-02/historical_audit_sources/SUNE/exhibit-99-1.txt",
+      "source_lines": [
+        124
+      ],
+      "qualifications": [
+        "Rounded release figures; working capital is not contract-defined closing net cash; cash is not all capital required"
+      ]
+    },
+    {
+      "id": "F16",
+      "claim": "Affiliated revolver draw outstanding",
+      "value": "0.80",
+      "units": "USD millions",
+      "period": "2026-09-30",
+      "form_and_section": "8-K Exhibit 99.1, credit facility extension",
+      "accession": "0001213900-26-122794",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/22701/000121390026122794/ea031315501ex99-1.htm",
+      "cached_text_path": "outputs/FIN67110_Fresh_Desk_2026-12-02/historical_audit_sources/SUNE/exhibit-99-1.txt",
+      "source_lines": [
+        126
+      ],
+      "qualifications": [
+        "Rounded; September draw is not proof of October/November undrawn availability"
+      ]
+    },
+    {
+      "id": "F17",
+      "claim": "Historical regular close",
+      "value": "1.71",
+      "units": "USD/share",
+      "period": "2026-11-20",
+      "source": "Original Nasdaq-labelled input, later LSEG corroboration",
+      "approval_record": "week05/evidence/local_completion_20261202/SUNE_S3_APPROVAL_20261203.json",
+      "qualifications": [
+        "LSEG is later corroboration; no new source attribution; historical volume source disagreement remains open"
+      ]
+    }
+  ],
+  "scope": "New supplemental research facts, not retroactive edits to confirmed historical audit marks"
+}

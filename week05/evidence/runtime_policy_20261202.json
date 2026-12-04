@@ -1,0 +1,55 @@
+{
+  "recorded_at_utc": "2026-12-02T08:32:00.204856+00:00",
+  "scope": "December 2 approved runtime policy and local control validation; no fresh company run claimed",
+  "approval_record": "week05/approved_inputs/EXECUTION_READINESS.json: runtime_policy",
+  "base_commit": "f52d60ac0092a34b9fff6f541980f1c442558e30",
+  "working_tree_has_uncommitted_changes": true,
+  "runtime": {
+    "crewai": "1.9.3",
+    "python": "3.12.10",
+    "os": "Darwin",
+    "architecture": "x86_64"
+  },
+  "environment_reinstalled_or_upgraded": false,
+  "dependency_policy": {
+    "darwin_x86_64": "1.9.3",
+    "windows_linux_and_other_platforms": "1.15.45"
+  },
+  "dependency_marker_checks": "Both files select exactly one matching pin for darwin x86_64, darwin arm64, win32 AMD64 and linux x86_64",
+  "configuration_sha256": {
+    "week02/requirements.txt": "45e6f934c17cf9c49c49c9d954ed2bf09a154fa0d670e1a12d4441f7425a3eef",
+    "equity_research_crewai/pyproject.toml": "7ccb8aac8939fb597d3dcc54f3375bc5fa142206432cb7d6b6f729953c09f878",
+    ".github/workflows/desk-controls.yml": "926240509378cab40d473987bd66cfd927f0538f8b37e94424165d17334c01eb"
+  },
+  "windows_linux_workflow_changed": false,
+  "pip_check": {
+    "command": ".venv/bin/python -m pip check",
+    "exit_code": 0,
+    "result": "No broken requirements found"
+  },
+  "full_offline_suite": {
+    "command": ".venv/bin/python tools/run_offline_tests.py",
+    "exit_code": 0,
+    "passed": 308,
+    "duration_seconds": 90.89,
+    "external_network_blocked_by_test_runner": true,
+    "os_sandbox": "Rerun outside OS sandbox to allow the local socketpair fallback; no test guard was removed"
+  },
+  "initial_sandbox_attempt": {
+    "passed": 307,
+    "failed": 1,
+    "duration_seconds": 99.33,
+    "failure": "test_offline_startup_guard.py::test_socketpair_is_allowed_but_network_and_direct_loopback_are_blocked: OS sandbox denied local bind",
+    "not_a_crewai_failure": true
+  },
+  "saved_numeric_hook": {
+    "command": ".venv/bin/python -m equity_research_crewai.numeric_hook_runner",
+    "exit_code": 0,
+    "stdout_empty": true
+  },
+  "frozen_input_and_approval_hashes_verified": 13,
+  "private_combined_daily_csv_sha256_matches_receipt": true,
+  "fresh_company_runs": 0,
+  "remote_ci_triggered": false,
+  "publication_performed": false
+}

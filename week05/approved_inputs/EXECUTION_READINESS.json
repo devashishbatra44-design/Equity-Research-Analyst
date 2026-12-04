@@ -1,0 +1,190 @@
+{
+  "scope": "All three local joined workflows and standalone worksheets completed with automated checks; independent human review remains",
+  "input_decisions_approved": true,
+  "input_freeze_complete": true,
+  "existing_crewai_version": "1.9.3",
+  "existing_python_version": "3.12.10",
+  "platform": "Darwin x86_64",
+  "isolated_install_location": "/private/tmp/peer_reconciliation_20261201/crewai_1_15_45_env",
+  "install_command": "uv --cache-dir /private/tmp/peer_reconciliation_20261201/uv-cache pip install --python /private/tmp/peer_reconciliation_20261201/crewai_1_15_45_env/bin/python --only-binary=:all: -r week02/requirements.txt -e equity_research_crewai",
+  "install_exit_code": 1,
+  "install_result": "No compatible binary wheels for required lancedb>=0.33.0 on this Intel Mac platform; wheels-only resolution refused",
+  "source_build_attempted": false,
+  "source_build_impossible_claimed": false,
+  "existing_environment_changed": false,
+  "container_executables_found_in_path": [],
+  "container_executables_checked": [
+    "docker",
+    "podman",
+    "colima",
+    "limactl",
+    "nerdctl"
+  ],
+  "configured_lseg_daily_export_found": true,
+  "daily_csv_in_established_private_intake_found": true,
+  "market_cap_reexport_requested": false,
+  "targeted_tests": {
+    "passed": 39,
+    "crewai_version": "1.9.3",
+    "scope": "existing freezer, investor worksheet and numeric-hook tests; not full native desk acceptance"
+  },
+  "fresh_model_calls": null,
+  "publication_performed": false,
+  "remaining": [
+    "Signed financial audit marks and debt-definition decisions",
+    "Independent README-only fresh-clone ready check",
+    "Four member-written role paragraphs",
+    "Devashish drawing confirmation and two added filename labels"
+  ],
+  "daily_export_received_issuers": [
+    "NVDA",
+    "AMAT"
+  ],
+  "daily_export_pending_issuers": [],
+  "daily_intake_record": "week05/human_input_drafts/DAILY_EXPORTS_COMPLETE_2026-12-02.md",
+  "nvda_daily_input": {
+    "source_workbook_unchanged": true,
+    "observations_in_export": 63,
+    "source_first_date": "2026-09-02",
+    "source_last_date": "2026-12-01",
+    "requested_start": "2026-10-17",
+    "requested_end": "2026-12-01",
+    "requested_sessions": 31,
+    "project_reader_status": "available",
+    "normalized_csv_location": "/private/tmp/peer_reconciliation_20261201/daily_intake/LSEG_NVDA_daily_20260902_20261201.csv",
+    "current_source_workbook": "/Users/devashish/Desktop/The Boss DB/LSEG Data/Price History_20261202_0126.xlsx"
+  },
+  "amat_candidate_check": {
+    "file": "/Users/devashish/Desktop/The Boss DB/LSEG Data/Price History_20261202_0132.xlsx",
+    "source_sha256": "bc645491e1a6347e6b8ac05c7fb3902cf1b5f4111d6a196922588cda02acf0aa",
+    "result": "refused for AMAT: identifies NVDA.OQ in A4, A19 and A27",
+    "amat_received": false,
+    "combined_csv_created": false,
+    "record": "week05/human_input_drafts/AMAT_DAILY_EXPORT_INTAKE_2026-12-02.md",
+    "historical_rejected_candidate": true,
+    "current_amat_received": true,
+    "current_combined_csv_created": true
+  },
+  "daily_input_complete_for_saved_asof_date": "2026-12-01",
+  "combined_daily_input": {
+    "location": "/private/tmp/peer_reconciliation_20261201/daily_intake/LSEG_NVDA_AMAT_daily_20260902_20261201.csv",
+    "sha256": "f8e1f4156b2b5b7721d080e11d3e408c891d6e00ed74f1a4fae499b29ba92b63",
+    "storage": "temporary private staging outside repository",
+    "rows": 126,
+    "rows_by_issuer": {
+      "NVDA": 63,
+      "AMAT": 63
+    },
+    "reader_observations_per_issuer": 31,
+    "as_of_date": "2026-12-01",
+    "all_requested_dates_match": true,
+    "original_workbooks_unchanged": true
+  },
+  "amat_daily_input": {
+    "source_file": "/Users/devashish/Downloads/Price History_20261202_0140.xlsx",
+    "source_sha256": "597c10e4a608cf770fa62390c7e5d9af2605305d48459b10385e47625b99678b",
+    "source_sheet": "Sheet 1",
+    "header_row": 27,
+    "source_field_cells": {
+      "date": "A27",
+      "close": "B27",
+      "volume": "I27"
+    },
+    "source_instrument": "AMAT.OQ",
+    "normalized_instrument": "AMAT",
+    "source_observation_count": 63,
+    "source_first_date": "2026-09-02",
+    "source_last_date": "2026-12-01",
+    "normalized_csv": "/private/tmp/peer_reconciliation_20261201/daily_intake/LSEG_AMAT_daily_20260902_20261201.csv",
+    "normalized_csv_sha256": "90df303b1b8fe96e3ac712cb09b8298d230b09a93095e368223f0743de2bb231",
+    "source_workbook_unmodified": true,
+    "formula_count": 0,
+    "error_cells": 0,
+    "duplicate_dates": 0,
+    "all_closes_finite_positive": true,
+    "all_volumes_finite_nonnegative_integers": true,
+    "close_volume_complete": true,
+    "typed_source_to_csv_exact": true,
+    "aggregate_reconciliation_matches": true,
+    "currency_basis": "AMAT.OQ US equity; user instructed Currency Conversion=None for USD prices. Exact provider currency/adjustment/venue flags are not independently certified by the static export.",
+    "adjusted_close_used": false,
+    "extra_currency_or_corporate_action_adjustment_applied": false
+  },
+  "runtime_policy": {
+    "approved_on": "2026-12-02",
+    "approval": "Devashish: Sounds good then, and lets follow this - My recommendation is to keep working locally with 1.9.3 and record that version accurately. We can retain 1.15.45 for the existing Windows/Linux checks.",
+    "local_intel_macos_crewai": "1.9.3",
+    "windows_linux_crewai": "1.15.45",
+    "other_platform_dependency_pin": "1.15.45",
+    "implementation": "Matching environment markers in week02/requirements.txt and equity_research_crewai/pyproject.toml",
+    "local_execution_requires_1_15_45_install": false,
+    "results_must_record_actual_runtime": true,
+    "one_runtime_result_does_not_establish_other_runtime_result": true,
+    "financial_and_verification_controls_retained": true
+  },
+  "historical_failed_install_is_local_execution_blocker": false,
+  "runtime_policy_validation": {
+    "marker_selection_checked_for": [
+      "darwin x86_64: 1.9.3",
+      "darwin arm64: 1.15.45",
+      "win32 AMD64: 1.15.45",
+      "linux x86_64: 1.15.45"
+    ],
+    "dependency_files_agree": true,
+    "existing_environment_pip_check": "No broken requirements found",
+    "full_local_suite": {
+      "passed": 308,
+      "failed": 0,
+      "seconds": 90.89,
+      "crewai_version": "1.9.3",
+      "os": "Darwin x86_64",
+      "external_network_blocked_by_test_runner": true
+    },
+    "saved_numeric_hook_exit_code": 0,
+    "record": "week05/evidence/runtime_policy_20261202.json"
+  },
+  "fresh_company_run_attempts": 40,
+  "fresh_company_runs_completed": 3,
+  "fresh_model_call_count_status": "Not measured; role-stage records and failed API requests retained. Do not treat as zero.",
+  "fresh_run_progress_record": "week05/evidence/fresh_run_progress_20261202.json",
+  "current_runtime_control_tests": {
+    "passed": 332,
+    "failed": 0,
+    "seconds": 83.99,
+    "crewai": "1.9.3",
+    "external_network_guard_retained": true
+  },
+  "completed_joined_issuers": [
+    "NVDA",
+    "AMAT",
+    "FDXF"
+  ],
+  "standalone_worksheets_verified": [
+    "NVDA",
+    "AMAT",
+    "FDXF"
+  ],
+  "authorized_pricing_cutoff": "2026-12-01",
+  "pricing_cutoff_approval": "User explicitly replied: Finish with December 1 cutoff",
+  "delivery_status": "outputs/FIN67110_Fresh_Desk_2026-12-02/DELIVERY_STATUS.json",
+  "fdxf_limit": "Regression completes with unavailable price and normalized spinoff values where required inputs remain unknown",
+  "narrative_review_record": "outputs/FIN67110_Fresh_Desk_2026-12-02/AI_REVIEW_NOTES.json",
+  "daily_export_setting_scope": "Run-process only; global setting unchanged",
+  "standalone_worksheet_attempts": 8,
+  "joined_command_successes_including_earlier_nvda": 4,
+  "preferred_runs": {
+    "NVDA": "desk_NVDA_20261202_170721",
+    "AMAT": "desk_AMAT_20261202_161457",
+    "FDXF": "desk_FDXF_20261202_162303"
+  },
+  "preferred_run_model": {
+    "preferred_run_model": "gpt-oss:120b",
+    "override_process_only": true,
+    "global_configuration_changed": false
+  },
+  "final_validation_record": "week05/evidence/FRESH_LOCAL_VALIDATION_20261202.json",
+  "full_review_archive": "outputs/FIN67110_Fresh_Desk_2026-12-02/FIN67110_Review_Packet_2026-12-02.zip",
+  "native_windows_linux_current_patch_validation": "waived_by_user_not_performed",
+  "scope_change_record": "week05/evidence/local_completion_20261202/USER_SCOPE_CHANGE.json",
+  "real_model_ui_screen_complete": true
+}

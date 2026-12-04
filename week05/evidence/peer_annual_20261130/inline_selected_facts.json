@@ -1,0 +1,1176 @@
+[
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "value_usd": "141450000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:NetIncomeLoss",
+    "value_usd": "120067000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:DepreciationDepletionAndAmortization",
+    "value_usd": "2843000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:PaymentsToAcquireAvailableForSaleSecuritiesDebt",
+    "value_usd": "40616000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:PaymentsToAcquireEquitySecuritiesFvNi",
+    "value_usd": "17502000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:PaymentsToAcquireBusinessTwoNetOfCashAcquired",
+    "value_usd": "13000000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:PaymentsToAcquireProductiveAssets",
+    "value_usd": "6042000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired",
+    "value_usd": "1535000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "nvda:PaymentsForFinancedPropertyPlantAndEquipmentAndIntangibleAssetsFinancingActivities",
+    "value_usd": "101000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:AmortizationOfIntangibleAssets",
+    "value_usd": "488000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:Depreciation",
+    "value_usd": "2400000000.0",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:CapitalExpendituresIncurredButNotYetPaid",
+    "value_usd": "820000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+    "value_usd": "123181000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "NVDA",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "value_usd": "18269000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-01-27",
+    "end": "2026-01-25",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "accession": "0001045810-26-000021"
+  },
+  {
+    "ticker": "AMAT",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "value_usd": "9271000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-10-28",
+    "end": "2025-10-26",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+    "accession": "0001628280-25-056742"
+  },
+  {
+    "ticker": "AMAT",
+    "concept": "us-gaap:NetIncomeLoss",
+    "value_usd": "6998000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-10-28",
+    "end": "2025-10-26",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+    "accession": "0001628280-25-056742"
+  },
+  {
+    "ticker": "AMAT",
+    "concept": "us-gaap:DepreciationAndAmortization",
+    "value_usd": "435000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-10-28",
+    "end": "2025-10-26",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+    "accession": "0001628280-25-056742"
+  },
+  {
+    "ticker": "AMAT",
+    "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+    "value_usd": "2260000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-10-28",
+    "end": "2025-10-26",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+    "accession": "0001628280-25-056742"
+  },
+  {
+    "ticker": "AMAT",
+    "concept": "us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired",
+    "value_usd": "29000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-10-28",
+    "end": "2025-10-26",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+    "accession": "0001628280-25-056742"
+  },
+  {
+    "ticker": "AMAT",
+    "concept": "us-gaap:PaymentsToAcquireInvestments",
+    "value_usd": "6054000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-10-28",
+    "end": "2025-10-26",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+    "accession": "0001628280-25-056742"
+  },
+  {
+    "ticker": "AMAT",
+    "concept": "us-gaap:Depreciation",
+    "value_usd": "389000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-10-28",
+    "end": "2025-10-26",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+    "accession": "0001628280-25-056742"
+  },
+  {
+    "ticker": "AMAT",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+    "value_usd": "56000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-10-28",
+    "end": "2025-10-26",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+    "accession": "0001628280-25-056742"
+  },
+  {
+    "ticker": "AMAT",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "value_usd": "9215000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-10-28",
+    "end": "2025-10-26",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+    "accession": "0001628280-25-056742"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
+    "value_usd": "16456000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "amd:AmortizationOfAcquisitionRelatedIntangiblesCOGS",
+    "value_usd": "1031000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "amd:AmortizationOfAcquisitionRelatedIntangibles_Opex",
+    "value_usd": "1223000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments",
+    "value_usd": "4140000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:IncomeLossFromContinuingOperations",
+    "value_usd": "4269000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:NetIncomeLoss",
+    "value_usd": "4335000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsPerBasicShare",
+    "value_usd": "2.63",
+    "unit_id": "usdPerShare",
+    "unit_measures": [
+      "iso4217:USD",
+      "xbrli:shares"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsPerDilutedShare",
+    "value_usd": "2.61",
+    "unit_id": "usdPerShare",
+    "unit_measures": [
+      "iso4217:USD",
+      "xbrli:shares"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:OtherDepreciationAndAmortization",
+    "value_usd": "750000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:AdjustmentForAmortization",
+    "value_usd": "2254000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+    "value_usd": "974000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:PaymentsToAcquireShortTermInvestments",
+    "value_usd": "5470000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:PaymentsToAcquireOtherInvestments",
+    "value_usd": "502000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:CapitalExpendituresIncurredButNotYetPaid",
+    "value_usd": "129000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:Depreciation",
+    "value_usd": "521000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:AmortizationOfIntangibleAssets",
+    "value_usd": "2300000000.0",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+    "value_usd": "4588000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "value_usd": "-422000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AMD",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "value_usd": "4166000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-12-29",
+    "end": "2025-12-27",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "accession": "0000002488-26-000018"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "avgo:Amortizationofacquisitionrelatedintangibleassetscostofproductssold",
+    "value_usd": "6031000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "avgo:Amortizationofacquisitionrelatedintangibleassetsoperatingexpenses",
+    "value_usd": "2031000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "value_usd": "22729000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest",
+    "value_usd": "23126000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:ProfitLoss",
+    "value_usd": "23126000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsPerBasicShare",
+    "value_usd": "4.91",
+    "unit_id": "usdPerShare",
+    "unit_measures": [
+      "iso4217:USD",
+      "xbrli:shares"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsPerDilutedShare",
+    "value_usd": "4.77",
+    "unit_id": "usdPerShare",
+    "unit_measures": [
+      "iso4217:USD",
+      "xbrli:shares"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "avgo:Amortizationofintangibleandrightofuseassets",
+    "value_usd": "8201000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:Depreciation",
+    "value_usd": "574000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:AmortizationOfFinancingCostsAndDiscounts",
+    "value_usd": "344000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+    "value_usd": "623000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:PaymentsToAcquireInvestments",
+    "value_usd": "597000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+    "value_usd": "2507000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "value_usd": "20222000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "AVGO",
+    "concept": "us-gaap:AmortizationOfIntangibleAssets",
+    "value_usd": "8062000000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2024-11-04",
+    "end": "2025-11-02",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "accession": "0001730168-25-000121"
+  },
+  {
+    "ticker": "LRCX",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "value_usd": "8262473000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-06-30",
+    "end": "2026-06-28",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "accession": "0000707549-26-000037"
+  },
+  {
+    "ticker": "LRCX",
+    "concept": "us-gaap:NetIncomeLoss",
+    "value_usd": "7265396000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-06-30",
+    "end": "2026-06-28",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "accession": "0000707549-26-000037"
+  },
+  {
+    "ticker": "LRCX",
+    "concept": "us-gaap:DepreciationAndAmortization",
+    "value_usd": "441533000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-06-30",
+    "end": "2026-06-28",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "accession": "0000707549-26-000037"
+  },
+  {
+    "ticker": "LRCX",
+    "concept": "us-gaap:PaymentsToAcquireProductiveAssets",
+    "value_usd": "966405000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-06-30",
+    "end": "2026-06-28",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "accession": "0000707549-26-000037"
+  },
+  {
+    "ticker": "LRCX",
+    "concept": "us-gaap:CapitalExpendituresIncurredButNotYetPaid",
+    "value_usd": "119605000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-06-30",
+    "end": "2026-06-28",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "accession": "0000707549-26-000037"
+  },
+  {
+    "ticker": "LRCX",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+    "value_usd": "535542000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-06-30",
+    "end": "2026-06-28",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "accession": "0000707549-26-000037"
+  },
+  {
+    "ticker": "LRCX",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "value_usd": "7726931000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-06-30",
+    "end": "2026-06-28",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "accession": "0000707549-26-000037"
+  },
+  {
+    "ticker": "LRCX",
+    "concept": "us-gaap:Depreciation",
+    "value_usd": "383900000.0",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-06-30",
+    "end": "2026-06-28",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "accession": "0000707549-26-000037"
+  },
+  {
+    "ticker": "LRCX",
+    "concept": "us-gaap:AmortizationOfDebtDiscountPremium",
+    "value_usd": "2574000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-06-30",
+    "end": "2026-06-28",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "accession": "0000707549-26-000037"
+  },
+  {
+    "ticker": "LRCX",
+    "concept": "us-gaap:AmortizationOfFinancingCosts",
+    "value_usd": "1350000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-06-30",
+    "end": "2026-06-28",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "accession": "0000707549-26-000037"
+  },
+  {
+    "ticker": "LRCX",
+    "concept": "lrcx:AmortizationOfFairValueOfInterestRateCashFlowHedgeDuringPeriod",
+    "value_usd": "4054000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-06-30",
+    "end": "2026-06-28",
+    "days": 364,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+    "accession": "0000707549-26-000037"
+  },
+  {
+    "ticker": "KLAC",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "value_usd": "5605925000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-07-01",
+    "end": "2026-06-30",
+    "days": 365,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "accession": "0000319201-26-000027"
+  },
+  {
+    "ticker": "KLAC",
+    "concept": "us-gaap:NetIncomeLoss",
+    "value_usd": "4830771000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-07-01",
+    "end": "2026-06-30",
+    "days": 365,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "accession": "0000319201-26-000027"
+  },
+  {
+    "ticker": "KLAC",
+    "concept": "us-gaap:DepreciationDepletionAndAmortization",
+    "value_usd": "393978000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-07-01",
+    "end": "2026-06-30",
+    "days": 365,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "accession": "0000319201-26-000027"
+  },
+  {
+    "ticker": "KLAC",
+    "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+    "value_usd": "375945000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-07-01",
+    "end": "2026-06-30",
+    "days": 365,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "accession": "0000319201-26-000027"
+  },
+  {
+    "ticker": "KLAC",
+    "concept": "us-gaap:PaymentsToAcquireAvailableForSaleSecuritiesDebt",
+    "value_usd": "3711093000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-07-01",
+    "end": "2026-06-30",
+    "days": 365,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "accession": "0000319201-26-000027"
+  },
+  {
+    "ticker": "KLAC",
+    "concept": "us-gaap:PaymentsToAcquireTradingSecuritiesHeldforinvestment",
+    "value_usd": "264960000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-07-01",
+    "end": "2026-06-30",
+    "days": 365,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "accession": "0000319201-26-000027"
+  },
+  {
+    "ticker": "KLAC",
+    "concept": "us-gaap:Depreciation",
+    "value_usd": "214500000.0",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-07-01",
+    "end": "2026-06-30",
+    "days": 365,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "accession": "0000319201-26-000027"
+  },
+  {
+    "ticker": "KLAC",
+    "concept": "us-gaap:AmortizationOfIntangibleAssets",
+    "value_usd": "190800000.0",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-07-01",
+    "end": "2026-06-30",
+    "days": 365,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "accession": "0000319201-26-000027"
+  },
+  {
+    "ticker": "KLAC",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+    "value_usd": "3629727000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-07-01",
+    "end": "2026-06-30",
+    "days": 365,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "accession": "0000319201-26-000027"
+  },
+  {
+    "ticker": "KLAC",
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "value_usd": "1976198000",
+    "unit_id": "usd",
+    "unit_measures": [
+      "iso4217:USD"
+    ],
+    "context_id": "c-1",
+    "start": "2025-07-01",
+    "end": "2026-06-30",
+    "days": 365,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "accession": "0000319201-26-000027"
+  }
+]

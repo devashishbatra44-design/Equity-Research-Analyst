@@ -1,0 +1,196 @@
+{
+  "audited_at_utc": "2026-12-04T04:55:56.741707+00:00",
+  "reviewer": "Shivani Rathi",
+  "review_commit": "26a06538f37cd0cec1c7b781845cbe44dfc1985d",
+  "review_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/6#issuecomment-7397728177",
+  "evidence_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
+  "verbatim_authored_files": [
+    {
+      "file": "week05/team_reviews/SHIVANI_NUMERIC_REVIEW.md",
+      "sha256": "e918553c0684af972d4c466de85ada03f0f0a20af65fd53eaa047c80cd75884d",
+      "Git_blob_sha1": "649bf3ec5685ef224775abcb17fb19dcc77daae4",
+      "source_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/26a06538f37cd0cec1c7b781845cbe44dfc1985d/week05/team_reviews/SHIVANI_NUMERIC_REVIEW.md"
+    },
+    {
+      "file": "week05/team_roles/SHIVANI.md",
+      "sha256": "6d0d73827048b08e4696f1aebfae2046f73ed634c1a8ca2f2d6115cf74377045",
+      "Git_blob_sha1": "5377c7bc1bcb2e524c0b64bc4813915c6d0dcf23",
+      "source_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/26a06538f37cd0cec1c7b781845cbe44dfc1985d/week05/team_roles/SHIVANI.md"
+    }
+  ],
+  "coordinator_packet_checks": {
+    "NVDA": {
+      "source_files": 33,
+      "all_index_hashes_match": true,
+      "reviewed_report_hash_matches": true,
+      "numeric_claims": 11,
+      "canonical_Correct_marks": 40,
+      "Manager_and_hook_pass": true,
+      "clean_numeric_hook_pass": true,
+      "filing_first_line": true
+    },
+    "AMAT": {
+      "source_files": 33,
+      "all_index_hashes_match": true,
+      "reviewed_report_hash_matches": true,
+      "numeric_claims": 11,
+      "canonical_Correct_marks": 45,
+      "Manager_and_hook_pass": true,
+      "clean_numeric_hook_pass": true,
+      "filing_first_line": true
+    },
+    "FDXF": {
+      "source_files": 34,
+      "all_index_hashes_match": true,
+      "reviewed_report_hash_matches": true,
+      "numeric_claims": 36,
+      "canonical_Correct_marks": 36,
+      "Manager_and_hook_pass": true,
+      "clean_numeric_hook_pass": true,
+      "filing_first_line": true
+    }
+  },
+  "coordinator_filing_line_spot_checks": [
+    {
+      "ticker": "NVDA",
+      "file": "10-k.txt",
+      "line": 1817,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "NVDA",
+      "file": "10-k.txt",
+      "line": 2137,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "NVDA",
+      "file": "10-k.txt",
+      "line": 2248,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "NVDA",
+      "file": "10-k.txt",
+      "line": 2267,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "NVDA",
+      "file": "10-k.txt",
+      "line": 2143,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "AMAT",
+      "file": "10-k.txt",
+      "line": 2089,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "AMAT",
+      "file": "10-k.txt",
+      "line": 2439,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "AMAT",
+      "file": "10-k.txt",
+      "line": 2539,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "AMAT",
+      "file": "10-k.txt",
+      "line": 2555,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "AMAT",
+      "file": "10-k.txt",
+      "line": 2445,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "FDXF",
+      "file": "10-k.txt",
+      "line": 1753,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "FDXF",
+      "file": "10-k.txt",
+      "line": 1771,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "FDXF",
+      "file": "10-k.txt",
+      "line": 1784,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "FDXF",
+      "file": "10-k.txt",
+      "line": 2619,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "FDXF",
+      "file": "10-k.txt",
+      "line": 1396,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "FDXF",
+      "file": "10-q.txt",
+      "line": 982,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "FDXF",
+      "file": "10-q.txt",
+      "line": 983,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "FDXF",
+      "file": "10-q.txt",
+      "line": 1422,
+      "reviewed_token_found": true
+    },
+    {
+      "ticker": "FDXF",
+      "file": "10-q.txt",
+      "line": 1102,
+      "reviewed_token_found": true
+    }
+  ],
+  "owner_cash_flow_and_AMAT_ratio_arithmetic_checks": "passed",
+  "reviewer_native_environment": {
+    "OS": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "Python": "3.12.14",
+    "CrewAI": "1.15.45"
+  },
+  "assistance_disclosure": "Reviewer reports Antigravity assistance under her direction; coordinator audit uses OpenAI Codex",
+  "first_reviewer_checkout": "failed; CRLF conversions retained as finding",
+  "reviewer_exact_blob_retest": "reported pass with 100 unchanged source hashes and identical replays",
+  "coordinator_newline_reproduction": {
+    "method": "Local Git checkout-index with core.autocrlf=true; not a new native Windows run",
+    "unfixed_packet_hash_mismatches": 100,
+    "fixed_packet_hash_mismatches": 0,
+    "rule_added": "week05/review_packets/** -text",
+    "global_git_config_changed": false
+  },
+  "source_packet_bytes_unchanged": true,
+  "full_332_test_suite_repeated": false,
+  "status": "review_received_and_coordinator_audited; checkout fix published with approval",
+  "Jeenay_review_inferred": false,
+  "fresh_README_only_ready_check_passed": false,
+  "PR11_merged_or_closed": false,
+  "patch_published": true,
+  "patch_commit": "a93e50cb04e82184553513d21ed845f840df0454",
+  "publication_receipt": "week05/evidence/local_completion_20261202/REVIEW_PACKET_NEWLINE_PUBLICATION_RECEIPT_20261204.json",
+  "last_updated_at_utc": "2026-12-04T05:48:35.242981+00:00"
+}

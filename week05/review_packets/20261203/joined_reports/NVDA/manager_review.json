@@ -1,0 +1,91 @@
+{
+  "status": "pass",
+  "issues": [],
+  "sections_to_retry": [],
+  "deterministic_core_claims": [
+    {
+      "claim": "1. Total revenue, latest fiscal year",
+      "report_said": "Annual total revenue was $215.938 billion (facts.json:total_revenue).",
+      "filing_says": "$215.938 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:Revenues; period 2026-01-25; accession 0001045810-26-000021"
+    },
+    {
+      "claim": "2. Revenue growth versus prior year",
+      "report_said": "Annual revenue growth was 65.4735% (calculations.json:revenue_growth).",
+      "filing_says": "65.4735%",
+      "mark": "Correct",
+      "evidence": "(215938000000 - 130497000000) / 130497000000"
+    },
+    {
+      "claim": "3. Operating income and operating margin",
+      "report_said": "Annual operating income was $130.387 billion (facts.json:operating_income). Annual operating margin was 60.3817% (calculations.json:operating_margin).",
+      "filing_says": "$130.387 billion; 60.3817%",
+      "mark": "Correct",
+      "evidence": "us-gaap:OperatingIncomeLoss; 130387000000 / 215938000000"
+    },
+    {
+      "claim": "4. Net income attributable to the company",
+      "report_said": "Annual net income attributable to the company was $120.067 billion (facts.json:net_income).",
+      "filing_says": "$120.067 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:NetIncomeLoss; period 2026-01-25"
+    },
+    {
+      "claim": "5. Diluted earnings per share, GAAP",
+      "report_said": "Annual GAAP diluted EPS was $4.90 (facts.json:diluted_eps).",
+      "filing_says": "$4.90",
+      "mark": "Correct",
+      "evidence": "us-gaap:EarningsPerShareDiluted; period 2026-01-25; 10-k.txt:2140: Diluted | $ | 4.90 | $ | 2.94 | $ | 1.19"
+    },
+    {
+      "claim": "6. Return on average equity",
+      "report_said": "Return on average equity was 101.4851% (calculations.json:return_on_average_equity).",
+      "filing_says": "101.4851%",
+      "mark": "Correct",
+      "evidence": "120067000000 / ((157293000000 + 79327000000) / 2)"
+    },
+    {
+      "claim": "7. Debt to equity, including current debt",
+      "report_said": "Debt to equity was 0.0538x (calculations.json:debt_to_equity).",
+      "filing_says": "0.0538",
+      "mark": "Correct",
+      "evidence": "(7469000000 + 999000000) / 157293000000"
+    },
+    {
+      "claim": "8. Free cash flow",
+      "report_said": "Free cash flow was $96.676 billion (calculations.json:free_cash_flow).",
+      "filing_says": "$96.676 billion",
+      "mark": "Correct",
+      "evidence": "102718000000 - 6042000000"
+    },
+    {
+      "claim": "9. Latest-quarter revenue",
+      "report_said": "Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145).",
+      "filing_says": "$115.844 billion",
+      "mark": "Correct",
+      "evidence": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811"
+    },
+    {
+      "claim": "10. Quarter revenue growth versus the same quarter last year",
+      "report_said": "Quarter revenue growth was 103.2137% (calculations.json:quarter_revenue_growth).",
+      "filing_says": "103.2137%",
+      "mark": "Correct",
+      "evidence": "(1.15844e+11 - 5.7006e+10) / 5.7006e+10"
+    },
+    {
+      "claim": "11. Quarter diluted EPS, GAAP",
+      "report_said": "Quarter GAAP diluted EPS was $2.70 (exhibit-99-1.txt:14).",
+      "filing_says": "$2.70",
+      "mark": "Correct",
+      "evidence": "NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively. GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively."
+    }
+  ],
+  "unresolved_core_claims_after_one_retry": [],
+  "unresolved_other_numbers_after_one_retry": [],
+  "unresolved_model_derived_growth_after_one_retry": [],
+  "post_generation_report_edits": [],
+  "code_written_insight_fallbacks": [],
+  "lab05_persona_checks_enabled": true,
+  "unresolved_insight_issues_after_one_retry": []
+}

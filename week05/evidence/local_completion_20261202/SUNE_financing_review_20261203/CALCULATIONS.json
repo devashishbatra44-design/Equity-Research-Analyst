@@ -1,0 +1,22 @@
+{
+  "headline_value_reference_comparison": {
+    "formula": "(2.26 / 1.71 - 1) * 100",
+    "result_percent": "32.16374269005847953216374270",
+    "display_percent": "32.2",
+    "interpretation": "Mechanical comparison of a June announcement reference to a November 20 close; not expected return, a refreshed target, a cash spread or a probability-weighted value"
+  },
+  "hypothetical_full_cap_debt_conversion": {
+    "formula": "floor(2608303 / 2.26)",
+    "result_shares": "1154116",
+    "interpretation": "Conditional ceiling if the full cap converts at the fixed price under applicable terms; not actual issued shares, incremental shares assured after historical conversions, or a final closing denominator"
+  },
+  "not_computed": [
+    "Risk-adjusted fair value",
+    "Probability of merger completion",
+    "Break-case share value",
+    "Final fully diluted ownership",
+    "Expected return",
+    "Current executable investment return",
+    "Funding runway"
+  ]
+}

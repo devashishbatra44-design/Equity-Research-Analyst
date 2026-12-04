@@ -1,0 +1,92 @@
+{
+  "source_run": "/private/tmp/fresh_desk_20261202/runs/desk_FDXF_20261202_162303",
+  "checked_at_utc": "2026-12-02T21:30:15.630903+00:00",
+  "acceptance_inventory_ready": true,
+  "numeric_claim_count": 36,
+  "acceptance_errors": [],
+  "scope": "AI-assisted checks; not an independent human attestation",
+  "clean_numeric_hook": {
+    "exit_code": 0,
+    "stdout_empty": true,
+    "stderr_empty": true
+  },
+  "changed_report_refused_by_line": true,
+  "one_unit_arithmetic_seed": {
+    "claim_id": "OWNER_CASH_FLOW",
+    "worksheet_line": 25,
+    "refused": true,
+    "arithmetic_refusal": true
+  },
+  "offline_replay": {
+    "exit_code": 0,
+    "startup_network_guard_confirmed": true,
+    "identical_report_bytes": true,
+    "folder": "/private/tmp/fresh_desk_20261202/audits/desk_FDXF_20261202_162303/replay/desk_FDXF_offline"
+  },
+  "persona_handoff_matches_saved_evidence": true,
+  "persona_handoff_excludes_market_reader_fields": true,
+  "ownership_audit_complete": true,
+  "market_status": "not available",
+  "market_period": {
+    "start": "2026-10-18",
+    "end": "2026-12-02"
+  },
+  "filings": {
+    "10-k": {
+      "form": "10-K",
+      "accession_number": "0001628280-26-053359",
+      "filing_date": "2026-08-05"
+    },
+    "10-q": {
+      "form": "10-Q",
+      "accession_number": "0001628280-26-068246",
+      "filing_date": "2026-10-29"
+    },
+    "8-k": {
+      "form": "8-K",
+      "accession_number": "0001628280-26-068228",
+      "filing_date": "2026-10-29"
+    },
+    "form10": {
+      "form": "10-12B/A",
+      "accession_number": "0001104659-26-041977"
+    }
+  },
+  "source_folder_all_hashes_unchanged": true,
+  "source_file_sha256": {
+    "role_outputs.json": "c78495f978628aefe125641560d209adaa08245ef009ed4aee80cb3e313fcc30",
+    "form-10.txt": "74ae2cac87b0d69493ffada621ac5db6f1e274c020818ce4daad3caca2b6384f",
+    "one_desk_manifest.json": "f8e5ea7d5d77e90a97a2fb6e9896fd0d0d5a8d1a0f483644d81f79055d252e78",
+    "registry.json": "25a02061d21f6e26e76183e529ee6ef8299f5e9c410fc4182112d1256df2fb65",
+    "worksheet.json": "2fc45f212f4253ed55135d25c20f17fb20abe4fe97183fb2559f18c49520c149",
+    "screen.json": "5e1f3ce41bb9d15764a46139287ccb88a317b69c1a4212b61af85a8ac17a4d4d",
+    "ownership_audit.json": "da1b1182a2e1dc6724fcbf18c074da1d65faaad2f62040c0698c310cf5e7a948",
+    "10-q.txt": "3177ac66520b7253f2240c4cbad288f6c1d74c84b59cd1ef5d1d7dd4e778f042",
+    "HUMAN_INVESTOR_PERSONA.md": "88a2d12fe99dd231720ca8a3f42fe23c7b6f00dfb234c2a5e82e5163a5e08087",
+    "hook_result.json": "8e0295a5713ea564d3ce7031fdfb69b07be3c017d0a46c1414d53ba89ef2537c",
+    "worksheet.md": "4011abe3f9ddbf16587524ed6d93f979994ccd06ac86ebbed0e2602b63b838d8",
+    "market_summary.json": "c46b83bb0d412dc8d57f533b22db8d5d6969f577be94324b2c785ff076dac6a9",
+    "report.md": "f849005d7c462d85afc6b52c84aab6b0992187007497cb781bff4ba0daa7dd30",
+    "persona_output.md": "8f79b68c096668c0d0e5e11ab8ffafdc5f4be98dfb9c2cf6d1f9e459a45e2d8d",
+    "verifier_output.json": "769fa661a511be07acfaf48e9af365c44b56cb2b4a18b583dde0d7c5a6a11fba",
+    "exhibit-99-1.txt": "214a6486afbce7381013e94d45f8b909786650dc032e535898996969700dcbed",
+    "pick.json": "2ebb6c8bce05d7fdcd3fafbe03a2e332181d613dc352e4f1f66d47b1e212bd6e",
+    "frozen_numeric_config.json": "25e4a0442033094fee03b37fd95273da708ad1a4f8a22af6d04abcc432633a97",
+    "verifier_input.json": "9a242f92831f78bfb32072f9803b32cba75b35766a0ad673fe39b3b63eec8a79",
+    "calculations.json": "dcc90c56aa45e2af7c27e40f68aaa74908c0abc65692c384cf6d42f68646bba7",
+    "node_records.json": "6c6e3347865dbc50d8dfd6f87f9a96c13a818cd7cf668e495be3bef15aa1ce26",
+    "model_input.md": "da15066d5b2617420bbde065d34dfb4d89e180bfc9e280802b530f186f49e657",
+    "screen.md": "70b0bc9a20703fb1b9a767dc07a9cb07ea44d432006ca4f81f6c52ab01fc9218",
+    "manifest.json": "2f67ae3fe6f9ce93cc90a226a8e6244a802bd999c778f3104ea2d36b74f5ff52",
+    "filings.json": "7e13780be3face1fe1b698a43f51b477e6bb66de3cedc533a514b740008d5b70",
+    "HUMAN_WORKSHEET_CONFIG.md": "10b687f24914ace9d9395dff07b8be82f7461fe4ec86b564a6882ff523abc933",
+    "node_order.json": "17eb57674e876eeb4244874de2f3e70d25259e5017d148daf10bac246ced575a",
+    "facts.json": "44131d79bfd547982f70402c534d89f2a44186d5d57660f90e7093b143d17afb",
+    "10-k.txt": "ed3cb6a88ec960579107e72e74c7f7a4eb2d450c32a44db3edfdf7df4c7201ec",
+    "manager_review.json": "d8ebc589976a192c28670a0d72cb20f9f631d6a48ffc93c63eeafabdcfccf1f3",
+    "8-k.txt": "f13183e834fdaca23669fdf6ff44a2d7d47803f1d1b5ca9e23386efdd3dfb661",
+    "verified_report.md": "bd13f5174e2d5fb6bc7fadef2edeaf2edfa9fad0b978575d2cc1aba0ab3ecf52",
+    "peers.json": "2e68de7e0739d30c3cc23b9edff470305d7ecf21e2211877159b3e673a8ddec2",
+    "worksheet_calculations.json": "87fde7cf48f72d26062f70cdea2df5d254905020536aa6f6c610b65975add4f8"
+  }
+}

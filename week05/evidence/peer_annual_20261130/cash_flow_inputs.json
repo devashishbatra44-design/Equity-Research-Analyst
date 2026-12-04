@@ -1,0 +1,510 @@
+{
+  "status": "public annual inputs and conditional research arithmetic only",
+  "cutoff": "2026-11-30",
+  "peer_set_approved": false,
+  "valuation_distribution_calculated": false,
+  "prices_or_market_caps_present": false,
+  "rows": [
+    {
+      "ticker": "NVDA",
+      "period_start": "2025-01-27",
+      "period_end": "2026-01-25",
+      "unit": "USD",
+      "accession": "0001045810-26-000021",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "earnings": "120067000000",
+      "depreciation_amortization": "2843000000",
+      "capital_spending": "6042000000",
+      "conditional_owner_cash_flow": "116868000000",
+      "formula": "earnings + depreciation_amortization - capital_spending",
+      "status": "research calculation under proposed scope; not approved or frozen",
+      "scope": "Reported earnings; investing cash purchases of property/equipment and intangibles.",
+      "limitations": "Excludes separately reported financed-asset principal payments. No working-capital, stock-compensation or investment-gain normalization.",
+      "input_evidence": {
+        "earnings": [
+          {
+            "ticker": "NVDA",
+            "concept": "us-gaap:NetIncomeLoss",
+            "value_usd": "120067000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2025-01-27",
+            "end": "2026-01-25",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+            "accession": "0001045810-26-000021",
+            "saved_text_line": 2245,
+            "source_file": "NVDA/10-k.txt"
+          }
+        ],
+        "da": [
+          {
+            "ticker": "NVDA",
+            "concept": "us-gaap:DepreciationDepletionAndAmortization",
+            "value_usd": "2843000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2025-01-27",
+            "end": "2026-01-25",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+            "accession": "0001045810-26-000021",
+            "saved_text_line": 2248,
+            "source_file": "NVDA/10-k.txt"
+          }
+        ],
+        "spending": [
+          {
+            "ticker": "NVDA",
+            "concept": "us-gaap:PaymentsToAcquireProductiveAssets",
+            "value_usd": "6042000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2025-01-27",
+            "end": "2026-01-25",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+            "accession": "0001045810-26-000021",
+            "saved_text_line": 2267,
+            "source_file": "NVDA/10-k.txt"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "AMAT",
+      "period_start": "2024-10-28",
+      "period_end": "2025-10-26",
+      "unit": "USD",
+      "accession": "0001628280-25-056742",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+      "earnings": "6998000000",
+      "depreciation_amortization": "435000000",
+      "capital_spending": "2260000000",
+      "conditional_owner_cash_flow": "5173000000",
+      "formula": "earnings + depreciation_amortization - capital_spending",
+      "status": "research calculation under proposed scope; not approved or frozen",
+      "scope": "Reported earnings; gross capital expenditures.",
+      "limitations": "Annual FY2025 filing basis. Newer release-year figures remain separate. No investment-gain, tax or restructuring normalization.",
+      "input_evidence": {
+        "earnings": [
+          {
+            "ticker": "AMAT",
+            "concept": "us-gaap:NetIncomeLoss",
+            "value_usd": "6998000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-10-28",
+            "end": "2025-10-26",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+            "accession": "0001628280-25-056742",
+            "saved_text_line": 2537,
+            "source_file": "AMAT/10-k.txt"
+          }
+        ],
+        "da": [
+          {
+            "ticker": "AMAT",
+            "concept": "us-gaap:DepreciationAndAmortization",
+            "value_usd": "435000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-10-28",
+            "end": "2025-10-26",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+            "accession": "0001628280-25-056742",
+            "saved_text_line": 2539,
+            "source_file": "AMAT/10-k.txt"
+          }
+        ],
+        "spending": [
+          {
+            "ticker": "AMAT",
+            "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+            "value_usd": "2260000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-10-28",
+            "end": "2025-10-26",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+            "accession": "0001628280-25-056742",
+            "saved_text_line": 2555,
+            "source_file": "AMAT/10-k.txt"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "AMD",
+      "period_start": "2024-12-29",
+      "period_end": "2025-12-27",
+      "unit": "USD",
+      "accession": "0000002488-26-000018",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+      "earnings": "4269000000",
+      "depreciation_amortization": "3004000000",
+      "capital_spending": "974000000",
+      "conditional_owner_cash_flow": "6299000000",
+      "formula": "earnings + depreciation_amortization - capital_spending",
+      "status": "research calculation under proposed scope; not approved or frozen",
+      "scope": "Proposed continuing-operations scope. Includes separately reported acquired-intangible amortization.",
+      "limitations": "Requires approval of continuing-operations policy. Discontinued income and discontinued spending are excluded together. No other earnings normalization.",
+      "input_evidence": {
+        "earnings": [
+          {
+            "ticker": "AMD",
+            "concept": "us-gaap:IncomeLossFromContinuingOperations",
+            "value_usd": "4269000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-12-29",
+            "end": "2025-12-27",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+            "accession": "0000002488-26-000018",
+            "saved_text_line": 2550,
+            "source_file": "AMD/10-k.txt"
+          }
+        ],
+        "da": [
+          {
+            "ticker": "AMD",
+            "concept": "us-gaap:OtherDepreciationAndAmortization",
+            "value_usd": "750000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-12-29",
+            "end": "2025-12-27",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+            "accession": "0000002488-26-000018",
+            "saved_text_line": 2673,
+            "source_file": "AMD/10-k.txt"
+          },
+          {
+            "ticker": "AMD",
+            "concept": "us-gaap:AdjustmentForAmortization",
+            "value_usd": "2254000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-12-29",
+            "end": "2025-12-27",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+            "accession": "0000002488-26-000018",
+            "saved_text_line": 2674,
+            "source_file": "AMD/10-k.txt"
+          }
+        ],
+        "spending": [
+          {
+            "ticker": "AMD",
+            "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+            "value_usd": "974000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-12-29",
+            "end": "2025-12-27",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+            "accession": "0000002488-26-000018",
+            "saved_text_line": 2690,
+            "source_file": "AMD/10-k.txt"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "AVGO",
+      "period_start": "2024-11-04",
+      "period_end": "2025-11-02",
+      "unit": "USD",
+      "accession": "0001730168-25-000121",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+      "earnings": "23126000000",
+      "depreciation_amortization": "8636000000",
+      "capital_spending": "623000000",
+      "conditional_owner_cash_flow": "31139000000",
+      "formula": "earnings + depreciation_amortization - capital_spending",
+      "status": "research calculation under proposed scope; not approved or frozen",
+      "scope": "Reported earnings; depreciation plus the two acquired-intangible amortization expense rows.",
+      "limitations": "Does not add the entire combined intangible/right-of-use row. Software and semiconductor mix remains a comparison limit. No tax or other earnings normalization.",
+      "input_evidence": {
+        "earnings": [
+          {
+            "ticker": "AVGO",
+            "concept": "us-gaap:ProfitLoss",
+            "value_usd": "23126000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-11-04",
+            "end": "2025-11-02",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+            "accession": "0001730168-25-000121",
+            "saved_text_line": 2969,
+            "source_file": "AVGO/10-k.txt"
+          }
+        ],
+        "da": [
+          {
+            "ticker": "AVGO",
+            "concept": "us-gaap:Depreciation",
+            "value_usd": "574000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-11-04",
+            "end": "2025-11-02",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+            "accession": "0001730168-25-000121",
+            "saved_text_line": 2972,
+            "source_file": "AVGO/10-k.txt"
+          },
+          {
+            "ticker": "AVGO",
+            "concept": "avgo:Amortizationofacquisitionrelatedintangibleassetscostofproductssold",
+            "value_usd": "6031000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-11-04",
+            "end": "2025-11-02",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+            "accession": "0001730168-25-000121",
+            "saved_text_line": 2918,
+            "source_file": "AVGO/10-k.txt"
+          },
+          {
+            "ticker": "AVGO",
+            "concept": "avgo:Amortizationofacquisitionrelatedintangibleassetsoperatingexpenses",
+            "value_usd": "2031000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-11-04",
+            "end": "2025-11-02",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+            "accession": "0001730168-25-000121",
+            "saved_text_line": 2924,
+            "source_file": "AVGO/10-k.txt"
+          }
+        ],
+        "spending": [
+          {
+            "ticker": "AVGO",
+            "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+            "value_usd": "623000000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2024-11-04",
+            "end": "2025-11-02",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+            "accession": "0001730168-25-000121",
+            "saved_text_line": 2989,
+            "source_file": "AVGO/10-k.txt"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "LRCX",
+      "period_start": "2025-06-30",
+      "period_end": "2026-06-28",
+      "unit": "USD",
+      "accession": "0000707549-26-000037",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+      "earnings": "7265396000",
+      "depreciation_amortization": "441533000",
+      "capital_spending": "966405000",
+      "conditional_owner_cash_flow": "6740524000",
+      "formula": "earnings + depreciation_amortization - capital_spending",
+      "status": "research calculation under proposed scope; not approved or frozen",
+      "scope": "Reported earnings; gross investing cash purchases including intangible assets.",
+      "limitations": "Requires approval of the productive-asset spending definition. Exact property/equipment-only split is not established. Do not set intangible purchases to zero.",
+      "input_evidence": {
+        "earnings": [
+          {
+            "ticker": "LRCX",
+            "concept": "us-gaap:NetIncomeLoss",
+            "value_usd": "7265396000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2025-06-30",
+            "end": "2026-06-28",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+            "accession": "0000707549-26-000037",
+            "saved_text_line": 2379,
+            "source_file": "LRCX/10-k.txt"
+          }
+        ],
+        "da": [
+          {
+            "ticker": "LRCX",
+            "concept": "us-gaap:DepreciationAndAmortization",
+            "value_usd": "441533000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2025-06-30",
+            "end": "2026-06-28",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+            "accession": "0000707549-26-000037",
+            "saved_text_line": 2381,
+            "source_file": "LRCX/10-k.txt"
+          }
+        ],
+        "spending": [
+          {
+            "ticker": "LRCX",
+            "concept": "us-gaap:PaymentsToAcquireProductiveAssets",
+            "value_usd": "966405000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2025-06-30",
+            "end": "2026-06-28",
+            "days": 364,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+            "accession": "0000707549-26-000037",
+            "saved_text_line": 2394,
+            "source_file": "LRCX/10-k.txt"
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "KLAC",
+      "period_start": "2025-07-01",
+      "period_end": "2026-06-30",
+      "unit": "USD",
+      "accession": "0000319201-26-000027",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+      "earnings": "4830771000",
+      "depreciation_amortization": "393978000",
+      "capital_spending": "375945000",
+      "conditional_owner_cash_flow": "4848804000",
+      "formula": "earnings + depreciation_amortization - capital_spending",
+      "status": "research calculation under proposed scope; not approved or frozen",
+      "scope": "Reported earnings; gross capital expenditures.",
+      "limitations": "Does not net separately disclosed capital-related government assistance. No other earnings normalization.",
+      "input_evidence": {
+        "earnings": [
+          {
+            "ticker": "KLAC",
+            "concept": "us-gaap:NetIncomeLoss",
+            "value_usd": "4830771000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2025-07-01",
+            "end": "2026-06-30",
+            "days": 365,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+            "accession": "0000319201-26-000027",
+            "saved_text_line": 3331,
+            "source_file": "KLAC/10-k.txt"
+          }
+        ],
+        "da": [
+          {
+            "ticker": "KLAC",
+            "concept": "us-gaap:DepreciationDepletionAndAmortization",
+            "value_usd": "393978000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2025-07-01",
+            "end": "2026-06-30",
+            "days": 365,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+            "accession": "0000319201-26-000027",
+            "saved_text_line": 3334,
+            "source_file": "KLAC/10-k.txt"
+          }
+        ],
+        "spending": [
+          {
+            "ticker": "KLAC",
+            "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+            "value_usd": "375945000",
+            "unit_id": "usd",
+            "unit_measures": [
+              "iso4217:USD"
+            ],
+            "context_id": "c-1",
+            "start": "2025-07-01",
+            "end": "2026-06-30",
+            "days": 365,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+            "accession": "0000319201-26-000027",
+            "saved_text_line": 3352,
+            "source_file": "KLAC/10-k.txt"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "status": "human_audited_correction",
+  "recorded_at": "2026-11-29T17:05:32.637911-05:00",
+  "report_file": "report.md",
+  "report_sha256": "a7f2bb6d7f97b30b496f68ca365dea35eb0daeb0d2bd54bbd28c7b223ab07064",
+  "raw_model_report_file": "raw_model_report.md",
+  "raw_model_report_sha256": "8a7d81834f10a1e76f41afbe7bfffa3c4d63fd946a10f307dbc18ba4764c92a3",
+  "manager_status": "failed_after_one_retry",
+  "note": "The published report differs from raw saved role output. The raw reconstruction is preserved, and REPORT_CORRECTION.md explains the correction. This record does not change the original commit time."
+}

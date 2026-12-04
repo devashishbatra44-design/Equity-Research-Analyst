@@ -1,0 +1,15 @@
+{
+  "ticker": "NVDA",
+  "cik": 1045810,
+  "cutoff": "2026-11-30",
+  "accession": "0001045810-26-000021",
+  "period_end": "2026-01-25",
+  "filing_date": "2026-02-25",
+  "accepted": "2026-02-25T21:42:19.000Z",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+  "submission_source_url": "https://data.sec.gov/submissions/CIK0001045810.json",
+  "retrieved_at_utc": "2026-12-02T01:43:11.174328+00:00",
+  "html_sha256": "48e033cc622c6f3d278cbc704f69ffebf3e26c7ea931c53bb3f371e3a9cb320d",
+  "text_sha256": "3781a9920ffaf3668ca802cf9c6e096b3b365404a55017beec85d2f11aa9615d",
+  "amendments": []
+}

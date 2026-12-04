@@ -1,0 +1,371 @@
+{
+  "code_marks": [
+    {
+      "claim": "1. Total revenue, latest fiscal year",
+      "report_said": "Annual total revenue was $8.795 billion (facts.json:total_revenue).",
+      "filing_says": "$8.795 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2026-05-31; accession 0001628280-26-053359"
+    },
+    {
+      "claim": "2. Revenue growth versus prior year",
+      "report_said": "Annual revenue growth was -1.0909% (calculations.json:revenue_growth).",
+      "filing_says": "-1.0909%",
+      "mark": "Correct",
+      "evidence": "(8795000000 - 8892000000) / 8892000000"
+    },
+    {
+      "claim": "3. Operating income and operating margin",
+      "report_said": "Annual operating income was $540.000 million (facts.json:operating_income). Annual operating margin was 6.1399% (calculations.json:operating_margin).",
+      "filing_says": "$540.000 million; 6.1399%",
+      "mark": "Correct",
+      "evidence": "us-gaap:OperatingIncomeLoss; 540000000 / 8795000000"
+    },
+    {
+      "claim": "4. Net income attributable to the company",
+      "report_said": "Annual net income attributable to the company was $655.000 million (facts.json:net_income).",
+      "filing_says": "$655.000 million",
+      "mark": "Correct",
+      "evidence": "us-gaap:NetIncomeLoss; period 2026-05-31"
+    },
+    {
+      "claim": "5. Diluted earnings per share, GAAP",
+      "report_said": "Annual GAAP diluted EPS was $4.38 (facts.json:diluted_eps).",
+      "filing_says": "$4.38",
+      "mark": "Correct",
+      "evidence": "us-gaap:EarningsPerShareDiluted; period 2026-05-31; 10-k.txt:1756: Diluted | $ | 4.38 | $ | 9.00 | $ | 10.53"
+    },
+    {
+      "claim": "6. Return on average equity",
+      "report_said": "Return on average equity was 69.0928% (calculations.json:return_on_average_equity).",
+      "filing_says": "69.0928%",
+      "mark": "Correct",
+      "evidence": "655000000 / ((-497000000 + 2393000000) / 2)"
+    },
+    {
+      "claim": "7. Debt to equity, including current debt",
+      "report_said": "Debt to equity was not stated in the supplied filings because the required inputs were unavailable.",
+      "filing_says": "Not stated in the supplied filings",
+      "mark": "Not in filings",
+      "evidence": "Long-term debt, its current portion, or equity is missing, or equity is zero. Missing debt is not treated as zero."
+    },
+    {
+      "claim": "8. Free cash flow",
+      "report_said": "Free cash flow was -$212.000 million (calculations.json:free_cash_flow).",
+      "filing_says": "-$212.000 million",
+      "mark": "Correct",
+      "evidence": "167000000 - 379000000"
+    },
+    {
+      "claim": "9. Latest-quarter revenue",
+      "report_said": "Quarter total revenue was $2.442 billion (exhibit-99-1.txt:437).",
+      "filing_says": "$2.442 billion",
+      "mark": "Correct",
+      "evidence": "Revenue | $ 839 | $ 745 | $ 2,442 | $ 2,259 | $ 3,281 | $ 3,004"
+    },
+    {
+      "claim": "10. Quarter revenue growth versus the same quarter last year",
+      "report_said": "Quarter revenue growth was 8.1009% (calculations.json:quarter_revenue_growth).",
+      "filing_says": "8.1009%",
+      "mark": "Correct",
+      "evidence": "(2.442e+09 - 2.259e+09) / 2.259e+09"
+    },
+    {
+      "claim": "11. Quarter diluted EPS, GAAP",
+      "report_said": "Quarter GAAP diluted EPS was $0.98 (exhibit-99-1.txt:459).",
+      "filing_says": "$0.98",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:459: Diluted | $ 0.56 | $ 0.76 | $ 0.98 | $ 1.95 | $ 1.54 | $ 2.70"
+    },
+    {
+      "claim": "Insight 1",
+      "report_said": "The 25.0434x P/E ratio (calculations.json:price_to_earnings) is unsupported by the 6.1399% operating margin (calculations.json:operating_margin) and -$212,000,000 of free cash flow (calculations.json:free_cash_flow), as evidenced by $540,000,000 of operating income (facts.json:operating_income:current) and $167,000,000 of operating cash flow (facts.json:cash_from_operations:current) (10-k.txt:1388-1392) (10-k.txt:1764-1784).",
+      "filing_says": "Revenue | $ | 8,795 | $ | 8,892 | (1) | Operating income | $ | 540 | $ | 1,404 | (62) | Operating margin | 6.1 | % | 15.8 | % | (970) | bp | Net income | $ | 655 | $ | 1,346 | (51) | Diluted earnings per share (1) | $ | 4.38 | $ | 9.00 | (51) | CONSOLIDATED STATEMENTS OF CASH FLOWS | (IN MILLIONS) | Years ended May 31, | 2026 | 2025 | 2024 | OPERATING ACTIVITIES | Net income | $ | 655 | $ | 1,346 | $ | 1,574 | Adjustments to reconcile net income to cash provided by operating activities: | Depreciation and amortization | 449 | 416 | 404 | Provision for uncollectible accounts | 91 | 19 | 11 | Other noncash items including leases and deferred income taxes | 237 | 228 | 157 | Stock-based compensation | 13 | 10 | 12 | Separation and other costs, net of payments | 135 | — | — | Changes in assets and liabilities: | Receivables | ( 1,153 ) | — | ( 9 ) | Other current assets | ( 39 ) | 16 | 22 | Accounts payable and other liabilities | ( 169 ) | ( 255 ) | ( 233 ) | Due to Parent, net | ( 32 ) | ( 255 ) | ( 397 ) | Other, net | ( 20 ) | 6 | — | Cash provided by operating activities | 167 | 1,531 | 1,541 | INVESTING ACTIVITIES | Capital expenditures | ( 379 ) | ( 437 ) | ( 461 ) | price_to_earnings: 109.69 / 4.38; result 25.0434; periods {\"diluted_eps_period_end\": \"2026-05-31\"}; sources {} | operating_margin: 540000000 / 8795000000; result 0.0613985; periods {\"period_end\": \"2026-05-31\"}; sources {} | free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {}",
+      "mark": "Correct",
+      "evidence": "Revenue | $ | 8,795 | $ | 8,892 | (1) | Operating income | $ | 540 | $ | 1,404 | (62) | Operating margin | 6.1 | % | 15.8 | % | (970) | bp | Net income | $ | 655 | $ | 1,346 | (51) | Diluted earnings per share (1) | $ | 4.38 | $ | 9.00 | (51) | CONSOLIDATED STATEMENTS OF CASH FLOWS | (IN MILLIONS) | Years ended May 31, | 2026 | 2025 | 2024 | OPERATING ACTIVITIES | Net income | $ | 655 | $ | 1,346 | $ | 1,574 | Adjustments to reconcile net income to cash provided by operating activities: | Depreciation and amortization | 449 | 416 | 404 | Provision for uncollectible accounts | 91 | 19 | 11 | Other noncash items including leases and deferred income taxes | 237 | 228 | 157 | Stock-based compensation | 13 | 10 | 12 | Separation and other costs, net of payments | 135 | — | — | Changes in assets and liabilities: | Receivables | ( 1,153 ) | — | ( 9 ) | Other current assets | ( 39 ) | 16 | 22 | Accounts payable and other liabilities | ( 169 ) | ( 255 ) | ( 233 ) | Due to Parent, net | ( 32 ) | ( 255 ) | ( 397 ) | Other, net | ( 20 ) | 6 | — | Cash provided by operating activities | 167 | 1,531 | 1,541 | INVESTING ACTIVITIES | Capital expenditures | ( 379 ) | ( 437 ) | ( 461 ) | price_to_earnings: 109.69 / 4.38; result 25.0434; periods {\"diluted_eps_period_end\": \"2026-05-31\"}; sources {} | operating_margin: 540000000 / 8795000000; result 0.0613985; periods {\"period_end\": \"2026-05-31\"}; sources {} | free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {}"
+    },
+    {
+      "claim": "Insight 2",
+      "report_said": "The company's record-low claims ratio (exhibit-99-1.txt:12-14) is a non-headline operating KPI that has a strategic consequence of improving customer retention and reducing costs associated with cargo claims, thereby supporting the company's competitive advantage and profitability.",
+      "filing_says": "Achieved Second Consecutive Quarter of | Record-Low Claims Ratio, | Reflecting Improved Customer Experience",
+      "mark": "Correct",
+      "evidence": "Achieved Second Consecutive Quarter of | Record-Low Claims Ratio, | Reflecting Improved Customer Experience"
+    },
+    {
+      "claim": "Insight 3",
+      "report_said": "The 25.0434x P/E ratio (calculations.json:price_to_earnings) fails to compensate for the downside risk because it is based on a share price of $109.69 (manifest.json:price) and GAAP diluted EPS of $4.38 (facts.json:diluted_eps:current), while the company generates -$212,000,000 of free cash flow (calculations.json:free_cash_flow) and has -$497,000,000 of stockholders' equity (facts.json:stockholders_equity:current) (10-k.txt:1388-1392) (10-k.txt:1723) (10-k.txt:1764-1784).",
+      "filing_says": "Revenue | $ | 8,795 | $ | 8,892 | (1) | Operating income | $ | 540 | $ | 1,404 | (62) | Operating margin | 6.1 | % | 15.8 | % | (970) | bp | Net income | $ | 655 | $ | 1,346 | (51) | Diluted earnings per share (1) | $ | 4.38 | $ | 9.00 | (51) | Total (deficit) equity | ( 497 ) | 2,393 | CONSOLIDATED STATEMENTS OF CASH FLOWS | (IN MILLIONS) | Years ended May 31, | 2026 | 2025 | 2024 | OPERATING ACTIVITIES | Net income | $ | 655 | $ | 1,346 | $ | 1,574 | Adjustments to reconcile net income to cash provided by operating activities: | Depreciation and amortization | 449 | 416 | 404 | Provision for uncollectible accounts | 91 | 19 | 11 | Other noncash items including leases and deferred income taxes | 237 | 228 | 157 | Stock-based compensation | 13 | 10 | 12 | Separation and other costs, net of payments | 135 | — | — | Changes in assets and liabilities: | Receivables | ( 1,153 ) | — | ( 9 ) | Other current assets | ( 39 ) | 16 | 22 | Accounts payable and other liabilities | ( 169 ) | ( 255 ) | ( 233 ) | Due to Parent, net | ( 32 ) | ( 255 ) | ( 397 ) | Other, net | ( 20 ) | 6 | — | Cash provided by operating activities | 167 | 1,531 | 1,541 | INVESTING ACTIVITIES | Capital expenditures | ( 379 ) | ( 437 ) | ( 461 ) | price_to_earnings: 109.69 / 4.38; result 25.0434; periods {\"diluted_eps_period_end\": \"2026-05-31\"}; sources {} | free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {}",
+      "mark": "Correct",
+      "evidence": "Revenue | $ | 8,795 | $ | 8,892 | (1) | Operating income | $ | 540 | $ | 1,404 | (62) | Operating margin | 6.1 | % | 15.8 | % | (970) | bp | Net income | $ | 655 | $ | 1,346 | (51) | Diluted earnings per share (1) | $ | 4.38 | $ | 9.00 | (51) | Total (deficit) equity | ( 497 ) | 2,393 | CONSOLIDATED STATEMENTS OF CASH FLOWS | (IN MILLIONS) | Years ended May 31, | 2026 | 2025 | 2024 | OPERATING ACTIVITIES | Net income | $ | 655 | $ | 1,346 | $ | 1,574 | Adjustments to reconcile net income to cash provided by operating activities: | Depreciation and amortization | 449 | 416 | 404 | Provision for uncollectible accounts | 91 | 19 | 11 | Other noncash items including leases and deferred income taxes | 237 | 228 | 157 | Stock-based compensation | 13 | 10 | 12 | Separation and other costs, net of payments | 135 | — | — | Changes in assets and liabilities: | Receivables | ( 1,153 ) | — | ( 9 ) | Other current assets | ( 39 ) | 16 | 22 | Accounts payable and other liabilities | ( 169 ) | ( 255 ) | ( 233 ) | Due to Parent, net | ( 32 ) | ( 255 ) | ( 397 ) | Other, net | ( 20 ) | 6 | — | Cash provided by operating activities | 167 | 1,531 | 1,541 | INVESTING ACTIVITIES | Capital expenditures | ( 379 ) | ( 437 ) | ( 461 ) | price_to_earnings: 109.69 / 4.38; result 25.0434; periods {\"diluted_eps_period_end\": \"2026-05-31\"}; sources {} | free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {}"
+    },
+    {
+      "claim": "Other number L6.1",
+      "report_said": "365",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:739-739: Headquartered in Memphis, Tennessee, FedEx Freight is the largest North American less-than-truckload (“LTL”) freight carrier, with industry-leading transit times and service levels, offering choice, simplicity, and reliability to meet the needs of LTL shippers while operating ethically with a commitment to “Safety Above All.” As of June 1, 2026, we had approximately 40,000 employees, over 365 locations, including approximately 355 shipping terminals (over 320 of which are in the United States) and approximately 10 linehaul relay sites, and nearly 30,000 motorized vehicles, of which nearly 17,000 are tractors, across all 50 U.S. states, Canada, and Mexico. We also offer freight delivery service to most points in Puerto Rico and the U.S. Virgin Islands. Our robust network established through almost 60 years of operations and consisting of more than 26,000 service center doors strategically positioned in high-demand regions provides critical services that facilitate the transport of goods in North America and powers the supply chains of our customers. Our services and solutions support companies of all sizes, industries, and specialties, and our proximity to our customers allows us to transport their goods quickly, reliably, and efficiently. | 10-k.txt:752-752: Prior to June 1, 2026, FedEx Freight operated as a group of wholly owned subsidiaries of FedEx. On December 19, 2024, FedEx announced its plan to spin-off FedEx Freight into an independent, publicly traded company. On June 1, 2026, FedEx completed the Spin-Off through its distribution of 80.1% of the outstanding shares of our common stock on a pro-rata basis to the holders of FedEx common stock. Following the Spin-Off, our common stock began trading under the ticker symbol “FDXF” on the New York Stock Exchange (“NYSE”). | 10-k.txt:763-763: Effective for the period beginning June 1, 2026, the Company's fiscal year-end has changed from May 31 to December 31. Except as otherwise specified, any reference to a year in this Annual Report indicates our fiscal year ended May 31, 2026 or ended May 31 of the year referenced, and comparisons are to the corresponding period of the prior year. | 10-k.txt:743-743: A premium, time-definite LTL service designed for shipments requiring the fastest available transit. Priority offers industry-leading published transit times, including next-business-day service for shipments traveling up to 600 miles and second-business-day service for shipments traveling up to 1,600 miles. The service provides broad coverage across the United States, Canada, and Mexico and is backed by a money-back service guarantee if published delivery commitments are not met, providing customers with a high degree of reliability for time-critical freight. | 10-k.txt:747-747: A value-oriented LTL service designed for shipments with more flexible transit requirements. Economy provides broad coverage across the United States and Canada, including service to and from Puerto Rico and service to the U.S. Virgin Islands through strategic alliances. The service offers reliable and cost-effective transportation for customers seeking to optimize shipping costs while maintaining consistent service performance. Shipments moving under FedEx Freight Economy are generally not covered by a money-back service guarantee."
+    },
+    {
+      "claim": "Other number L6.2",
+      "report_said": "355",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:739-739: Headquartered in Memphis, Tennessee, FedEx Freight is the largest North American less-than-truckload (“LTL”) freight carrier, with industry-leading transit times and service levels, offering choice, simplicity, and reliability to meet the needs of LTL shippers while operating ethically with a commitment to “Safety Above All.” As of June 1, 2026, we had approximately 40,000 employees, over 365 locations, including approximately 355 shipping terminals (over 320 of which are in the United States) and approximately 10 linehaul relay sites, and nearly 30,000 motorized vehicles, of which nearly 17,000 are tractors, across all 50 U.S. states, Canada, and Mexico. We also offer freight delivery service to most points in Puerto Rico and the U.S. Virgin Islands. Our robust network established through almost 60 years of operations and consisting of more than 26,000 service center doors strategically positioned in high-demand regions provides critical services that facilitate the transport of goods in North America and powers the supply chains of our customers. Our services and solutions support companies of all sizes, industries, and specialties, and our proximity to our customers allows us to transport their goods quickly, reliably, and efficiently. | 10-k.txt:752-752: Prior to June 1, 2026, FedEx Freight operated as a group of wholly owned subsidiaries of FedEx. On December 19, 2024, FedEx announced its plan to spin-off FedEx Freight into an independent, publicly traded company. On June 1, 2026, FedEx completed the Spin-Off through its distribution of 80.1% of the outstanding shares of our common stock on a pro-rata basis to the holders of FedEx common stock. Following the Spin-Off, our common stock began trading under the ticker symbol “FDXF” on the New York Stock Exchange (“NYSE”). | 10-k.txt:763-763: Effective for the period beginning June 1, 2026, the Company's fiscal year-end has changed from May 31 to December 31. Except as otherwise specified, any reference to a year in this Annual Report indicates our fiscal year ended May 31, 2026 or ended May 31 of the year referenced, and comparisons are to the corresponding period of the prior year. | 10-k.txt:743-743: A premium, time-definite LTL service designed for shipments requiring the fastest available transit. Priority offers industry-leading published transit times, including next-business-day service for shipments traveling up to 600 miles and second-business-day service for shipments traveling up to 1,600 miles. The service provides broad coverage across the United States, Canada, and Mexico and is backed by a money-back service guarantee if published delivery commitments are not met, providing customers with a high degree of reliability for time-critical freight. | 10-k.txt:747-747: A value-oriented LTL service designed for shipments with more flexible transit requirements. Economy provides broad coverage across the United States and Canada, including service to and from Puerto Rico and service to the U.S. Virgin Islands through strategic alliances. The service offers reliable and cost-effective transportation for customers seeking to optimize shipping costs while maintaining consistent service performance. Shipments moving under FedEx Freight Economy are generally not covered by a money-back service guarantee."
+    },
+    {
+      "claim": "Other number L6.3",
+      "report_said": "30,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:739-739: Headquartered in Memphis, Tennessee, FedEx Freight is the largest North American less-than-truckload (“LTL”) freight carrier, with industry-leading transit times and service levels, offering choice, simplicity, and reliability to meet the needs of LTL shippers while operating ethically with a commitment to “Safety Above All.” As of June 1, 2026, we had approximately 40,000 employees, over 365 locations, including approximately 355 shipping terminals (over 320 of which are in the United States) and approximately 10 linehaul relay sites, and nearly 30,000 motorized vehicles, of which nearly 17,000 are tractors, across all 50 U.S. states, Canada, and Mexico. We also offer freight delivery service to most points in Puerto Rico and the U.S. Virgin Islands. Our robust network established through almost 60 years of operations and consisting of more than 26,000 service center doors strategically positioned in high-demand regions provides critical services that facilitate the transport of goods in North America and powers the supply chains of our customers. Our services and solutions support companies of all sizes, industries, and specialties, and our proximity to our customers allows us to transport their goods quickly, reliably, and efficiently. | 10-k.txt:752-752: Prior to June 1, 2026, FedEx Freight operated as a group of wholly owned subsidiaries of FedEx. On December 19, 2024, FedEx announced its plan to spin-off FedEx Freight into an independent, publicly traded company. On June 1, 2026, FedEx completed the Spin-Off through its distribution of 80.1% of the outstanding shares of our common stock on a pro-rata basis to the holders of FedEx common stock. Following the Spin-Off, our common stock began trading under the ticker symbol “FDXF” on the New York Stock Exchange (“NYSE”). | 10-k.txt:763-763: Effective for the period beginning June 1, 2026, the Company's fiscal year-end has changed from May 31 to December 31. Except as otherwise specified, any reference to a year in this Annual Report indicates our fiscal year ended May 31, 2026 or ended May 31 of the year referenced, and comparisons are to the corresponding period of the prior year. | 10-k.txt:743-743: A premium, time-definite LTL service designed for shipments requiring the fastest available transit. Priority offers industry-leading published transit times, including next-business-day service for shipments traveling up to 600 miles and second-business-day service for shipments traveling up to 1,600 miles. The service provides broad coverage across the United States, Canada, and Mexico and is backed by a money-back service guarantee if published delivery commitments are not met, providing customers with a high degree of reliability for time-critical freight. | 10-k.txt:747-747: A value-oriented LTL service designed for shipments with more flexible transit requirements. Economy provides broad coverage across the United States and Canada, including service to and from Puerto Rico and service to the U.S. Virgin Islands through strategic alliances. The service offers reliable and cost-effective transportation for customers seeking to optimize shipping costs while maintaining consistent service performance. Shipments moving under FedEx Freight Economy are generally not covered by a money-back service guarantee."
+    },
+    {
+      "claim": "Other number L8.1",
+      "report_said": "$3.3 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:41-41: Revenue of $3.3 billion, a 9.2% increase | exhibit-99-1.txt:75-85: FedEx Freight revenue increased | 9.2% | year-over-year for the four months ended September 30, 2026. The | increase was primarily | driven by | the favorable impact of fuel surcharge revenue, higher weight per shipment, an | additional operating day, and an increase in base revenue per | hundredweight | . These factors were partially offset | by softer volumes | . | exhibit-99-1.txt:43-44: Operating income of $383 million, a 6.1% decrease; adjusted operating income of $510 million, a | 16.4% increase | exhibit-99-1.txt:86-94: FedEx Freight adjusted operating income increased | 16.4% | year-over-year for the four months ended September | 30, 2026. The increase was primarily driven by higher revenue, partially offset by performance-based | 2 | compensation and merit-related expenses, | Transition Service Agreement (TSA) costs as a result of the spin-off, | and planned higher costs to operate the standalone business, primarily related to information technology | . | exhibit-99-1.txt:12-14: Achieved Second Consecutive Quarter of | Record-Low Claims Ratio, | Reflecting Improved Customer Experience"
+    },
+    {
+      "claim": "Other number L8.2",
+      "report_said": "9.2%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:41-41: Revenue of $3.3 billion, a 9.2% increase | exhibit-99-1.txt:75-85: FedEx Freight revenue increased | 9.2% | year-over-year for the four months ended September 30, 2026. The | increase was primarily | driven by | the favorable impact of fuel surcharge revenue, higher weight per shipment, an | additional operating day, and an increase in base revenue per | hundredweight | . These factors were partially offset | by softer volumes | . | exhibit-99-1.txt:43-44: Operating income of $383 million, a 6.1% decrease; adjusted operating income of $510 million, a | 16.4% increase | exhibit-99-1.txt:86-94: FedEx Freight adjusted operating income increased | 16.4% | year-over-year for the four months ended September | 30, 2026. The increase was primarily driven by higher revenue, partially offset by performance-based | 2 | compensation and merit-related expenses, | Transition Service Agreement (TSA) costs as a result of the spin-off, | and planned higher costs to operate the standalone business, primarily related to information technology | . | exhibit-99-1.txt:12-14: Achieved Second Consecutive Quarter of | Record-Low Claims Ratio, | Reflecting Improved Customer Experience"
+    },
+    {
+      "claim": "Other number L8.3",
+      "report_said": "16.4%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:41-41: Revenue of $3.3 billion, a 9.2% increase | exhibit-99-1.txt:75-85: FedEx Freight revenue increased | 9.2% | year-over-year for the four months ended September 30, 2026. The | increase was primarily | driven by | the favorable impact of fuel surcharge revenue, higher weight per shipment, an | additional operating day, and an increase in base revenue per | hundredweight | . These factors were partially offset | by softer volumes | . | exhibit-99-1.txt:43-44: Operating income of $383 million, a 6.1% decrease; adjusted operating income of $510 million, a | 16.4% increase | exhibit-99-1.txt:86-94: FedEx Freight adjusted operating income increased | 16.4% | year-over-year for the four months ended September | 30, 2026. The increase was primarily driven by higher revenue, partially offset by performance-based | 2 | compensation and merit-related expenses, | Transition Service Agreement (TSA) costs as a result of the spin-off, | and planned higher costs to operate the standalone business, primarily related to information technology | . | exhibit-99-1.txt:12-14: Achieved Second Consecutive Quarter of | Record-Low Claims Ratio, | Reflecting Improved Customer Experience"
+    },
+    {
+      "claim": "Other number L8.4",
+      "report_said": "$510 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:41-41: Revenue of $3.3 billion, a 9.2% increase | exhibit-99-1.txt:75-85: FedEx Freight revenue increased | 9.2% | year-over-year for the four months ended September 30, 2026. The | increase was primarily | driven by | the favorable impact of fuel surcharge revenue, higher weight per shipment, an | additional operating day, and an increase in base revenue per | hundredweight | . These factors were partially offset | by softer volumes | . | exhibit-99-1.txt:43-44: Operating income of $383 million, a 6.1% decrease; adjusted operating income of $510 million, a | 16.4% increase | exhibit-99-1.txt:86-94: FedEx Freight adjusted operating income increased | 16.4% | year-over-year for the four months ended September | 30, 2026. The increase was primarily driven by higher revenue, partially offset by performance-based | 2 | compensation and merit-related expenses, | Transition Service Agreement (TSA) costs as a result of the spin-off, | and planned higher costs to operate the standalone business, primarily related to information technology | . | exhibit-99-1.txt:12-14: Achieved Second Consecutive Quarter of | Record-Low Claims Ratio, | Reflecting Improved Customer Experience"
+    },
+    {
+      "claim": "Other number L8.5",
+      "report_said": "6.1%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:41-41: Revenue of $3.3 billion, a 9.2% increase | exhibit-99-1.txt:75-85: FedEx Freight revenue increased | 9.2% | year-over-year for the four months ended September 30, 2026. The | increase was primarily | driven by | the favorable impact of fuel surcharge revenue, higher weight per shipment, an | additional operating day, and an increase in base revenue per | hundredweight | . These factors were partially offset | by softer volumes | . | exhibit-99-1.txt:43-44: Operating income of $383 million, a 6.1% decrease; adjusted operating income of $510 million, a | 16.4% increase | exhibit-99-1.txt:86-94: FedEx Freight adjusted operating income increased | 16.4% | year-over-year for the four months ended September | 30, 2026. The increase was primarily driven by higher revenue, partially offset by performance-based | 2 | compensation and merit-related expenses, | Transition Service Agreement (TSA) costs as a result of the spin-off, | and planned higher costs to operate the standalone business, primarily related to information technology | . | exhibit-99-1.txt:12-14: Achieved Second Consecutive Quarter of | Record-Low Claims Ratio, | Reflecting Improved Customer Experience"
+    },
+    {
+      "claim": "Other number L8.6",
+      "report_said": "$383 million",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:41-41: Revenue of $3.3 billion, a 9.2% increase | exhibit-99-1.txt:75-85: FedEx Freight revenue increased | 9.2% | year-over-year for the four months ended September 30, 2026. The | increase was primarily | driven by | the favorable impact of fuel surcharge revenue, higher weight per shipment, an | additional operating day, and an increase in base revenue per | hundredweight | . These factors were partially offset | by softer volumes | . | exhibit-99-1.txt:43-44: Operating income of $383 million, a 6.1% decrease; adjusted operating income of $510 million, a | 16.4% increase | exhibit-99-1.txt:86-94: FedEx Freight adjusted operating income increased | 16.4% | year-over-year for the four months ended September | 30, 2026. The increase was primarily driven by higher revenue, partially offset by performance-based | 2 | compensation and merit-related expenses, | Transition Service Agreement (TSA) costs as a result of the spin-off, | and planned higher costs to operate the standalone business, primarily related to information technology | . | exhibit-99-1.txt:12-14: Achieved Second Consecutive Quarter of | Record-Low Claims Ratio, | Reflecting Improved Customer Experience"
+    },
+    {
+      "claim": "Other number L11.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L11.2",
+      "report_said": "26,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:773-773: We are the largest LTL freight carrier in North America with more than 26,000 service center doors and established infrastructure and coverage across 98% of all ZIP Codes in the United States (exclusive of military and PO ZIP Codes) as of June 1, 2026. Our network is strategically aligned with the densest freight corridors in the United States and we have built our infrastructure to serve these high-demand areas efficiently. The combination of our service center door count and proximity to the customer base enables greater supply chain flexibility and efficiency, specifically cross-docking, which streamlines the loading process. This, combined with our fleet size, accelerates our speed and enhances our quality of service. FedEx Freight’s network proximity generally allows it to maintain consistent service levels even during peak periods, as demonstrated by our ability to flex capacity during peak shipping seasons."
+    },
+    {
+      "claim": "Other number L11.3",
+      "report_said": "98%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:773-773: We are the largest LTL freight carrier in North America with more than 26,000 service center doors and established infrastructure and coverage across 98% of all ZIP Codes in the United States (exclusive of military and PO ZIP Codes) as of June 1, 2026. Our network is strategically aligned with the densest freight corridors in the United States and we have built our infrastructure to serve these high-demand areas efficiently. The combination of our service center door count and proximity to the customer base enables greater supply chain flexibility and efficiency, specifically cross-docking, which streamlines the loading process. This, combined with our fleet size, accelerates our speed and enhances our quality of service. FedEx Freight’s network proximity generally allows it to maintain consistent service levels even during peak periods, as demonstrated by our ability to flex capacity during peak shipping seasons."
+    },
+    {
+      "claim": "Other number L12.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L12.2",
+      "report_said": "1.4%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:56-58: Average daily shipments of | 88.9 thousand | , a 1.4% decrease | exhibit-99-1.txt:72-73: Tonnage per day of 41.7 thousand tons, | flat"
+    },
+    {
+      "claim": "Other number L12.3",
+      "report_said": "88.9 thousand",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:56-58: Average daily shipments of | 88.9 thousand | , a 1.4% decrease | exhibit-99-1.txt:72-73: Tonnage per day of 41.7 thousand tons, | flat"
+    },
+    {
+      "claim": "Other number L12.4",
+      "report_said": "41.7 thousand",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:56-58: Average daily shipments of | 88.9 thousand | , a 1.4% decrease | exhibit-99-1.txt:72-73: Tonnage per day of 41.7 thousand tons, | flat"
+    },
+    {
+      "claim": "Other number L13.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L13.2",
+      "report_said": "9.2%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:41-41: Revenue of $3.3 billion, a 9.2% increase | exhibit-99-1.txt:56-58: Average daily shipments of | 88.9 thousand | , a 1.4% decrease"
+    },
+    {
+      "claim": "Other number L13.3",
+      "report_said": "1.4%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:41-41: Revenue of $3.3 billion, a 9.2% increase | exhibit-99-1.txt:56-58: Average daily shipments of | 88.9 thousand | , a 1.4% decrease"
+    },
+    {
+      "claim": "Other number L15.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L16.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L17.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L23.1",
+      "report_said": "$2.30 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:797-797: We are executing on multi-faceted commercial initiatives to elevate our value proposition, strengthen go-to-market effectiveness, and enhance and simplify the customer experience. These include streamlining online tools, improving customer support channels, reducing cargo claims, and offering more flexible service options to enhance the customer experience. In connection with the Spin-Off, we rapidly scaled a dedicated LTL sales organization, attracting top industry talent that is focused on providing a leading customer value proposition supported through a superior delivery experience and data-driven, personalized service. | 10-k.txt:798-798: In addition to pursuing growth across the full customer base, we are focused on incremental growth from several verticals and end markets such as: small and medium sized businesses (“SMBs”), healthcare, grocery, and data centers and energy. We have undertaken numerous related commercial initiatives, including scaling field sales for SMB growth; grocery channel expansion through preferred carrier status; and healthcare product solutions leveraging FedEx Custom Critical. | exhibit-99-1.txt:165-171: FedEx Freight is also introducing guidance for the three months ending December 31, | 2026: | • | Revenue of $2.30 billion to $2.37 billion, compared to | $2.07 | billion for the three months | ended December 31, 2025;"
+    },
+    {
+      "claim": "Other number L23.2",
+      "report_said": "$2.37 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:797-797: We are executing on multi-faceted commercial initiatives to elevate our value proposition, strengthen go-to-market effectiveness, and enhance and simplify the customer experience. These include streamlining online tools, improving customer support channels, reducing cargo claims, and offering more flexible service options to enhance the customer experience. In connection with the Spin-Off, we rapidly scaled a dedicated LTL sales organization, attracting top industry talent that is focused on providing a leading customer value proposition supported through a superior delivery experience and data-driven, personalized service. | 10-k.txt:798-798: In addition to pursuing growth across the full customer base, we are focused on incremental growth from several verticals and end markets such as: small and medium sized businesses (“SMBs”), healthcare, grocery, and data centers and energy. We have undertaken numerous related commercial initiatives, including scaling field sales for SMB growth; grocery channel expansion through preferred carrier status; and healthcare product solutions leveraging FedEx Custom Critical. | exhibit-99-1.txt:165-171: FedEx Freight is also introducing guidance for the three months ending December 31, | 2026: | • | Revenue of $2.30 billion to $2.37 billion, compared to | $2.07 | billion for the three months | ended December 31, 2025;"
+    },
+    {
+      "claim": "Other number L23.3",
+      "report_said": "$2.07 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:797-797: We are executing on multi-faceted commercial initiatives to elevate our value proposition, strengthen go-to-market effectiveness, and enhance and simplify the customer experience. These include streamlining online tools, improving customer support channels, reducing cargo claims, and offering more flexible service options to enhance the customer experience. In connection with the Spin-Off, we rapidly scaled a dedicated LTL sales organization, attracting top industry talent that is focused on providing a leading customer value proposition supported through a superior delivery experience and data-driven, personalized service. | 10-k.txt:798-798: In addition to pursuing growth across the full customer base, we are focused on incremental growth from several verticals and end markets such as: small and medium sized businesses (“SMBs”), healthcare, grocery, and data centers and energy. We have undertaken numerous related commercial initiatives, including scaling field sales for SMB growth; grocery channel expansion through preferred carrier status; and healthcare product solutions leveraging FedEx Custom Critical. | exhibit-99-1.txt:165-171: FedEx Freight is also introducing guidance for the three months ending December 31, | 2026: | • | Revenue of $2.30 billion to $2.37 billion, compared to | $2.07 | billion for the three months | ended December 31, 2025;"
+    },
+    {
+      "claim": "Other number L25.1",
+      "report_said": "1.4%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:56-58: Average daily shipments of | 88.9 thousand | , a 1.4% decrease | exhibit-99-1.txt:75-85: FedEx Freight revenue increased | 9.2% | year-over-year for the four months ended September 30, 2026. The | increase was primarily | driven by | the favorable impact of fuel surcharge revenue, higher weight per shipment, an | additional operating day, and an increase in base revenue per | hundredweight | . These factors were partially offset | by softer volumes | . | 10-k.txt:1307-1307: our ability to manage our cost structure (capital expenditures and operating expenses) to match shifting volume levels; and"
+    },
+    {
+      "claim": "Other number L32.1",
+      "report_said": "$4,264,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "facts.json:long_term_debt:current: 4264000000; tag us-gaap:LongTermDebt; period 2026-05-31; accession 0001628280-26-053359"
+    },
+    {
+      "claim": "Other number L33.1",
+      "report_said": "1",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L33.2",
+      "report_said": "-$497,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {} | facts.json:stockholders_equity:current: -497000000; tag us-gaap:StockholdersEquity; period 2026-05-31; accession 0001628280-26-053359 | facts.json:long_term_debt:current: 4264000000; tag us-gaap:LongTermDebt; period 2026-05-31; accession 0001628280-26-053359"
+    },
+    {
+      "claim": "Other number L33.3",
+      "report_said": "-$212,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {} | facts.json:stockholders_equity:current: -497000000; tag us-gaap:StockholdersEquity; period 2026-05-31; accession 0001628280-26-053359 | facts.json:long_term_debt:current: 4264000000; tag us-gaap:LongTermDebt; period 2026-05-31; accession 0001628280-26-053359"
+    },
+    {
+      "claim": "Other number L33.4",
+      "report_said": "$4,264,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {} | facts.json:stockholders_equity:current: -497000000; tag us-gaap:StockholdersEquity; period 2026-05-31; accession 0001628280-26-053359 | facts.json:long_term_debt:current: 4264000000; tag us-gaap:LongTermDebt; period 2026-05-31; accession 0001628280-26-053359"
+    },
+    {
+      "claim": "Other number L34.1",
+      "report_said": "1",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L34.2",
+      "report_said": "25.0434",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 109.69 / 4.38; result 25.0434; periods {\"diluted_eps_period_end\": \"2026-05-31\"}; sources {} | calculations.json:operating_margin: 540000000 / 8795000000; result 0.0613985; periods {\"period_end\": \"2026-05-31\"}; sources {} | calculations.json:free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {} | facts.json:diluted_eps:current: 4.38; tag us-gaap:EarningsPerShareDiluted; period 2026-05-31; accession 0001628280-26-053359 | manifest.json:price: 109.69"
+    },
+    {
+      "claim": "Other number L34.3",
+      "report_said": "$109.69",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 109.69 / 4.38; result 25.0434; periods {\"diluted_eps_period_end\": \"2026-05-31\"}; sources {} | calculations.json:operating_margin: 540000000 / 8795000000; result 0.0613985; periods {\"period_end\": \"2026-05-31\"}; sources {} | calculations.json:free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {} | facts.json:diluted_eps:current: 4.38; tag us-gaap:EarningsPerShareDiluted; period 2026-05-31; accession 0001628280-26-053359 | manifest.json:price: 109.69"
+    },
+    {
+      "claim": "Other number L34.4",
+      "report_said": "$4.38",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 109.69 / 4.38; result 25.0434; periods {\"diluted_eps_period_end\": \"2026-05-31\"}; sources {} | calculations.json:operating_margin: 540000000 / 8795000000; result 0.0613985; periods {\"period_end\": \"2026-05-31\"}; sources {} | calculations.json:free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {} | facts.json:diluted_eps:current: 4.38; tag us-gaap:EarningsPerShareDiluted; period 2026-05-31; accession 0001628280-26-053359 | manifest.json:price: 109.69"
+    },
+    {
+      "claim": "Other number L34.5",
+      "report_said": "6.1399%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 109.69 / 4.38; result 25.0434; periods {\"diluted_eps_period_end\": \"2026-05-31\"}; sources {} | calculations.json:operating_margin: 540000000 / 8795000000; result 0.0613985; periods {\"period_end\": \"2026-05-31\"}; sources {} | calculations.json:free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {} | facts.json:diluted_eps:current: 4.38; tag us-gaap:EarningsPerShareDiluted; period 2026-05-31; accession 0001628280-26-053359 | manifest.json:price: 109.69"
+    },
+    {
+      "claim": "Other number L34.6",
+      "report_said": "-$212,000,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 109.69 / 4.38; result 25.0434; periods {\"diluted_eps_period_end\": \"2026-05-31\"}; sources {} | calculations.json:operating_margin: 540000000 / 8795000000; result 0.0613985; periods {\"period_end\": \"2026-05-31\"}; sources {} | calculations.json:free_cash_flow: 167000000 - 379000000; result -2.12e+08; periods {\"period_end\": \"2026-05-31\"}; sources {} | facts.json:diluted_eps:current: 4.38; tag us-gaap:EarningsPerShareDiluted; period 2026-05-31; accession 0001628280-26-053359 | manifest.json:price: 109.69"
+    },
+    {
+      "claim": "Other number L35.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    }
+  ],
+  "semantic_review": null,
+  "semantic_raw": "",
+  "semantic_error": ""
+}

@@ -4,5 +4,19 @@
   "view_time": "2026-11-21T15:57:36-05:00",
   "direction": "less",
   "deciding_number_usd_per_share": "-1.71",
-  "status": "reaction pending the first regular close after filing"
+  "status": "reaction available",
+  "market_data_summary": {
+    "source": "Nasdaq official historical endpoint",
+    "source_url": "https://api.nasdaq.com/api/quote/SUNE/historical?assetclass=stocks&fromdate=2026-11-19&todate=2026-11-24&limit=5000",
+    "currency": "USD",
+    "pre_filing_close": {
+      "pricing_date": "2026-11-20",
+      "close": "1.71"
+    },
+    "first_post_filing_close": {
+      "pricing_date": "2026-11-23",
+      "close": "1.76"
+    },
+    "reaction_percent": "2.923976608187134502923976608"
+  }
 }

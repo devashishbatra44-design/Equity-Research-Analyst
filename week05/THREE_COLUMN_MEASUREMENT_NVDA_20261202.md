@@ -1,0 +1,30 @@
+# NVDA comparison of parts and joined output
+
+Status: complete AI-assisted comparison of the preferred December 2 local packet. Independent human financial review remains.
+
+Prices use the approved December 1, 2026 cutoff. Amounts and fiscal periods stay as printed in the saved sources. Annual and quarterly figures are separate.
+
+| Item | Parts alone | Joined desk | Filing or deterministic benchmark |
+|---|---|---|---|
+| 1. Total revenue, latest fiscal year | Annual total revenue was $215.938 billion (facts.json:total_revenue). | Annual total revenue was $215.938 billion (facts.json:total_revenue). | $215.938 billion; Annual period ending 2026-01-25; accession 0001045810-26-000021; us-gaap:Revenues; period 2026-01-25; accession 0001045810-26-000021 |
+| 2. Revenue growth versus prior year | Annual revenue growth was 65.4735% (calculations.json:revenue_growth). | Annual revenue growth was 65.4735% (calculations.json:revenue_growth). | 65.4735%; Annual period ending 2026-01-25; accession 0001045810-26-000021; (215938000000 - 130497000000) / 130497000000 |
+| 3. Operating income and operating margin | Annual operating income was $130.387 billion (facts.json:operating_income). Annual operating margin was 60.3817% (calculations.json:operating_margin). | Annual operating income was $130.387 billion (facts.json:operating_income). Annual operating margin was 60.3817% (calculations.json:operating_margin). | $130.387 billion; 60.3817%; Annual period ending 2026-01-25; accession 0001045810-26-000021; us-gaap:OperatingIncomeLoss; 130387000000 / 215938000000 |
+| 4. Net income attributable to the company | Annual net income attributable to the company was $120.067 billion (facts.json:net_income). | Annual net income attributable to the company was $120.067 billion (facts.json:net_income). | $120.067 billion; Annual period ending 2026-01-25; accession 0001045810-26-000021; us-gaap:NetIncomeLoss; period 2026-01-25 |
+| 5. Diluted earnings per share, GAAP | Annual GAAP diluted EPS was $4.90 (facts.json:diluted_eps). | Annual GAAP diluted EPS was $4.90 (facts.json:diluted_eps). | $4.90; Annual period ending 2026-01-25; accession 0001045810-26-000021; us-gaap:EarningsPerShareDiluted; period 2026-01-25; 10-k.txt:2140: Diluted \| $ \| 4.90 \| $ \| 2.94 \| $ \| 1.19 |
+| 6. Return on average equity | Return on average equity was 101.4851% (calculations.json:return_on_average_equity). | Return on average equity was 101.4851% (calculations.json:return_on_average_equity). | 101.4851%; Annual period ending 2026-01-25; accession 0001045810-26-000021; 120067000000 / ((157293000000 + 79327000000) / 2) |
+| 7. Debt to equity, including current debt | Debt to equity was 0.0538x (calculations.json:debt_to_equity). | Debt to equity was 0.0538x (calculations.json:debt_to_equity). | 0.0538; Annual period ending 2026-01-25; accession 0001045810-26-000021; (7469000000 + 999000000) / 157293000000 |
+| 8. Free cash flow | Free cash flow was $96.676 billion (calculations.json:free_cash_flow). | Free cash flow was $96.676 billion (calculations.json:free_cash_flow). | $96.676 billion; Annual period ending 2026-01-25; accession 0001045810-26-000021; 102718000000 - 6042000000 |
+| 9. Latest-quarter revenue | Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145). | Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145). | $115.844 billion; Latest quarter in the saved earnings release; see the cited release columns; accession 0001045810-26-000088; Revenue \| $ \| 115,844 \| $ \| 57,006 \| $ \| 293,681 \| $ \| 147,811 |
+| 10. Quarter revenue growth versus the same quarter last year | Quarter revenue growth was 103.2137% (calculations.json:quarter_revenue_growth). | Quarter revenue growth was 103.2137% (calculations.json:quarter_revenue_growth). | 103.2137%; Latest quarter in the saved earnings release; see the cited release columns; accession 0001045810-26-000088; (1.15844e+11 - 5.7006e+10) / 5.7006e+10 |
+| 11. Quarter diluted EPS, GAAP | Quarter GAAP diluted EPS was $2.70 (exhibit-99-1.txt:14). | Quarter GAAP diluted EPS was $2.70 (exhibit-99-1.txt:14). | $2.70; Latest quarter in the saved earnings release; see the cited release columns; accession 0001045810-26-000088; NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively. GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively. |
+| 12. The view | Worksheet price view: passes the frozen valuation and client-liquidity rules; conviction: high | Worksheet price view: passes the frozen valuation and client-liquidity rules; conviction: high | Code judgment under the frozen valuation and liquidity rules; worksheet_calculations.json and HUMAN_WORKSHEET_CONFIG.md. This is separate from the team Buy/Hold/Sell recommendation. |
+| 13. The deciding number | Low-case value: 177.73 USD/share; low value minus close: passes USD/share | Low-case value: 177.73 USD/share; low value minus close: passes USD/share | Approved multiple × audited owner cash flow ÷ annual diluted shares. See LOW_VALUE in the saved worksheet.json, its period, units, filing accessions and printed arithmetic. Compare with the December 1 LSEG close in market_summary.json. |
+
+Changed rows: 0 of 13. No core financial claim was rewritten by the join.
+
+The join adds the saved screen and pick, frozen inputs, checked worksheet, ownership evidence, output guards and one filing-first final report. These controls do not establish a measured improvement in investment accuracy.
+
+The team portion was saved inside the actual joined execution. The separate worksheet was built in a different actual call. This is a saved-output comparison, not a randomized or causal experiment.
+
+[Detailed source hashes and row records](evidence/local_completion_20261202/NVDA_comparison.json).
+[Preferred report](review_packets/20261203/joined_reports/NVDA/report.md).

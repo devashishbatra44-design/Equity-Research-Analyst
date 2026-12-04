@@ -1,0 +1,141 @@
+{
+  "checked_at_utc": "2026-12-03T23:54:30.378520+00:00",
+  "source": "LSEG Workspace, consistent with user-confirmed export workflow",
+  "input_path": "/Users/devashish/Downloads/Price History_20261203_1852.xlsx",
+  "input_sha256": "af4f7a86663bd40f6797ec525c2a3630b5d596d6c613be4fa33cd11677263f36",
+  "worksheet": "Sheet 1",
+  "metadata": {
+    "A1": "Costco Wholesale Corp | Price History                                          03-Dec-2026 18:52",
+    "A4": "COST.OQ",
+    "A5": "Interval: Daily",
+    "A6": "History Period: 01-Aug-2025 - 03-Dec-2026",
+    "A7": "Currency Conversion: USD"
+  },
+  "instrument": "COST.OQ",
+  "currency_conversion_label": "USD",
+  "header_row": 29,
+  "earliest_date": "2025-08-01",
+  "latest_date": "2026-12-03",
+  "observations": 338,
+  "invalid_close_count": 0,
+  "event_pairs": [
+    {
+      "accession": "0000909832-24-000043",
+      "release_date": "2024-09-26",
+      "pre_date": "2024-09-26",
+      "post_date": "2024-09-27",
+      "pre_present": false,
+      "post_present": false,
+      "complete_valid_pair": false,
+      "pre_source_cells": null,
+      "post_source_cells": null
+    },
+    {
+      "accession": "0000909832-24-000075",
+      "release_date": "2024-12-12",
+      "pre_date": "2024-12-12",
+      "post_date": "2024-12-13",
+      "pre_present": false,
+      "post_present": false,
+      "complete_valid_pair": false,
+      "pre_source_cells": null,
+      "post_source_cells": null
+    },
+    {
+      "accession": "0000909832-25-000012",
+      "release_date": "2025-03-06",
+      "pre_date": "2025-03-06",
+      "post_date": "2025-03-07",
+      "pre_present": false,
+      "post_present": false,
+      "complete_valid_pair": false,
+      "pre_source_cells": null,
+      "post_source_cells": null
+    },
+    {
+      "accession": "0000909832-25-000031",
+      "release_date": "2025-05-29",
+      "pre_date": "2025-05-29",
+      "post_date": "2025-05-30",
+      "pre_present": false,
+      "post_present": false,
+      "complete_valid_pair": false,
+      "pre_source_cells": null,
+      "post_source_cells": null
+    },
+    {
+      "accession": "0000909832-25-000093",
+      "release_date": "2025-09-25",
+      "pre_date": "2025-09-25",
+      "post_date": "2025-09-26",
+      "pre_present": true,
+      "post_present": true,
+      "complete_valid_pair": true,
+      "pre_source_cells": "A329:C329",
+      "post_source_cells": "A328:C328"
+    },
+    {
+      "accession": "0000909832-25-000164",
+      "release_date": "2025-12-11",
+      "pre_date": "2025-12-11",
+      "post_date": "2025-12-12",
+      "pre_present": true,
+      "post_present": true,
+      "complete_valid_pair": true,
+      "pre_source_cells": "A275:C275",
+      "post_source_cells": "A274:C274"
+    },
+    {
+      "accession": "0000909832-26-000025",
+      "release_date": "2026-03-05",
+      "pre_date": "2026-03-05",
+      "post_date": "2026-03-06",
+      "pre_present": true,
+      "post_present": true,
+      "complete_valid_pair": true,
+      "pre_source_cells": "A219:C219",
+      "post_source_cells": "A218:C218"
+    },
+    {
+      "accession": "0000909832-26-000046",
+      "release_date": "2026-05-28",
+      "pre_date": "2026-05-28",
+      "post_date": "2026-05-29",
+      "pre_present": true,
+      "post_present": true,
+      "complete_valid_pair": true,
+      "pre_source_cells": "A161:C161",
+      "post_source_cells": "A160:C160"
+    }
+  ],
+  "complete_required_pairs": 4,
+  "missing_required_pairs": [
+    {
+      "release_date": "2024-09-26",
+      "pre_date": "2024-09-26",
+      "post_date": "2024-09-27"
+    },
+    {
+      "release_date": "2024-12-12",
+      "pre_date": "2024-12-12",
+      "post_date": "2024-12-13"
+    },
+    {
+      "release_date": "2025-03-06",
+      "pre_date": "2025-03-06",
+      "post_date": "2025-03-07"
+    },
+    {
+      "release_date": "2025-05-29",
+      "pre_date": "2025-05-29",
+      "post_date": "2025-05-30"
+    }
+  ],
+  "accepted_for_eight_release_calculation": false,
+  "eight_release_median_computed": false,
+  "WRDS_source_requirement_satisfied": false,
+  "input_unchanged": true,
+  "raw_prices_or_volumes_printed_saved_or_committed": false,
+  "source_workbook_copied_to_repository": false,
+  "next_action": "Extend only the LSEG export start to September 26, 2024 or earlier; the current December 3, 2026 end can remain. Keep Daily, USD, Close and Adjusted Close."
+}

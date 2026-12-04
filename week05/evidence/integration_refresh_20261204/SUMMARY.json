@@ -1,0 +1,44 @@
+{
+  "prepared_at_utc": "2026-12-04T19:14:42.923100+00:00",
+  "status": "all_current_Week5_review_work_complete_locally_publication_and_merge_pending",
+  "branch": "review/week5-integration-20261204",
+  "local_checkout": "/private/tmp/week5_integration_20261204",
+  "published_source_base": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+  "official_main_base": "4914ffe706f4c25923bd720f2ea1bdeba30da972",
+  "clean_preservation_and_coordinator_review_commit": "5d7ab77c2e6284caa70fcf5fc4fdf9dcabe35eb3",
+  "latest_Jeenay_review_head": "b793e138e2df8d107eff2b880018a709c1a3121f",
+  "new_review_owner": "Devashish Batra with OpenAI Codex assistance",
+  "Jason_historical_review_preserved_byte_identically": true,
+  "new_Jason_attestation_claimed": false,
+  "wait_for_Jason_laptop_required_for_current_review": false,
+  "new_review_validation": {
+    "original_run_file_hashes": 100,
+    "first_line_accessions": 174,
+    "ownership_metadata_records": 164,
+    "packet_files_unchanged": 120,
+    "source_network_guard_confirmed": true
+  },
+  "prior_332_test_result": "unchanged validated runtime and test bytes, including 86 source/test files; full suite not repeated for review/document changes",
+  "new_full_suite_or_native_platform_matrix_run": false,
+  "prior_three_identical_replays_preserved": true,
+  "new_model_calls": 0,
+  "checked_local_links": 225,
+  "missing_local_links": 0,
+  "diagram_filename_findings_resolved": true,
+  "reported_LSEG_classroom_approval_recorded": true,
+  "official_four_person_roster_accepted": true,
+  "undefined_Step10_is_Week5_blocker": false,
+  "main_merged": false,
+  "candidate_published": false,
+  "PR_opened": false,
+  "remaining_Week5_steps": [
+    "Approve publication and open the refreshed integration PR",
+    "Approve final main merge after review, verify merged state and update/close completed records"
+  ],
+  "separate_open_items": [
+    "Week6 fresh README-only ready check",
+    "Old fork/retained-history cleanup",
+    "Later member-written paragraphs, presentation and private peer evaluations"
+  ],
+  "source_review_scope": "Saved-source provenance; not new independent human verification of all Form4 XML or every financial claim"
+}

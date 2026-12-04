@@ -1,0 +1,14 @@
+{
+  "ticker": "AMAT",
+  "spinoff_facts": [],
+  "owner_cash_flow_usd_millions": "5173",
+  "diluted_weighted_average_shares_millions": "808.000000",
+  "low_value_usd_per_share": "176.25",
+  "mid_value_usd_per_share": "234.96",
+  "price_against_low_case": "fails",
+  "median_daily_dollar_volume_usd": "1059471407.53",
+  "judgment": "The persona evidence is qualitative and is not converted into a numeric score.",
+  "view": "fails at least one frozen valuation or client-liquidity rule",
+  "conviction": "low",
+  "qualifying_form4_purchases": 0
+}

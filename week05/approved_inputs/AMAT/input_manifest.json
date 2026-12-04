@@ -1,0 +1,11 @@
+{
+  "ticker": "AMAT",
+  "status": "approved input freeze; no fresh-run acceptance claim",
+  "files_sha256": {
+    "HUMAN_WORKSHEET_CONFIG.md": "a83a99357d13d364158d68f4ac19e85f91a6e71427017a5b47f5230056082190",
+    "HUMAN_INVESTOR_PERSONA.md": "8f680d9edd0980b69ace4cea2c353383055990c2a98a737a83b1728e8c835b9c",
+    "frozen_numeric_config.json": "af2e9e7b526d82cf0f88deae0e395270111175798671f03aff5f4eaca4e3a5ad"
+  },
+  "approval_record": "week05/human_input_drafts/VALUES_AND_RULES_APPROVAL.md",
+  "original_persona_sha256": "88a2d12fe99dd231720ca8a3f42fe23c7b6f00dfb234c2a5e82e5163a5e08087"
+}

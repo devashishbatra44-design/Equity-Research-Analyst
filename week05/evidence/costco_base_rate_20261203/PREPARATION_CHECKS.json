@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-12-03T21:29:04.144911+00:00",
+  "eight_unique_prior_releases": true,
+  "reference_release_excluded": true,
+  "index_and_primary_document_checks_passed": true,
+  "UTC_to_Eastern_offsets_verified_against_indices": true,
+  "incomplete_price_free_template_refused": true,
+  "licensed_prices_retrieved": false,
+  "private_credentials_printed_or_saved": false,
+  "reactions_and_median": "not computed",
+  "human_checks": "pending",
+  "published": false
+}

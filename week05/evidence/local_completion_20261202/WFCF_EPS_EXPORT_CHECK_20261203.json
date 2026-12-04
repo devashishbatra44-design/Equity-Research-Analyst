@@ -1,0 +1,42 @@
+{
+  "status": "WFCF_EPS_source_check_complete_no_new_human_mark",
+  "recorded_at_utc": "2026-12-03T18:53:26.822805+00:00",
+  "source_file": "/Users/devashish/Downloads/Where Food Comes From Inc NasdaqCM WFCF Financials.xls",
+  "source_sha256": "4c9ac2ce31563110d12e0ed2da68a5ff6bf5e1948d552f3edfb384b896802303",
+  "source_provider_as_labelled": "Capital IQ & Proprietary Data",
+  "source_sheet": "Income Statement",
+  "currency": "USD",
+  "per_share_scale": "USD/share, not USD millions",
+  "source_cells": {
+    "F15": "12 months\nDec-31-2025",
+    "G15": "LTM\n12 months\nSep-30-2026",
+    "F67": 0.3,
+    "G67": 0.22
+  },
+  "annual_GAAP_diluted_EPS_USD": "0.30",
+  "annual_period_end": "2025-12-31",
+  "LTM_diluted_EPS_USD": "0.22",
+  "LTM_period_end": "2026-09-30",
+  "quarter_GAAP_diluted_EPS_USD": "0.17",
+  "quarter_period": "Three months ended September 30, 2026",
+  "quarter_filing_accession": "0001493152-26-051832",
+  "quarter_filing_exhibit": "99.1",
+  "quarter_source_lines": [
+    152,
+    153,
+    179,
+    182
+  ],
+  "quarter_rounding_check": "825 USD thousand net income / 4,986 thousand weighted-average diluted shares rounds to USD0.17/share",
+  "source_files_sha256": {
+    "10-k.txt": "55135df572c1690f6ada3117ac4820fe169fb4e4e130658cce7c15e9fec0c0be",
+    "exhibit-99-1.txt": "2fad026b8e28ff06065563ed52699e02503e6666b6d49cd8aeb83c3c86d2f6f9"
+  },
+  "annual_filing_accession": "0001493152-26-008155",
+  "annual_source_line": 1946,
+  "quarter_source_already_available": true,
+  "new_export_needed_for_quarter_EPS": false,
+  "original_Missing_mark_changed": false,
+  "workbook_modified": false,
+  "raw_workbook_copied_to_repository": false
+}

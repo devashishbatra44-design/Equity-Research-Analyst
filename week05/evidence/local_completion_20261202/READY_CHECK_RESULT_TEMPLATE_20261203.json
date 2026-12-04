@@ -1,0 +1,29 @@
+{
+  "status": "blank_template_not_completed_evidence",
+  "runner": null,
+  "eligibility_confirmation_in_runner_words": null,
+  "actual_commit": null,
+  "actual_readme_sha256": null,
+  "fresh_checkout_method": null,
+  "started_at_with_timezone": null,
+  "finished_at_with_timezone": null,
+  "environment": {
+    "operating_system": null,
+    "architecture": null,
+    "python_version": null,
+    "crewai_version": null
+  },
+  "own_machine_confirmed": null,
+  "own_permitted_credentials_confirmed_without_values": null,
+  "ticker_chosen_by_runner": null,
+  "exact_command_redacted": null,
+  "attempts_and_outcomes": [],
+  "final_report_path": null,
+  "run_manifest_path": null,
+  "verifier_or_guard_evidence_paths": [],
+  "help_received": null,
+  "readme_gaps": null,
+  "runner_confirmation_verbatim": null,
+  "reviewer_acceptance": null,
+  "contains_secret_values": false
+}

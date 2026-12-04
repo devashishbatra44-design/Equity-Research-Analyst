@@ -1,0 +1,41 @@
+{
+  "prepared_at_utc": "2026-12-04T06:02:40.821691+00:00",
+  "status": "published_with_Devashish_approval",
+  "candidate_repository": "/private/tmp/week5_python_floor_candidate_20261204",
+  "base_commit": "a93e50cb04e82184553513d21ed845f840df0454",
+  "candidate_commit": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+  "candidate_branch": "review/week5-python-floor-20261204",
+  "changed_files": [
+    "README.md",
+    "equity_research_crewai/pyproject.toml"
+  ],
+  "old_requirement": ">=3.10,<3.14",
+  "new_requirement": ">=3.11,<3.14",
+  "setup_change": "Recommend Python 3.12 and use python3.12 in the venv command",
+  "runtime_logic_changed": false,
+  "CrewAI_pins_changed": false,
+  "packet_bytes_changed": false,
+  "reviewer_source_commit_relabelled": false,
+  "root_HEAD_and_index_unchanged": true,
+  "publication_performed": true,
+  "main_merge_performed": false,
+  "reviewer_finding": "JEENAY_REPLAY_COORDINATOR_AUDIT_20261204.json",
+  "patch_record": "week05/evidence/local_completion_20261202/PYTHON_FLOOR_FIX_20261204.patch",
+  "permission_rule": "AGENTS.md: Ask before changing GitHub visibility or publishing user work.",
+  "local_validation": {
+    "recorded_at_utc": "2026-12-04T06:04:58.533435+00:00",
+    "command": ".venv/bin/python tools/run_offline_tests.py -q -p no:cacheprovider equity_research_crewai/tests/test_spinoff_seeker.py",
+    "passed": 12,
+    "seconds": 0.25,
+    "exit_code": 0,
+    "Python": "3.12.10",
+    "CrewAI": "1.9.3",
+    "full_332_suite_repeated": false,
+    "parsed_project_requirement": ">=3.11,<3.14"
+  },
+  "published_commit": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+  "remote_tip_verified": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+  "user_approval_verbatim": "okay approved",
+  "publication_receipt": "week05/evidence/local_completion_20261202/PYTHON_FLOOR_PUBLICATION_RECEIPT_20261204.json",
+  "reviewer_request_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7403127104"
+}

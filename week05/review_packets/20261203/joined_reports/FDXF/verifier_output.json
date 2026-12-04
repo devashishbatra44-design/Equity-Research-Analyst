@@ -1,0 +1,261 @@
+{
+  "code_marks": [
+    {
+      "claim": "1. Total revenue, latest fiscal year",
+      "report_said": "Annual total revenue was $8.795 billion (facts.json:total_revenue).",
+      "filing_says": "$8.795 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2026-05-31; accession 0001628280-26-053359"
+    },
+    {
+      "claim": "2. Revenue growth versus prior year",
+      "report_said": "Annual revenue growth was -1.0909% (calculations.json:revenue_growth).",
+      "filing_says": "-1.0909%",
+      "mark": "Correct",
+      "evidence": "(8795000000 - 8892000000) / 8892000000"
+    },
+    {
+      "claim": "3. Operating income and operating margin",
+      "report_said": "Annual operating income was $540.000 million (facts.json:operating_income). Annual operating margin was 6.1399% (calculations.json:operating_margin).",
+      "filing_says": "$540.000 million; 6.1399%",
+      "mark": "Correct",
+      "evidence": "us-gaap:OperatingIncomeLoss; 540000000 / 8795000000"
+    },
+    {
+      "claim": "4. Net income attributable to the company",
+      "report_said": "Annual net income attributable to the company was $655.000 million (facts.json:net_income).",
+      "filing_says": "$655.000 million",
+      "mark": "Correct",
+      "evidence": "us-gaap:NetIncomeLoss; period 2026-05-31"
+    },
+    {
+      "claim": "5. Diluted earnings per share, GAAP",
+      "report_said": "Annual GAAP diluted EPS was $4.38 (facts.json:diluted_eps).",
+      "filing_says": "$4.38",
+      "mark": "Correct",
+      "evidence": "us-gaap:EarningsPerShareDiluted; period 2026-05-31; 10-k.txt:1756: Diluted | $ | 4.38 | $ | 9.00 | $ | 10.53"
+    },
+    {
+      "claim": "6. Return on average equity",
+      "report_said": "Return on average equity was 69.0928% (calculations.json:return_on_average_equity).",
+      "filing_says": "69.0928%",
+      "mark": "Correct",
+      "evidence": "655000000 / ((-497000000 + 2393000000) / 2)"
+    },
+    {
+      "claim": "7. Debt to equity, including current debt",
+      "report_said": "Debt to equity was -8.5795x (calculations.json:debt_to_equity).",
+      "filing_says": "-8.5795",
+      "mark": "Correct",
+      "evidence": "4264000000 / -497000000"
+    },
+    {
+      "claim": "8. Free cash flow",
+      "report_said": "Free cash flow was -$212.000 million (calculations.json:free_cash_flow).",
+      "filing_says": "-$212.000 million",
+      "mark": "Correct",
+      "evidence": "167000000 - 379000000"
+    },
+    {
+      "claim": "9. Latest-quarter revenue",
+      "report_said": "Quarter total revenue was $2.442 billion (exhibit-99-1.txt:437).",
+      "filing_says": "$2.442 billion",
+      "mark": "Correct",
+      "evidence": "Revenue | $ 839 | $ 745 | $ 2,442 | $ 2,259 | $ 3,281 | $ 3,004"
+    },
+    {
+      "claim": "10. Quarter revenue growth versus the same quarter last year",
+      "report_said": "Quarter revenue growth was 8.1009% (calculations.json:quarter_revenue_growth).",
+      "filing_says": "8.1009%",
+      "mark": "Correct",
+      "evidence": "(2.442e+09 - 2.259e+09) / 2.259e+09"
+    },
+    {
+      "claim": "11. Quarter diluted EPS, GAAP",
+      "report_said": "Quarter GAAP diluted EPS was $0.98 (exhibit-99-1.txt:459).",
+      "filing_says": "$0.98",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:459: Diluted | $ 0.56 | $ 0.76 | $ 0.98 | $ 1.95 | $ 1.54 | $ 2.70"
+    },
+    {
+      "claim": "Insight 1",
+      "report_said": "Quarter total revenue was $2.442 billion (exhibit-99-1.txt:437). This strong quarterly top line, driven by the transition to calendar‑year reporting, masks the underlying annual revenue decline and suggests the recent growth may be temporary.",
+      "filing_says": "Revenue | $ 839 | $ 745 | $ 2,442 | $ 2,259 | $ 3,281 | $ 3,004 | quarter_revenue_growth: (2.442e+09 - 2.259e+09) / 2.259e+09; result 8.1009%",
+      "mark": "Correct",
+      "evidence": "Revenue | $ 839 | $ 745 | $ 2,442 | $ 2,259 | $ 3,281 | $ 3,004 | quarter_revenue_growth: (2.442e+09 - 2.259e+09) / 2.259e+09; result 8.1009%"
+    },
+    {
+      "claim": "Insight 2",
+      "report_said": "The filing states: \"Our robust network established through almost **60** (10-k.txt:739) years of operations and consisting of more than **26,000** (10-k.txt:739) service center doors strategically positioned in high‑demand regions provides critical services that facilitate the transport of goods in North America and powers the supply chains of our customers.\" (10-k.txt:739) The **1.4%** (exhibit-99-1.txt:58) decrease in average daily shipments to **88.9** (exhibit-99-1.txt:57) thousand may limit margin expansion.",
+      "filing_says": "Headquartered in Memphis, Tennessee, FedEx Freight is the largest North American less-than-truckload (“LTL”) freight carrier, with industry-leading transit times and service levels, offering choice, simplicity, and reliability to meet the needs of LTL shippers while operating ethically with a commitment to “Safety Above All.” As of June 1, 2026, we had approximately 40,000 employees, over 365 locations, including approximately 355 shipping terminals (over 320 of which are in the United States) and approximately 10 linehaul relay sites, and nearly 30,000 motorized vehicles, of which nearly 17,000 are tractors, across all 50 U.S. states, Canada, and Mexico. We also offer freight delivery service to most points in Puerto Rico and the U.S. Virgin Islands. Our robust network established through almost 60 years of operations and consisting of more than 26,000 service center doors strategically positioned in high-demand regions provides critical services that facilitate the transport of goods in North America and powers the supply chains of our customers. Our services and solutions support companies of all sizes, industries, and specialties, and our proximity to our customers allows us to transport their goods quickly, reliably, and efficiently. | Headquartered in Memphis, Tennessee, FedEx Freight is the largest North American less-than-truckload (“LTL”) freight carrier, with industry-leading transit times and service levels, offering choice, simplicity, and reliability to meet the needs of LTL shippers while operating ethically with a commitment to “Safety Above All.” As of June 1, 2026, we had approximately 40,000 employees, over 365 locations, including approximately 355 shipping terminals (over 320 of which are in the United States) and approximately 10 linehaul relay sites, and nearly 30,000 motorized vehicles, of which nearly 17,000 are tractors, across all 50 U.S. states, Canada, and Mexico. We also offer freight delivery service to most points in Puerto Rico and the U.S. Virgin Islands. Our robust network established through almost 60 years of operations and consisting of more than 26,000 service center doors strategically positioned in high-demand regions provides critical services that facilitate the transport of goods in North America and powers the supply chains of our customers. Our services and solutions support companies of all sizes, industries, and specialties, and our proximity to our customers allows us to transport their goods quickly, reliably, and efficiently. | Headquartered in Memphis, Tennessee, FedEx Freight is the largest North American less-than-truckload (“LTL”) freight carrier, with industry-leading transit times and service levels, offering choice, simplicity, and reliability to meet the needs of LTL shippers while operating ethically with a commitment to “Safety Above All.” As of June 1, 2026, we had approximately 40,000 employees, over 365 locations, including approximately 355 shipping terminals (over 320 of which are in the United States) and approximately 10 linehaul relay sites, and nearly 30,000 motorized vehicles, of which nearly 17,000 are tractors, across all 50 U.S. states, Canada, and Mexico. We also offer freight delivery service to most points in Puerto Rico and the U.S. Virgin Islands. Our robust network established through almost 60 years of operations and consisting of more than 26,000 service center doors strategically positioned in high-demand regions provides critical services that facilitate the transport of goods in North America and powers the supply chains of our customers. Our services and solutions support companies of all sizes, industries, and specialties, and our proximity to our customers allows us to transport their goods quickly, reliably, and efficiently. | , a 1.4% decrease | 88.9 thousand",
+      "mark": "Correct",
+      "evidence": "Headquartered in Memphis, Tennessee, FedEx Freight is the largest North American less-than-truckload (“LTL”) freight carrier, with industry-leading transit times and service levels, offering choice, simplicity, and reliability to meet the needs of LTL shippers while operating ethically with a commitment to “Safety Above All.” As of June 1, 2026, we had approximately 40,000 employees, over 365 locations, including approximately 355 shipping terminals (over 320 of which are in the United States) and approximately 10 linehaul relay sites, and nearly 30,000 motorized vehicles, of which nearly 17,000 are tractors, across all 50 U.S. states, Canada, and Mexico. We also offer freight delivery service to most points in Puerto Rico and the U.S. Virgin Islands. Our robust network established through almost 60 years of operations and consisting of more than 26,000 service center doors strategically positioned in high-demand regions provides critical services that facilitate the transport of goods in North America and powers the supply chains of our customers. Our services and solutions support companies of all sizes, industries, and specialties, and our proximity to our customers allows us to transport their goods quickly, reliably, and efficiently. | Headquartered in Memphis, Tennessee, FedEx Freight is the largest North American less-than-truckload (“LTL”) freight carrier, with industry-leading transit times and service levels, offering choice, simplicity, and reliability to meet the needs of LTL shippers while operating ethically with a commitment to “Safety Above All.” As of June 1, 2026, we had approximately 40,000 employees, over 365 locations, including approximately 355 shipping terminals (over 320 of which are in the United States) and approximately 10 linehaul relay sites, and nearly 30,000 motorized vehicles, of which nearly 17,000 are tractors, across all 50 U.S. states, Canada, and Mexico. We also offer freight delivery service to most points in Puerto Rico and the U.S. Virgin Islands. Our robust network established through almost 60 years of operations and consisting of more than 26,000 service center doors strategically positioned in high-demand regions provides critical services that facilitate the transport of goods in North America and powers the supply chains of our customers. Our services and solutions support companies of all sizes, industries, and specialties, and our proximity to our customers allows us to transport their goods quickly, reliably, and efficiently. | Headquartered in Memphis, Tennessee, FedEx Freight is the largest North American less-than-truckload (“LTL”) freight carrier, with industry-leading transit times and service levels, offering choice, simplicity, and reliability to meet the needs of LTL shippers while operating ethically with a commitment to “Safety Above All.” As of June 1, 2026, we had approximately 40,000 employees, over 365 locations, including approximately 355 shipping terminals (over 320 of which are in the United States) and approximately 10 linehaul relay sites, and nearly 30,000 motorized vehicles, of which nearly 17,000 are tractors, across all 50 U.S. states, Canada, and Mexico. We also offer freight delivery service to most points in Puerto Rico and the U.S. Virgin Islands. Our robust network established through almost 60 years of operations and consisting of more than 26,000 service center doors strategically positioned in high-demand regions provides critical services that facilitate the transport of goods in North America and powers the supply chains of our customers. Our services and solutions support companies of all sizes, industries, and specialties, and our proximity to our customers allows us to transport their goods quickly, reliably, and efficiently. | , a 1.4% decrease | 88.9 thousand"
+    },
+    {
+      "claim": "Insight 3",
+      "report_said": "Quarter GAAP diluted EPS was $0.98 (exhibit-99-1.txt:459). This modest EPS, coupled with the company’s negative free cash flow and lack of valuation guidance, underscores earnings quality concerns that temper the upside from its strong network and growth catalysts.",
+      "filing_says": "Diluted | $ 0.56 | $ 0.76 | $ 0.98 | $ 1.95 | $ 1.54 | $ 2.70",
+      "mark": "Correct",
+      "evidence": "Diluted | $ 0.56 | $ 0.76 | $ 0.98 | $ 1.95 | $ 1.54 | $ 2.70"
+    },
+    {
+      "claim": "Other number L5.1",
+      "report_said": "26,000",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:773-773: We are the largest LTL freight carrier in North America with more than 26,000 service center doors and established infrastructure and coverage across 98% of all ZIP Codes in the United States (exclusive of military and PO ZIP Codes) as of June 1, 2026. Our network is strategically aligned with the densest freight corridors in the United States and we have built our infrastructure to serve these high-demand areas efficiently. The combination of our service center door count and proximity to the customer base enables greater supply chain flexibility and efficiency, specifically cross-docking, which streamlines the loading process. This, combined with our fleet size, accelerates our speed and enhances our quality of service. FedEx Freight’s network proximity generally allows it to maintain consistent service levels even during peak periods, as demonstrated by our ability to flex capacity during peak shipping seasons. | 10-k.txt:773-773: We are the largest LTL freight carrier in North America with more than 26,000 service center doors and established infrastructure and coverage across 98% of all ZIP Codes in the United States (exclusive of military and PO ZIP Codes) as of June 1, 2026. Our network is strategically aligned with the densest freight corridors in the United States and we have built our infrastructure to serve these high-demand areas efficiently. The combination of our service center door count and proximity to the customer base enables greater supply chain flexibility and efficiency, specifically cross-docking, which streamlines the loading process. This, combined with our fleet size, accelerates our speed and enhances our quality of service. FedEx Freight’s network proximity generally allows it to maintain consistent service levels even during peak periods, as demonstrated by our ability to flex capacity during peak shipping seasons. | 10-k.txt:743-747: A premium, time-definite LTL service designed for shipments requiring the fastest available transit. Priority offers industry-leading published transit times, including next-business-day service for shipments traveling up to 600 miles and second-business-day service for shipments traveling up to 1,600 miles. The service provides broad coverage across the United States, Canada, and Mexico and is backed by a money-back service guarantee if published delivery commitments are not met, providing customers with a high degree of reliability for time-critical freight. | • | FedEx Freight Economy | : | A value-oriented LTL service designed for shipments with more flexible transit requirements. Economy provides broad coverage across the United States and Canada, including service to and from Puerto Rico and service to the U.S. Virgin Islands through strategic alliances. The service offers reliable and cost-effective transportation for customers seeking to optimize shipping costs while maintaining consistent service performance. Shipments moving under FedEx Freight Economy are generally not covered by a money-back service guarantee. | 10-k.txt:797-797: We are executing on multi-faceted commercial initiatives to elevate our value proposition, strengthen go-to-market effectiveness, and enhance and simplify the customer experience. These include streamlining online tools, improving customer support channels, reducing cargo claims, and offering more flexible service options to enhance the customer experience. In connection with the Spin-Off, we rapidly scaled a dedicated LTL sales organization, attracting top industry talent that is focused on providing a leading customer value proposition supported through a superior delivery experience and data-driven, personalized service."
+    },
+    {
+      "claim": "Other number L5.2",
+      "report_said": "98%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:773-773: We are the largest LTL freight carrier in North America with more than 26,000 service center doors and established infrastructure and coverage across 98% of all ZIP Codes in the United States (exclusive of military and PO ZIP Codes) as of June 1, 2026. Our network is strategically aligned with the densest freight corridors in the United States and we have built our infrastructure to serve these high-demand areas efficiently. The combination of our service center door count and proximity to the customer base enables greater supply chain flexibility and efficiency, specifically cross-docking, which streamlines the loading process. This, combined with our fleet size, accelerates our speed and enhances our quality of service. FedEx Freight’s network proximity generally allows it to maintain consistent service levels even during peak periods, as demonstrated by our ability to flex capacity during peak shipping seasons. | 10-k.txt:773-773: We are the largest LTL freight carrier in North America with more than 26,000 service center doors and established infrastructure and coverage across 98% of all ZIP Codes in the United States (exclusive of military and PO ZIP Codes) as of June 1, 2026. Our network is strategically aligned with the densest freight corridors in the United States and we have built our infrastructure to serve these high-demand areas efficiently. The combination of our service center door count and proximity to the customer base enables greater supply chain flexibility and efficiency, specifically cross-docking, which streamlines the loading process. This, combined with our fleet size, accelerates our speed and enhances our quality of service. FedEx Freight’s network proximity generally allows it to maintain consistent service levels even during peak periods, as demonstrated by our ability to flex capacity during peak shipping seasons. | 10-k.txt:743-747: A premium, time-definite LTL service designed for shipments requiring the fastest available transit. Priority offers industry-leading published transit times, including next-business-day service for shipments traveling up to 600 miles and second-business-day service for shipments traveling up to 1,600 miles. The service provides broad coverage across the United States, Canada, and Mexico and is backed by a money-back service guarantee if published delivery commitments are not met, providing customers with a high degree of reliability for time-critical freight. | • | FedEx Freight Economy | : | A value-oriented LTL service designed for shipments with more flexible transit requirements. Economy provides broad coverage across the United States and Canada, including service to and from Puerto Rico and service to the U.S. Virgin Islands through strategic alliances. The service offers reliable and cost-effective transportation for customers seeking to optimize shipping costs while maintaining consistent service performance. Shipments moving under FedEx Freight Economy are generally not covered by a money-back service guarantee. | 10-k.txt:797-797: We are executing on multi-faceted commercial initiatives to elevate our value proposition, strengthen go-to-market effectiveness, and enhance and simplify the customer experience. These include streamlining online tools, improving customer support channels, reducing cargo claims, and offering more flexible service options to enhance the customer experience. In connection with the Spin-Off, we rapidly scaled a dedicated LTL sales organization, attracting top industry talent that is focused on providing a leading customer value proposition supported through a superior delivery experience and data-driven, personalized service."
+    },
+    {
+      "claim": "Other number L5.3",
+      "report_said": "1",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:773-773: We are the largest LTL freight carrier in North America with more than 26,000 service center doors and established infrastructure and coverage across 98% of all ZIP Codes in the United States (exclusive of military and PO ZIP Codes) as of June 1, 2026. Our network is strategically aligned with the densest freight corridors in the United States and we have built our infrastructure to serve these high-demand areas efficiently. The combination of our service center door count and proximity to the customer base enables greater supply chain flexibility and efficiency, specifically cross-docking, which streamlines the loading process. This, combined with our fleet size, accelerates our speed and enhances our quality of service. FedEx Freight’s network proximity generally allows it to maintain consistent service levels even during peak periods, as demonstrated by our ability to flex capacity during peak shipping seasons. | 10-k.txt:773-773: We are the largest LTL freight carrier in North America with more than 26,000 service center doors and established infrastructure and coverage across 98% of all ZIP Codes in the United States (exclusive of military and PO ZIP Codes) as of June 1, 2026. Our network is strategically aligned with the densest freight corridors in the United States and we have built our infrastructure to serve these high-demand areas efficiently. The combination of our service center door count and proximity to the customer base enables greater supply chain flexibility and efficiency, specifically cross-docking, which streamlines the loading process. This, combined with our fleet size, accelerates our speed and enhances our quality of service. FedEx Freight’s network proximity generally allows it to maintain consistent service levels even during peak periods, as demonstrated by our ability to flex capacity during peak shipping seasons. | 10-k.txt:743-747: A premium, time-definite LTL service designed for shipments requiring the fastest available transit. Priority offers industry-leading published transit times, including next-business-day service for shipments traveling up to 600 miles and second-business-day service for shipments traveling up to 1,600 miles. The service provides broad coverage across the United States, Canada, and Mexico and is backed by a money-back service guarantee if published delivery commitments are not met, providing customers with a high degree of reliability for time-critical freight. | • | FedEx Freight Economy | : | A value-oriented LTL service designed for shipments with more flexible transit requirements. Economy provides broad coverage across the United States and Canada, including service to and from Puerto Rico and service to the U.S. Virgin Islands through strategic alliances. The service offers reliable and cost-effective transportation for customers seeking to optimize shipping costs while maintaining consistent service performance. Shipments moving under FedEx Freight Economy are generally not covered by a money-back service guarantee. | 10-k.txt:797-797: We are executing on multi-faceted commercial initiatives to elevate our value proposition, strengthen go-to-market effectiveness, and enhance and simplify the customer experience. These include streamlining online tools, improving customer support channels, reducing cargo claims, and offering more flexible service options to enhance the customer experience. In connection with the Spin-Off, we rapidly scaled a dedicated LTL sales organization, attracting top industry talent that is focused on providing a leading customer value proposition supported through a superior delivery experience and data-driven, personalized service."
+    },
+    {
+      "claim": "Other number L8.1",
+      "report_said": "9.2%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:41-41: Revenue of $3.3 billion, a 9.2% increase | 10-k.txt:798-798: In addition to pursuing growth across the full customer base, we are focused on incremental growth from several verticals and end markets such as: small and medium sized businesses (“SMBs”), healthcare, grocery, and data centers and energy. We have undertaken numerous related commercial initiatives, including scaling field sales for SMB growth; grocery channel expansion through preferred carrier status; and healthcare product solutions leveraging FedEx Custom Critical."
+    },
+    {
+      "claim": "Other number L12.1",
+      "report_said": "2",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L13.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L14.1",
+      "report_said": "1",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L16.1",
+      "report_said": "1",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L17.1",
+      "report_said": "1",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L18.1",
+      "report_said": "2",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L22.1",
+      "report_said": "-1.09%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1744-1744: Operating income | 540 | 1,404 | 1,753 | 10-k.txt:1744-1744: Operating income | 540 | 1,404 | 1,753 | calculations.json:revenue_growth: (8795000000 - 8892000000) / 8892000000; result -0.0109087; periods {\"current\": \"2026-05-31\", \"prior\": \"2025-05-31\"}; sources {} | calculations.json:operating_margin: 540000000 / 8795000000; result 0.0613985; periods {\"period_end\": \"2026-05-31\"}; sources {}"
+    },
+    {
+      "claim": "Other number L22.2",
+      "report_said": "$1.404",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1744-1744: Operating income | 540 | 1,404 | 1,753 | 10-k.txt:1744-1744: Operating income | 540 | 1,404 | 1,753 | calculations.json:revenue_growth: (8795000000 - 8892000000) / 8892000000; result -0.0109087; periods {\"current\": \"2026-05-31\", \"prior\": \"2025-05-31\"}; sources {} | calculations.json:operating_margin: 540000000 / 8795000000; result 0.0613985; periods {\"period_end\": \"2026-05-31\"}; sources {}"
+    },
+    {
+      "claim": "Other number L22.3",
+      "report_said": "$540",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1744-1744: Operating income | 540 | 1,404 | 1,753 | 10-k.txt:1744-1744: Operating income | 540 | 1,404 | 1,753 | calculations.json:revenue_growth: (8795000000 - 8892000000) / 8892000000; result -0.0109087; periods {\"current\": \"2026-05-31\", \"prior\": \"2025-05-31\"}; sources {} | calculations.json:operating_margin: 540000000 / 8795000000; result 0.0613985; periods {\"period_end\": \"2026-05-31\"}; sources {}"
+    },
+    {
+      "claim": "Other number L22.4",
+      "report_said": "6.1399%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1744-1744: Operating income | 540 | 1,404 | 1,753 | 10-k.txt:1744-1744: Operating income | 540 | 1,404 | 1,753 | calculations.json:revenue_growth: (8795000000 - 8892000000) / 8892000000; result -0.0109087; periods {\"current\": \"2026-05-31\", \"prior\": \"2025-05-31\"}; sources {} | calculations.json:operating_margin: 540000000 / 8795000000; result 0.0613985; periods {\"period_end\": \"2026-05-31\"}; sources {}"
+    },
+    {
+      "claim": "Other number L42.1",
+      "report_said": "24",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:798-799: In addition to pursuing growth across the full customer base, we are focused on incremental growth from several verticals and end markets such as: small and medium sized businesses (“SMBs”), healthcare, grocery, and data centers and energy. We have undertaken numerous related commercial initiatives, including scaling field sales for SMB growth; grocery channel expansion through preferred carrier status; and healthcare product solutions leveraging FedEx Custom Critical. | -3- | 10-k.txt:1342-1342: ,” which provides a framework for our relationship with FedEx after the separation. We will utilize certain FedEx services for a transitional period following the Spin-Off, but generally not longer than 24 months after the Spin-Off before we replace these services over time with services supplied either internally or by third parties. The costs for the services we receive from FedEx initially, and then internally or from third parties, may vary from the historical costs directly billed and allocated to us for the same services. Addressing the needs that arise from becoming a stand-alone company will require significant resources, including time and attention from our senior management and others throughout the Company. We will continue to monitor potential separation dis-synergies and we have incurred, and anticipate we will further incur, certain one-time costs associated with creating our own capabilities to manage operations and provide certain services we previously received as part of FedEx."
+    },
+    {
+      "claim": "Other number L45.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L46.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L47.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L48.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L49.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L50.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L51.1",
+      "report_said": "2",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    }
+  ],
+  "semantic_review": {
+    "assessments": []
+  },
+  "semantic_raw": "{\n  \"assessments\": []\n}",
+  "semantic_error": ""
+}

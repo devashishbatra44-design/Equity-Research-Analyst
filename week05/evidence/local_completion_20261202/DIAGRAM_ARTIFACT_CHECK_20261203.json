@@ -1,0 +1,27 @@
+{
+  "original": "week05/evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg",
+  "original_sha256": "f4c67bbd212604885cd6ebc04a3ed3db2f1c101f558fbec55a5dda760178a02b",
+  "PNG_AI_edited_copy": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.png",
+  "PNG_sha256": "e057f03ec8e79ce61765194f99991c0827241b197bcbfb69d06e6f40a78ff370",
+  "preferred_full_resolution_PDF": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261203.pdf",
+  "PDF_sha256": "da9f69f62e3a527b30d917fab95cf4998fc921a82f0cbca28fbc82b4ed9ac4e5",
+  "PDF_page_count": 1,
+  "PDF_original_JPEG_embedded_byte_identically": true,
+  "PDF_original_image_dimensions": [
+    3840,
+    2160
+  ],
+  "original_source_file_unchanged": true,
+  "PDF_new_connections_are_vector_text_and_arrows": true,
+  "digital_labels_extracted_correctly": true,
+  "PDF_images": [
+    {
+      "name": "/FormXob.ecb1a96c7ce3e5143b1a391ee9ab4b33",
+      "width": 3840,
+      "height": 2160,
+      "decoded_stream_sha256": "f4c67bbd212604885cd6ebc04a3ed3db2f1c101f558fbec55a5dda760178a02b"
+    }
+  ],
+  "visual_inspection": "passed: original retained; both filenames correct; screen.md visibly branches to hook and report; panel legible and unclipped",
+  "visual_inspected_at_utc": "2026-12-04T01:27:35.317055+00:00"
+}

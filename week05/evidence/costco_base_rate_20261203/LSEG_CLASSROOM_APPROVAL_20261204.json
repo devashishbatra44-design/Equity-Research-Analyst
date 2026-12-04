@@ -1,0 +1,18 @@
+{
+  "status": "LSEG_source_exception_accepted_and_closed_on_reported_classroom_permission",
+  "recorded_at_utc": "2026-12-04T14:37:37.970797+00:00",
+  "reported_by": "Devashish Batra",
+  "user_statement_verbatim": "instructor acceptance of LSEG - this has be give to us in class during the lecture, so make it okay",
+  "scope": "LSEG Workspace instead of WRDS/CRSP for the Week 5 Costco eight-release calculation",
+  "permission_basis": "Devashish reports instructor permission given during the class lecture",
+  "lecture_date": null,
+  "separate_written_confirmation_provided": false,
+  "separate_written_confirmation_required_to_close_this_item": false,
+  "source_exception_open": false,
+  "WRDS_CRSP_prices_retrieved": false,
+  "original_calculation_or_selected_events_changed": false,
+  "price_adjustment_reconciliation_or_scaling_cause_resolved": false,
+  "instructor_contact_performed": false,
+  "publication_performed": false,
+  "scope_limit": "Recorded classroom permission as reported by the user; no independent written instructor message is invented."
+}

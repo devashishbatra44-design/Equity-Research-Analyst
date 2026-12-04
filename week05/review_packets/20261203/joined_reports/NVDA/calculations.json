@@ -1,0 +1,161 @@
+{
+  "definition": "All ratios use the stated filing periods and total-revenue definition.",
+  "calculations": {
+    "revenue_growth": {
+      "measure": "Revenue growth",
+      "formula": "(Current-year revenue - Prior-year revenue) / Prior-year revenue",
+      "inputs": {
+        "current_revenue": 215938000000,
+        "prior_revenue": 130497000000
+      },
+      "fiscal_periods": {
+        "current": "2026-01-25",
+        "prior": "2025-01-26"
+      },
+      "unit": "ratio",
+      "arithmetic": "(215938000000 - 130497000000) / 130497000000",
+      "result": 0.654735357900948,
+      "validation_status": "available",
+      "unavailable_reason": null,
+      "note": null
+    },
+    "operating_margin": {
+      "measure": "Operating margin",
+      "formula": "Current-year operating income / Current-year total revenue",
+      "inputs": {
+        "operating_income": 130387000000,
+        "total_revenue": 215938000000
+      },
+      "fiscal_periods": {
+        "period_end": "2026-01-25"
+      },
+      "unit": "ratio",
+      "arithmetic": "130387000000 / 215938000000",
+      "result": 0.6038168363141272,
+      "validation_status": "available",
+      "unavailable_reason": null,
+      "note": "Denominator is total revenue, not net sales."
+    },
+    "return_on_average_equity": {
+      "measure": "Return on average equity",
+      "formula": "Current-year net income / average current-and-prior equity",
+      "inputs": {
+        "net_income": 120067000000,
+        "current_equity": 157293000000,
+        "prior_equity": 79327000000
+      },
+      "fiscal_periods": {
+        "current": "2026-01-25",
+        "prior": "2025-01-26"
+      },
+      "unit": "ratio",
+      "arithmetic": "120067000000 / ((157293000000 + 79327000000) / 2)",
+      "result": 1.014850815653791,
+      "validation_status": "available",
+      "unavailable_reason": null,
+      "note": null
+    },
+    "debt_to_equity": {
+      "measure": "Debt to equity",
+      "formula": "(Long-term debt + Current portion of long-term debt) / Stockholders' equity",
+      "inputs": {
+        "long_term_debt": 7469000000,
+        "current_portion": 999000000,
+        "stockholders_equity": 157293000000
+      },
+      "fiscal_periods": {
+        "period_end": "2026-01-25"
+      },
+      "unit": "ratio",
+      "arithmetic": "(7469000000 + 999000000) / 157293000000",
+      "result": 0.05383583503398117,
+      "validation_status": "available",
+      "unavailable_reason": null,
+      "note": null
+    },
+    "free_cash_flow": {
+      "measure": "Free cash flow",
+      "formula": "Net cash from operations - Additions to property and equipment",
+      "inputs": {
+        "cash_from_operations": 102718000000,
+        "property_equipment_additions_sec_value": 6042000000,
+        "property_equipment_additions_as_positive_expenditure": 6042000000
+      },
+      "fiscal_periods": {
+        "period_end": "2026-01-25"
+      },
+      "unit": "USD",
+      "arithmetic": "102718000000 - 6042000000",
+      "result": 96676000000,
+      "validation_status": "available",
+      "unavailable_reason": null,
+      "note": "The original SEC value is preserved. The calculation treats additions as a positive expenditure amount."
+    },
+    "price_to_earnings": {
+      "measure": "Price-to-earnings ratio",
+      "formula": "Share price / explicitly selected full-year GAAP diluted EPS",
+      "inputs": {
+        "share_price": 155.46,
+        "diluted_eps": 4.9
+      },
+      "fiscal_periods": {
+        "diluted_eps_period_end": "2026-01-25"
+      },
+      "sources": {
+        "diluted_eps": "facts.json:diluted_eps:current",
+        "filing": "10-K",
+        "accession": "0001045810-26-000021",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+      },
+      "valuation_basis": "latest filed 10-K GAAP diluted EPS",
+      "unit": "multiple",
+      "arithmetic": "155.46 / 4.9",
+      "result": 31.726530612244897,
+      "validation_status": "available",
+      "unavailable_reason": null,
+      "note": "Basis: latest filed 10-K GAAP diluted EPS. This is not TTM P/E."
+    },
+    "price_to_earnings_10k": {
+      "measure": "Price-to-earnings ratio",
+      "formula": "Share price / explicitly selected full-year GAAP diluted EPS",
+      "inputs": {
+        "share_price": 155.46,
+        "diluted_eps": 4.9
+      },
+      "fiscal_periods": {
+        "diluted_eps_period_end": "2026-01-25"
+      },
+      "sources": {
+        "diluted_eps": "facts.json:diluted_eps:current",
+        "filing": "10-K",
+        "accession": "0001045810-26-000021",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+      },
+      "valuation_basis": "latest filed 10-K GAAP diluted EPS",
+      "unit": "multiple",
+      "arithmetic": "155.46 / 4.9",
+      "result": 31.726530612244897,
+      "validation_status": "available",
+      "unavailable_reason": null,
+      "note": "Basis: latest filed 10-K GAAP diluted EPS. This is not TTM P/E."
+    },
+    "quarter_revenue_growth": {
+      "measure": "Quarter revenue growth versus the same quarter last year",
+      "formula": "(Current-quarter revenue - Same-quarter prior-year revenue) / Same-quarter prior-year revenue",
+      "inputs": {
+        "current_quarter_revenue_usd": 115844000000,
+        "prior_year_same_quarter_revenue_usd": 57006000000
+      },
+      "fiscal_periods": {
+        "current_quarter_end": "October 25, 2026",
+        "prior_year_quarter_end": "October 25, 2025"
+      },
+      "unit": "ratio",
+      "arithmetic": "(1.15844e+11 - 5.7006e+10) / 5.7006e+10",
+      "result": 1.032137,
+      "validation_status": "available",
+      "unavailable_reason": null,
+      "note": "exhibit-99-1.txt:145; Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811"
+    }
+  }
+}

@@ -2,7 +2,9 @@
 
 Author: Devashish Batra
 
-Frozen: November 21, 2026
+Recorded: November 21, 2026, at approximately 3:51 PM Eastern, after the desk run and after the filing result was available.
+
+Status: retrospective configuration record. This file is not represented as a pre-registered worksheet configuration. See `WORKSHEET_CONFIG_TIMING_DISCLOSURE.md`.
 
 Using the course owner-cash-flow formula (after-tax earnings plus depreciation and amortization minus capital expenditures), SUNation's FY 2025 owner cash flow is -$8.438312 million (-$10.892833 million + $2.503115 million - $0.048594 million). Because cash flow is negative, applying a positive earnings multiple is inappropriate.
 

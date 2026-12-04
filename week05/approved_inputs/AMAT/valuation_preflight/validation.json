@@ -1,0 +1,16 @@
+{
+  "ticker": "AMAT",
+  "annual_period": "2025-10-26",
+  "accession": "0001628280-25-056742",
+  "source_file_sha256": "ef5466a95362157e61dade4c7114148f8681d0256af5540d7c2a119e08ca9d78",
+  "clean_hook_exit": 0,
+  "clean_hook_output_empty": true,
+  "seeded_error": "owner cash flow increased by one USD million in both JSON and printed result",
+  "seeded_hook_exit": 2,
+  "existing_input_overwrite_refused": true,
+  "low_value_per_annual_diluted_share": "176.25",
+  "mid_value_per_annual_diluted_share": "234.96",
+  "share_basis": "annual weighted-average diluted shares; not current shares outstanding",
+  "numeric_claim_count": 14,
+  "no_current_market_or_live_acceptance_claim": true
+}

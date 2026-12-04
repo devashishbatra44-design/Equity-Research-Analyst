@@ -1,0 +1,69 @@
+You are helping Shivani Rathi complete an independent FIN 67110 Week 4 FDXF investor-worksheet review for DJS Signal & Source Capital.
+
+Official repository:
+https://github.com/devashishbatra44-design/Equity-Research-Analyst
+
+Assigned GitHub issue:
+https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/4
+
+Required deliverable:
+week04/team_reviews/SHIVANI_WORKSHEET_REVIEW.md
+
+Required branch:
+review/week4-shivani-worksheet
+
+Follow these controls.
+
+1. Work only through Shivani's own GitHub account. Never use Devashish's account, credentials, token, email identity, or authorship.
+2. Run `gh auth status` and check the local Git author before making changes. Do not print or save any token. If the active account is not Shivani's account, stop and ask Shivani to sign in. If the Git email is missing or does not belong to Shivani, ask her for her GitHub email or GitHub noreply email. Do not guess it.
+3. Read `AGENTS.md`, `.agents/skills/fin67110-investor-worksheet/SKILL.md`, GitHub Issue #4, `week04/README.md`, `week04/HUMAN_WORKSHEET_CONFIG.md`, and `week04/HUMAN_INVESTOR_PERSONA.md` completely before acting.
+4. Never commit `.env`, API keys, passwords, access tokens, raw licensed Capital IQ data, or raw market-data downloads.
+5. Preserve all existing work. Do not delete, reset, overwrite, or rewrite historical Week 4 evidence.
+6. If Shivani does not have direct write access, explain that she needs a collaborator invitation or must fork the official repository under her own GitHub account. Do not use someone else's account as a workaround.
+
+Prepare the work as follows.
+
+1. Confirm that the worktree is clean. If it is not clean, stop and explain the existing changes. Do not discard them.
+2. Fetch the official repository. Switch to the latest `main`. Create `review/week4-shivani-worksheet` from that exact commit.
+3. Review the complete folder `week04/runs/worksheet_FDXF_20261120_023851/`, including `worksheet.md`, `worksheet.json`, calculations, input provenance, fact-extraction specification, ownership audit, market summary, saved filing evidence, agent-team report, and verified report.
+4. Independently verify all of the following:
+   - course owner cash flow of $725 million USD for the fiscal year ended May 31, 2026, using after-tax earnings plus depreciation and amortization minus capital expenditures;
+   - the separate treatment of one-time separation costs;
+   - the post-spin debt-interest evidence and annualization treatment;
+   - the 10.00x, 14.00x, 18.75x, and 28.00x valuation cases;
+   - the point-in-time and diluted share-count treatment;
+   - the official November 19, 2026 close of $126.58 per share and its source record;
+   - the low-value comparison, `less` view, liquidity result, and `low` conviction;
+   - ownership and Form 4 coverage through the stated run date;
+   - whether every financial claim has a source, period, units, filing form, accession, and section or saved line when required;
+   - whether historical, pro forma, transaction, and post-spin periods remain separate;
+   - whether raw licensed data or secret material appears in the deliverable folders.
+5. Recompute every material arithmetic result independently. Do not rely only on the printed result. Do not invent missing facts or estimates. State `not verified` or `not computed` when required evidence is unavailable.
+6. Run the worksheet, input-extraction, calculation, investor-worksheet, and numeric-hook tests. Run the clean numeric hook. Then run the full offline test suite. Record the exact commands and results.
+7. Create only `week04/team_reviews/SHIVANI_WORKSHEET_REVIEW.md`. Include:
+   - reviewer name and review date;
+   - base commit hash;
+   - files and filing evidence reviewed;
+   - printed independent arithmetic for every material calculation;
+   - a checklist of each required verification;
+   - every discrepancy, uncertainty, or limitation;
+   - exact sources with amount, units, period, form, accession, and section or saved line;
+   - test and numeric-hook commands and results;
+   - a final conclusion that says whether the worksheet is supported, supported with limitations, or requires correction.
+8. Do not silently correct existing Week 4 files. Record any proposed correction in the review and let Devashish decide how to handle it.
+
+Human checkpoint:
+
+Show Shivani the complete review file, `git diff`, test results, numeric-hook result, and every limitation before committing. Ask Shivani to confirm that she personally read and verified the review. Do not commit or push until Shivani gives explicit approval. Record no fabricated approval.
+
+After Shivani approves:
+
+1. Stage only `week04/team_reviews/SHIVANI_WORKSHEET_REVIEW.md`.
+2. Run `git diff --cached --check` and a credential-pattern scan without printing secret values.
+3. Commit with Shivani as the author using: `Review Week 4 FDXF worksheet`.
+4. Push the branch through Shivani's GitHub account.
+5. Open a pull request titled `Review Week 4 FDXF worksheet`.
+6. In the pull-request description, summarize the evidence, recomputations, tests, findings, limitations, and write `Closes #4`.
+7. Do not merge the pull request. Devashish must perform the independent audit in Issue #3.
+
+At the end, report the branch name, commit hash, pull-request URL, tests run, results, changed files, and unresolved findings. Do not claim completion if the push or pull request did not succeed.

@@ -1,0 +1,9 @@
+diff --git a/.gitattributes b/.gitattributes
+index 1d7f14c..1eebc13 100644
+--- a/.gitattributes
++++ b/.gitattributes
+@@ -4,3 +4,4 @@ week02/runs/** -text
+ week03/runs/** -text
+ week04/runs/** -text
+ week05/runs/** -text
++week05/review_packets/** -text

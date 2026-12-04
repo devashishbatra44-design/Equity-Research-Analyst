@@ -1,0 +1,30 @@
+{
+  "recorded_at_utc": "2026-12-04T19:28:56.032054+00:00",
+  "failure_source_commit": "6268700eb01be95ca5972799bf4b9d91c5af4b48",
+  "failure_job": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/actions/runs/47407168250/job/145300713072",
+  "failure": "test_persona_accepts_only_supplied_accession_identifiers[True] read UTF-8 output with Windows default encoding",
+  "failed_Windows_suite": {
+    "failed": 1,
+    "passed": 331,
+    "seconds": 64.39
+  },
+  "original_Linux_check": "SUCCESS at the same original PR run; no old native Windows pass is claimed",
+  "fix": "Read persona_output.md with encoding=\"utf-8\" in the existing exact-string assertion",
+  "file": "equity_research_crewai/tests/test_full_worksheet.py",
+  "application_output_encoding": "UTF-8 already explicit in worksheet_persona_call.py",
+  "production_code_or_validation_rules_changed": false,
+  "targeted_existing_tests": {
+    "passed": 11,
+    "seconds": 7.38,
+    "exit_code": 0,
+    "command": "python tools/run_offline_tests.py -q -p no:cacheprovider equity_research_crewai/tests/test_full_worksheet.py",
+    "startup_network_guard": "active",
+    "test_only_storage": "/private/tmp/week5_utf8_test_storage_20261204",
+    "Python": "3.12.10",
+    "CrewAI": "1.9.3",
+    "platform": "Darwin x86_64"
+  },
+  "Windows_retest": "pending automatic CI at the new commit",
+  "main_merge_performed": false,
+  "source_packets_changed": false
+}

@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-03T20:58:11.612297+00:00",
+  "credentials_disclosed": false,
+  "price_rows_printed": false,
+  "SEC": {
+    "status": "downloaded",
+    "candidate_8Ks": 29,
+    "oldest_recent_filing": "2016-11-03",
+    "source": "https://data.sec.gov/submissions/CIK0000909832.json"
+  },
+  "WRDS": {
+    "status": "failed",
+    "exception_type": "OperationalError",
+    "sqlstate": null,
+    "safe_diagnostic_categories": [
+      "timeout"
+    ]
+  }
+}

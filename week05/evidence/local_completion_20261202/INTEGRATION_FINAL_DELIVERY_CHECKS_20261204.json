@@ -1,0 +1,12 @@
+{
+  "candidate_commit": "3d8f979c6f400098c0b1a101ff28ec02b6b40ddc",
+  "clean_local_candidate_checkout": true,
+  "final_tracked_files_scanned": 1286,
+  "new_reachable_blobs_scanned": 233,
+  "configured_secret_values_checked_without_disclosure": 3,
+  "credential_findings_count": 0,
+  "delivered_review_links_resolve": true,
+  "root_index_unchanged": true,
+  "candidate_published": false,
+  "main_merged": false
+}

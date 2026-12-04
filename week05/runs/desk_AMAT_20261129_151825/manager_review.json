@@ -1,0 +1,134 @@
+{
+  "status": "failed_after_one_retry",
+  "issues": [],
+  "sections_to_retry": [],
+  "deterministic_core_claims": [
+    {
+      "claim": "1. Total revenue, latest fiscal year",
+      "report_said": "Annual total revenue was $28.368 billion (facts.json:total_revenue).",
+      "filing_says": "$28.368 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2025-10-26; accession 0001628280-25-056742"
+    },
+    {
+      "claim": "2. Revenue growth versus prior year",
+      "report_said": "Annual revenue growth was 4.3862% (calculations.json:revenue_growth).",
+      "filing_says": "4.3862%",
+      "mark": "Correct",
+      "evidence": "(28368000000 - 27176000000) / 27176000000"
+    },
+    {
+      "claim": "3. Operating income and operating margin",
+      "report_said": "Annual operating income was $8.289 billion (facts.json:operating_income). Annual operating margin was 29.2195% (calculations.json:operating_margin).",
+      "filing_says": "$8.289 billion; 29.2195%",
+      "mark": "Correct",
+      "evidence": "us-gaap:OperatingIncomeLoss; 8289000000 / 28368000000"
+    },
+    {
+      "claim": "4. Net income attributable to the company",
+      "report_said": "Annual net income attributable to the company was $6.998 billion (facts.json:net_income).",
+      "filing_says": "$6.998 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:NetIncomeLoss; period 2025-10-26"
+    },
+    {
+      "claim": "5. Diluted earnings per share, GAAP",
+      "report_said": "Annual GAAP diluted EPS was $8.66 (facts.json:diluted_eps).",
+      "filing_says": "$8.66",
+      "mark": "Correct",
+      "evidence": "us-gaap:EarningsPerShareDiluted; period 2025-10-26; 10-k.txt:2442: Diluted | $ | 8.66 | $ | 8.61 | $ | 8.11"
+    },
+    {
+      "claim": "6. Return on average equity",
+      "report_said": "Return on average equity was 35.5084% (calculations.json:return_on_average_equity).",
+      "filing_says": "35.5084%",
+      "mark": "Correct",
+      "evidence": "6998000000 / ((20415000000 + 19001000000) / 2)"
+    },
+    {
+      "claim": "7. Debt to equity, including current debt",
+      "report_said": "Debt to equity was 0.3211x (calculations.json:debt_to_equity).",
+      "filing_says": "0.3211",
+      "mark": "Correct",
+      "evidence": "(6455000000 + 100000000) / 20415000000"
+    },
+    {
+      "claim": "8. Free cash flow",
+      "report_said": "Free cash flow was $5.698 billion (calculations.json:free_cash_flow).",
+      "filing_says": "$5.698 billion",
+      "mark": "Correct",
+      "evidence": "7958000000 - 2260000000"
+    },
+    {
+      "claim": "9. Latest-quarter revenue",
+      "report_said": "Quarter total revenue was $10.409 billion (exhibit-99-1.txt:148).",
+      "filing_says": "$10.409 billion",
+      "mark": "Correct",
+      "evidence": "Revenue | $ | 10,409 | $ | 6,800 | $ | 34,446 | $ | 28,368"
+    },
+    {
+      "claim": "10. Quarter revenue growth versus the same quarter last year",
+      "report_said": "Quarter revenue growth was 53.0735% (calculations.json:quarter_revenue_growth).",
+      "filing_says": "53.0735%",
+      "mark": "Correct",
+      "evidence": "(1.0409e+10 - 6.8e+09) / 6.8e+09"
+    },
+    {
+      "claim": "11. Quarter diluted EPS, GAAP",
+      "report_said": "Quarter GAAP diluted EPS was $3.40 (exhibit-99-1.txt:166).",
+      "filing_says": "$3.40",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:166: Diluted | $ | 3.40 | $ | 2.38 | $ | 12.62 | $ | 8.66"
+    }
+  ],
+  "unresolved_core_claims_after_one_retry": [],
+  "unresolved_other_numbers_after_one_retry": [],
+  "unresolved_model_derived_growth_after_one_retry": [
+    {
+      "claim": "Research Analyst line 9",
+      "report_said": "4% (10-k.txt:2102)",
+      "mark": "Unsupported",
+      "reason": "The line states a growth rate that the cited filing line does not state. A model role may use a derived growth rate only when supplied by calculations.json."
+    },
+    {
+      "claim": "Research Analyst line 9",
+      "report_said": "48.7% (10-k.txt:2090)",
+      "mark": "Unsupported",
+      "reason": "The line states a growth rate that the cited filing line does not state. A model role may use a derived growth rate only when supplied by calculations.json."
+    },
+    {
+      "claim": "Research Analyst line 11",
+      "report_said": "4% (10-k.txt:2099)",
+      "mark": "Unsupported",
+      "reason": "The line states a growth rate that the cited filing line does not state. A model role may use a derived growth rate only when supplied by calculations.json."
+    },
+    {
+      "claim": "Research Analyst line 11",
+      "report_said": "67% (10-k.txt:2105)",
+      "mark": "Unsupported",
+      "reason": "The line states a growth rate that the cited filing line does not state. A model role may use a derived growth rate only when supplied by calculations.json."
+    },
+    {
+      "claim": "Research Analyst line 11",
+      "report_said": "3% (10-k.txt:2100)",
+      "mark": "Unsupported",
+      "reason": "The line states a growth rate that the cited filing line does not state. A model role may use a derived growth rate only when supplied by calculations.json."
+    },
+    {
+      "claim": "Research Analyst line 11",
+      "report_said": "47% (10-k.txt:1634)",
+      "mark": "Unsupported",
+      "reason": "The line states a growth rate that the cited filing line does not state. A model role may use a derived growth rate only when supplied by calculations.json."
+    },
+    {
+      "claim": "Research Analyst line 11",
+      "report_said": "48% (10-k.txt:1635)",
+      "mark": "Unsupported",
+      "reason": "The line states a growth rate that the cited filing line does not state. A model role may use a derived growth rate only when supplied by calculations.json."
+    }
+  ],
+  "post_generation_report_edits": [],
+  "code_written_insight_fallbacks": [],
+  "lab05_persona_checks_enabled": true,
+  "unresolved_insight_issues_after_one_retry": []
+}

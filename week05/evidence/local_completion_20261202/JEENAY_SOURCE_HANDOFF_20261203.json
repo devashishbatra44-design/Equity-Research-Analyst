@@ -1,0 +1,18 @@
+{
+  "status": "source_published_and_handoff_sent_awaiting_independent_run",
+  "user_publication_approval_verbatim": "approved",
+  "source_commit": "8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293",
+  "source_branch": "review/local-completion-20261202",
+  "source_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/tree/review/local-completion-20261202",
+  "remote_tip_verification": "git ls-remote returned the exact approved commit after successful new-branch push",
+  "comment_id": 7391444078,
+  "comment_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7391444078",
+  "sent_at_utc": "2026-12-03T20:34:11Z",
+  "message_body": "@jeenaydedhia \u2014 Devashish approved publication. The tested source is now available for the independent README-only ready check requested above.\n\nRepository: https://github.com/devashishbatra44-design/Equity-Research-Analyst\nReview branch: `review/local-completion-20261202`\nExact commit: `8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293`\nRoot README at that commit: https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293/README.md\nREADME SHA-256: `25443b83cb0b9c381c69910d8c1d73cb0f362e66b9274281c275c227b12b5e78`\n\nPlease use a fresh clone and the exact commit above. Confirm your eligibility and availability, choose your own company, and follow that commit's root README alone. Return the actual run evidence and your own confirmation requested in the preceding comment. Record every README gap, help request, failure and retry. Keep credentials and raw licensed exports out of comments and commits.\n\nThis branch contains the tested technical source and December 2 review documents. The later December 3 human audit decisions and corrected historical reports remain separate. Older status prose in this snapshot is not the current final submission status. Publication does not establish a passed ready check, and no main-branch merge was performed.\n\nThis is separate from your earlier network-off replay review. The waived Windows/Linux matrix remains waived. We will audit your evidence before marking the ready check complete or submitting.\n\nSent on Devashish's behalf with OpenAI Codex assistance.\n",
+  "message_sha256": "26629fd3669dff4f56af9ba482b4fb1caf601a09a3fc60df9105039ad65db8a6",
+  "successful_GitHub_POST_response_received": true,
+  "main_or_PR13_head_updated": false,
+  "ready_check_passed": false,
+  "actual_run_evidence_received": false,
+  "submission_performed": false
+}

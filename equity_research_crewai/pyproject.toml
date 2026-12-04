@@ -3,9 +3,10 @@ name = "equity_research_crewai"
 version = "0.1.0"
 description = "A fixed-graph, source-verified equity-research agent team for FIN 67110"
 authors = [{ name = "Devashish Batra", email = "batra44@purdue.edu" }]
-requires-python = ">=3.10,<3.14"
+requires-python = ">=3.11,<3.14"
 dependencies = [
-    "crewai==1.9.3",
+    "crewai==1.9.3; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "crewai==1.15.45; sys_platform != 'darwin' or platform_machine != 'x86_64'",
     "python-dotenv>=1.0,<2",
     "streamlit>=1.40,<2",
 ]
@@ -21,6 +22,7 @@ closes_reader = "equity_research_crewai.closes_reader:main"
 numeric_hook = "equity_research_crewai.numeric_hook:main"
 hit_rate = "equity_research_crewai.hit_rate:main"
 factor_validation = "equity_research_crewai.factor_validation:main"
+one_desk = "equity_research_crewai.one_desk:main"
 
 [build-system]
 requires = ["hatchling"]

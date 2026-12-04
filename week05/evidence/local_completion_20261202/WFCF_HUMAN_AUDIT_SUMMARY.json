@@ -1,0 +1,21 @@
+{
+  "status": "complete_for_defined_audit_scope",
+  "reviewer": "Devashish Batra",
+  "review_date_eastern": "2026-12-02",
+  "completed_at_utc": "2026-12-03T04:21:07.718453+00:00",
+  "source_report_commit": "16b99e624e6ab0ca431716d825550f35bfac3b31",
+  "source_report_sha256": "bd980331293bf469618afbadb47c438480b298a9be2bf715beaa5f07fd8718d3",
+  "errors": 0,
+  "missing": 2,
+  "core_claims_reviewed": 11,
+  "financial_value_tokens_reviewed": 27,
+  "nonfinancial_labels_classified": 14,
+  "template": "Correct",
+  "recommendation": "Correct",
+  "basis_notes": [
+    "Finance-lease-inclusive debt basis for WFCF claim 7",
+    "Company MD&A verification/certification plus products basis for annual gross margin"
+  ],
+  "completion_basis": "Guided per-claim and per-section human confirmations in this chat; AI-assisted source presentation and calculations disclosed",
+  "historical_report_unchanged": true
+}

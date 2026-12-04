@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from datetime import date
 from decimal import Decimal
 from pathlib import Path
@@ -10,6 +11,7 @@ from equity_research_crewai.closes_reader import (
     last_close_before,
     official_daily_closes,
     parse_filed_datetime,
+    write_market_summary,
 )
 
 
@@ -65,6 +67,35 @@ def test_local_export_preserves_exact_source_label(close_export: Path) -> None:
 
     assert result.status == "available"
     assert all(record.source == "Nasdaq official historical endpoint" for record in result.records)
+
+
+def test_market_summary_writer_records_lseg_source_period_and_units(tmp_path: Path) -> None:
+    path = tmp_path / "licensed-close-and-volume.csv"
+    path.write_text(CSV_WITH_VOLUME, encoding="utf-8")
+    result = official_daily_closes("TEST.O", "2026-11-09", "2026-11-10", export_path=path)
+
+    output = write_market_summary(tmp_path / "market_summary.json", result)
+    payload = json.loads(output.read_text(encoding="utf-8"))
+
+    assert payload["source"] == "LSEG Workspace export"
+    assert payload["period"] == {"start": "2026-11-09", "end": "2026-11-10", "observation_count": 2}
+    assert payload["units"]["daily_dollar_volume"] == "currency"
+    assert payload["median_daily_dollar_volume"] == "13520625.00"
+
+
+def test_market_summary_writer_refuses_public_site_source(close_export: Path, tmp_path: Path) -> None:
+    result = official_daily_closes(
+        "TEST.O",
+        "2026-11-09",
+        "2026-11-10",
+        export_path=close_export,
+        export_source="Nasdaq official historical endpoint",
+    )
+
+    with pytest.raises(ValueError, match="requires an LSEG source"):
+        write_market_summary(tmp_path / "market_summary.json", result)
+
+    assert not (tmp_path / "market_summary.json").exists()
 
 
 def test_last_close_before_pre_market_filing_uses_prior_trading_day(close_export: Path) -> None:

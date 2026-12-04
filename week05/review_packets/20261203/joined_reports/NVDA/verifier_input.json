@@ -1,0 +1,793 @@
+{
+  "task": "Check whether each cited line or XBRL fact states the report's number for the stated period and definition. Use the mark Not in filings when the code mark says Not in filings and the report does not invent a value. Do not assess the Investment Advisor's thesis. For an Insight line, check its numbers, periods, definitions, and cited evidence only; do not grade whether its analytical inference is persuasive. Mark an Insight Correct when its numbers, periods, definitions, and citations are correct, even when the relationship or implication is the analyst's inference rather than a sentence stated verbatim in a filing. Every code mark represents one numerical statement outside the Investment Advisor thesis. Web numbers, vendor-derived metrics, and uncited numbers are Unsupported. Never override those fail-closed marks. For a qualitative supplementary web claim, check only the saved Tavily excerpt cited by the exact URL. Never accept Tavily as a replacement for filing evidence. Return JSON only.",
+  "compiled_report": "# NVIDIA CORP (NVDA) — filings read: 10-K accession 0001045810-26-000021; 10-Q accession 0001045810-26-000075; 8-K accession 0001045810-26-000088\n# Run time: 2026-12-02T17:14:57.983265-05:00\n\n# Overview\nNVIDIA positions itself as a data‑center‑scale AI infrastructure company built on a unified hardware‑software platform. Its stack – GPUs, CPUs, networking, CUDA, domain‑specific libraries and AI models – is described as “deep and broad” and supports a wide range of workloads from gaming to scientific computing (10-k.txt:1209-1211). The company emphasizes a “platform strategy” that leverages a large and growing developer ecosystem to create network effects (10-k.txt:1212). Recent product introductions such as the Blackwell architecture, Grace CPU and the Blackwell Ultra platform illustrate a continuous innovation pipeline (10-k.txt:1213-1214).\n\n# Market Positioning and Growth Outlook\n- **Business‑model durability:** 5 (10-k.txt:1212) – The integrated hardware‑software platform and extensive developer base create high switching costs and reinforce the moat.  \n- **Primary operating KPI (Data Center revenue growth):** 5 (10-k.txt:1824) – Data Center revenue rose 68% YoY, highlighting the core engine of growth.  \n- **Organic growth:** 5 (10-k.txt:1795) – FY 2026 revenue growth was “driven by data center compute and networking platforms” and the Blackwell architectures, indicating strong demand from existing markets.  \n- **Expansion‑driven growth:** 4 (10-k.txt:1213) – Acquisitions such as Mellanox (2020) and new product classes (Grace CPU, Blackwell Ultra) expand addressable markets beyond the legacy GPU base.  \n- **Competitive advantage:** 5 (10-k.txt:1219) – NVIDIA powers over 78% of the TOP500 supercomputers and 9 of the top 10 Green500 systems, evidencing unrivaled performance leadership.  \n- **Catalyst evidence:** 5 (exhibit-99-1.txt:52) – The rollout of Vera Rubin, Rubin HPC, and the open‑agent safety platform, together with major cloud partner deployments, provide near‑term demand acceleration.  \n- **Moat risk:** 3 (10-k.txt:1798-1800) – Regulatory licensing constraints for H200/H20 products, the rise of open‑source foundation models and supply‑chain concentration introduce material uncertainty.\n\n# Valuation Insights\n\n**Criterion Scores**  \nRevenue‑growth quality: 5 (calculations.json:revenue_growth)  \nOperating‑margin direction: 5 (calculations.json:operating_margin)  \nCash conversion: 5 (calculations.json:free_cash_flow)  \nReturn on average equity: 5 (calculations.json:return_on_average_equity)  \nDebt capacity: 5 (calculations.json:debt_to_equity)  \nFinancial flexibility: 5 (facts.json:stockholders_equity)  \nGAAP diluted‑EPS quality: 5 (facts.json:diluted_eps)  \nValuation support: 4 (calculations.json:price_to_earnings) – P/E 31.726530612244897 (calculations.json:price_to_earnings) based on share price $155.46 (manifest.json:price) and GAAP EPS $4.9 (facts.json:diluted_eps)  \nPeer‑definition consistency: 5 (peers.json:AMD:operating_margin) (peers.json:AVGO:operating_margin)\n\n**Unexplained Relationship**  \nThe quarter revenue growth factor of 1.032137 (calculations.json:quarter_revenue_growth) reflects a 103 % year‑over‑year increase (exhibit-99-1.txt:21), yet the headline reports only the absolute $115.844 billion figure (exhibit-99-1.txt:145) without showing the prior‑year quarter revenue of $57.0 billion (exhibit-99-1.txt:21).\n\n**What would change my view**  \nA sustained decline in operating margin would materially weaken the positive assessment of margin direction and cash conversion.\n\n### Required Course Claims — Code-Built Audit Block\n\nAnnual total revenue was $215.938 billion (facts.json:total_revenue).\nAnnual revenue growth was 65.4735% (calculations.json:revenue_growth).\nAnnual operating income was $130.387 billion (facts.json:operating_income).\nAnnual operating margin was 60.3817% (calculations.json:operating_margin).\nAnnual net income attributable to the company was $120.067 billion (facts.json:net_income).\nAnnual GAAP diluted EPS was $4.90 (facts.json:diluted_eps).\nReturn on average equity was 101.4851% (calculations.json:return_on_average_equity).\nDebt to equity was 0.0538x (calculations.json:debt_to_equity).\nFree cash flow was $96.676 billion (calculations.json:free_cash_flow).\nQuarter total revenue was $115.844 billion (exhibit-99-1.txt:145).\nQuarter revenue growth was 103.2137% (calculations.json:quarter_revenue_growth).\nQuarter GAAP diluted EPS was $2.70 (exhibit-99-1.txt:14).\n\nInsight: Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145). The strong top‑line growth underscores robust demand, but maintaining this trajectory will be critical to justify the elevated valuation multiple.\n\n# Future Developments and Strategic Recommendations\n1. **Leverage ecosystem lock‑in** – Continue expanding CUDA‑compatible libraries and partner programs to deepen the developer community, preserving the network‑effect moat.  \n2. **Mitigate regulatory exposure** – Build a diversified sales channel for H‑series products outside China and pursue early engagement with export authorities to reduce licensing risk.  \n3. **Scale supply chain resilience** – Accelerate the U.S. and Latin America manufacturing footprint to offset Asian concentration and support the projected demand for Vera Rubin and Blackwell Ultra systems.  \n4. **Capitalize on open‑agent safety platform** – Position the Open Agent Safety Platform as a differentiator for enterprise customers concerned about AI governance, turning a potential regulatory risk into a market advantage.  \n\nInsight: The filing states: \"Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list.\" (10-k.txt:1219) This dominance underpins its data‑center revenue, which grew 68% year‑over‑year (10-k.txt:1824), reinforcing the moat and enabling continued pricing power.\n\n# Investment Recommendation\n\n**Recommendation:** Hold  \n\n**Deciding number:** P/E multiple of 31.73 × (calculations.json:price_to_earnings) – the valuation metric that most directly pits the company’s strong growth against its premium price.  \n\n**Principal catalyst:** Deployment of the Vera Rubin, Rubin HPC, and Blackwell Ultra platforms, which the filing cites as near‑term demand drivers (exhibit-99-1.txt:52).  \n\n**Principal risk:** Ongoing regulatory licensing constraints for H200/H20 products that could limit sales in key markets (10-k.txt:1798-1800).  \n\n**Valuation limitation:** The current price‑to‑earnings multiple of 31.73 × is materially higher than typical peer averages, constraining upside unless growth accelerates further (calculations.json:price_to_earnings).  \n\n**Next‑filing condition:** A sustained decline in operating margin reported in the next filing would erode confidence in cash‑conversion and could shift the recommendation to Sell.  \n\nInsight: Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145). This scale of top‑line growth underscores the company’s ability to capture AI‑driven demand, but maintaining such momentum is essential to justify the elevated valuation multiple.\n\n---\n\nThis is a learning exercise, not financial advice.\n\nAI assistance: OpenAI Codex, CrewAI, and Purdue GenAI Studio. I verified the sources myself; the judgments are mine.\n\nAny remaining errors are my own.\n",
+  "saved_facts": {
+    "reference_fiscal_year": {
+      "fiscal_year": 2026,
+      "period_start": "2025-01-27",
+      "period_end": "2026-01-25",
+      "selected_revenue_tag": "us-gaap:Revenues"
+    },
+    "concepts": {
+      "total_revenue": {
+        "label": "Total revenue",
+        "selected_tag": "us-gaap:Revenues",
+        "current": {
+          "value": 215938000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-27",
+          "period_end": "2026-01-25",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:Revenues",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        },
+        "prior": {
+          "value": 130497000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-29",
+          "period_end": "2025-01-26",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:Revenues",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        }
+      },
+      "operating_income": {
+        "label": "Operating income",
+        "selected_tag": "us-gaap:OperatingIncomeLoss",
+        "current": {
+          "value": 130387000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-27",
+          "period_end": "2026-01-25",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        },
+        "prior": {
+          "value": 81453000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-29",
+          "period_end": "2025-01-26",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:OperatingIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        }
+      },
+      "net_income": {
+        "label": "Net income",
+        "selected_tag": "us-gaap:NetIncomeLoss",
+        "current": {
+          "value": 120067000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-27",
+          "period_end": "2026-01-25",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": null,
+          "xbrl_tag": "us-gaap:NetIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        },
+        "prior": {
+          "value": 72880000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-29",
+          "period_end": "2025-01-26",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": null,
+          "xbrl_tag": "us-gaap:NetIncomeLoss",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        }
+      },
+      "diluted_eps": {
+        "label": "Diluted earnings per share",
+        "selected_tag": "us-gaap:EarningsPerShareDiluted",
+        "current": {
+          "value": 4.9,
+          "unit": "USD/share",
+          "source_unit_key": "USD/shares",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-27",
+          "period_end": "2026-01-25",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        },
+        "prior": {
+          "value": 2.94,
+          "unit": "USD/share",
+          "source_unit_key": "USD/shares",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-29",
+          "period_end": "2025-01-26",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:EarningsPerShareDiluted",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        }
+      },
+      "stockholders_equity": {
+        "label": "Stockholders' equity",
+        "selected_tag": "us-gaap:StockholdersEquity",
+        "current": {
+          "value": 157293000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2026-01-25",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": null,
+          "xbrl_tag": "us-gaap:StockholdersEquity",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        },
+        "prior": {
+          "value": 79327000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2025-01-26",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": null,
+          "xbrl_tag": "us-gaap:StockholdersEquity",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        }
+      },
+      "long_term_debt": {
+        "label": "Long-term debt",
+        "selected_tag": "us-gaap:LongTermDebtNoncurrent",
+        "current": {
+          "value": 7469000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2026-01-25",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": null,
+          "xbrl_tag": "us-gaap:LongTermDebtNoncurrent",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        },
+        "prior": {
+          "value": 8463000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2025-01-26",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2024Q4I",
+          "xbrl_tag": "us-gaap:LongTermDebtNoncurrent",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        }
+      },
+      "current_long_term_debt": {
+        "label": "Current portion of long-term debt",
+        "selected_tag": "us-gaap:DebtCurrent",
+        "current": {
+          "value": 999000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2026-01-25",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": null,
+          "xbrl_tag": "us-gaap:DebtCurrent",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        },
+        "prior": {
+          "value": 0,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": null,
+          "period_end": "2025-01-26",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2024Q4I",
+          "xbrl_tag": "us-gaap:DebtCurrent",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        }
+      },
+      "cash_from_operations": {
+        "label": "Net cash provided by operating activities",
+        "selected_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+        "current": {
+          "value": 102718000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-27",
+          "period_end": "2026-01-25",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        },
+        "prior": {
+          "value": 64089000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-29",
+          "period_end": "2025-01-26",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        }
+      },
+      "property_equipment_additions": {
+        "label": "Additions to property and equipment",
+        "selected_tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+        "current": {
+          "value": 6042000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2026,
+          "fiscal_period": "FY",
+          "period_start": "2025-01-27",
+          "period_end": "2026-01-25",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2025",
+          "xbrl_tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        },
+        "prior": {
+          "value": 3236000000,
+          "unit": "USD",
+          "source_unit_key": "USD",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "period_start": "2024-01-29",
+          "period_end": "2025-01-26",
+          "filing_form": "10-K",
+          "filing_date": "2026-02-25",
+          "accession_number": "0001045810-26-000021",
+          "frame": "CY2024",
+          "xbrl_tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html"
+        }
+      }
+    },
+    "earnings_release_extraction": {
+      "source_filename": "exhibit-99-1.txt",
+      "claims": {
+        "total_revenue": {
+          "label": "Quarterly total revenue",
+          "status": "found",
+          "quoted_source_text": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811",
+          "source_line_start": 145,
+          "source_line_end": 145,
+          "candidates": [
+            {
+              "line_start": 145,
+              "line_end": 145,
+              "text": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811",
+              "score": 12
+            }
+          ],
+          "note": "Quoted source text; no value was calculated, inferred, or paraphrased."
+        },
+        "diluted_eps": {
+          "label": "Quarterly diluted EPS",
+          "status": "found",
+          "quoted_source_text": "NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively. GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively.",
+          "source_line_start": 14,
+          "source_line_end": 14,
+          "candidates": [
+            {
+              "line_start": 14,
+              "line_end": 14,
+              "text": "NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively. GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively.",
+              "score": 9
+            }
+          ],
+          "note": "Quoted source text; no value was calculated, inferred, or paraphrased."
+        },
+        "annual_diluted_eps": {
+          "label": "Full-year release GAAP diluted EPS",
+          "status": "not_found",
+          "source_filename": "exhibit-99-1.txt",
+          "unit": "USD/share",
+          "period_end": null,
+          "accession_number": "0001045810-26-000088",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+          "candidates": [],
+          "reason": "No explicit completed full-year end date; quarterly EPS is not annualized."
+        }
+      }
+    }
+  },
+  "supplemental_faskills_metrics": {
+    "status": "not present"
+  },
+  "supplemental_tavily_research": {
+    "status": "not present"
+  },
+  "code_marks": [
+    {
+      "claim": "1. Total revenue, latest fiscal year",
+      "report_said": "Annual total revenue was $215.938 billion (facts.json:total_revenue).",
+      "filing_says": "$215.938 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:Revenues; period 2026-01-25; accession 0001045810-26-000021"
+    },
+    {
+      "claim": "2. Revenue growth versus prior year",
+      "report_said": "Annual revenue growth was 65.4735% (calculations.json:revenue_growth).",
+      "filing_says": "65.4735%",
+      "mark": "Correct",
+      "evidence": "(215938000000 - 130497000000) / 130497000000"
+    },
+    {
+      "claim": "3. Operating income and operating margin",
+      "report_said": "Annual operating income was $130.387 billion (facts.json:operating_income). Annual operating margin was 60.3817% (calculations.json:operating_margin).",
+      "filing_says": "$130.387 billion; 60.3817%",
+      "mark": "Correct",
+      "evidence": "us-gaap:OperatingIncomeLoss; 130387000000 / 215938000000"
+    },
+    {
+      "claim": "4. Net income attributable to the company",
+      "report_said": "Annual net income attributable to the company was $120.067 billion (facts.json:net_income).",
+      "filing_says": "$120.067 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:NetIncomeLoss; period 2026-01-25"
+    },
+    {
+      "claim": "5. Diluted earnings per share, GAAP",
+      "report_said": "Annual GAAP diluted EPS was $4.90 (facts.json:diluted_eps).",
+      "filing_says": "$4.90",
+      "mark": "Correct",
+      "evidence": "us-gaap:EarningsPerShareDiluted; period 2026-01-25; 10-k.txt:2140: Diluted | $ | 4.90 | $ | 2.94 | $ | 1.19"
+    },
+    {
+      "claim": "6. Return on average equity",
+      "report_said": "Return on average equity was 101.4851% (calculations.json:return_on_average_equity).",
+      "filing_says": "101.4851%",
+      "mark": "Correct",
+      "evidence": "120067000000 / ((157293000000 + 79327000000) / 2)"
+    },
+    {
+      "claim": "7. Debt to equity, including current debt",
+      "report_said": "Debt to equity was 0.0538x (calculations.json:debt_to_equity).",
+      "filing_says": "0.0538",
+      "mark": "Correct",
+      "evidence": "(7469000000 + 999000000) / 157293000000"
+    },
+    {
+      "claim": "8. Free cash flow",
+      "report_said": "Free cash flow was $96.676 billion (calculations.json:free_cash_flow).",
+      "filing_says": "$96.676 billion",
+      "mark": "Correct",
+      "evidence": "102718000000 - 6042000000"
+    },
+    {
+      "claim": "9. Latest-quarter revenue",
+      "report_said": "Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145).",
+      "filing_says": "$115.844 billion",
+      "mark": "Correct",
+      "evidence": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811"
+    },
+    {
+      "claim": "10. Quarter revenue growth versus the same quarter last year",
+      "report_said": "Quarter revenue growth was 103.2137% (calculations.json:quarter_revenue_growth).",
+      "filing_says": "103.2137%",
+      "mark": "Correct",
+      "evidence": "(1.15844e+11 - 5.7006e+10) / 5.7006e+10"
+    },
+    {
+      "claim": "11. Quarter diluted EPS, GAAP",
+      "report_said": "Quarter GAAP diluted EPS was $2.70 (exhibit-99-1.txt:14).",
+      "filing_says": "$2.70",
+      "mark": "Correct",
+      "evidence": "NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively. GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively."
+    },
+    {
+      "claim": "Insight 1",
+      "report_said": "Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145). The strong top‑line growth underscores robust demand, but maintaining this trajectory will be critical to justify the elevated valuation multiple.",
+      "filing_says": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 103.2137%",
+      "mark": "Correct",
+      "evidence": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 103.2137%"
+    },
+    {
+      "claim": "Insight 2",
+      "report_said": "The filing states: \"Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list.\" (10-k.txt:1219) This dominance underpins its data‑center revenue, which grew 68% year‑over‑year (10-k.txt:1824), reinforcing the moat and enabling continued pricing power.",
+      "filing_says": "Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list. | Data Center revenue for fiscal year 2026 was up 68% from a year ago. The strong year-on-year growth was driven by the major platform shifts – accelerated computing and AI.",
+      "mark": "Correct",
+      "evidence": "Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list. | Data Center revenue for fiscal year 2026 was up 68% from a year ago. The strong year-on-year growth was driven by the major platform shifts – accelerated computing and AI."
+    },
+    {
+      "claim": "Insight 3",
+      "report_said": "Quarter total revenue was $115.844 billion (exhibit-99-1.txt:145). This scale of top‑line growth underscores the company’s ability to capture AI‑driven demand, but maintaining such momentum is essential to justify the elevated valuation multiple.",
+      "filing_says": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 103.2137%",
+      "mark": "Correct",
+      "evidence": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 103.2137%"
+    },
+    {
+      "claim": "Other number L8.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L9.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L9.2",
+      "report_said": "68%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1824-1824: Data Center revenue for fiscal year 2026 was up 68% from a year ago. The strong year-on-year growth was driven by the major platform shifts – accelerated computing and AI."
+    },
+    {
+      "claim": "Other number L10.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L11.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L12.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L12.2",
+      "report_said": "78%",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1219-1219: Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list."
+    },
+    {
+      "claim": "Other number L12.3",
+      "report_said": "9",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1219-1219: Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list."
+    },
+    {
+      "claim": "Other number L12.4",
+      "report_said": "10",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "10-k.txt:1219-1219: Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list."
+    },
+    {
+      "claim": "Other number L13.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L14.1",
+      "report_said": "3",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L19.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L20.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L21.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L23.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L24.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L25.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L26.1",
+      "report_said": "4",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L26.2",
+      "report_said": "31.726530612244897",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | facts.json:diluted_eps:current: 4.9; tag us-gaap:EarningsPerShareDiluted; period 2026-01-25; accession 0001045810-26-000021 | manifest.json:price: 155.46"
+    },
+    {
+      "claim": "Other number L26.3",
+      "report_said": "$155.46",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | facts.json:diluted_eps:current: 4.9; tag us-gaap:EarningsPerShareDiluted; period 2026-01-25; accession 0001045810-26-000021 | manifest.json:price: 155.46"
+    },
+    {
+      "claim": "Other number L26.4",
+      "report_said": "$4.9",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | calculations.json:price_to_earnings: 155.46 / 4.9; result 31.7265; periods {\"diluted_eps_period_end\": \"2026-01-25\"}; sources {\"diluted_eps\": \"facts.json:diluted_eps:current\", \"filing\": \"10-K\", \"accession\": \"0001045810-26-000021\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.html\"} | facts.json:diluted_eps:current: 4.9; tag us-gaap:EarningsPerShareDiluted; period 2026-01-25; accession 0001045810-26-000021 | manifest.json:price: 155.46"
+    },
+    {
+      "claim": "Other number L27.1",
+      "report_said": "5",
+      "filing_says": "Analytical score, not a filing value",
+      "mark": "Correct",
+      "evidence": "Analytical score; the cited filing or calculation supplies the evidence used for the score."
+    },
+    {
+      "claim": "Other number L30.1",
+      "report_said": "1.032137",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | exhibit-99-1.txt:145-145: Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | calculations.json:quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 1.03214; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {}"
+    },
+    {
+      "claim": "Other number L30.2",
+      "report_said": "103 %",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | exhibit-99-1.txt:145-145: Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | calculations.json:quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 1.03214; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {}"
+    },
+    {
+      "claim": "Other number L30.3",
+      "report_said": "$115.844 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | exhibit-99-1.txt:145-145: Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | calculations.json:quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 1.03214; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {}"
+    },
+    {
+      "claim": "Other number L30.4",
+      "report_said": "$57.0 billion",
+      "filing_says": "Matched cited filing or deterministic calculation",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | exhibit-99-1.txt:145-145: Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811 | exhibit-99-1.txt:21-21: Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | % | calculations.json:quarter_revenue_growth: (1.15844e+11 - 5.7006e+10) / 5.7006e+10; result 1.03214; periods {\"current_quarter_end\": \"October 25, 2026\", \"prior_year_quarter_end\": \"October 25, 2025\"}; sources {}"
+    }
+  ],
+  "cited_filing_lines": [
+    {
+      "citation": "10-k.txt:1209",
+      "report_sentence": "Its stack – GPUs, CPUs, networking, CUDA, domain‑specific libraries and AI models – is described as “deep and broad” and supports a wide range of workloads from gaming to scientific computing (",
+      "source_line": "Our technology stack includes the foundational NVIDIA CUDA development platform that runs on all NVIDIA GPUs, as well as hundreds of domain-specific software libraries, frameworks, algorithms, software development kits, or SDKs, and application programming interfaces, or APIs. This deep and broad software stack accelerates the performance and facilitates the deployment of NVIDIA accelerated computing for computationally intensive workloads such as artificial intelligence, or AI, model training and inference, data analytics, scientific computing, robotics, and 3D graphics, with vertical-specific optimizations to address industries ranging from healthcare and telecom to automotive and manufacturing.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1212",
+      "report_sentence": "The company emphasizes a “platform strategy” that leverages a large and growing developer ecosystem to create network effects (",
+      "source_line": "NVIDIA has a platform strategy, bringing together hardware, systems, software, algorithms, libraries, AI models and training data sets, and services to create unique value for the markets we serve. While the computing requirements of these end markets are diverse, we address them with a unified underlying programmable architecture allowing us to support several multi-billion-dollar end markets with the same underlying technology by using a variety of software stacks developed either internally or by third-party developers and partners. The large and growing number of developers and installed base across our platforms strengthens our ecosystem and increases the value of our platform for our customers.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1213",
+      "report_sentence": "Recent product introductions such as the Blackwell architecture, Grace CPU and the Blackwell Ultra platform illustrate a continuous innovation pipeline (",
+      "source_line": "Innovation is at our core. We have invested over $76.7 billion in research and development since our inception, yielding inventions that are essential to modern computing. Our invention of the GPU in 1999 sparked the growth of the PC gaming market and redefined computer graphics. With our introduction of CUDA in 2006, we opened the parallel processing capabilities of our GPU to a broad range of compute-intensive applications, paving the way for the emergence of modern AI. In 2012, the AlexNet neural network, trained on NVIDIA GPUs, won the ImageNet computer image recognition competition, marking the “Big Bang” moment of AI. We introduced our first Tensor Core GPU in 2017, built from the ground-up for the new era of AI, and our first autonomous driving system-on-chips, or SoC, in 2018. Our acquisition of Mellanox in 2020 expanded our offerings to include networking, enabled our platforms to be data center scale, and led to the introduction of a new processor class – the data processing unit, or DPU. Over the past 5 years, we have built full software stacks that run on top of our GPUs and CUDA to bring AI to the world’s largest industries, including NVIDIA DRIVE stack for autonomous driving, Clara for healthcare, Omniverse for physical AI applications, and NVIDIA AI Enterprise software – essentially an operating system for enterprise AI applications. In 2023, we introduced our first data center CPU, Grace, built for giant-scale AI and high-performance computing, or HPC. In 2024, we launched the NVIDIA Blackwell architecture – connecting 36 Grace CPUs and 72 Blackwell GPUs in a data center scale, liquid-cooled design – for real-time trillion-parameter inference and training. In fiscal year 2026, we launched and scaled the NVIDIA Blackwell Ultra platform, optimized for agentic, reasoning, and physical AI. Building on the architectural breakthroughs of Blackwell and leveraging Dynamo inference software, it delivers a significant increase in token throughput and reduction in cost per token compared to the Hopper generation. More recently, in support of market development, we have accelerated the release cadence of our open AI model platforms including NVIDIA Nemotron for agentic AI and Cosmos for physical AI. With a strong engineering culture, we drive fast, yet harmonized, product and technology innovations in all dimensions of computing including silicon, systems, networking, software and algorithms. More than half of our engineers work on software.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1212",
+      "report_sentence": "# Market Positioning and Growth Outlook\n- **Business‑model durability:** 5 (",
+      "source_line": "NVIDIA has a platform strategy, bringing together hardware, systems, software, algorithms, libraries, AI models and training data sets, and services to create unique value for the markets we serve. While the computing requirements of these end markets are diverse, we address them with a unified underlying programmable architecture allowing us to support several multi-billion-dollar end markets with the same underlying technology by using a variety of software stacks developed either internally or by third-party developers and partners. The large and growing number of developers and installed base across our platforms strengthens our ecosystem and increases the value of our platform for our customers.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1824",
+      "report_sentence": "- **Primary operating KPI (Data Center revenue growth):** 5 (",
+      "source_line": "Data Center revenue for fiscal year 2026 was up 68% from a year ago. The strong year-on-year growth was driven by the major platform shifts – accelerated computing and AI.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1795",
+      "report_sentence": "- **Organic growth:** 5 (",
+      "source_line": "Revenue growth in fiscal year 2026 was driven by data center compute and networking platforms for accelerated computing and AI solutions. Our Blackwell architectures represented the majority of our Data Center revenue.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1213",
+      "report_sentence": "- **Expansion‑driven growth:** 4 (",
+      "source_line": "Innovation is at our core. We have invested over $76.7 billion in research and development since our inception, yielding inventions that are essential to modern computing. Our invention of the GPU in 1999 sparked the growth of the PC gaming market and redefined computer graphics. With our introduction of CUDA in 2006, we opened the parallel processing capabilities of our GPU to a broad range of compute-intensive applications, paving the way for the emergence of modern AI. In 2012, the AlexNet neural network, trained on NVIDIA GPUs, won the ImageNet computer image recognition competition, marking the “Big Bang” moment of AI. We introduced our first Tensor Core GPU in 2017, built from the ground-up for the new era of AI, and our first autonomous driving system-on-chips, or SoC, in 2018. Our acquisition of Mellanox in 2020 expanded our offerings to include networking, enabled our platforms to be data center scale, and led to the introduction of a new processor class – the data processing unit, or DPU. Over the past 5 years, we have built full software stacks that run on top of our GPUs and CUDA to bring AI to the world’s largest industries, including NVIDIA DRIVE stack for autonomous driving, Clara for healthcare, Omniverse for physical AI applications, and NVIDIA AI Enterprise software – essentially an operating system for enterprise AI applications. In 2023, we introduced our first data center CPU, Grace, built for giant-scale AI and high-performance computing, or HPC. In 2024, we launched the NVIDIA Blackwell architecture – connecting 36 Grace CPUs and 72 Blackwell GPUs in a data center scale, liquid-cooled design – for real-time trillion-parameter inference and training. In fiscal year 2026, we launched and scaled the NVIDIA Blackwell Ultra platform, optimized for agentic, reasoning, and physical AI. Building on the architectural breakthroughs of Blackwell and leveraging Dynamo inference software, it delivers a significant increase in token throughput and reduction in cost per token compared to the Hopper generation. More recently, in support of market development, we have accelerated the release cadence of our open AI model platforms including NVIDIA Nemotron for agentic AI and Cosmos for physical AI. With a strong engineering culture, we drive fast, yet harmonized, product and technology innovations in all dimensions of computing including silicon, systems, networking, software and algorithms. More than half of our engineers work on software.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1219",
+      "report_sentence": "- **Competitive advantage:** 5 (",
+      "source_line": "Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:52",
+      "report_sentence": "- **Catalyst evidence:** 5 (",
+      "source_line": "Ramped production and began shipping NVIDIA Vera Rubin NVL72 — the fastest product ramp in the company’s history — with racks running at partners including CoreWeave, Google Cloud, Microsoft Azure, Oracle Cloud Infrastructure and Nebius, and coming online soon at SpaceXSI.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1798",
+      "report_sentence": "- **Moat risk:** 3 (",
+      "source_line": "In April 2025, the USG informed us that a license is required for exports of our H20 product into the China market. As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished. In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers. We generated approximately $60 million in H20 revenue under those licenses.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:21",
+      "report_sentence": "son:diluted_eps)  \nValuation support: 4 (calculations.json:price_to_earnings) – P/E 31.726530612244897 (calculations.json:price_to_earnings) based on share price $155.46 (manifest.json:price) and GAAP EPS $4.9 (facts.json:diluted_eps)  \nPeer‑definition consistency: 5 (peers.json:AMD:operating_margin) (peers.json:AVGO:operating_margin)\n\n**Unexplained Relationship**  \nThe quarter revenue growth factor of 1.032137 (calculations.json:quarter_revenue_growth) reflects a 103 % year‑over‑year increase (",
+      "source_line": "Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | %",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:145",
+      "report_sentence": "530612244897 (calculations.json:price_to_earnings) based on share price $155.46 (manifest.json:price) and GAAP EPS $4.9 (facts.json:diluted_eps)  \nPeer‑definition consistency: 5 (peers.json:AMD:operating_margin) (peers.json:AVGO:operating_margin)\n\n**Unexplained Relationship**  \nThe quarter revenue growth factor of 1.032137 (calculations.json:quarter_revenue_growth) reflects a 103 % year‑over‑year increase (exhibit-99-1.txt:21), yet the headline reports only the absolute $115.844 billion figure (",
+      "source_line": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:21",
+      "report_sentence": "st.json:price) and GAAP EPS $4.9 (facts.json:diluted_eps)  \nPeer‑definition consistency: 5 (peers.json:AMD:operating_margin) (peers.json:AVGO:operating_margin)\n\n**Unexplained Relationship**  \nThe quarter revenue growth factor of 1.032137 (calculations.json:quarter_revenue_growth) reflects a 103 % year‑over‑year increase (exhibit-99-1.txt:21), yet the headline reports only the absolute $115.844 billion figure (exhibit-99-1.txt:145) without showing the prior‑year quarter revenue of $57.0 billion (",
+      "source_line": "Revenue | $115.8 | $96.2 | $57.0 | 20 | % | 103 | %",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:145",
+      "report_sentence": "Quarter total revenue was $115.844 billion (",
+      "source_line": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:14",
+      "report_sentence": "Quarter GAAP diluted EPS was $2.70 (",
+      "source_line": "NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively. GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:145",
+      "report_sentence": "Insight: Quarter total revenue was $115.844 billion (",
+      "source_line": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1219",
+      "report_sentence": "Insight: The filing states: \"Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list.\" (",
+      "source_line": "Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1824",
+      "report_sentence": "Insight: The filing states: \"Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list.\" (10-k.txt:1219) This dominance underpins its data‑center revenue, which grew 68% year‑over‑year (",
+      "source_line": "Data Center revenue for fiscal year 2026 was up 68% from a year ago. The strong year-on-year growth was driven by the major platform shifts – accelerated computing and AI.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:52",
+      "report_sentence": "**Principal catalyst:** Deployment of the Vera Rubin, Rubin HPC, and Blackwell Ultra platforms, which the filing cites as near‑term demand drivers (",
+      "source_line": "Ramped production and began shipping NVIDIA Vera Rubin NVL72 — the fastest product ramp in the company’s history — with racks running at partners including CoreWeave, Google Cloud, Microsoft Azure, Oracle Cloud Infrastructure and Nebius, and coming online soon at SpaceXSI.",
+      "line_found": true
+    },
+    {
+      "citation": "10-k.txt:1798",
+      "report_sentence": "**Principal risk:** Ongoing regulatory licensing constraints for H200/H20 products that could limit sales in key markets (",
+      "source_line": "In April 2025, the USG informed us that a license is required for exports of our H20 product into the China market. As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished. In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers. We generated approximately $60 million in H20 revenue under those licenses.",
+      "line_found": true
+    },
+    {
+      "citation": "exhibit-99-1.txt:145",
+      "report_sentence": "Insight: Quarter total revenue was $115.844 billion (",
+      "source_line": "Revenue | $ | 115,844 | $ | 57,006 | $ | 293,681 | $ | 147,811",
+      "line_found": true
+    }
+  ],
+  "expected_output": {
+    "assessments": [
+      {
+        "claim": "claim name",
+        "mark": "Correct, Wrong, Unsupported, or Not in filings",
+        "reason": "short reason"
+      }
+    ]
+  }
+}

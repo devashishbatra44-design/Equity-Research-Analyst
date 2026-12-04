@@ -1,0 +1,53 @@
+{
+  "id": "SUNE_recommendation_approval",
+  "reviewer": "Devashish Batra",
+  "human_reply_verbatim": "Approve Sell\u2014low conviction, based on client suitability, for the corrected historical course report",
+  "recorded_at_utc": "2026-12-03T19:45:01.185816+00:00",
+  "status": "approved_and_applied_to_dated_correction",
+  "rating": "Sell",
+  "conviction": "low",
+  "basis": "client suitability",
+  "scope": "Corrected historical course report; not a current price-based recommendation",
+  "historical_price_date": "2026-11-20",
+  "deciding_number": {
+    "metric": "Working capital",
+    "value": "-5.35",
+    "units": "USD millions",
+    "as_of": "2026-09-30",
+    "form": "8-K Exhibit 99.1",
+    "accession": "0001213900-26-122794",
+    "source_line": 124
+  },
+  "counterevidence_preserved": [
+    "Conditional June announced implied merger equity value",
+    "Completed Suniva debt/equity financing announcement",
+    "Applicable funding/draw conditions and closing risk"
+  ],
+  "reconsideration_conditions": [
+    "Positive TTM owner cash flow",
+    "Working capital above USD0",
+    "Completed financing sufficient for at least 12 months of operating requirements",
+    "Recalculated low value per fully diluted share above then-current market price"
+  ],
+  "conditions_basis": "Pre-existing recorded human persona; retained without changing frozen assumptions",
+  "claims_not_made": [
+    "Zero intrinsic value",
+    "Guaranteed share-price decline",
+    "Numerical probability of loss",
+    "New market forecast",
+    "Independent validation of historical volume/liquidity",
+    "Passed original Manager run",
+    "Other members signatures or unanimous approval"
+  ],
+  "correction_report_path": "week05/evidence/local_completion_20261202/corrected_reports_20261203/SUNE_CORRECTED_DRAFT_20261203.md",
+  "report_sha256_before": "12f7e323b262dc90d9e55666aed94034122a0b4e5362e47adaa3589640145d41",
+  "report_sha256_after": "f59fbb156d0e8352117face84a2b7adfb667f703512a1b5aac159651658f06b2",
+  "historical_report_unchanged": true,
+  "historical_audit_missing_mark_changed": false,
+  "volume_discrepancy": "open_separately",
+  "principal_difference_USD": "44236",
+  "principal_difference_status": "disclosed_unreconciled",
+  "research_source_manifest": "week05/evidence/local_completion_20261202/SUNE_financing_review_20261203/SOURCE_MANIFEST.json",
+  "research_source_manifest_sha256": "9c25b316eb23578da61424d380448054b85f2da460a82ea3e0da7542a024a2e1",
+  "published": false
+}

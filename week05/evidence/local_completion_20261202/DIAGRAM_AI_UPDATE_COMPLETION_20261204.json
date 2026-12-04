@@ -1,0 +1,63 @@
+{
+  "status": "complete_for_user_authorized_AI_improvement_scope",
+  "completed_at_utc": "2026-12-04T14:48:32.775238+00:00",
+  "user_authorization_verbatim": "There is no more space for me to update the existing drawing, you can update that at your end, since the prof. had allowed us in class that any improvements in the drawing can be done by AI itself, we had to onlky provide the fist draft",
+  "class_permission_basis": "Devashish reports professor permitted AI improvements after the human first draft",
+  "separate_written_instructor_confirmation_provided": false,
+  "user_authorized_AI_edits": true,
+  "human_original_draft_already_supplied_and_confirmed": true,
+  "original_drawing": "week05/evidence/checkpoint3_hand_drawn_desk_diagram_2026-11-30.jpeg",
+  "original_drawing_sha256": "f4c67bbd212604885cd6ebc04a3ed3db2f1c101f558fbec55a5dda760178a02b",
+  "preferred_current_diagram": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261204.pdf",
+  "preferred_current_diagram_sha256": "064e32ef5d6e9086c26a675556751a8b5989454e371d7fc643eb5dcf14dc9e39",
+  "PNG_preview": "week05/evidence/checkpoint3_desk_diagram_ai_update_20261204_preview.png",
+  "PNG_sha256": "a33c1c56b02cc1407de103ca5f45becfeeba0c78a1b2b5ac13d5d41da4c01225",
+  "all_actual_file_entries_rechecked": 100,
+  "verified_connections": [
+    {
+      "file": "screen.json",
+      "writer": "2. Seeker / joined-desk screen",
+      "readers": [
+        "6. Numeric hook"
+      ]
+    },
+    {
+      "file": "screen.md",
+      "writer": "2. Seeker / joined-desk screen",
+      "readers": [
+        "6. Numeric hook",
+        "7. Final report"
+      ]
+    }
+  ],
+  "no_added_processing_steps": true,
+  "original_JPEG_embedded_byte_identically_in_PDF": true,
+  "AI_additions_distinguished_from_human_original": true,
+  "AI_preview_generated_with": "PDF rasterization of the vector-annotated PDF; original JPEG remains unchanged",
+  "full_resolution_PDF_method": "Original JPEG embedded byte-identically with separate vector connections and canonical filename key",
+  "prompt_record": "week05/evidence/local_completion_20261202/DIAGRAM_AI_EDIT_PROMPT_20261203.json",
+  "artifact_checks": "week05/evidence/local_completion_20261202/DIAGRAM_ARTIFACT_CHECK_20261204.json",
+  "new_handwriting_or_post_edit_human_visual_approval_claimed": false,
+  "step4_complete": true,
+  "published": false,
+  "main_merge_performed": false,
+  "verified_canonical_filename_labels": [
+    "screen.json",
+    "screen.md",
+    "HUMAN_INVESTOR_PERSONA.md",
+    "filings.json",
+    "calculations.json",
+    "node_records.json",
+    "HUMAN_WORKSHEET_CONFIG.md"
+  ],
+  "additional_findings_source_commit": "b793e138e2df8d107eff2b880018a709c1a3121f",
+  "additional_canonical_label_findings_resolved": [
+    "HUMAN_INVESTOR_PERSONA.md",
+    "filings.json",
+    "calculations.json",
+    "node_records.json"
+  ],
+  "visual_inspection": "passed: canonical key and both screen connections legible, unclipped; original image retained",
+  "previous_completed_scope_preserved": "December 3 two-screen-file annotation remains unchanged as historical artifact",
+  "visual_inspected_at_utc": "2026-12-04T14:50:01.633524+00:00"
+}

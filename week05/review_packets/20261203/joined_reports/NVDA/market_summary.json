@@ -1,0 +1,20 @@
+{
+  "status": "available",
+  "source": "LSEG Workspace export",
+  "instrument": "NVDA",
+  "period": {
+    "start": "2026-10-19",
+    "end": "2026-12-01",
+    "observation_count": 31
+  },
+  "currency": "USD",
+  "units": {
+    "close": "currency per share",
+    "volume": "shares",
+    "daily_dollar_volume": "currency"
+  },
+  "latest_close": "156.67",
+  "latest_volume": "50994182",
+  "median_daily_dollar_volume": "10755055186.92",
+  "daily_dollar_volume_formula": "official close multiplied by official volume"
+}

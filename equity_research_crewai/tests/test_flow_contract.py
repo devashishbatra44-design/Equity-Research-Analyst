@@ -204,6 +204,22 @@ def test_score_heading_is_joined_to_its_cited_evidence_paragraph() -> None:
     ]
 
 
+def test_score_ratio_heading_is_joined_to_its_cited_evidence_paragraph() -> None:
+    output = (
+        "**Business-Model Durability: 5/5**\n"
+        "The filing supports the assessment (10-k.txt:729)."
+    )
+    normalized = main._join_score_evidence_lines(output)
+    assert normalized.splitlines() == [
+        "**Business-Model Durability: 5/5** The filing supports the assessment (10-k.txt:729)."
+    ]
+
+
+def test_live_close_provider_defaults_to_lseg() -> None:
+    args = main.build_parser().parse_args(["TEST"])
+    assert args.closes_provider == "lseg"
+
+
 def test_insight_normalization_preserves_source_supported_period_year_and_citation() -> None:
     output = "Insight: In 2026, the filing line supports the claim. (10-k.txt:2025)"
     normalized = main._normalize_insight_prefix(output)
@@ -343,6 +359,138 @@ def test_manager_accepts_filing_reported_or_code_supplied_growth(tmp_path: Path)
         "Annual revenue growth was 10.1437% (calculations.json:revenue_growth)."
     )
     assert main._model_derived_growth_issues("Financial Analyst", output, run) == []
+
+
+def test_manager_accepts_percentage_in_saved_table_but_rejects_new_rate(tmp_path: Path) -> None:
+    run = tmp_path / "run"
+    run.mkdir()
+    (run / "exhibit-99-1.txt").write_text(
+        "Gross margin | 74.8 | % | 75.0 | %\n", encoding="utf-8"
+    )
+    reported = "Gross margin increased to 74.8% (exhibit-99-1.txt:1)."
+    assert main._model_derived_growth_issues("Research Analyst", reported, run) == []
+    derived = "Gross margin growth was 0.2% (exhibit-99-1.txt:1)."
+    issues = main._model_derived_growth_issues("Research Analyst", derived, run)
+    assert len(issues) == 1
+    assert issues[0]["mark"] == "Unsupported"
+
+
+def test_number_retry_retains_research_section_contract(monkeypatch) -> None:
+    captured = {}
+
+    def fake_call(role, handoff):
+        captured.update(json.loads(handoff))
+        return "unchanged stub output"
+
+    monkeypatch.setattr(main, "call_role", fake_call)
+    main._retry_role_numbers("Research Analyst", "saved output", {}, [{"claim": "bad source"}])
+    headings = captured["context"]["required_section_headings"]
+    assert headings == ["Overview", "Market Positioning and Growth Outlook", "Future Developments and Strategic Recommendations"]
+    assert all(heading in captured["expected_output"] for heading in headings)
+    assert "unheaded line beginning Insight:" in captured["expected_output"]
+    assert captured["context"]["original_output"] == "saved output"
+
+
+def test_insight_normalization_preserves_text_for_bold_label_variants() -> None:
+    body = "The reported KPI has a strategic consequence (10-k.txt:4)."
+    for prefix in ("Insight:", "**Insight:**", "**Insight**:", "## Insight:"):
+        assert main._normalize_insight_prefix(prefix + " " + body) == "Insight: " + body
+
+
+def test_citation_aliases_do_not_change_amounts_signs_or_conditions() -> None:
+    original = "The loss may remain −12.50 USD (10‑K.txt:4‑6); a separate source is exhibit–99–1.txt:8. A 10–20% range remains unchanged."
+    assert main._normalize_saved_citations(original) == "The loss may remain −12.50 USD (10-k.txt:4-6); a separate source is exhibit-99-1.txt:8. A 10–20% range remains unchanged."
+
+
+def test_operating_candidates_use_only_complete_supplied_prose_rows() -> None:
+    source = {"business": "10-k.txt:4: Backlog was $10 million during the reported period.\n10-k.txt:5: Gross margin | 50 | %\n10-k.txt:6: Backlog consists of (1) accepted orders worth $5 million and (2) service commitments.\nUncited installed base was 999."}
+    candidates = main._operating_input_candidates(source)
+    assert candidates == ['The filing states: "Backlog was $10 million during the reported period." (10-k.txt:4).']
+
+
+def test_bare_insight_heading_is_formatting_only() -> None:
+    body = "The result may remain negative (10-k.txt:4)."
+    assert main._normalize_insight_prefix("# Insight\n" + body) == "Insight: " + body
+
+
+def test_calculation_markup_resolves_only_to_a_saved_key(tmp_path: Path) -> None:
+    from equity_research_crewai.verifier import _source_numbers_for_line
+    (tmp_path / "calculations.json").write_text(json.dumps({"calculations": {"known_key": {"result": 2.5, "validation_status": "available", "arithmetic": "5 / 2"}}}))
+    values, evidence, invalid = _source_numbers_for_line(tmp_path, "_calculations.json:known_key_")
+    assert not invalid and 2.5 in values
+    _, _, invalid = _source_numbers_for_line(tmp_path, "_calculations.json:missing_")
+    assert invalid
+
+
+def test_split_insight_and_outer_markdown_fence_preserve_claim_and_condition() -> None:
+    body = "The result may change if the filed 12.50 USD amount declines (10-k.txt:4)."
+    output = "```markdown\n# Overview\nSaved text.\n\nInsight:\n\n" + body + "\n```"
+    normalized = main._normalize_insight_prefix(output)
+    assert normalized == "# Overview\nSaved text.\n\nInsight: " + body
+
+
+def test_negative_debt_ratio_is_verified_with_its_sign(tmp_path: Path) -> None:
+    run = tmp_path / "run"
+    shutil.copytree(CLEAN_RUN, run)
+    path = run / "calculations.json"
+    calculations = json.loads(path.read_text())
+    calculations["calculations"]["debt_to_equity"]["result"] = -2.5
+    calculations["calculations"]["debt_to_equity"]["arithmetic"] = "1000 / -400"
+    path.write_text(json.dumps(calculations))
+    report = "# Valuation Insights\nDebt to equity was -2.5000x (calculations.json:debt_to_equity)."
+    marks = main.verify_core_claims(run, report)
+    assert next(mark for mark in marks if mark.claim.startswith("7.")).mark == "Correct"
+    flipped = main.verify_core_claims(run, report.replace("-2.5000x", "2.5000x"))
+    assert next(mark for mark in flipped if mark.claim.startswith("7.")).mark == "Wrong"
+
+
+def test_advisor_reported_inputs_are_exact_supplied_filing_sentences() -> None:
+    sentence = "Annual GAAP diluted EPS was $1.25 (10-k.txt:4)."
+    financial = "# Valuation Insights\n" + sentence + "\nPrice was 9.00 (calculations.json:price_to_earnings)."
+    handoff = json.loads(main._advisor_handoff("Saved research output", financial))
+    assert handoff["context"]["reported_input_candidates"] == [sentence]
+    assert handoff["context"]["Financial Analyst"] == financial
+    assert "copying one of those complete sourced sentences exactly" in handoff["task"]
+    assert "Insight: " + sentence in handoff["expected_output"]
+
+
+def test_advisor_evidence_prefix_uses_a_different_supplied_filing_line() -> None:
+    first = "Quarter total revenue was $10 million (exhibit-99-1.txt:4)."
+    second = "Quarter GAAP diluted EPS was $1.25 (exhibit-99-1.txt:8)."
+    financial = "# Valuation Insights\n" + first + "\n" + second + "\nInsight: " + first + " Analyst interpretation."
+    handoff = json.loads(main._advisor_handoff("Saved research", financial))
+    assert "exact supplied evidence: Insight: " + second in handoff["expected_output"]
+
+
+def test_exact_standalone_sections_keep_report_text_but_renamed_sections_still_fail() -> None:
+    research = (
+        "**Overview**  \nReported amount: 12.50 USD (10-k.txt:4).\n\n"
+        "**Market Positioning and Growth Outlook**\nSourced market statement.\n\n"
+        "**Future Developments and Strategic Recommendations**\nConditional next-filing statement."
+    )
+    financial = "**Valuation Insights**\nSaved financial statement."
+    advisor = "**Investment Recommendation**\nSaved conditional conclusion."
+    report, missing = main.desk_app.assemble_report(research, financial, advisor)
+    assert missing == []
+    assert "Reported amount: 12.50 USD (10-k.txt:4)." in report
+    assert all("# " + heading in report for heading in main.desk_app.HEADINGS)
+    plain_report, plain_missing = main.desk_app.assemble_report(
+        research.replace("**", ""), financial.replace("**", ""), advisor.replace("**", "")
+    )
+    assert plain_missing == []
+    assert plain_report == report
+    nested_report, nested_missing = main.desk_app.assemble_report(
+        research.replace("**", "").replace("Overview", "### Overview"),
+        main._normalize_live_section_levels("Financial Analyst", "### **Valuation Insights**\nSaved financial statement.\n### Required Course Claims\nSaved code facts."),
+        advisor,
+    )
+    assert nested_missing == []
+    assert "Saved code facts." in nested_report
+    assert main.desk_app.extract_markdown_section("## Valuation Insights\nArchived text.", "Valuation Insights") == "## Valuation Insights\nArchived text."
+    changed = research.replace("**Market Positioning and Growth Outlook**", "**Market overview**")
+    report, missing = main.desk_app.assemble_report(changed, financial, advisor)
+    assert report is None
+    assert missing == ["Market Positioning and Growth Outlook"]
 
 
 def test_netflix_margin_gap_is_computed_in_code_and_manager_accepts_its_citation(tmp_path: Path) -> None:

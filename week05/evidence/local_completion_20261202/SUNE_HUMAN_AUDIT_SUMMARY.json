@@ -1,0 +1,61 @@
+{
+  "status": "complete_for_defined_audit_scope",
+  "reviewer": "Devashish Batra",
+  "review_date_eastern": "2026-12-03",
+  "recorded_at_utc": "2026-12-03T06:14:09.186283+00:00",
+  "source_report_commit": "92e0adc31145b54f1705f4501e2039ce5a5e3efd",
+  "source_report_sha256": "85d7c1d98f516c105b0b0123b49ef03bfa7767c6d0a573489d1918db094de46c",
+  "core_claims_reviewed": 11,
+  "core_correct": 8,
+  "core_errors": 0,
+  "core_missing": 3,
+  "confirmed_numerical_errors": 0,
+  "confirmed_numerical_missing": 3,
+  "final_narrative_error_total": 1,
+  "financial_value_tokens_reviewed": 16,
+  "financial_value_tokens_correct": 16,
+  "nonfinancial_labels_classified": 9,
+  "template": "Missing required fourth heading",
+  "recommendation": "Missing",
+  "structural_missing_findings": 2,
+  "open_items": [],
+  "completion_basis": "Guided batch confirmation in chat; AI-assisted presentation and calculations disclosed",
+  "historical_report_unchanged": true,
+  "financial_audit_complete": true,
+  "basis_decisions": {
+    "C7": {
+      "status": "approved",
+      "ratio": "0.2711x",
+      "basis": "Carrying amount; operating leases excluded",
+      "approval_record": "week05/evidence/local_completion_20261202/SUNE_C7_BASIS_APPROVAL_20261203.json",
+      "recorded_at_utc": "2026-12-03T18:59:22.107905+00:00"
+    }
+  },
+  "unreconciled_disclosures": [
+    {
+      "amount_USD": "44236",
+      "scope": "Filed principal maturity total less balance-sheet loan carrying amounts; cause unestablished"
+    }
+  ],
+  "last_updated_at_utc": "2026-12-03T19:20:52.162337+00:00",
+  "additional_unsupported_narrative_findings": 1,
+  "reviewed_core_and_additional_narrative_errors": 1,
+  "reviewed_core_and_additional_narrative_errors_scope": "Defined historical core and additional narrative audit; scoped closing-price corroboration complete",
+  "E17_mark": "Unsupported",
+  "E17_replacement_approved": true,
+  "errors": 1,
+  "missing": 3,
+  "completed_at_utc": "2026-12-03T19:20:52.162337+00:00",
+  "S3_mark": "Correct",
+  "S3_scope": "Historical closing-price amount, instrument, date and USD units, with later LSEG corroboration only",
+  "S3_approval_record": "week05/evidence/local_completion_20261202/SUNE_S3_APPROVAL_20261203.json",
+  "separate_open_data_quality_issue": "SUNE historical volume source disagreement; does not certify historical liquidity or full worksheet",
+  "full_investor_worksheet_certified": false,
+  "historical_liquidity_independently_certified": false,
+  "later_corrected_copy": {
+    "heading": "approved_and_applied",
+    "recommendation": "Sell \u2014 low conviction, based on client suitability; approved and applied",
+    "approval_record": "week05/evidence/local_completion_20261202/SUNE_RECOMMENDATION_APPROVAL_20261203.json",
+    "historical_missing_findings_unchanged": true
+  }
+}

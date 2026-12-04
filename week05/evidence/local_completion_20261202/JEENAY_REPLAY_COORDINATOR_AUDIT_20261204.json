@@ -1,0 +1,134 @@
+{
+  "audited_at_utc": "2026-12-04T06:01:49.087282+00:00",
+  "status": "review_received_and_coordinator_audited_replay_requirement_satisfied",
+  "reviewer": "Jeenay Vipul Dedhia",
+  "review_commit": "06e70e8ad989ac93d5b7204720bd92be45fc4fe7",
+  "review_branch": "review/week5-jeenay-independent-replay-20261203",
+  "review_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/blob/06e70e8ad989ac93d5b7204720bd92be45fc4fe7/week05/team_reviews/JEENAY_INDEPENDENT_REPLAY_20261203.md",
+  "review_file": "week05/team_reviews/JEENAY_INDEPENDENT_REPLAY_20261203.md",
+  "review_file_sha256": "b70f14d9626ca1dde83ce4668a062285554cf93d66de14449d4d4c50a28a8fc0",
+  "review_Git_blob_sha1": "5674be99c977d38d2932961040522c0a03d8cf61",
+  "Downloads_attachment_byte_identical_to_published_review": true,
+  "branch_comparison_verified_via_GitHub": {
+    "base": "4914ffe706f4c25923bd720f2ea1bdeba30da972",
+    "ahead_by": 1,
+    "behind_by": 0,
+    "added_files": [
+      "week05/team_reviews/JEENAY_INDEPENDENT_REPLAY_20261203.md"
+    ],
+    "source_changes": 0
+  },
+  "evidence_commit": "95e7f9a453c04736879d779b7bcf6be620535fc9",
+  "code_snapshot": "8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293",
+  "reviewer_reported_environment": {
+    "OS": "Ubuntu 22.04.5 LTS",
+    "kernel": "Linux 6.8.0-149-generic",
+    "architecture": "aarch64",
+    "Python": "3.12.16",
+    "CrewAI": "1.15.45",
+    "uv": "0.13.9"
+  },
+  "reviewer_reported_results": {
+    "tests_passed": 332,
+    "test_seconds": 23.96,
+    "suite_exit_code": 0,
+    "pip_check_exit_code": 0,
+    "three_offline_replay_exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "three_final_reports_byte_identical": true,
+    "component_hashes_matched": 15,
+    "tracked_files_unchanged": 1065,
+    "packet_files_unchanged": 120,
+    "git_status_clean": true,
+    "external_network_namespace_and_socket_guard_confirmed": true,
+    "guard_log_lines": 1,
+    "guard_log_only_self_test": true,
+    "planted_report_refused_exit_code": 1,
+    "planted_worksheet_hash_refused_exit_code": 1,
+    "repeated_output_directory_refused_exit_code": 1
+  },
+  "coordinator_direct_checks": {
+    "tracked_file_count_at_evidence_commit": 1065,
+    "packet_file_count_at_evidence_commit": 120,
+    "packet_checks": {
+      "NVDA": {
+        "packet_files_checked": 33,
+        "all_committed_and_local_packet_hashes_match_index": true,
+        "report_bytes": 28456,
+        "report_sha256": "ae92ec4f251abaf3a4d50935fcd03c2d1e3499000ee743724c6d64295558cc7f",
+        "review_report_hash_and_size_match": true
+      },
+      "AMAT": {
+        "packet_files_checked": 33,
+        "all_committed_and_local_packet_hashes_match_index": true,
+        "report_bytes": 23152,
+        "report_sha256": "b4b65c08c01dcc9e27ce31bb424ebe8a0eeb136577127e13dfcda90ba3a23cdd",
+        "review_report_hash_and_size_match": true
+      },
+      "FDXF": {
+        "packet_files_checked": 34,
+        "all_committed_and_local_packet_hashes_match_index": true,
+        "report_bytes": 46566,
+        "report_sha256": "f849005d7c462d85afc6b52c84aab6b0992187007497cb781bff4ba0daa7dd30",
+        "review_report_hash_and_size_match": true
+      }
+    },
+    "reported_replay_guard_and_assembly_checks_present_in_evidence_source": true
+  },
+  "assistance_disclosure_verbatim": "AI assistance: Claude (Anthropic). I verified the sources myself; the judgments are mine.",
+  "failures_and_retries_preserved": [
+    "Python 3.10.12: reviewer reports five test collection errors from enum.StrEnum import; rebuilt on Python 3.12.16",
+    "First namespace run: loopback down caused socketpair control failure; loopback enabled and full suite passed",
+    "pip resolver exceeded command time limit; uv resolved dependencies; pip check reported clean"
+  ],
+  "limits": [
+    "Linux execution, command exits, guard log and before/after manifests are reviewer attestations; raw logs and full pip freeze were not supplied in this write-up",
+    "Coordinator directly checked authored bytes, published branch scope, committed file counts, all 100 packet hashes, report sizes/hashes and source guard contracts",
+    "Offline saved replay does not establish live model equivalence or new report-generation accuracy",
+    "No Windows/Linux matrix or Python 3.11/3.13 runtime certification is inferred",
+    "The tested evidence commit remains 95e7f9a; this review is not relabelled as a93e50c or the later Python metadata fix",
+    "Week 6 fresh README-only chosen-company/key ready check remains pending",
+    "Packet creation-time manual-check labels are historical; Shivani filing review and authorized diagram improvement have separate later completion evidence"
+  ],
+  "Python_floor_finding": {
+    "status": "confirmed_fixed_and_published_with_approval",
+    "source": "equity_research_crewai/src/equity_research_crewai/spinoff_seeker.py:9",
+    "official_reference": "https://docs.python.org/3/library/enum.html#enum.StrEnum",
+    "old_requirement": ">=3.10,<3.14",
+    "new_requirement": ">=3.11,<3.14",
+    "specifier_boundary_checks": {
+      "3.10.12": false,
+      "3.11.0": true,
+      "3.12.10": true,
+      "3.12.16": true,
+      "3.13.0": true,
+      "3.14.0": false
+    },
+    "runtime_code_or_dependency_pins_changed": false,
+    "published_commit": "721a6d824a1450f2cd67d13e5f60ec770d277891"
+  },
+  "new_Linux_run_performed_by_coordinator": false,
+  "fresh_ready_check_passed": false,
+  "PR_created_or_merged_by_coordinator": false,
+  "issue_closed": false,
+  "coordinator_targeted_local_validation": {
+    "recorded_at_utc": "2026-12-04T06:04:58.533435+00:00",
+    "command": ".venv/bin/python tools/run_offline_tests.py -q -p no:cacheprovider equity_research_crewai/tests/test_spinoff_seeker.py",
+    "passed": 12,
+    "seconds": 0.25,
+    "exit_code": 0,
+    "Python": "3.12.10",
+    "CrewAI": "1.9.3",
+    "full_332_suite_repeated": false,
+    "parsed_project_requirement": ">=3.11,<3.14"
+  },
+  "review_only_PR_requested_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/issues/5#issuecomment-7403127104",
+  "publication_receipt": "week05/evidence/local_completion_20261202/PYTHON_FLOOR_PUBLICATION_RECEIPT_20261204.json",
+  "review_only_PR_received": true,
+  "PR_url": "https://github.com/devashishbatra44-design/Equity-Research-Analyst/pull/15",
+  "current_PR_head": "b793e138e2df8d107eff2b880018a709c1a3121f",
+  "additional_diagram_note_audit": "week05/evidence/local_completion_20261202/TEAM_SUBMISSION_AUDIT_20261204.json"
+}

@@ -1,0 +1,56 @@
+{
+  "prepared_at_utc": "2026-12-04T06:31:11.381766+00:00",
+  "status": "available_work_integrated_locally_and_validated_Jason_contribution_pending",
+  "local_checkout": "/private/tmp/week5_integration_20261204",
+  "local_branch": "review/week5-integration-20261204",
+  "published_source_base": "721a6d824a1450f2cd67d13e5f60ec770d277891",
+  "current_main_base": "4914ffe706f4c25923bd720f2ea1bdeba30da972",
+  "authored_review_commits": {
+    "Shivani": "26a06538f37cd0cec1c7b781845cbe44dfc1985d",
+    "Jeenay": "06e70e8ad989ac93d5b7204720bd92be45fc4fe7"
+  },
+  "offline_tests": {
+    "passed": 332,
+    "seconds": 135.83,
+    "runtime": {
+      "Python": "3.12.10",
+      "CrewAI": "1.9.3",
+      "platform": "Darwin x86_64"
+    },
+    "initial_failure_retained": "CrewAI default storage outside sandbox; test-only storage redirected to /private/tmp before passing rerun"
+  },
+  "replay_exit_codes": {
+    "NVDA": 0,
+    "AMAT": 0,
+    "FDXF": 0
+  },
+  "all_three_replayed_reports_byte_identical": true,
+  "all_120_packet_files_unchanged": true,
+  "local_document_links_checked": 205,
+  "broken_links": 0,
+  "dependency_check": "No broken requirements found; exit 0",
+  "accepted_runtime_code_and_dependency_files_unchanged": 81,
+  "configured_secret_and_common_pattern_scan_findings": 0,
+  "diagram_and_historical_report_hashes_preserved": true,
+  "review_file_bytes_and_authorship_preserved": true,
+  "old_PR12_head_excluded": true,
+  "private_receipts_archives_raw_licensed_exports_included": false,
+  "new_model_calls": 0,
+  "new_native_platform_matrix": false,
+  "candidate_published": false,
+  "main_merged": false,
+  "issues_closed": false,
+  "pending": [
+    "Jason own clean replacement contribution and its audit",
+    "Jeenay review-only PR remains requested; authored contents are integrated locally",
+    "Approve publication of the prepared integration candidate",
+    "Approve final main merge after remaining acceptance gates; then run merged-state checks"
+  ],
+  "separate_limits": [
+    "Week 6 fresh README-only chosen-company/key ready check remains pending",
+    "LSEG Costco source is user-approved; instructor acceptance of the WRDS/CRSP deviation is not established",
+    "Written team-size clarification, retained-history cleanup and undefined deferred Step 10 remain open"
+  ],
+  "root_HEAD_and_index_unchanged": true,
+  "local_candidate_commit": "3d8f979c6f400098c0b1a101ff28ec02b6b40ddc"
+}

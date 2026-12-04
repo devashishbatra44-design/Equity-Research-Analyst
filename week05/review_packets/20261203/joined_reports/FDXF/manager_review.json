@@ -1,0 +1,91 @@
+{
+  "status": "pass",
+  "issues": [],
+  "sections_to_retry": [],
+  "deterministic_core_claims": [
+    {
+      "claim": "1. Total revenue, latest fiscal year",
+      "report_said": "Annual total revenue was $8.795 billion (facts.json:total_revenue).",
+      "filing_says": "$8.795 billion",
+      "mark": "Correct",
+      "evidence": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax; period 2026-05-31; accession 0001628280-26-053359"
+    },
+    {
+      "claim": "2. Revenue growth versus prior year",
+      "report_said": "Annual revenue growth was -1.0909% (calculations.json:revenue_growth).",
+      "filing_says": "-1.0909%",
+      "mark": "Correct",
+      "evidence": "(8795000000 - 8892000000) / 8892000000"
+    },
+    {
+      "claim": "3. Operating income and operating margin",
+      "report_said": "Annual operating income was $540.000 million (facts.json:operating_income). Annual operating margin was 6.1399% (calculations.json:operating_margin).",
+      "filing_says": "$540.000 million; 6.1399%",
+      "mark": "Correct",
+      "evidence": "us-gaap:OperatingIncomeLoss; 540000000 / 8795000000"
+    },
+    {
+      "claim": "4. Net income attributable to the company",
+      "report_said": "Annual net income attributable to the company was $655.000 million (facts.json:net_income).",
+      "filing_says": "$655.000 million",
+      "mark": "Correct",
+      "evidence": "us-gaap:NetIncomeLoss; period 2026-05-31"
+    },
+    {
+      "claim": "5. Diluted earnings per share, GAAP",
+      "report_said": "Annual GAAP diluted EPS was $4.38 (facts.json:diluted_eps).",
+      "filing_says": "$4.38",
+      "mark": "Correct",
+      "evidence": "us-gaap:EarningsPerShareDiluted; period 2026-05-31; 10-k.txt:1756: Diluted | $ | 4.38 | $ | 9.00 | $ | 10.53"
+    },
+    {
+      "claim": "6. Return on average equity",
+      "report_said": "Return on average equity was 69.0928% (calculations.json:return_on_average_equity).",
+      "filing_says": "69.0928%",
+      "mark": "Correct",
+      "evidence": "655000000 / ((-497000000 + 2393000000) / 2)"
+    },
+    {
+      "claim": "7. Debt to equity, including current debt",
+      "report_said": "Debt to equity was -8.5795x (calculations.json:debt_to_equity).",
+      "filing_says": "-8.5795",
+      "mark": "Correct",
+      "evidence": "4264000000 / -497000000"
+    },
+    {
+      "claim": "8. Free cash flow",
+      "report_said": "Free cash flow was -$212.000 million (calculations.json:free_cash_flow).",
+      "filing_says": "-$212.000 million",
+      "mark": "Correct",
+      "evidence": "167000000 - 379000000"
+    },
+    {
+      "claim": "9. Latest-quarter revenue",
+      "report_said": "Quarter total revenue was $2.442 billion (exhibit-99-1.txt:437).",
+      "filing_says": "$2.442 billion",
+      "mark": "Correct",
+      "evidence": "Revenue | $ 839 | $ 745 | $ 2,442 | $ 2,259 | $ 3,281 | $ 3,004"
+    },
+    {
+      "claim": "10. Quarter revenue growth versus the same quarter last year",
+      "report_said": "Quarter revenue growth was 8.1009% (calculations.json:quarter_revenue_growth).",
+      "filing_says": "8.1009%",
+      "mark": "Correct",
+      "evidence": "(2.442e+09 - 2.259e+09) / 2.259e+09"
+    },
+    {
+      "claim": "11. Quarter diluted EPS, GAAP",
+      "report_said": "Quarter GAAP diluted EPS was $0.98 (exhibit-99-1.txt:459).",
+      "filing_says": "$0.98",
+      "mark": "Correct",
+      "evidence": "exhibit-99-1.txt:459: Diluted | $ 0.56 | $ 0.76 | $ 0.98 | $ 1.95 | $ 1.54 | $ 2.70"
+    }
+  ],
+  "unresolved_core_claims_after_one_retry": [],
+  "unresolved_other_numbers_after_one_retry": [],
+  "unresolved_model_derived_growth_after_one_retry": [],
+  "post_generation_report_edits": [],
+  "code_written_insight_fallbacks": [],
+  "lab05_persona_checks_enabled": true,
+  "unresolved_insight_issues_after_one_retry": []
+}

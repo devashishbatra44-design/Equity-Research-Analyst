@@ -1,0 +1,18 @@
+{
+  "issues": [
+    {
+      "id": "SUNE_historical_volume_source_disagreement_20261203",
+      "status": "open",
+      "ticker": "SUNE",
+      "target_date": "2026-11-20",
+      "scope": "Volume source disagreement; closing-price amount agrees",
+      "new_export_sha256": "fdd3286bb5d3cac544e5966c9c64ff1fdb6d8b210aed4ae0875ed1a8c911b005",
+      "record": "week05/evidence/local_completion_20261202/SUNE_S3_EXPORT_CHECK_20261203.json",
+      "overlapping_sessions": 14,
+      "volume_disagreements": 14,
+      "close_disagreements": 0,
+      "historical_liquidity_independently_confirmed": false,
+      "cause": "not established"
+    }
+  ]
+}

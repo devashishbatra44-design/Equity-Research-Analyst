@@ -1,0 +1,36 @@
+{
+  "ticker": "NVDA",
+  "status": "success",
+  "part_order": [
+    "screen",
+    "pick",
+    "team",
+    "worksheet",
+    "hook",
+    "report-with-view"
+  ],
+  "timings_seconds": {
+    "screen": 0.003613,
+    "pick": 0.000617,
+    "team": 501.874292,
+    "worksheet": 57.63095,
+    "hook": 0.358949,
+    "report-with-view": 0.070895
+  },
+  "one_run_folder": true,
+  "saved_filings_reused": false,
+  "new_fetches": null,
+  "fetch_count_status": "not measured for fresh runs",
+  "source_run": "same joined run folder",
+  "worksheet_run": "/private/tmp/fresh_desk_20261202/runs/desk_NVDA_20261202_170721",
+  "command_started_at": "2026-12-02T17:07:28.321686-05:00",
+  "final_report": "report.md",
+  "verified_team_report": "verified_report.md",
+  "output_sha256": {
+    "report.md": "ae92ec4f251abaf3a4d50935fcd03c2d1e3499000ee743724c6d64295558cc7f",
+    "verified_report.md": "13f58c675f0cb9eb1e73a9096ffb680b26981674cc19e95fa6ab365b177e0081",
+    "worksheet.md": "e4cd7a558146b8ea24960696e71bd8a220469f37b0c1f28ef7353590760b16c5",
+    "worksheet.json": "a1c8fc9647e5b34725a5da4c985fc784894642e86474dc5f48a2775c57e08c77",
+    "persona_output.md": "074daa1bc5e599b6ef1594e0c95b9f52d0e27f1c41e0bfd07e8622244edc17dc"
+  }
+}

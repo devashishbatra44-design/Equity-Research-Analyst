@@ -1,0 +1,11 @@
+{
+  "ticker": "NVDA",
+  "status": "approved input freeze; no fresh-run acceptance claim",
+  "files_sha256": {
+    "HUMAN_WORKSHEET_CONFIG.md": "77d9a076c5af786a1f1e141b3d65e1a44d3b976c3eba1710039efecf62dd4c07",
+    "HUMAN_INVESTOR_PERSONA.md": "cb346cd90fc543fef9a7f246e0c494ab11ef45192a3a61096be9c3694c68cd14",
+    "frozen_numeric_config.json": "0b74bbae1a230c1b2fd0357a129af5b59e16415263de584108931e7dfbaffa57"
+  },
+  "approval_record": "week05/human_input_drafts/VALUES_AND_RULES_APPROVAL.md",
+  "original_persona_sha256": "88a2d12fe99dd231720ca8a3f42fe23c7b6f00dfb234c2a5e82e5163a5e08087"
+}

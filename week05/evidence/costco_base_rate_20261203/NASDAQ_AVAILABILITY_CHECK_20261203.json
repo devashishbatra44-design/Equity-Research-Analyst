@@ -1,0 +1,132 @@
+{
+  "checked_at_utc": "2026-12-03T23:48:27.729546+00:00",
+  "user_request_verbatim": "Can we also use Nasdaq sourse for this, if yes then please use that or else let me know i will then use LSEG",
+  "status": "Nasdaq_retrieval_incomplete_for_required_eight_event_calculation",
+  "instrument": "COST",
+  "source": "Nasdaq historical quote endpoint",
+  "price_field": "Close/Last; not certified as the separate NOCP product",
+  "captures": [
+    {
+      "source_url": "https://api.nasdaq.com/api/quote/COST/historical?assetclass=stocks&fromdate=2024-09-26&todate=2026-05-29&limit=5000",
+      "raw_capture_local_path": "/private/tmp/fin67110_costco_wrds_20261203/COST_Nasdaq_historical_20240926_20260529.json",
+      "raw_sha256": "7491ce49148a41abed096bead4612c4b2446d1f5669984b322fb185382d49284",
+      "row_count": 373,
+      "first_available_date": "2024-12-02",
+      "last_available_date": "2026-05-29",
+      "response_rCode": 200,
+      "price_field_label": "Close/Last",
+      "raw_prices_or_volumes_in_this_record": false
+    },
+    {
+      "source_url": "https://api.nasdaq.com/api/quote/COST/historical?assetclass=stocks&fromdate=2024-09-26&todate=2024-09-27&limit=10",
+      "raw_capture_local_path": "/private/tmp/fin67110_costco_wrds_20261203/COST_Nasdaq_20240926_20240927.json",
+      "raw_sha256": "999a4f422213df9ce72ddc31dde56448864c8bd58cc72b5fc3f874e055fb8c66",
+      "row_count": 0,
+      "first_available_date": null,
+      "last_available_date": null,
+      "response_rCode": 200,
+      "price_field_label": null,
+      "raw_prices_or_volumes_in_this_record": false
+    }
+  ],
+  "event_coverage": [
+    {
+      "accession": "0000909832-24-000043",
+      "release_date": "2024-09-26",
+      "pre_close_date": "2024-09-26",
+      "post_close_date": "2024-09-27",
+      "pre_date_present": false,
+      "post_date_present": false,
+      "complete_pair": false
+    },
+    {
+      "accession": "0000909832-24-000075",
+      "release_date": "2024-12-12",
+      "pre_close_date": "2024-12-12",
+      "post_close_date": "2024-12-13",
+      "pre_date_present": true,
+      "post_date_present": true,
+      "complete_pair": true
+    },
+    {
+      "accession": "0000909832-25-000012",
+      "release_date": "2025-03-06",
+      "pre_close_date": "2025-03-06",
+      "post_close_date": "2025-03-07",
+      "pre_date_present": true,
+      "post_date_present": true,
+      "complete_pair": true
+    },
+    {
+      "accession": "0000909832-25-000031",
+      "release_date": "2025-05-29",
+      "pre_close_date": "2025-05-29",
+      "post_close_date": "2025-05-30",
+      "pre_date_present": true,
+      "post_date_present": true,
+      "complete_pair": true
+    },
+    {
+      "accession": "0000909832-25-000093",
+      "release_date": "2025-09-25",
+      "pre_close_date": "2025-09-25",
+      "post_close_date": "2025-09-26",
+      "pre_date_present": true,
+      "post_date_present": true,
+      "complete_pair": true
+    },
+    {
+      "accession": "0000909832-25-000164",
+      "release_date": "2025-12-11",
+      "pre_close_date": "2025-12-11",
+      "post_close_date": "2025-12-12",
+      "pre_date_present": true,
+      "post_date_present": true,
+      "complete_pair": true
+    },
+    {
+      "accession": "0000909832-26-000025",
+      "release_date": "2026-03-05",
+      "pre_close_date": "2026-03-05",
+      "post_close_date": "2026-03-06",
+      "pre_date_present": true,
+      "post_date_present": true,
+      "complete_pair": true
+    },
+    {
+      "accession": "0000909832-26-000046",
+      "release_date": "2026-05-28",
+      "pre_close_date": "2026-05-28",
+      "post_close_date": "2026-05-29",
+      "pre_date_present": true,
+      "post_date_present": true,
+      "complete_pair": true
+    }
+  ],
+  "complete_event_pairs": 7,
+  "required_event_pairs": 8,
+  "missing_dates": [
+    "2024-09-26",
+    "2024-09-27"
+  ],
+  "scope_limit": "These are the actual results of the two checked public endpoint requests, not proof that no other Nasdaq product contains older data.",
+  "eight_release_median_computed": false,
+  "partial_sample_median_substituted": false,
+  "source_mixed_with_LSEG": false,
+  "WRDS_CRSP_course_requirement_satisfied": false,
+  "recommended_next_input": {
+    "provider": "LSEG Workspace",
+    "instrument": "COST.OQ",
+    "interval": "Daily",
+    "start_date": "2024-09-26",
+    "end_date": "2026-05-29",
+    "columns": [
+      "Exchange Date",
+      "Close",
+      "Adjusted Close"
+    ],
+    "currency": "USD"
+  },
+  "raw_captures_kept_outside_repository": true,
+  "publication_performed": false
+}

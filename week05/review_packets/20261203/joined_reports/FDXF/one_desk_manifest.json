@@ -1,0 +1,36 @@
+{
+  "ticker": "FDXF",
+  "status": "success",
+  "part_order": [
+    "screen",
+    "pick",
+    "team",
+    "worksheet",
+    "hook",
+    "report-with-view"
+  ],
+  "timings_seconds": {
+    "screen": 0.002697,
+    "pick": 0.000453,
+    "team": 217.693808,
+    "worksheet": 38.481955,
+    "hook": 0.08791,
+    "report-with-view": 0.012815
+  },
+  "one_run_folder": true,
+  "saved_filings_reused": false,
+  "new_fetches": null,
+  "fetch_count_status": "not measured for fresh runs",
+  "source_run": "same joined run folder",
+  "worksheet_run": "/private/tmp/fresh_desk_20261202/runs/desk_FDXF_20261202_162303",
+  "command_started_at": "2026-12-02T16:23:16.821514-05:00",
+  "final_report": "report.md",
+  "verified_team_report": "verified_report.md",
+  "output_sha256": {
+    "report.md": "f849005d7c462d85afc6b52c84aab6b0992187007497cb781bff4ba0daa7dd30",
+    "verified_report.md": "bd13f5174e2d5fb6bc7fadef2edeaf2edfa9fad0b978575d2cc1aba0ab3ecf52",
+    "worksheet.md": "4011abe3f9ddbf16587524ed6d93f979994ccd06ac86ebbed0e2602b63b838d8",
+    "worksheet.json": "2fc45f212f4253ed55135d25c20f17fb20abe4fe97183fb2559f18c49520c149",
+    "persona_output.md": "8f79b68c096668c0d0e5e11ab8ffafdc5f4be98dfb9c2cf6d1f9e459a45e2d8d"
+  }
+}

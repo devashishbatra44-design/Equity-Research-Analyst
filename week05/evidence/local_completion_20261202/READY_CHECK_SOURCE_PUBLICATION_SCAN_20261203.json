@@ -1,0 +1,12 @@
+{
+  "status": "passed_for_stated_scope",
+  "recorded_at_utc": "2026-12-03T20:31:26.000602+00:00",
+  "comparison_base": "b78d8022daf18c8e23444b6b8904adee56af655f",
+  "target_commit": "8c9d4ab6b9ab4d8df0c3b205d0430bc62df11293",
+  "new_reachable_blob_objects_scanned": 90,
+  "configured_secret_values_checked_without_disclosure": 3,
+  "credential_findings_count": 0,
+  "new_environment_or_raw_market_export_filename_findings": [],
+  "scope": "All newly reachable blob objects relative to currently observed PR 13 head; configured project secrets and common credential patterns. Filename screen for raw workbook/daily export paths. This is not a guarantee about arbitrary unknown secrets or third-party licence terms.",
+  "secret_values_printed_or_saved": false
+}

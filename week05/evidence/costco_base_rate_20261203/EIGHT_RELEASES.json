@@ -1,0 +1,271 @@
+{
+  "prepared_at_utc": "2026-12-03T21:26:54.006745+00:00",
+  "ticker": "COST",
+  "CIK": "0000909832",
+  "reference_run": "week03/runs/COSTCO_WHOLESALE_CORP_NEW_COST_20261112_004037",
+  "selection_rule": "The eight most recent Item 2.02 operating-results 8-K releases strictly before the reference September 24, 2026 earnings release. Exclude the reference release.",
+  "reference": {
+    "accession": "0000909832-26-000084",
+    "filing_date": "2026-09-24",
+    "accepted_at": "2026-09-24T16:17:37-04:00",
+    "accepted_time_zone": "America/New_York",
+    "accepted_time_source": "SEC submissions JSON, with UTC converted to America/New_York; cross-check against filing index",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000084/0000909832-26-000084-index.html",
+    "primary_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000084/cost-20260924.htm",
+    "is_reference_release": true,
+    "sources": {
+      "index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000084/0000909832-26-000084-index.html",
+        "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-26-000084/index.html",
+        "sha256": "0867c2b7ca17191b9768c054e85441fc78a3a6eb27539695a0435e290250bd80"
+      },
+      "primary": {
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000084/cost-20260924.htm",
+        "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-26-000084/primary.html",
+        "sha256": "8954a63e8ae6109fed5b9ab8233932a770063d147671cf0c894cf24c14e5f089"
+      }
+    },
+    "index_accepted_matches_submissions": true,
+    "primary_confirms_operating_results": true,
+    "exhibit_99_1_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000084/costex9918-k92426.htm",
+    "operating_results_evidence_excerpt": "ns and Financial Condition On September 24, 2026, the Company issued a press release containing its operating results for the 16-week fourth quarter and the 52-week fiscal year, ended August 30, 2026. A copy of the press release i"
+  },
+  "events": [
+    {
+      "accession": "0000909832-24-000043",
+      "filing_date": "2024-09-26",
+      "accepted_at": "2024-09-26T16:17:15-04:00",
+      "accepted_time_zone": "America/New_York",
+      "accepted_time_source": "SEC submissions JSON, with UTC converted to America/New_York; cross-check against filing index",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000043/0000909832-24-000043-index.html",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000043/cost-20240926.htm",
+      "is_reference_release": false,
+      "sources": {
+        "index": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000043/0000909832-24-000043-index.html",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-24-000043/index.html",
+          "sha256": "f93db5ca29f17219ef9aacbd77226d4892575559171cb46cbdb0000dd749a94d"
+        },
+        "primary": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000043/cost-20240926.htm",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-24-000043/primary.html",
+          "sha256": "fc9045d373dbe425945e76adb211f1b6891ebdcbf21300a74a5b173525c7006a"
+        }
+      },
+      "index_accepted_matches_submissions": true,
+      "primary_confirms_operating_results": true,
+      "exhibit_99_1_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000043/costex9918-k92624.htm",
+      "operating_results_evidence_excerpt": "ns and Financial Condition On September 26, 2024, the Company issued a press release containing its operating results for the 16-week fourth quarter and the 52-week fiscal year, ended September 1, 2024. A copy of the press release",
+      "candidate_pre_close_date": "2024-09-26",
+      "candidate_post_close_date": "2024-09-27",
+      "session_pair_status": "Thursday/Friday candidates; final WRDS session coverage check remains required"
+    },
+    {
+      "accession": "0000909832-24-000075",
+      "filing_date": "2024-12-12",
+      "accepted_at": "2024-12-12T16:18:05-05:00",
+      "accepted_time_zone": "America/New_York",
+      "accepted_time_source": "SEC submissions JSON, with UTC converted to America/New_York; cross-check against filing index",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000075/0000909832-24-000075-index.html",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000075/cost-20241212.htm",
+      "is_reference_release": false,
+      "sources": {
+        "index": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000075/0000909832-24-000075-index.html",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-24-000075/index.html",
+          "sha256": "eb5d461b5810d36edc4589d107776c0b31572b728e68dca7303d5f0e26b6e270"
+        },
+        "primary": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000075/cost-20241212.htm",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-24-000075/primary.html",
+          "sha256": "c8d20b4fe9e1785a3235e7c4125cb98fcac78cf11a55c5ec207d499352907387"
+        }
+      },
+      "index_accepted_matches_submissions": true,
+      "primary_confirms_operating_results": true,
+      "exhibit_99_1_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000075/costex9918-k121224.htm",
+      "operating_results_evidence_excerpt": "ons and Financial Condition On December 12, 2024, the Company issued a press release containing its operating results for the first quarter (twelve weeks) of fiscal 2025, ended November 24, 2024. A copy of the press release is att",
+      "candidate_pre_close_date": "2024-12-12",
+      "candidate_post_close_date": "2024-12-13",
+      "session_pair_status": "Thursday/Friday candidates; final WRDS session coverage check remains required"
+    },
+    {
+      "accession": "0000909832-25-000012",
+      "filing_date": "2025-03-06",
+      "accepted_at": "2025-03-06T16:21:08-05:00",
+      "accepted_time_zone": "America/New_York",
+      "accepted_time_source": "SEC submissions JSON, with UTC converted to America/New_York; cross-check against filing index",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000012/0000909832-25-000012-index.html",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000012/cost-20250306.htm",
+      "is_reference_release": false,
+      "sources": {
+        "index": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000012/0000909832-25-000012-index.html",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-25-000012/index.html",
+          "sha256": "9faef81d24a157ee0ec7afea6c5738c208764fd4cc91eecf74bdf9b2e4af0152"
+        },
+        "primary": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000012/cost-20250306.htm",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-25-000012/primary.html",
+          "sha256": "00a8da6dd4352f2ef2eef39b14cee8128c17f748e96816c3d0b1b2d1de698edf"
+        }
+      },
+      "index_accepted_matches_submissions": true,
+      "primary_confirms_operating_results": true,
+      "exhibit_99_1_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000012/costex9918-k3625.htm",
+      "operating_results_evidence_excerpt": "rations and Financial Condition On March 6, 2025, the Company issued a press release containing its operating results for the second quarter (twelve weeks) and the first 24 weeks of fiscal 2025, ended February 16, 2025, and sales ",
+      "candidate_pre_close_date": "2025-03-06",
+      "candidate_post_close_date": "2025-03-07",
+      "session_pair_status": "Thursday/Friday candidates; final WRDS session coverage check remains required"
+    },
+    {
+      "accession": "0000909832-25-000031",
+      "filing_date": "2025-05-29",
+      "accepted_at": "2025-05-29T16:24:57-04:00",
+      "accepted_time_zone": "America/New_York",
+      "accepted_time_source": "SEC submissions JSON, with UTC converted to America/New_York; cross-check against filing index",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000031/0000909832-25-000031-index.html",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000031/cost-20250529.htm",
+      "is_reference_release": false,
+      "sources": {
+        "index": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000031/0000909832-25-000031-index.html",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-25-000031/index.html",
+          "sha256": "612d334d9a035bee15698d6c8677d6203c440e18cacf8cd00a394c50cf1bbe61"
+        },
+        "primary": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000031/cost-20250529.htm",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-25-000031/primary.html",
+          "sha256": "509fcfb9c15b7bd69ec6a72a3ebebca9063c1820f6590dcdf6d80b4824cde726"
+        }
+      },
+      "index_accepted_matches_submissions": true,
+      "primary_confirms_operating_results": true,
+      "exhibit_99_1_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000031/costex9918-k52925.htm",
+      "operating_results_evidence_excerpt": "erations and Financial Condition On May 29, 2025, the Company issued a press release containing its operating results for the third quarter (twelve weeks) and the first 36 weeks of fiscal 2025, ended May 11, 2025. A copy of the pr",
+      "candidate_pre_close_date": "2025-05-29",
+      "candidate_post_close_date": "2025-05-30",
+      "session_pair_status": "Thursday/Friday candidates; final WRDS session coverage check remains required"
+    },
+    {
+      "accession": "0000909832-25-000093",
+      "filing_date": "2025-09-25",
+      "accepted_at": "2025-09-25T16:16:57-04:00",
+      "accepted_time_zone": "America/New_York",
+      "accepted_time_source": "SEC submissions JSON, with UTC converted to America/New_York; cross-check against filing index",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000093/0000909832-25-000093-index.html",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000093/cost-20250925.htm",
+      "is_reference_release": false,
+      "sources": {
+        "index": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000093/0000909832-25-000093-index.html",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-25-000093/index.html",
+          "sha256": "d5ef4f39418093640e509f068f391c1ba4cf68d8b276c13533b5824e368c6eac"
+        },
+        "primary": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000093/cost-20250925.htm",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-25-000093/primary.html",
+          "sha256": "896404701fe0062f6d831413747a2e81a2fb6f08dd875608d1a008f586687f79"
+        }
+      },
+      "index_accepted_matches_submissions": true,
+      "primary_confirms_operating_results": true,
+      "exhibit_99_1_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000093/costex9918-k92525.htm",
+      "operating_results_evidence_excerpt": "ns and Financial Condition On September 25, 2025, the Company issued a press release containing its operating results for the 16-week fourth quarter and the 52-week fiscal year, ended August 31, 2025. A copy of the press release i",
+      "candidate_pre_close_date": "2025-09-25",
+      "candidate_post_close_date": "2025-09-26",
+      "session_pair_status": "Thursday/Friday candidates; final WRDS session coverage check remains required"
+    },
+    {
+      "accession": "0000909832-25-000164",
+      "filing_date": "2025-12-11",
+      "accepted_at": "2025-12-11T16:22:04-05:00",
+      "accepted_time_zone": "America/New_York",
+      "accepted_time_source": "SEC submissions JSON, with UTC converted to America/New_York; cross-check against filing index",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000164/0000909832-25-000164-index.html",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000164/cost-20251211.htm",
+      "is_reference_release": false,
+      "sources": {
+        "index": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000164/0000909832-25-000164-index.html",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-25-000164/index.html",
+          "sha256": "6bff3fe7817a0744172b3dae0609e8610f3454bb99b2a573a07a13ee34c758b4"
+        },
+        "primary": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000164/cost-20251211.htm",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-25-000164/primary.html",
+          "sha256": "d30ca5548f72b8b714a87727f6a88d6571b723b931756905eafc6270816ae730"
+        }
+      },
+      "index_accepted_matches_submissions": true,
+      "primary_confirms_operating_results": true,
+      "exhibit_99_1_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000164/costex9918-k121125.htm",
+      "operating_results_evidence_excerpt": "ons and Financial Condition On December 11, 2025, the Company issued a press release containing its operating results for the first quarter (twelve weeks) of fiscal 2026, ended November 23, 2025. A copy of the press release is att",
+      "candidate_pre_close_date": "2025-12-11",
+      "candidate_post_close_date": "2025-12-12",
+      "session_pair_status": "Thursday/Friday candidates; final WRDS session coverage check remains required"
+    },
+    {
+      "accession": "0000909832-26-000025",
+      "filing_date": "2026-03-05",
+      "accepted_at": "2026-03-05T16:19:07-05:00",
+      "accepted_time_zone": "America/New_York",
+      "accepted_time_source": "SEC submissions JSON, with UTC converted to America/New_York; cross-check against filing index",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000025/0000909832-26-000025-index.html",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000025/cost-20260305.htm",
+      "is_reference_release": false,
+      "sources": {
+        "index": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000025/0000909832-26-000025-index.html",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-26-000025/index.html",
+          "sha256": "7f46872631585090143a93b417bd0a980ce39d4e77121342984db82e376efb60"
+        },
+        "primary": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000025/cost-20260305.htm",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-26-000025/primary.html",
+          "sha256": "1e1d7944c778585804b1c8c3690baa58386a1e2abceac7f53a155772cae0afd5"
+        }
+      },
+      "index_accepted_matches_submissions": true,
+      "primary_confirms_operating_results": true,
+      "exhibit_99_1_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000025/costex9918-k3526.htm",
+      "operating_results_evidence_excerpt": "rations and Financial Condition On March 5, 2026, the Company issued a press release containing its operating results for the second quarter (twelve weeks) and the first 24 weeks of fiscal 2026, ended February 15, 2026, and sales ",
+      "candidate_pre_close_date": "2026-03-05",
+      "candidate_post_close_date": "2026-03-06",
+      "session_pair_status": "Thursday/Friday candidates; final WRDS session coverage check remains required"
+    },
+    {
+      "accession": "0000909832-26-000046",
+      "filing_date": "2026-05-28",
+      "accepted_at": "2026-05-28T16:17:32-04:00",
+      "accepted_time_zone": "America/New_York",
+      "accepted_time_source": "SEC submissions JSON, with UTC converted to America/New_York; cross-check against filing index",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000046/0000909832-26-000046-index.html",
+      "primary_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000046/cost-20260528.htm",
+      "is_reference_release": false,
+      "sources": {
+        "index": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000046/0000909832-26-000046-index.html",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-26-000046/index.html",
+          "sha256": "a75a8a8212f93bf3274aa65f5bc34342f4e58bb753dae1695e534c6cd4eded4e"
+        },
+        "primary": {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000046/cost-20260528.htm",
+          "html_path": "week05/evidence/costco_base_rate_20261203/SEC/0000909832-26-000046/primary.html",
+          "sha256": "cfe2fae0c3d77ae04d40c8c32845672e03bf1e41475cc6ecc58c1f979a5d9fb1"
+        }
+      },
+      "index_accepted_matches_submissions": true,
+      "primary_confirms_operating_results": true,
+      "exhibit_99_1_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000046/costex9918-k52826.htm",
+      "operating_results_evidence_excerpt": "erations and Financial Condition On May 28, 2026, the Company issued a press release containing its operating results for the third quarter (twelve weeks) and the first 36 weeks of fiscal 2026, ended May 10, 2026. A copy of the pr",
+      "candidate_pre_close_date": "2026-05-28",
+      "candidate_post_close_date": "2026-05-29",
+      "session_pair_status": "Thursday/Friday candidates; final WRDS session coverage check remains required"
+    }
+  ],
+  "all_selected_indices_and_primary_documents_verified": true,
+  "retrieval_failures": [],
+  "licensed_prices_retrieved": false,
+  "human_event_selection_confirmation": "pending"
+}

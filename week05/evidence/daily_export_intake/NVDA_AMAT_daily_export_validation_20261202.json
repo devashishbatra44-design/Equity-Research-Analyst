@@ -1,0 +1,81 @@
+{
+  "status": "Both daily histories received, privately normalized, combined and accepted by project reader for saved as-of window",
+  "as_of_date": "2026-12-01",
+  "requested_start": "2026-10-17",
+  "requested_end": "2026-12-01",
+  "source": "LSEG Workspace Price History static exports",
+  "source_convention_limit": "Close and Volume retained as exported; full provider adjustment flags and venue coverage are not independently certified. Currency mapping follows the requested original-USD settings and instrument evidence.",
+  "nvda_source_file": "/Users/devashish/Desktop/The Boss DB/LSEG Data/Price History_20261202_0126.xlsx",
+  "nvda_prior_source_path": "/Users/devashish/Downloads/Price History_20261202_0126.xlsx",
+  "nvda_source_sha256": "4c3df4b49323295d72efb84920b580b52cf94c6ff74df93cc7903300b5d61201",
+  "nvda_normalized_source_csv_sha256": "71abd2b52ff6eb4d1b8defa1c5f0c8137d973590a2d97e00e30138fe6ec55f13",
+  "amat": {
+    "source_file": "/Users/devashish/Downloads/Price History_20261202_0140.xlsx",
+    "source_sha256": "597c10e4a608cf770fa62390c7e5d9af2605305d48459b10385e47625b99678b",
+    "source_sheet": "Sheet 1",
+    "header_row": 27,
+    "source_field_cells": {
+      "date": "A27",
+      "close": "B27",
+      "volume": "I27"
+    },
+    "source_instrument": "AMAT.OQ",
+    "normalized_instrument": "AMAT",
+    "source_observation_count": 63,
+    "source_first_date": "2026-09-02",
+    "source_last_date": "2026-12-01",
+    "normalized_csv": "/private/tmp/peer_reconciliation_20261201/daily_intake/LSEG_AMAT_daily_20260902_20261201.csv",
+    "normalized_csv_sha256": "90df303b1b8fe96e3ac712cb09b8298d230b09a93095e368223f0743de2bb231",
+    "source_workbook_unmodified": true,
+    "formula_count": 0,
+    "error_cells": 0,
+    "duplicate_dates": 0,
+    "all_closes_finite_positive": true,
+    "all_volumes_finite_nonnegative_integers": true,
+    "close_volume_complete": true,
+    "typed_source_to_csv_exact": true,
+    "aggregate_reconciliation_matches": true,
+    "currency_basis": "AMAT.OQ US equity; user instructed Currency Conversion=None for USD prices. Exact provider currency/adjustment/venue flags are not independently certified by the static export.",
+    "adjusted_close_used": false,
+    "extra_currency_or_corporate_action_adjustment_applied": false
+  },
+  "combined_csv": "/private/tmp/peer_reconciliation_20261201/daily_intake/LSEG_NVDA_AMAT_daily_20260902_20261201.csv",
+  "combined_csv_sha256": "f8e1f4156b2b5b7721d080e11d3e408c891d6e00ed74f1a4fae499b29ba92b63",
+  "combined_rows": 126,
+  "rows_by_issuer": {
+    "NVDA": 63,
+    "AMAT": 63
+  },
+  "reader_checks": {
+    "NVDA": {
+      "status": "available",
+      "observation_count": 31,
+      "instrument": "NVDA",
+      "currency": "USD",
+      "period_start": "2026-10-19",
+      "period_end": "2026-12-01",
+      "all_requested_dates_match": true
+    },
+    "AMAT": {
+      "status": "available",
+      "observation_count": 31,
+      "instrument": "AMAT",
+      "currency": "USD",
+      "period_start": "2026-10-19",
+      "period_end": "2026-12-01",
+      "all_requested_dates_match": true
+    }
+  },
+  "expected_sessions_per_issuer": 31,
+  "calendar_source": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+  "missing_sessions_by_issuer": {
+    "NVDA": 0,
+    "AMAT": 0
+  },
+  "original_workbooks_unchanged": true,
+  "combined_roundtrip_exact": true,
+  "raw_market_values_in_report": false,
+  "global_export_environment_changed": false,
+  "new_model_calls": 0,
+  "native_crewai_1_15_45_execution_claimed": false
+}

@@ -82,13 +82,15 @@ class TeamState(BaseModel):
     price_instrument: str = ""
     closes_export: str = ""
     closes_source: str = "LSEG Workspace export"
-    closes_provider: str = "nasdaq"
+    closes_provider: str = "lseg"
     saved_run: str = ""
     faskills: bool = False
     tavily: bool = False
     tavily_depth: str = "advanced"
     reuse_tavily: bool = False
     run_folder: str = ""
+    output_run: str = ""
+    started_at: str = ""
     node_order: list[str] = Field(default_factory=list)
     node_records: dict[str, list[dict[str, Any]]] = Field(default_factory=dict)
     research_output: str = ""
@@ -309,7 +311,7 @@ def _model_derived_growth_issues(
                 cited_text = " ".join(source_lines[start - 1 : end])
             source_percentages = [
                 float(value.replace(",", ""))
-                for value in re.findall(r"(-?\d[\d,]*(?:\.\d+)?)\s*%", cited_text)
+                for value in re.findall(r"(-?\d[\d,]*(?:\.\d+)?)\s*(?:\|\s*)?%", cited_text)
             ]
             if any(math.isclose(reported, source, abs_tol=0.005) for source in source_percentages):
                 continue
@@ -399,7 +401,7 @@ def _render_required_course_claims(context: dict[str, Any]) -> str:
     run_folder = Path(context["run_folder"])
     saved_facts = desk_app.load_json(run_folder / "facts.json")
     quarter_revenue, _, _ = _release_quarter_revenues(run_folder, saved_facts)
-    quarter_eps, _ = _quarter_eps(saved_facts)
+    quarter_eps, eps_quote = _quarter_eps(saved_facts, run_folder)
     release_claims = context["quarterly_release_claims"]
 
     def fact_value(name: str) -> float:
@@ -431,6 +433,9 @@ def _render_required_course_claims(context: dict[str, Any]) -> str:
         f"Free cash flow was {_report_money(float(free_cash_flow['result']))} (calculations.json:free_cash_flow)."
     )
     revenue_line = release_claims.get("total_revenue", {}).get("source_line_start")
+    if not isinstance(revenue_line, int):
+        parsed_revenue_line = re.search(r"exhibit-99-1\.txt:(\d+):", _release_quarter_revenues(run_folder, saved_facts)[2])
+        revenue_line = int(parsed_revenue_line.group(1)) if parsed_revenue_line else None
     if quarter_revenue is not None and isinstance(revenue_line, int):
         lines.append(
             f"Quarter total revenue was {_report_money(quarter_revenue)} (exhibit-99-1.txt:{revenue_line})."
@@ -442,6 +447,9 @@ def _render_required_course_claims(context: dict[str, Any]) -> str:
             "(calculations.json:quarter_revenue_growth)."
         )
     eps_line = release_claims.get("diluted_eps", {}).get("source_line_start")
+    if not isinstance(eps_line, int):
+        parsed_eps_line = re.search(r"exhibit-99-1\.txt:(\d+):", eps_quote)
+        eps_line = int(parsed_eps_line.group(1)) if parsed_eps_line else None
     if quarter_eps is not None and isinstance(eps_line, int):
         lines.append(
             f"Quarter GAAP diluted EPS was ${quarter_eps:.2f} (exhibit-99-1.txt:{eps_line})."
@@ -468,7 +476,7 @@ def _join_score_evidence_lines(output: str) -> str:
     while index < len(lines):
         line = lines[index]
         next_line = lines[index + 1] if index + 1 < len(lines) else ""
-        if re.search(r":\s*[1-5]\s*\*{0,2}\s*$", line.strip()) and (
+        if re.search(r":\s*[1-5](?:/5)?\s*\*{0,2}\s*$", line.strip()) and (
             re.search(r"\bevidence\s*:", next_line, flags=re.IGNORECASE)
             or re.search(
                 r"(?:10-k|10-q|8-k|exhibit-99-1)\.txt:\d+|(?:facts|calculations|peers|manifest)\.json:",
@@ -501,7 +509,7 @@ def _bind_financial_score_sources(output: str) -> str:
     bound: list[str] = []
     for line in output.splitlines():
         lower = line.lower()
-        if re.search(r":\s*[1-5]\s*\*{0,2}\s*$", line.strip()) and not any(
+        if re.search(r":\s*[1-5](?:/5)?\s*\*{0,2}\s*$", line.strip()) and not any(
             pattern.search(line)
             for pattern in (
                 re.compile(r"(?:10-k|10-q|8-k|exhibit-99-1)\.txt:\d+", flags=re.IGNORECASE),
@@ -516,6 +524,7 @@ def _bind_financial_score_sources(output: str) -> str:
 
 
 def _normalize_analyst_output(role: str, output: str, context: dict[str, Any]) -> str:
+    output = _normalize_live_section_levels(role, _normalize_saved_citations(output))
     normalized = _normalize_insight_prefix(_join_score_evidence_lines(output))
     if role == "Financial Analyst":
         normalized = _attach_quantitative_source_notes(normalized, context)
@@ -525,17 +534,26 @@ def _normalize_analyst_output(role: str, output: str, context: dict[str, Any]) -
 
 def _normalize_insight_prefix(output: str) -> str:
     lines = output.splitlines()
+    if lines and re.fullmatch(r"\s*```(?:markdown|md)?\s*", lines[0], flags=re.I) and lines[-1].strip() == "```":
+        lines = lines[1:-1]
     for index, line in enumerate(lines):
-        match = re.match(r"^(\s*)\*{0,2}Insight:\*{0,2}\s*(.*)$", line, flags=re.IGNORECASE)
+        if re.fullmatch(r"\s*(?:#{1,6}\s+)?(?:\*\*)?Insight(?:\*\*)?\s*", line, flags=re.I):
+            line = "Insight:"
+        match = re.match(r"^(\s*)(?:#{1,6}\s+)?(?:\*\*)?Insight(?:\*\*)?\s*:\s*(?:\*\*)?\s*(.*)$", line, flags=re.IGNORECASE)
         if match:
             insight_text = re.sub(r"\s{2,}", " ", match.group(2)).strip()
             lines[index] = f"{match.group(1)}Insight: {insight_text}".rstrip()
+            if not insight_text:
+                tail = lines[index + 1:]
+                if tail and not any(re.match(r"^\s*#{1,6}\s+", item) for item in tail):
+                    lines[index:] = ["Insight: " + " ".join(item.strip() for item in tail if item.strip())]
+                    break
     return "\n".join(lines)
 
 
 def _normalize_advisor_output(output: str) -> str:
     """Keep the Advisor within the two analyst outputs and remove blocked sidecar citations."""
-    normalized = _normalize_insight_prefix(output)
+    normalized = _normalize_insight_prefix(_normalize_live_section_levels("Investment Advisor", _normalize_saved_citations(output)))
     normalized = re.sub(
         r"\s*\((?:faskills_financialdatasets|faskills_metrics)\.json:[^)]+\)",
         "",
@@ -543,6 +561,22 @@ def _normalize_advisor_output(output: str) -> str:
         flags=re.IGNORECASE,
     )
     return normalized.strip()
+
+
+def _normalize_saved_citations(output: str) -> str:
+    dash = r"[-‐‑‒–—―]"
+    pattern = rf"(?:10{dash}[kq]|8{dash}k|exhibit{dash}99{dash}1)\.txt"
+    normalized = re.sub(pattern, lambda match: re.sub(dash, "-", match.group()).lower(), output, flags=re.I)
+    return re.sub(r"(\.txt:\d+)[‐‑‒–—―](\d+)", r"\1-\2", normalized, flags=re.I)
+
+
+def _normalize_live_section_levels(role: str, output: str) -> str:
+    labels = "|".join(re.escape(label) for label in desk_app.HEADINGS if desk_app.role_for_section(label) == role)
+    return re.sub(
+        rf"^[ \t]*(?:#{{1,6}}[ \t]+)?(?:\*\*({labels}):?\*\*:?[ \t]*|({labels}):?[ \t]*)$",
+        lambda match: "# " + (match.group(1) or match.group(2)),
+        output, flags=re.M | re.I,
+    )
 
 
 def make_llm() -> LLM:
@@ -854,7 +888,8 @@ def _context(run_folder: Path, state: TeamState) -> dict[str, Any]:
         "source": state.price_source or saved_price_source or "not supplied",
         "arithmetic": context["calculations"].get("price_to_earnings", {}).get("arithmetic"),
         "result": context["calculations"].get("price_to_earnings", {}).get("result"),
-        "basis": "latest fiscal-year diluted EPS; not TTM P/E",
+        "basis": context["calculations"].get("price_to_earnings", {}).get("valuation_basis", "saved stated fiscal-period basis; not TTM P/E"),
+        "eps_period": context["calculations"].get("price_to_earnings", {}).get("fiscal_periods", {}),
     }
     faskills_path = run_folder / "faskills_metrics.json"
     context["faskills_metrics"] = (
@@ -901,12 +936,34 @@ def _record_driver_if_enabled(
         record_driver_stage(run_folder, stage, action, status=status, details=details)
 
 
+def _operating_input_candidates(source_text: dict[str, Any]) -> list[str]:
+    keywords = re.compile(r"installed|backlog|service cent(?:er|re)|doors|ZIP Codes|TOP500|utilization|renewal|retention|gross margin", re.I)
+    candidates: list[str] = []
+    for text in source_text.values():
+        if not isinstance(text, str):
+            continue
+        for line in text.splitlines():
+            match = re.match(r"((?:10-k|10-q|8-k|exhibit-99-1)\.txt:\d+):\s*(.+)", line, re.I)
+            if not match or "|" in match.group(2):
+                continue
+            for sentence in re.split(r"(?<=[.!?])\s+(?=[A-Z])", match.group(2)):
+                if re.search(r"\(\s*1\s*\)", sentence) and re.search(r"\(\s*2\s*\)", sentence):
+                    continue
+                measured = re.search(r"\$\s*\d|\d[\d,.]*\s*%|\d[\d,]*(?:\.\d+)?\s+(?:million|billion|thousand|service cent(?:er|re)|doors|systems|members|customers)\b", sentence, re.I)
+                if keywords.search(sentence) and measured and len(sentence) < 1200:
+                    candidates.append('The filing states: "' + sentence + '" (' + match.group(1) + ').')
+                    if len(candidates) == 6:
+                        return candidates
+    return candidates
+
+
 def _research_handoff(context: dict[str, Any]) -> str:
     source = context["business_and_mda_source_text"] | {
         "company": context["company"],
         "earnings_release_source_lines": context["earnings_release_source_text"],
         "filings": context["filings"],
         "course_operating_rules": load_operating_rules(),
+        "operating_input_candidates": _operating_input_candidates(context["business_and_mda_source_text"]),
     }
     methodology = context.get("faskills_methodology", {})
     if methodology.get("expert_lenses"):
@@ -914,11 +971,23 @@ def _research_handoff(context: dict[str, Any]) -> str:
     return desk_app.json_handoff(
         (
             "Research the business model, competitive position, catalysts, and recent developments from the supplied filings. "
+            "Use qualitative narrative. Keep numerical values to the required criterion scores and the final sourced operating KPI. "
+            "Keep all required criteria and their filing citations. The separate Financial Analyst supplies the financial amounts. "
+            "Write every ordinal score on its own prose line as **Criterion name: 3** followed by qualitative evidence and its citation. "
+            "Replace 3 with the chosen score. Do not use score tables, slash scores such as 3/5, or a separate score column. "
+            "Criterion explanations must be qualitative and cited, without adding numerical operating statistics. "
+            "Outside ordinal scores, include numbers only in the exact supplied evidence sentence at the start of the final Insight. "
+            "Do not add another number in recommendations or in the qualitative consequence appended to that Insight. "
+            "Use one numerical claim per sentence and place its exact supplied filing-line citation immediately after it. "
+            "Do not use one table-row citation to support a charge or explanation stated on another line. "
+            "In the final Insight, use one non-headline reported operating KPI with its own exact source and a qualitative consequence. "
             "When FAskills methodology lenses are supplied, apply every assigned lens independently and label each concise finding. "
             "Apply the separate course operating rules in the hand-off."
         ),
         source,
-        "Markdown sections with exact headings: Overview; Market Positioning and Growth Outlook; Future Developments and Strategic Recommendations.",
+        "Markdown sections with exact headings: Overview; Market Positioning and Growth Outlook; Future Developments and Strategic Recommendations. "
+        "End with one unheaded line beginning Insight:. Do not use an Insight heading or a separate report title."
+        + _insight_evidence_suffix(source["operating_input_candidates"]),
     )
 
 
@@ -934,6 +1003,10 @@ def _financial_handoff(context: dict[str, Any]) -> str:
         "price_provenance": context["price_provenance"],
         "release_income_statement_lines": context["release_income_statement_lines"],
         "annual_statement_source_lines": context["annual_statement_source_lines"],
+        "reported_input_candidates": (
+            _reported_input_candidates(_attach_quantitative_source_notes("# Valuation Insights", context))
+            if context.get("run_folder") else []
+        ),
         "peers": context["peers"],
         "course_operating_rules": load_operating_rules(),
         "vendor_metrics": {
@@ -947,26 +1020,81 @@ def _financial_handoff(context: dict[str, Any]) -> str:
     return desk_app.json_handoff(
         (
             "Analyze the sourced annual statements and calculations, quarter, valuation, and peers. Never calculate in the model. "
+            "Write every ordinal score on its own prose line as **Criterion name: 3** followed by qualitative evidence and its citation. "
+            "Replace 3 with the chosen score. Do not use score tables, slash scores such as 3/5, or a separate score column. "
+            "The final Insight must include a supplied reported value and its exact filing-line citation. "
+            "The deterministic writer appends the eleven core claim sentences and supported valuation source notes. "
+            "Do not restate their amounts in criterion explanations or other narrative. Explain the relationships qualitatively. "
+            "The copied evidence sentence in the final Insight supplies its numerical fact; do not calculate or introduce a new ratio. "
+            "Copy code-computed numbers exactly without rounding or changing their display precision. "
+            "Do not infer fractions in words such as half, majority or double unless supplied by code. "
+            "A later quarter is not a contribution to the prior audited fiscal year; name both periods when comparing them. "
+            "If it uses a calculations.json result, also cite a reported input from that calculation at its supplied filing line. "
+            "Begin the final Insight by copying one complete sentence from reported_input_candidates exactly, then append the analysis. "
+            "Keep the eight annual core claims on their supplied 10-K basis. The selected P/E may use a newer full-year "
+            "GAAP release EPS; name its period and sources, distinguish the separate 10-K multiple, and never call either TTM. "
+            "A missing or ambiguous newer denominator leaves selected P/E unavailable; do not silently use the older multiple. "
             "When FAskills methodology lenses are supplied, apply every assigned lens independently and label each concise finding. "
             "Apply the separate course operating rules in the hand-off."
         ),
         source,
-        "One Markdown section with the exact heading Valuation Insights.",
+        "One Markdown section with the exact heading Valuation Insights. End with one unheaded line beginning Insight:."
+        + _insight_evidence_suffix(source["reported_input_candidates"]),
     )
 
 
+def _reported_input_candidates(financial_output: str) -> list[str]:
+    return [
+        line.strip()
+        for line in financial_output.splitlines()
+        if re.match(r"(?:Annual GAAP diluted EPS|Quarter total revenue|Quarter GAAP diluted EPS) was\s", line.strip())
+        and re.search(r"(?:10-k|10-q|8-k|exhibit-99-1)\.txt:\d+", line, flags=re.I)
+    ]
+
+
+def _insight_evidence_suffix(candidates: list[str], excluded_insight: str = "") -> str:
+    if not candidates:
+        return ""
+    candidate = next(
+        (line for line in candidates if not any(
+            citation in excluded_insight
+            for citation in re.findall(r"(?:10-k|10-q|8-k|exhibit-99-1)\.txt:\d+", line, flags=re.I)
+        )),
+        candidates[0],
+    )
+    return (
+        " The final line must begin with this exact supplied evidence: Insight: " + candidate
+        + " Then append the role's own qualitative analysis. Outside citation tokens, do not add or repeat another amount, ratio, percentage, year, or score on that final line."
+    )
+
+
+def _saved_insight(output: str) -> str:
+    return next((line.strip() for line in reversed(output.splitlines()) if line.lstrip().startswith("Insight:")), "")
+
+
 def _advisor_handoff(research_output: str, financial_output: str) -> str:
+    reported_inputs = _reported_input_candidates(financial_output)
     return desk_app.json_handoff(
         (
             "Synthesize the two supplied role outputs into a thesis and Buy, Hold, or Sell recommendation. "
             "Choose one deciding number. State any valuation limitation. Apply the separate course operating rules in the hand-off."
+            " State a directional next-filing condition without inventing a numerical decision threshold. "
+            "Do not infer a concentration fraction or treat a later quarter as part of the prior audited fiscal year. "
+            "Use an independent interpretation rather than copying the Financial Analyst's qualitative conclusion."
+            " The final Insight must cite a supplied reported value at its exact filing line and remain distinct from both analyst Insights. "
+            "If it uses a calculation, also copy one reported input and its exact filing-line citation from the supplied analyst outputs."
+            " When reported_input_candidates are supplied, begin the final Insight by copying one of those complete sourced sentences exactly, "
+            "then append a qualitative consequence. Choose a reported input not already used in the Financial Analyst Insight. "
+            "Do not replace its filing-line citation with a calculations.json citation."
         ),
         {
             "Research Analyst": research_output,
             "Financial Analyst": financial_output,
+            "reported_input_candidates": reported_inputs,
             "course_operating_rules": load_operating_rules(),
         },
-        "One Markdown section with the exact heading Investment Recommendation.",
+        "One Markdown section with the exact heading Investment Recommendation. End with one unheaded line beginning Insight:."
+        + _insight_evidence_suffix(reported_inputs, _saved_insight(financial_output)),
     )
 
 
@@ -1018,24 +1146,29 @@ def _retry_financial_core_claims(
     issues: list[dict[str, str]],
     number_issues: list[dict[str, str]] | None = None,
 ) -> tuple[str, str]:
+    source_context = json.loads(_financial_handoff(context))["context"]
     handoff = desk_app.json_handoff(
         (
             "Rewrite the complete Valuation Insights section once. Repair every listed core-claim issue. "
             "State all eleven course claims explicitly. Use only supplied facts and code calculations. "
             "Do not derive a percentage that the supplied code did not calculate. "
+            "Do not use 100% or any other numerical benchmark unless the supplied context explicitly provides it. "
             "Do not relabel the FAskills fcf_conversion metric; its supplied formula is authoritative. "
             "The final Insight must compare only the supplied current-quarter revenue-growth result with the supplied "
             "latest-fiscal-year revenue-growth result. State which is higher without calculating their difference. "
+            "Also cite one supplied reported revenue input at its exact filing line as evidence for the code result. "
             "Do not state a peer average, a selected-peer average, or a new conversion percentage."
             " Remove or repair every additional numerical statement listed in number_issues."
         ),
         {
             "core_claim_issues": issues,
             "number_issues": number_issues or [],
+            "reported_input_candidates": source_context.get("reported_input_candidates", []),
             "original_output": original_output,
-            "source_context": json.loads(_financial_handoff(context))["context"],
+            "source_context": source_context,
         },
-        "One complete Markdown section with the exact heading Valuation Insights.",
+        "One complete Markdown section with the exact heading Valuation Insights."
+        + _insight_evidence_suffix(source_context.get("reported_input_candidates", [])),
     )
     return handoff, call_role("Financial Analyst", handoff)
 
@@ -1047,6 +1180,7 @@ def _number_issues(run_folder: Path, output: str) -> list[dict[str, str]]:
             "report_said": mark.report_said,
             "mark": mark.mark,
             "reason": mark.evidence,
+            "filing_match_hint": mark.filing_says if mark.filing_says.startswith("Found at ") else None,
         }
         for mark in verify_all_other_numbers(run_folder, output)
         if mark.mark != "Correct"
@@ -1059,20 +1193,36 @@ def _retry_role_numbers(
     context: dict[str, Any],
     issues: list[dict[str, str]],
 ) -> tuple[str, str]:
+    headings = [heading for heading in desk_app.HEADINGS if desk_app.role_for_section(heading) == role]
     handoff = desk_app.json_handoff(
         (
             "Rewrite the complete role output once. Repair every listed numerical-source issue. "
             "Put the exact source token immediately after each number. Remove a number when the supplied context has no exact source. "
+            "Repeat the source citation for every repeated quantitative fact, including recommendation bullets; a citation on an earlier line is not enough. "
+            "Repair every occurrence, including the final Insight; do not preserve a source error just because its amount appears elsewhere in the filing. "
+            "When a filing_match_hint is supplied, check that exact filing line and preserve its period and any forecast condition. "
+            "Do not reuse a rejected citation for the disputed amount. A hint is a candidate to verify, not permission to change the claim's meaning. "
+            "Use one numerical claim per sentence. A citation to a table row does not support a charge or explanation on a different line. "
+            "Do not use 100% or any other numerical benchmark unless the supplied context explicitly provides it. "
             "Do not use a web number or a vendor-derived score. Put the evidence citation on the same line as every numerical criterion score. "
             "Preserve the required report headings and final Insight line. "
+            "Use every required_section_headings entry exactly as a Markdown section heading. Do not rename, omit or add report sections. "
+            "Do not write a title such as Role's Complete Corrected Markdown Output. "
+            "For the Research Analyst Insight, use only one non-headline reported operating KPI and its exact supplied filing-line citation, followed by a qualitative consequence. "
+            "For Research Analyst narrative, omit financial and operating amounts outside the final KPI; retain all required criterion scores and filing citations. "
+            "Keep score explanations qualitative and cited without operating quantities. Copy code-computed numbers without rounding. "
             "If the final Insight uses a calculations.json result, include at least one reported input and its exact filing-line citation."
         ),
         {
             "number_issues": issues[:100],
+            "reported_input_candidates": context.get("reported_input_candidates", []),
+            "required_section_headings": headings,
             "original_output": original_output,
             "source_context": context,
         },
-        "The role's complete corrected Markdown output.",
+        "Return only these exact Markdown sections in order: " + "; ".join(headings)
+        + ". End with one unheaded line beginning Insight:. Do not use an Insight heading or a separate report title."
+        + _insight_evidence_suffix(context.get("reported_input_candidates", []) or context.get("operating_input_candidates", [])),
     )
     return handoff, call_role(role, handoff)
 
@@ -1083,6 +1233,10 @@ def _retry_role_insight(
     source_context: dict[str, Any],
     issue: str,
 ) -> tuple[str, str]:
+    headings = [heading for heading in desk_app.HEADINGS if desk_app.role_for_section(heading) == role]
+    reported_inputs = source_context.get("reported_input_candidates", [])
+    if role == "Investment Advisor":
+        reported_inputs = _reported_input_candidates(source_context.get("Financial Analyst", ""))
     handoff = desk_app.json_handoff(
         (
             "Rewrite the complete role output once. Preserve every required report section. "
@@ -1094,18 +1248,25 @@ def _retry_role_insight(
             "Remove every number that has no exact supplied citation. "
             "The insight must not restate the earnings release's first paragraph. "
             "Use only filing-line and calculations.json citation tokens that appear in the supplied source context. "
+            "Every role's Insight must include a supplied reported value and its exact filing-line citation. "
+            "When reported_input_candidates are supplied, begin the final Insight by copying one complete candidate sentence exactly. "
+            "If it uses a calculation result, also cite one reported input from that calculation at its exact supplied filing line. "
             "Do not invent a calculation citation name or a numerical threshold. "
             "If this is the Investment Advisor and the Insight uses a calculations.json ratio, also include one reported "
             "input from that ratio and copy its exact filing-line citation from the supplied Financial Analyst output."
         ),
         {
             "manager_issue": issue,
+            "reported_input_candidates": reported_inputs,
+            "required_section_headings": headings,
             "original_output": original_output,
             "source_context": source_context,
         },
         (
-            "The role's complete Markdown output, ending with one Insight: line. "
+            "Return only these exact Markdown sections in order: " + "; ".join(headings)
+            + ". End with one unheaded line beginning Insight:. Do not use an Insight heading or a separate report title. "
             "Every number in that line has its own exact filing-line or calculations.json citation token."
+            + _insight_evidence_suffix(reported_inputs, _saved_insight(source_context.get("Financial Analyst", "")))
         ),
     )
     return handoff, call_role(role, handoff)
@@ -1141,6 +1302,8 @@ class EquityResearchTeamFlow(Flow[TeamState]):
         if not ticker:
             raise RuntimeError("Ticker is required.")
         if self.state.saved_run:
+            if self.state.output_run:
+                raise RuntimeError("An output folder is only supported for a fresh run, not --saved-run.")
             source_run = Path(self.state.saved_run).resolve()
             manifest = desk_app.load_json(source_run / "manifest.json")
             if manifest.get("run_status") != "success" or manifest.get("main_ticker") != ticker:
@@ -1162,9 +1325,13 @@ class EquityResearchTeamFlow(Flow[TeamState]):
                 command.extend(["--price-date", self.state.price_date])
             if self.state.price_source:
                 command.extend(["--price-source", self.state.price_source])
-            before = set(RUNS_ROOT.iterdir()) if RUNS_ROOT.exists() else set()
+            if self.state.output_run:
+                command.extend(["--run-folder", self.state.output_run])
+                if self.state.started_at:
+                    command.extend(["--started-at", self.state.started_at])
+            before = set(RUNS_ROOT.iterdir()) if not self.state.output_run and RUNS_ROOT.exists() else set()
             subprocess.run(command, cwd=REPOSITORY_ROOT, check=True)
-            run_folder = desk_app.newest_successful_run(ticker, before)
+            run_folder = Path(self.state.output_run) if self.state.output_run else desk_app.newest_successful_run(ticker, before)
         manifest = desk_app.load_json(run_folder / "manifest.json")
         accepted = str(manifest.get("filings", {}).get("8-k", {}).get("accepted_timestamp") or "")
         if not self.state.filed_at and accepted:
@@ -1287,6 +1454,7 @@ class EquityResearchTeamFlow(Flow[TeamState]):
                 "methodology_file": "faskills_methodology.json",
                 "reused_without_vendor_request": True,
             }
+        _save_quarter_revenue_growth_calculation(run_folder)
         self.state.run_folder = str(run_folder)
         if self.state.filed_at:
             manifest["live_price"] = {
@@ -1901,7 +2069,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--closes-provider",
         choices=("nasdaq", "lseg"),
-        default="nasdaq",
+        default="lseg",
         help="Official-close provider used behind the common closes reader when no export is supplied",
     )
     parser.add_argument("--saved-run", type=Path, help="Reuse a successful saved data run")

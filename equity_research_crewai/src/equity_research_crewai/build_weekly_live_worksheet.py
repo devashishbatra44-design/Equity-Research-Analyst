@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
 from typing import Any
@@ -29,6 +30,10 @@ def _d(value: Any) -> Decimal:
     return Decimal(str(value).replace(",", ""))
 
 
+def _iso_date(value: str) -> str:
+    return datetime.strptime(value, "%B %d, %Y").date().isoformat()
+
+
 def build(run: Path) -> tuple[str, dict[str, Any], dict[str, Any]]:
     manifest = _load(run / "manifest.json")
     facts = _load(run / "facts.json")
@@ -49,6 +54,11 @@ def build(run: Path) -> tuple[str, dict[str, Any], dict[str, Any]]:
     annual_accession = filings["10-k"]["accession_number"]
     quarterly_accession = filings["10-q"]["accession_number"]
     current_accession = filings["8-k"]["accession_number"]
+    annual_period = str(facts["concepts"]["net_income"]["current"]["period_end"])
+    current_period = str(filings["8-k"].get("reporting_period") or filings["8-k"]["filing_date"])
+    live_window_end = str(manifest["local_run_time"][:10])
+    ownership_start = str(ownership["start_date"])
+    ownership_end = str(ownership["through_date"])
 
     net_income = _d(facts["concepts"]["net_income"]["current"]["value"]) / Decimal("1000000")
     capex = _d(facts["concepts"]["property_equipment_additions"]["current"]["value"]) / Decimal("1000000")
@@ -56,11 +66,13 @@ def build(run: Path) -> tuple[str, dict[str, Any], dict[str, Any]]:
     depreciation = _d(da_match.group(1)) / Decimal("1000000")
     shares_line, shares_match = _find(quarterly, r"^Outstanding at ([A-Za-z]+ [0-9]+, [0-9]{4}) \| ([0-9,]+)$")
     shares = _d(shares_match.group(2)) / Decimal("1000000")
+    shares_date = _iso_date(shares_match.group(1))
 
     cash_line, cash_match = _find(
         release,
-        r"Cash and cash equivalents were \$([0-9.]+) million at September 30, 2026.*working capital deficit of \$([0-9.]+) million.*Net cash used in operating activities.*was \$([0-9.]+) million",
+        r"Cash and cash equivalents were \$([0-9.]+) million at ([A-Za-z]+ [0-9]+, [0-9]{4}).*working capital deficit of \$([0-9.]+) million.*Net cash used in operating activities.*was \$([0-9.]+) million",
     )
+    release_period = _iso_date(cash_match.group(2))
     loans_line, loans_match = _find(
         release,
         r"aggregate carrying amount of current and long-term loans payable and related interest.*declined to \$([0-9.]+) million",
@@ -168,8 +180,8 @@ def build(run: Path) -> tuple[str, dict[str, Any], dict[str, Any]]:
     add("Spin debt and cash destination: not applicable.")
     add("Spin liabilities and restrictions: not applicable.")
     add("Seeker index, rank, and points: not applicable.")
-    line = add("Live filing window ends: 2026-11-22.")
-    date_claim(line, "2026-11-22")
+    line = add(f"Live filing window ends: {live_window_end}.")
+    date_claim(line, live_window_end)
     add("")
     add("## Market and release facts")
     add("")
@@ -179,81 +191,81 @@ def build(run: Path) -> tuple[str, dict[str, Any], dict[str, Any]]:
     claim(line, str(close), "official_exchange_price", value=str(close), unit="USD per share", period=market["end_date"], source=market["source"], instrument=company["ticker"], price_date=market["end_date"], reader_source=market["source"], reader_file="market_summary.json")
     date_claim(line, market["end_date"])
     line = add(
-        f"Shares outstanding: {shares} million shares | period: 2026-08-05 | source: quarterly report accession {quarterly_accession}, cover page, {quarterly_url}, saved line {shares_line}."
+        f"Shares outstanding: {shares} million shares | period: {shares_date} | source: quarterly report accession {quarterly_accession}, cover page, {quarterly_url}, saved line {shares_line}."
     )
-    filing_claim(line, str(shares), str(shares), "million shares", "2026-08-05", "dei:EntityCommonStockSharesOutstanding", "quarterly report", quarterly_accession, "cover page", shares_line, "10-q.txt", shares_match.group(2), "0.000001")
-    date_claim(line, "2026-08-05")
+    filing_claim(line, str(shares), str(shares), "million shares", shares_date, "dei:EntityCommonStockSharesOutstanding", "quarterly report", quarterly_accession, "cover page", shares_line, "10-q.txt", shares_match.group(2), "0.000001")
+    date_claim(line, shares_date)
     line = add(f"Market value: {market_value} USD millions | period: {market['end_date']} | source: worksheet calculation, official close multiplied by shares outstanding.")
     claim(line, str(market_value), "arithmetic", value=str(market_value), unit="USD millions", period=market["end_date"], source="worksheet calculation", operation="multiply", inputs=[str(close), str(shares)])
     date_claim(line, market["end_date"])
-    line = add(f"Quarterly revenue: {revenue_match.group(1)} USD millions | period: quarter ended 2026-09-30 | source: earnings release accession {current_accession}, financial results, {release_url}, saved line {revenue_line}.")
-    filing_claim(line, revenue_match.group(1), revenue_match.group(1), "USD millions", "quarter ended 2026-09-30", "quarterly_revenue", "earnings release", current_accession, "Financial Results", revenue_line, "exhibit-99-1.txt")
-    date_claim(line, "2026-09-30")
-    line = add(f"Quarterly net loss: {loss_match.group(1)} USD millions | period: quarter ended 2026-09-30 | source: earnings release accession {current_accession}, financial results, {release_url}, saved line {loss_line}.")
-    filing_claim(line, loss_match.group(1), loss_match.group(1), "USD millions", "quarter ended 2026-09-30", "quarterly_net_loss", "earnings release", current_accession, "Financial Results", loss_line, "exhibit-99-1.txt")
-    date_claim(line, "2026-09-30")
-    line = add(f"Cash: {cash_match.group(1)} USD millions | class: post-release | period: 2026-09-30 | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {cash_line}.")
-    filing_claim(line, cash_match.group(1), cash_match.group(1), "USD millions", "2026-09-30", "cash_and_cash_equivalents", "earnings release", current_accession, "Balance Sheet and Liquidity", cash_line, "exhibit-99-1.txt")
-    date_claim(line, "2026-09-30")
-    line = add(f"Working-capital deficit: {cash_match.group(2)} USD millions | class: post-release | period: 2026-09-30 | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {cash_line}.")
-    filing_claim(line, cash_match.group(2), cash_match.group(2), "USD millions", "2026-09-30", "working_capital_deficit", "earnings release", current_accession, "Balance Sheet and Liquidity", cash_line, "exhibit-99-1.txt")
-    date_claim(line, "2026-09-30")
-    line = add(f"Operating cash used: {cash_match.group(3)} USD millions | class: post-release | period: nine months ended 2026-09-30 | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {cash_line}.")
-    filing_claim(line, cash_match.group(3), cash_match.group(3), "USD millions", "nine months ended 2026-09-30", "operating_cash_used", "earnings release", current_accession, "Balance Sheet and Liquidity", cash_line, "exhibit-99-1.txt")
-    date_claim(line, "2026-09-30")
-    line = add(f"Loans payable and related interest: {loans_match.group(1)} USD millions | class: post-release | period: 2026-09-30 | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {loans_line}.")
-    filing_claim(line, loans_match.group(1), loans_match.group(1), "USD millions", "2026-09-30", "loans_payable_and_related_interest", "earnings release", current_accession, "Balance Sheet and Liquidity", loans_line, "exhibit-99-1.txt")
-    date_claim(line, "2026-09-30")
-    line = add(f"Total liabilities: {liabilities_match.group(1)} USD millions | class: post-release | period: 2026-09-30 | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {liabilities_line}.")
-    filing_claim(line, liabilities_match.group(1), liabilities_match.group(1), "USD millions", "2026-09-30", "total_liabilities", "earnings release", current_accession, "Balance Sheet and Liquidity", liabilities_line, "exhibit-99-1.txt")
-    date_claim(line, "2026-09-30")
-    line = add(f"Stockholders' equity: {equity_match.group(1)} USD millions | class: post-release | period: 2026-09-30 | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {equity_line}.")
-    filing_claim(line, equity_match.group(1), equity_match.group(1), "USD millions", "2026-09-30", "stockholders_equity", "earnings release", current_accession, "Balance Sheet and Liquidity", equity_line, "exhibit-99-1.txt")
-    date_claim(line, "2026-09-30")
-    line = add(f"Additional-capital requirement amount: not known USD | period: 2026-11-20 | source: earnings release accession {current_accession}, Updated Asset Values and Liquidity Priorities, {release_url}, saved line {capital_line}.")
+    line = add(f"Quarterly revenue: {revenue_match.group(1)} USD millions | period: quarter ended {release_period} | source: earnings release accession {current_accession}, financial results, {release_url}, saved line {revenue_line}.")
+    filing_claim(line, revenue_match.group(1), revenue_match.group(1), "USD millions", f"quarter ended {release_period}", "quarterly_revenue", "earnings release", current_accession, "Financial Results", revenue_line, "exhibit-99-1.txt")
+    date_claim(line, release_period)
+    line = add(f"Quarterly net loss: {loss_match.group(1)} USD millions | period: quarter ended {release_period} | source: earnings release accession {current_accession}, financial results, {release_url}, saved line {loss_line}.")
+    filing_claim(line, loss_match.group(1), loss_match.group(1), "USD millions", f"quarter ended {release_period}", "quarterly_net_loss", "earnings release", current_accession, "Financial Results", loss_line, "exhibit-99-1.txt")
+    date_claim(line, release_period)
+    line = add(f"Cash: {cash_match.group(1)} USD millions | class: post-release | period: {release_period} | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {cash_line}.")
+    filing_claim(line, cash_match.group(1), cash_match.group(1), "USD millions", release_period, "cash_and_cash_equivalents", "earnings release", current_accession, "Balance Sheet and Liquidity", cash_line, "exhibit-99-1.txt")
+    date_claim(line, release_period)
+    line = add(f"Working-capital deficit: {cash_match.group(3)} USD millions | class: post-release | period: {release_period} | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {cash_line}.")
+    filing_claim(line, cash_match.group(3), cash_match.group(3), "USD millions", release_period, "working_capital_deficit", "earnings release", current_accession, "Balance Sheet and Liquidity", cash_line, "exhibit-99-1.txt")
+    date_claim(line, release_period)
+    line = add(f"Operating cash used: {cash_match.group(4)} USD millions | class: post-release | period: year-to-date ended {release_period} | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {cash_line}.")
+    filing_claim(line, cash_match.group(4), cash_match.group(4), "USD millions", f"year-to-date ended {release_period}", "operating_cash_used", "earnings release", current_accession, "Balance Sheet and Liquidity", cash_line, "exhibit-99-1.txt")
+    date_claim(line, release_period)
+    line = add(f"Loans payable and related interest: {loans_match.group(1)} USD millions | class: post-release | period: {release_period} | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {loans_line}.")
+    filing_claim(line, loans_match.group(1), loans_match.group(1), "USD millions", release_period, "loans_payable_and_related_interest", "earnings release", current_accession, "Balance Sheet and Liquidity", loans_line, "exhibit-99-1.txt")
+    date_claim(line, release_period)
+    line = add(f"Total liabilities: {liabilities_match.group(1)} USD millions | class: post-release | period: {release_period} | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {liabilities_line}.")
+    filing_claim(line, liabilities_match.group(1), liabilities_match.group(1), "USD millions", release_period, "total_liabilities", "earnings release", current_accession, "Balance Sheet and Liquidity", liabilities_line, "exhibit-99-1.txt")
+    date_claim(line, release_period)
+    line = add(f"Stockholders' equity: {equity_match.group(1)} USD millions | class: post-release | period: {release_period} | source: earnings release accession {current_accession}, Balance Sheet and Liquidity, {release_url}, saved line {equity_line}.")
+    filing_claim(line, equity_match.group(1), equity_match.group(1), "USD millions", release_period, "stockholders_equity", "earnings release", current_accession, "Balance Sheet and Liquidity", equity_line, "exhibit-99-1.txt")
+    date_claim(line, release_period)
+    line = add(f"Additional-capital requirement amount: not known USD | period: {current_period} | source: earnings release accession {current_accession}, Updated Asset Values and Liquidity Priorities, {release_url}, saved line {capital_line}.")
     accession_claim(line, current_accession)
-    date_claim(line, "2026-11-20")
+    date_claim(line, current_period)
     claim(line, str(capital_line), "line_number")
-    line = add(f"Issuer buyback amount: not known USD | period: through 2026-11-21 | source: annual report accession {annual_accession}, Item Five, {annual_url}, saved line 2320; quarterly report accession {quarterly_accession}, Part Two Item Two, {quarterly_url}, saved line 2717.")
-    date_claim(line, "2026-11-21")
+    line = add(f"Issuer buyback amount: not known USD | period: through {ownership_end} | source: annual report accession {annual_accession}, Item Five, {annual_url}, saved line 2320; quarterly report accession {quarterly_accession}, Part Two Item Two, {quarterly_url}, saved line 2717.")
+    date_claim(line, ownership_end)
     accession_claim(line, annual_accession)
     accession_claim(line, quarterly_accession)
     claim(line, "2320", "line_number")
     claim(line, "2717", "line_number")
     reviewed_accessions = [item["accession"] for item in ownership["reviewed_filings"]]
     reviewed_urls = [item["url"] for item in ownership["reviewed_filings"]]
-    line = add(f"Ownership reports reviewed: {ownership['form4_filings_found']} filings | period: 2026-01-01 through 2026-11-21 | source: ownership reports accessions {reviewed_accessions[0]} and {reviewed_accessions[1]}, {reviewed_urls[0]} and {reviewed_urls[1]}, non-derivative transactions; saved in ownership_audit.json.")
-    claim(line, str(ownership["form4_filings_found"]), "arithmetic", value=str(ownership["form4_filings_found"]), unit="ownership reports", period="2026-01-01 through 2026-11-21", source="SEC submissions and primary ownership reports in ownership_audit.json", operation="identity", inputs=[str(ownership["form4_filings_found"])])
-    date_claim(line, "2026-01-01")
-    date_claim(line, "2026-11-21")
+    line = add(f"Ownership reports reviewed: {ownership['form4_filings_found']} filings | period: {ownership_start} through {ownership_end} | source: ownership reports accessions {reviewed_accessions[0]} and {reviewed_accessions[1]}, {reviewed_urls[0]} and {reviewed_urls[1]}, non-derivative transactions; saved in ownership_audit.json.")
+    claim(line, str(ownership["form4_filings_found"]), "arithmetic", value=str(ownership["form4_filings_found"]), unit="ownership reports", period=f"{ownership_start} through {ownership_end}", source="SEC submissions and primary ownership reports in ownership_audit.json", operation="identity", inputs=[str(ownership["form4_filings_found"])])
+    date_claim(line, ownership_start)
+    date_claim(line, ownership_end)
     for accession in reviewed_accessions:
         accession_claim(line, accession)
-    line = add(f"Officer or director code P transactions found: {len(ownership['officer_or_director_code_p_purchases'])} transactions | period: 2026-01-01 through 2026-11-21 | source: ownership reports accessions {reviewed_accessions[0]} and {reviewed_accessions[1]}, non-derivative transactions, saved in ownership_audit.json; no open-market characterization is made.")
-    claim(line, str(len(ownership["officer_or_director_code_p_purchases"])), "arithmetic", value=str(len(ownership["officer_or_director_code_p_purchases"])), unit="transactions", period="2026-01-01 through 2026-11-21", source="ownership_audit.json", operation="identity", inputs=[str(len(ownership["officer_or_director_code_p_purchases"]))])
-    date_claim(line, "2026-01-01")
-    date_claim(line, "2026-11-21")
+    line = add(f"Officer or director code P transactions found: {len(ownership['officer_or_director_code_p_purchases'])} transactions | period: {ownership_start} through {ownership_end} | source: ownership reports accessions {reviewed_accessions[0]} and {reviewed_accessions[1]}, non-derivative transactions, saved in ownership_audit.json; no open-market characterization is made.")
+    claim(line, str(len(ownership["officer_or_director_code_p_purchases"])), "arithmetic", value=str(len(ownership["officer_or_director_code_p_purchases"])), unit="transactions", period=f"{ownership_start} through {ownership_end}", source="ownership_audit.json", operation="identity", inputs=[str(len(ownership["officer_or_director_code_p_purchases"]))])
+    date_claim(line, ownership_start)
+    date_claim(line, ownership_end)
     for accession in reviewed_accessions:
         accession_claim(line, accession)
     add("")
     add("## Owner cash flow")
     add("")
-    line = add(f"After-tax earnings: {net_income} USD millions | class: historical | period: fiscal year ended 2025-12-31 | source: annual report accession {annual_accession}, XBRL tag us-gaap:NetIncomeLoss, {annual_url}.")
-    claim(line, str(net_income), "filing_fact", value=str(net_income), unit="USD millions", period="fiscal year ended 2025-12-31", source=f"annual report accession {annual_accession}", tag="us-gaap:NetIncomeLoss", filing="annual report", accession=annual_accession, section="Consolidated Statements of Operations", saved_line="2437", source_file="10-k.txt", source_line=2437, source_token="10892833", source_multiplier="-0.000001")
+    line = add(f"After-tax earnings: {net_income} USD millions | class: historical | period: fiscal year ended {annual_period} | source: annual report accession {annual_accession}, XBRL tag us-gaap:NetIncomeLoss, {annual_url}.")
+    claim(line, str(net_income), "filing_fact", value=str(net_income), unit="USD millions", period=f"fiscal year ended {annual_period}", source=f"annual report accession {annual_accession}", tag="us-gaap:NetIncomeLoss", filing="annual report", accession=annual_accession, section="Consolidated Statements of Operations", saved_line="2437", source_file="10-k.txt", source_line=2437, source_token="10892833", source_multiplier="-0.000001")
     accession_claim(line, annual_accession)
-    date_claim(line, "2025-12-31")
-    line = add(f"Depreciation and amortization: {depreciation} USD millions | class: historical | period: fiscal year ended 2025-12-31 | source: annual report accession {annual_accession}, Consolidated Statements of Cash Flows, {annual_url}, saved line {da_line}.")
-    filing_claim(line, str(depreciation), str(depreciation), "USD millions", "fiscal year ended 2025-12-31", "us-gaap:DepreciationDepletionAndAmortization", "annual report", annual_accession, "Consolidated Statements of Cash Flows", da_line, "10-k.txt", da_match.group(1), "0.000001")
-    date_claim(line, "2025-12-31")
-    line = add(f"Capital expenditures: {capex} USD millions | class: historical | period: fiscal year ended 2025-12-31 | source: annual report accession {annual_accession}, XBRL tag us-gaap:PaymentsToAcquireProductiveAssets, {annual_url}.")
-    claim(line, str(capex), "filing_fact", value=str(capex), unit="USD millions", period="fiscal year ended 2025-12-31", source=f"annual report accession {annual_accession}", tag="us-gaap:PaymentsToAcquireProductiveAssets", filing="annual report", accession=annual_accession, section="Consolidated Statements of Cash Flows", saved_line="2938", source_file="10-k.txt", source_line=2938, source_token="48594", source_multiplier="0.000001")
+    date_claim(line, annual_period)
+    line = add(f"Depreciation and amortization: {depreciation} USD millions | class: historical | period: fiscal year ended {annual_period} | source: annual report accession {annual_accession}, Consolidated Statements of Cash Flows, {annual_url}, saved line {da_line}.")
+    filing_claim(line, str(depreciation), str(depreciation), "USD millions", f"fiscal year ended {annual_period}", "us-gaap:DepreciationDepletionAndAmortization", "annual report", annual_accession, "Consolidated Statements of Cash Flows", da_line, "10-k.txt", da_match.group(1), "0.000001")
+    date_claim(line, annual_period)
+    line = add(f"Capital expenditures: {capex} USD millions | class: historical | period: fiscal year ended {annual_period} | source: annual report accession {annual_accession}, XBRL tag us-gaap:PaymentsToAcquireProductiveAssets, {annual_url}.")
+    claim(line, str(capex), "filing_fact", value=str(capex), unit="USD millions", period=f"fiscal year ended {annual_period}", source=f"annual report accession {annual_accession}", tag="us-gaap:PaymentsToAcquireProductiveAssets", filing="annual report", accession=annual_accession, section="Consolidated Statements of Cash Flows", saved_line="2938", source_file="10-k.txt", source_line=2938, source_token="48594", source_multiplier="0.000001")
     accession_claim(line, annual_accession)
-    date_claim(line, "2025-12-31")
-    line = add(f"Owner cash flow: {net_income} + {depreciation} - {capex} = {cash_flow.value} USD millions | period: fiscal year ended 2025-12-31 | source: worksheet calculation.")
-    claim(line, str(net_income), "arithmetic", value=str(net_income), unit="USD millions", period="fiscal year ended 2025-12-31", source="cited owner-cash-flow input", operation="identity", inputs=[str(net_income)])
-    claim(line, str(depreciation), "arithmetic", value=str(depreciation), unit="USD millions", period="fiscal year ended 2025-12-31", source="cited owner-cash-flow input", operation="identity", inputs=[str(depreciation)])
-    claim(line, str(capex), "arithmetic", value=str(capex), unit="USD millions", period="fiscal year ended 2025-12-31", source="cited owner-cash-flow input", operation="identity", inputs=[str(capex)])
-    claim(line, str(cash_flow.value), "arithmetic", value=str(cash_flow.value), unit="USD millions", period="fiscal year ended 2025-12-31", source="worksheet calculation", operation="a_plus_b_minus_c", inputs=[str(net_income), str(depreciation), str(capex)])
-    date_claim(line, "2025-12-31")
+    date_claim(line, annual_period)
+    line = add(f"Owner cash flow: {net_income} + {depreciation} - {capex} = {cash_flow.value} USD millions | period: fiscal year ended {annual_period} | source: worksheet calculation.")
+    claim(line, str(net_income), "arithmetic", value=str(net_income), unit="USD millions", period=f"fiscal year ended {annual_period}", source="cited owner-cash-flow input", operation="identity", inputs=[str(net_income)])
+    claim(line, str(depreciation), "arithmetic", value=str(depreciation), unit="USD millions", period=f"fiscal year ended {annual_period}", source="cited owner-cash-flow input", operation="identity", inputs=[str(depreciation)])
+    claim(line, str(capex), "arithmetic", value=str(capex), unit="USD millions", period=f"fiscal year ended {annual_period}", source="cited owner-cash-flow input", operation="identity", inputs=[str(capex)])
+    claim(line, str(cash_flow.value), "arithmetic", value=str(cash_flow.value), unit="USD millions", period=f"fiscal year ended {annual_period}", source="worksheet calculation", operation="a_plus_b_minus_c", inputs=[str(net_income), str(depreciation), str(capex)])
+    date_claim(line, annual_period)
     add("")
     add("## Value, liquidity, and release view")
     add("")
